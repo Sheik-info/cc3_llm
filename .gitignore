@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# raw wiki dump, rebuilt with python -m nikki_kb.collect
+data/raw/
