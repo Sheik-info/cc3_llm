@@ -35,7 +35,7 @@ All commands run from the repository root and read only `data/documents.jsonl`.
 - **Rule 1 (no spoiling question)**: a checkpoint with no visible evidence is dropped when the
   proposition names something (capitalised name) that does not appear in the dialogue of steps 0..k.
 - **Rule 2 (what every player sees)**: lines that depend on a player choice are removed from the
-  evidence (indented replies of a `[Choice]`, except `(Correct Answer)` choices that everyone must pick).
+  evidence (indented lines under a `[Choice]` or an `(If ...)` condition, except `(Correct Answer)` choices that everyone must pick).
   Every passage inside a `[Branch: ...]` block (a part of the story that depends on an earlier
   choice, written one version after the other by the wiki) is dropped.
 - **Rule 3 (status must be able to change)**: a proposition left with fewer than 2 checkpoints after

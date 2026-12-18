@@ -181,48 +181,6 @@
     16,
     19
    ]
-  },
-  {
-   "pid": "lorelei_became_evermelody",
-   "proposition": "The Evermelody Troupe is the former Lorelei Troupe under a new name.",
-   "question": "Is the Evermelody Troupe the former Lorelei Troupe under a new name?",
-   "negated_question": "Is it false that the Evermelody Troupe is the former Lorelei Troupe under a new name?",
-   "evidence": [
-    {
-     "eid": "E1",
-     "step": 15,
-     "first_line": 6,
-     "last_line": 9,
-     "first_text": "Momo: And it's all blackened, like... like BBQ that's been charred in a big fire!"
-    },
-    {
-     "eid": "E2",
-     "step": 16,
-     "first_line": 40,
-     "last_line": 47,
-     "first_text": "Nikki: Let's take another look at those burnt things..."
-    },
-    {
-     "eid": "E3",
-     "step": 18,
-     "first_line": 10,
-     "last_line": 10,
-     "first_text": "A promotional photo of an actress from Lorelei Troupe, born from a beautiful mistake. A reporter had confused the Lorelei Troupe with another well-known troupe and accidentally sent out an interview invitation. When the actress realized the mix-up, she didn't turn it down. Instead, she saw it as a rare chance to introduce their small, overlooked troupe to a wider audience. She went to the interview and asked if the magazine could include a feature on the Lorelei Troupe. Though the published article was short, it sparked a surprisingly warm response. The troupe stepped into the spotlight and built a faithful fan base. Meanwhile, the actress's elegant image from that photo appeared on countless posters around the city, becoming a memorable part of the streetscape. Her name, Renita, soon became familiar to theater fans everywhere."
-    },
-    {
-     "eid": "E4",
-     "step": 19,
-     "first_line": 39,
-     "last_line": 40,
-     "first_text": "Nikki: Was the troupe called \"The Lorelei Troupe\"?"
-    }
-   ],
-   "checkpoints": [
-    15,
-    16,
-    18,
-    19
-   ]
   }
  ]
 }

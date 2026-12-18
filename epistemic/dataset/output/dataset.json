@@ -301,105 +301,6 @@
    "text": "Momo: Micoco is over there with Vigo-99. She's the one who organized this meetup. Nikki, let's go say hi.\n(Talk to Micoco and Vigo-99)\nNikki: Hi, Vigo-99! And you... you must be the famous Micoco everyone's been talking about.\nMicoco: Your Excellency! Your Meowliness! Oh, where are my manners? I haven't introduced myself yet! I'm Micoco, president of the Fearless Five Fan Club!\nMomo: That's really impressive! Did you put this whole thing together yourself?\nMicoco: Heh... to be honest, it started with me just making fan merch by myself, cheering for Migugu and the others from the sidelines.\nMicoco: But little by little, I noticed there were so many others who loved the Fearless Five just like me. The only problem was... everyone was too shy to come out and say it.\nMicoco: So I thought, what if there was a space just for us? A space where nobody had to worry about what others thought, and we could all come together and celebrate something we loved... wouldn't that be amazing?\nMicoco: And that's how this whole thing came to be!"
   },
   {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E1",
-   "quest": "A Millennium in Colors",
-   "step": 1,
-   "lines": [
-    15,
-    23
-   ],
-   "visible_from_step": 1,
-   "text": "Guan Wangzhen: I want to restore... A mural that leads to the Mythic Realm.\nGuan Wangzhen: Centuries ago... Linlang was home to an artistic master who restored murals. Legend has it that when she was young, she came here and found... *cough* A mural that led to the Mythic Realm!\nGuan Wangzhen: She claimed that the mural contained eternal beauty... Flowers that never withered and an ever-vibrant afterglow... And that every dazzling moment that's ever existed was inside of it, immortalized forever and ever.\nGuan Wangzhen: A single glance was enough to shake someone to the core. Looking a little closer, it would feel like they'd traversed against countless landscapes and witnessed the splendor of a thousand years... If I could just see that Mythic Realm for myself, I... would have no regrets...\nMomo: That sounds incredible! Does it really exist?\nGuan Wangzhen: Many have set out in search of it, but they've all returned empty-handed. People say it's all a bunch of nonsense...\nGuan Wangzhen: But... If Lady Shiyin never saw the eternal beauty of that Mythic Realm, how could she have developed such extraordinary restoration techniques?\nNikki: An eternal realm that so many people wanted to see... What a shame it would be if it were never uncovered. Miss Wangzhen, did you ever find it?\nGuan Wangzhen: *cough*... I have! Time has not been kind to it, however. Most of it is in pretty bad shape... But once I can restore it, I think that maybe... Just maybe, I'll get to see that realm for myself..."
-  },
-  {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E2",
-   "quest": "A Millennium in Colors",
-   "step": 5,
-   "lines": [
-    21,
-    26
-   ],
-   "visible_from_step": 5,
-   "text": "Well, then.\nIf I can truly bring it back to life, to witness such a Mythic Realm with my own eyes... then the journey will not have been in vain.\nNikki: \"Arriving in the mist, meeting atop the clouds\"... I wonder what Lady Shiyin really saw back then...\nGuan Wangzhen: According to legend, Lady Shiyin was originally an artist. In a twist of fate, she stumbled upon this place and saw that realm... As if enlightened by what she had witnessed, her ambitions changed and she vowed to become a mural restorer.\nGuan Wangzhen: After leaving this place, she traveled across the world and dedicated her life to mural restoration. She was one of the most well-known and respected artists in Linlang history.\nGuan Wangzhen: Sadly... it's said she kept trying to find her way back to this place, but... she never quite could."
-  },
-  {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E3",
-   "quest": "A Millennium in Colors",
-   "step": 5,
-   "lines": [
-    47,
-    49
-   ],
-   "visible_from_step": 5,
-   "text": "Guan Wangzhen: This... is my handwriting! I... *cough*... I remember now...\nGuan Wangzhen: In search of the Mythic Realm, I... I dragged this frail body out to sea again and again, nearly losing my life to the storms... I thought I was dreaming at first when I saw this cave...\nGuan Wangzhen: It wasn't until I saw all of the notes left by Lady Shiyin that I finally believed I was standing before the legendary mural... And that if I restored it by following the notes, then maybe... Just maybe... The door to the Mythic Realm would appear once more..."
-  },
-  {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E5",
-   "quest": "A Millennium in Colors",
-   "step": 12,
-   "lines": [
-    4,
-    9
-   ],
-   "visible_from_step": 12,
-   "text": "Young Woman's Voice: Please, no need for a grand farewell... People come and go, such is the way of life. I'm already extremely fortunate to have found a friend in you and to have witnessed this miracle. My only regret is failing to restore that mural.\nMomo: What?! N-Nikki, did I hear that wrong? If Lady Shiyin didn't restore the mural before she left, then—\nNikki: Don't jump to conclusions, Momo. Let's... hear the rest of it first.\nYoung Woman's Voice: I can still recall the moment when I first laid my eyes on the mural. I felt like I was gazing into a world of light and colors, as if I had stumbled upon an eternal beauty like nothing I'd ever seen...\nYoung Woman's Voice: However, the paint layer of that mural was flaking, its surface curling up like scales. After clearing away the dust, I modified the tools I had into an infusion tube, mixed an adhesive, and attempted to secure the peeling flakes... but the area was difficult to control with precision.\nYoung Woman's Voice: All I could do at the time is reinforce the rockface and the mural to prevent further deterioration."
-  },
-  {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E6",
-   "quest": "A Millennium in Colors",
-   "step": 12,
-   "lines": [
-    17,
-    21
-   ],
-   "visible_from_step": 12,
-   "text": "Momo: I-I dunno what to make of it. Lady Shiyin didn't restore the mural at all, didn't even mention any realm, and that \"eternal beauty\" just sounded like her imagination, didn't it?\nNikki: ...Maybe \"the Mythic Realm\" and \"eternal beauty\" were just words Lady Shiyin used to describe the mural she loved so much? The whole legend sounds like it could have come from some big misunderstanding...\nNikki: ...What we heard just now is the real story. She left this place full of regret, but she went on to study mural restoration. That's what made her into the Lady Shiyin we all know today!\nMomo: Th-Then what do we do now? Nikki, should we tell Miss Wangzhen the truth?\nNikki: I... don't know yet. Miss Wangzhen has been obsessing over \"the Mythic Realm\" for years. If she learns that the legend is all fake..."
-  },
-  {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E7",
-   "quest": "A Millennium in Colors",
-   "step": 13,
-   "lines": [
-    19,
-    21
-   ],
-   "visible_from_step": 13,
-   "text": "Guan Wangzhen: Huh? Are those... Tools for restoring murals? They look ancient... Where did you find them? They're really well-preserved!\nNikki: These were entrusted to a friend by Lady Shiyin. The Shifang Pawnshop's been keeping them all this time, just waiting for someone with the receipt to reclaim them!\nGuan Wangzhen: So these actually belonged to Lady Shiyin! Wonderful! That means the legend is true... *Cough* Did Lady Shiyin leave any other clues? Will we be able to enter the Mythic Realm simply by restoring the mural, or is there a trick to it?"
-  },
-  {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E9",
-   "quest": "A Millennium in Colors",
-   "step": 13,
-   "lines": [
-    29,
-    35
-   ],
-   "visible_from_step": 13,
-   "text": "Guan Wangzhen: How fitting. The answer I've been searching for all my life turned out to be... nothing. All the beauty in this world will eventually fade... an inevitable end."
-  },
-  {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E10",
-   "quest": "A Millennium in Colors",
-   "step": 16,
-   "lines": [
-    8,
-    17
-   ],
-   "visible_from_step": 16,
-   "text": "(Light shines from the restored mural. Nikki, Momo, and Guan Wangzhen gaze upon it in wonder.)\nGuan Wangzhen: So beautiful...\nNikki: It is...\n(Before their eyes, the mural begins to move. A figure from the mural floats in front of Nikki before she notices that Guan Wangzhen has disappeared. Fog surrounds her and Momo as they look around for Guan Wangzhen.)\nNikki: Miss Wangzhen?!\nGuan Wangzhen: I fell for colors and this mural... obsessed, until... a kindred spirit... eased my heart... and fulfilled my dream.\nGuan Wangzhen: Shining like a rainbow... guiding me home...\nGuan Wangzhen: May your life... be like these apsaras... light and free... ethereal... unrestrained.\nGuan Wangzhen: Thank you, Nikki... Thank you. I have no regrets.\n(The fog disperses and the two find themselves in the cave once again.)"
-  },
-  {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E11",
-   "quest": "A Millennium in Colors",
-   "step": 16,
-   "lines": [
-    30,
-    33
-   ],
-   "visible_from_step": 16,
-   "text": "Momo: Nikki, do you think Miss Wangzhen finally found eternal beauty?\nNikki: I think... Nothing in this world is eternal in and of itself. Murals erode. Paint fades. Even legends start to blur after years of retelling them...\nNikki: But there have always been people as pure of heart as Miss Wangzhen, who never stop pursuing and preserving what they cherish. That's how beauty endures through generations... Their love makes it eternal.\nNikki: Maybe she's part of that Mythic Realm now... Surrounded by vibrant colors and ethereal clouds as she walks through the millennia."
-  },
-  {
    "id": "A_Millennium_in_Colors.shiyin_restored_mural.E1",
    "quest": "A Millennium in Colors",
    "step": 1,
@@ -420,6 +321,17 @@
    ],
    "visible_from_step": 5,
    "text": "Since I'm here, I'll make the best of it. Today, I discovered a mural in a nearby cave—good heavens...\nEven in this ruined state, thickly covered in dust, its majesty still shines through...\nI must be out of my mind, thinking of restoring it... My childhood training in painting—I wonder how much of it will suffice... This is no small undertaking...\n...\nWell, then.\nIf I can truly bring it back to life, to witness such a Mythic Realm with my own eyes... then the journey will not have been in vain.\nNikki: \"Arriving in the mist, meeting atop the clouds\"... I wonder what Lady Shiyin really saw back then...\nGuan Wangzhen: According to legend, Lady Shiyin was originally an artist. In a twist of fate, she stumbled upon this place and saw that realm... As if enlightened by what she had witnessed, her ambitions changed and she vowed to become a mural restorer.\nGuan Wangzhen: After leaving this place, she traveled across the world and dedicated her life to mural restoration. She was one of the most well-known and respected artists in Linlang history.\nGuan Wangzhen: Sadly... it's said she kept trying to find her way back to this place, but... she never quite could."
+  },
+  {
+   "id": "A_Millennium_in_Colors.shiyin_restored_mural.E3",
+   "quest": "A Millennium in Colors",
+   "step": 5,
+   "lines": [
+    35,
+    40
+   ],
+   "visible_from_step": 5,
+   "text": "What a huge undertaking... I must have lost my mind to take this on. Well, now that I've started, I can't just let it go unfinished.\nToday I continue standing practice, holding my breath, keeping my hands steady... Day after day of this, and I fear I could turn into a stone myself.\nShifang's owner passed by for a few days and kept laughing at me, saying I sit in the stone cave like a hermit and calling me \"Stone Hermit.\" Laughs aside, one day I'll leave him completely stunned!\n...\nI see now! Every raised surface must be spotless, down to the cracks, or it won't adhere properly to the base.\nThe surface is manageable, a soft brush will do, but what about the cracks? How should I handle those?"
   },
   {
    "id": "A_Millennium_in_Colors.shiyin_restored_mural.E4",
@@ -651,6 +563,17 @@
    ],
    "visible_from_step": 12,
    "text": "Bell Bottom Belford: But I gotta say... not every Piecey gets the chance to see hallucinations as fashionable as mine!\nBell Bottom Belford: I was striking a pose on a Catapult Seal, when suddenly—boom!—two red suns lit the sky, with a huge orange one too! The Stoneheart burst into crackling fireworks just for me, and that scent was otherworldly!\nMomo: Well... hallucinations can be like that. Nothing surprising..."
+  },
+  {
+   "id": "About_Detergents.liora_at_barrel_home.E4",
+   "quest": "About Detergents",
+   "step": 13,
+   "lines": [
+    42,
+    42
+   ],
+   "visible_from_step": 13,
+   "text": "(2) Liora: Poisoned at another location. Had no opportunity to steal."
   },
   {
    "id": "About_Detergents.liora_at_barrel_home.E5",
@@ -1731,127 +1654,6 @@
    "text": "Nikki: That's right. They fought side by side, and they bravely protected this land together.\nNikki: The Divine Envoy, she only pretended to be it to give people hope..."
   },
   {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.E1",
-   "quest": "Every Tear Remembers",
-   "step": 4,
-   "lines": [
-    3,
-    4
-   ],
-   "visible_from_step": 4,
-   "text": "Strange Shadow: O' Wishing One, how could this be...? Alesiya was killed by the Serpent?! How could that monster do that?\nStrange Shadow: Madness... Everything's falling apart! At least the Serpent handed over the Aurosa Scepter, otherwise..."
-  },
-  {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.E2",
-   "quest": "Every Tear Remembers",
-   "step": 5,
-   "lines": [
-    25,
-    26
-   ],
-   "visible_from_step": 5,
-   "text": "Nikki: From the sound of it, the Serpent named Sith was alive during the Mistveil War... Well, if you can call it \"alive.\"\nNikki: She disguised herself as The Wishing One's Divine Envoy as a means to get a hold of the Aurosa Scepter. And after that, she even murdered someone!"
-  },
-  {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.E3",
-   "quest": "Every Tear Remembers",
-   "step": 9,
-   "lines": [
-    9,
-    13
-   ],
-   "visible_from_step": 9,
-   "text": "Momo: That voice... Nikki, that's the same mysterious voice we heard by the lake!\nNikki: So, that was Alesiya... The one killed by Sith the Serpent... That voice we heard... must've been left behind after she was attacked by Sith!\nNikki: From the sound of it, during the Mistveil War, she was a hero to many. No, \"hero\" might not be the right word.\nNikki: The war brought terrible suffering to innocent people. But because of those like her, hope could still live in their hearts.\nMomo: What a tragedy... someone like her was taken by the Serpent."
-  },
-  {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.E4",
-   "quest": "Every Tear Remembers",
-   "step": 11,
-   "lines": [
-    28,
-    33
-   ],
-   "visible_from_step": 11,
-   "text": "Deanna: Alesiya... Ranger Alesiya and her friend, Sith.\nNikki: Wait, Sith? You mean... Alesiya and Sith the Serpent were friends?!\nNikki: Deanna, When your ancestor met her, was Sith a giant serpent?\nDeanna: I... I've never heard anything like that. If she was a giant serpent, I'm sure my ancestor would've mentioned it.\nNikki: But the bracelets are the same and have the same power. Just one was given by Alesiya... and the other by Sith the Serpent.\nNikki: What exactly was their relationship? Were they allies or enemies?"
-  },
-  {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.E5",
-   "quest": "Every Tear Remembers",
-   "step": 12,
-   "lines": [
-    30,
-    32
-   ],
-   "visible_from_step": 12,
-   "text": "Phoebe: So, further in the past, the Serpent posed as a Divine Envoy and obtained the Aurosa Scepter.\nPhoebe: Later, she killed a Whimancer named Alesiya. She was exposed, and she lost the Scepter.\nPhoebe: It matches the historical records. After Florawish was rebuilt, the Aurosa Scepter was in the hands of The Wishing One's statue, until the Fanatic Wishers took it."
-  },
-  {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.E6",
-   "quest": "Every Tear Remembers",
-   "step": 17,
-   "lines": [
-    22,
-    30
-   ],
-   "visible_from_step": 17,
-   "text": "Alesiya: Sith... how long have you kept your body in its serpent form? Since we arrived in Wishfield, have you rested even once?\nAlesiya: There has to be a way... I've almost deciphered the ancient scroll you gave me. If I can unlock its divine power, you'll finally be able to rest...\nPanicked Woman: What?! Why are there so many Esselings all of a sudden?! Save us! Divine Envoy, please, save us!\nAngry Man: Divine Envoy?! What good is that name?! Look at her, crying like she actually cares. She killed Alesiya. She lied to all of us!\nEnraged Crowd: Imprison her! Imprison her! Throw her into that cavern she dug!\nAlesiya: Don't cry... Sith...\nAlesiya: Don't cry... It's okay...\nAlesiya: Even if I turn to ash... My life burned brighter... than any legend.\nAlesiya: Don't... cry..."
-  },
-  {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.E7",
-   "quest": "Every Tear Remembers",
-   "step": 17,
-   "lines": [
-    46,
-    49
-   ],
-   "visible_from_step": 17,
-   "text": "Momo: So then... how did it all end up like that?\nMomo: They loved each other so much. Even in her final moments, Alesiya never blamed Sith. And Sith... she was in so much pain...\nNikki: Then... maybe this is their regret—a regret only the Blue Tears remember.\nNikki: But now the key is complete, we can head to the Serpentine Ruins. We can find out the truth! Why... Sith killed Alesiya."
-  },
-  {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.E8",
-   "quest": "Every Tear Remembers",
-   "step": 18,
-   "lines": [
-    17,
-    26
-   ],
-   "visible_from_step": 18,
-   "text": "(Cutscene starts by approaching Alesiya's shadow)\nAlesiya: Sith, you're still wounded!\nAlesiya: We need strength. More of it. You said it yourself... The Aurosa Scepter?\nAlesiya: Just wait for me. I'll get it... the divine power.\n(Cutscene ends)\n(Cutscene starts by approaching Alesiya's shadow)\nAlesiya: The Divine power... I understand...\nAlesiya: It is so heavy. I... I'm no longer myself... Sith.\nAlesiya: Is this the price? But I can't let go...\nAlesiya: Even if it destroys me... I must... always... always protect..."
-  },
-  {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.E9",
-   "quest": "Every Tear Remembers",
-   "step": 18,
-   "lines": [
-    47,
-    52
-   ],
-   "visible_from_step": 18,
-   "text": "Alesiya: Don't be scared, Sith...\nAlesiya: Let this all... end.\nAlesiya: Don't cry... for me...\nSad Girl: The Divine Envoy...\nAngry Man: That wicked Serpent... killed Alesiya!\nAngry Woman: She was a liar!"
-  },
-  {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.E10",
-   "quest": "Every Tear Remembers",
-   "step": 18,
-   "lines": [
-    71,
-    86
-   ],
-   "visible_from_step": 18,
-   "text": "Sith: But she'll never know! Only two months. Two months, and she would've become one of The Eight... Her name would've been known by everyone!\nSith: It's been centuries. I gave up my body, and let my soul wander endlessly in the twenty years we shared... I kept asking myself—where it all went wrong.\nNikki: Sith...\nSith: In the end, I finally understood. From the moment she fell into the canyon and met me... \"The Serpent's friend.\" \"That kind Whimancer.\" \"The voice of the Divine Envoy\"...\nSith: It was my presence that erased her name. My presence that pushed her down that path.\nSith: If she'd never met me... If I hadn't given her that scroll of divine power, she never would've...\nNikki: No, Sith. She never regretted even a single choice she made.\nSith: She didn't know in just two more months...\nNikki: Even if she had known she'd likely become one of The Eight, she still would've chosen to use that divine power.\nNikki: Because... she wanted to save people.\nNikki: Do you remember Alesiya's dream? The one she used to talk about all the time... The hope that kept her going, night after night.\nSith: To make the world's pain... less.\nNikki: Because she knew, throughout most of history, no savior... existed.\nNikki: Before a true savior arrives... her, you, and all the ordinary souls out there, we're all we have. Only if we don't give up, will we survive long enough to see the light.\nNikki: So... when she lifted the Aurosa Scepter, she knew the price she had to pay.\nSith: But the price... it was too much. She deserved such a better ending!"
-  },
-  {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.E11",
-   "quest": "Every Tear Remembers",
-   "step": 18,
-   "lines": [
-    125,
-    127
-   ],
-   "visible_from_step": 18,
-   "text": "Nikki: Don't cry, Momo. The Blue Tears already carried away their sorrow.\nNikki: No more endlessly shedding Blue Tears. No more pain or regret of her best friend's death on her hands.\nNikki: Only this bracelet, and the love that never faded... remains."
-  },
-  {
    "id": "Every_Tear_Remembers.shadows_are_sith_memories.E1",
    "quest": "Every Tear Remembers",
    "step": 4,
@@ -2014,7 +1816,7 @@
     43
    ],
    "visible_from_step": 5,
-   "text": "(Talk to the elderly man in a hat)\nElderly Man in a Hat: Strange, I remember there was supposed to be a horn repair workshop somewhere around here. We came here together. Did I remember it wrong?\nElderly Man in a Hat: Oh? Young lady, are you here for the Tide Sending Ceremony too?\nNikki: Yes! Hello, sir. I'm Nikki, and this is my friend, Momo.\nNikki: From what you were just saying, you seem very familiar with the Boneyard. Have you been here before?\nCillian: Yes. It was many, many years ago. My name is Cillian. I originally came here with an expedition team from the Heartcraft Kingdom to gather inspiration, but I fell ill and ended up staying for quite a while.\nCillian: Fortunately, a Parksolian healer saved me. And later... well, that's all in the past.\nNikki: A Parksolian healer? Mr. Cillian, could you tell us more about her?\nCillian: Her? No one has asked me about her in decades. She... she became the love of my life.\nCillian: Look, see how well this hat is mended? A thorn bush tore a huge hole in it, and she fixed it for me.\n(If Nikki asked Gritti for clues)\nMomo: Nikki, Gritti was right! The person Mirina is waiting for has become an elderly man.\nNikki: Mr. Cillian, if you don't mind my asking... was the healer's name Mirina?\nCillian: Yes, it was. How did you know?!\n(If Nikki hadn't asked for Gritti for clues)\nMomo: Nikki! A healer, a mended hat... It all adds up! But didn't Mirina say he was a thirty-year-old man?\nCillian: How do you know that name, Mirina?\nNikki: Great, we found you! You're the one she's been waiting for!\nNikki: Mirina asked us to find you. Her soul has been wandering the Boneyard all these years, wanting to see you one last time.\nCillian: Mirina... is waiting for me? I thought she had moved on long ago..."
+   "text": "(Talk to the elderly man in a hat)\nElderly Man in a Hat: Strange, I remember there was supposed to be a horn repair workshop somewhere around here. We came here together. Did I remember it wrong?\nElderly Man in a Hat: Oh? Young lady, are you here for the Tide Sending Ceremony too?\nNikki: Yes! Hello, sir. I'm Nikki, and this is my friend, Momo.\nNikki: From what you were just saying, you seem very familiar with the Boneyard. Have you been here before?\nCillian: Yes. It was many, many years ago. My name is Cillian. I originally came here with an expedition team from the Heartcraft Kingdom to gather inspiration, but I fell ill and ended up staying for quite a while.\nCillian: Fortunately, a Parksolian healer saved me. And later... well, that's all in the past.\nNikki: A Parksolian healer? Mr. Cillian, could you tell us more about her?\nCillian: Her? No one has asked me about her in decades. She... she became the love of my life.\nCillian: Look, see how well this hat is mended? A thorn bush tore a huge hole in it, and she fixed it for me.\nNikki: Great, we found you! You're the one she's been waiting for!\nNikki: Mirina asked us to find you. Her soul has been wandering the Boneyard all these years, wanting to see you one last time.\nCillian: Mirina... is waiting for me? I thought she had moved on long ago..."
   },
   {
    "id": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty.E4",
@@ -2069,7 +1871,7 @@
     43
    ],
    "visible_from_step": 5,
-   "text": "Cillian: Yes. It was many, many years ago. My name is Cillian. I originally came here with an expedition team from the Heartcraft Kingdom to gather inspiration, but I fell ill and ended up staying for quite a while.\nCillian: Fortunately, a Parksolian healer saved me. And later... well, that's all in the past.\nNikki: A Parksolian healer? Mr. Cillian, could you tell us more about her?\nCillian: Her? No one has asked me about her in decades. She... she became the love of my life.\nCillian: Look, see how well this hat is mended? A thorn bush tore a huge hole in it, and she fixed it for me.\n(If Nikki asked Gritti for clues)\nMomo: Nikki, Gritti was right! The person Mirina is waiting for has become an elderly man.\nNikki: Mr. Cillian, if you don't mind my asking... was the healer's name Mirina?\nCillian: Yes, it was. How did you know?!\n(If Nikki hadn't asked for Gritti for clues)\nMomo: Nikki! A healer, a mended hat... It all adds up! But didn't Mirina say he was a thirty-year-old man?\nCillian: How do you know that name, Mirina?\nNikki: Great, we found you! You're the one she's been waiting for!\nNikki: Mirina asked us to find you. Her soul has been wandering the Boneyard all these years, wanting to see you one last time.\nCillian: Mirina... is waiting for me? I thought she had moved on long ago..."
+   "text": "Cillian: Yes. It was many, many years ago. My name is Cillian. I originally came here with an expedition team from the Heartcraft Kingdom to gather inspiration, but I fell ill and ended up staying for quite a while.\nCillian: Fortunately, a Parksolian healer saved me. And later... well, that's all in the past.\nNikki: A Parksolian healer? Mr. Cillian, could you tell us more about her?\nCillian: Her? No one has asked me about her in decades. She... she became the love of my life.\nCillian: Look, see how well this hat is mended? A thorn bush tore a huge hole in it, and she fixed it for me.\nNikki: Great, we found you! You're the one she's been waiting for!\nNikki: Mirina asked us to find you. Her soul has been wandering the Boneyard all these years, wanting to see you one last time.\nCillian: Mirina... is waiting for me? I thought she had moved on long ago..."
   },
   {
    "id": "Goodbye_Until_We_Meet_Again.beloved_is_in_boneyard_now.E4",
@@ -2182,6 +1984,28 @@
    "text": "(Some scrawled old handwriting)\nOffer ■■■ up to The Dark, only then can ■■ be accepted, ■■ won't need to plan ■■ alone anymore!\nMomo: \"Offer up to The Dark?\" N-No way, could they be planning some kind of evil ritual?\nNikki: If my hunch is right, it looks like he wants to gain The Dark's approval and recognition by sacrificing something."
   },
   {
+   "id": "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E3",
+   "quest": "Hopes Amid the Bonfire",
+   "step": 6,
+   "lines": [
+    15,
+    17
+   ],
+   "visible_from_step": 6,
+   "text": "The originally planned location ■■ is not very convenient. Instead, the camp on the east side of the Coliseum would be better. It doesn't normally have ■■■, making it perfect for ■■ unfortunate ■■.\n■■This identity is simply too convenient. ■■ respects him greatly. Taking ■■■ away will be effortless!\nUse some forbidden ■■ to offer them as sacrifices to ■■, ■■■■, will remember this great ■■!"
+  },
+  {
+   "id": "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E4",
+   "quest": "Hopes Amid the Bonfire",
+   "step": 8,
+   "lines": [
+    6,
+    9
+   ],
+   "visible_from_step": 8,
+   "text": "So, after the summer camp began, he snuck into the campsite, took Professor Aventura's place, and used Pi-27's sudden disappearance as an excuse to take away the Shroomseras who were worried about her.\nThe real Professor Aventura is in danger right now, and the fake professor is just one step away from completing his \"evil plan\"!"
+  },
+  {
    "id": "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E5",
    "quest": "Hopes Amid the Bonfire",
    "step": 10,
@@ -2202,6 +2026,17 @@
    ],
    "visible_from_step": 11,
    "text": "Nikki: You impersonated Professor Aventura to lead the Shroomseras away. You wanted to \"imitate\" Mothis, sacrificing them so that...\nNikki: So that this could serve as your tribute to make contact with The Dark?\nAzrael: How... how did you find out about that?\nNikki: Just now, straight from your own mouth. But it looks like The Dark didn't answer your prayers. You're truly pathetic.\nAzrael: Pathetic? Am I more pathetic than these Shroomseras? They live in total bewilderment and die in happiness...\nNikki: That's enough out of you. All I know is that from now on, they have a future, and you do not.\nAzrael: But why didn't the juice I gave them work? I tested it over and over again, that poison should have been more than enough to make them quiet and obedient!"
+  },
+  {
+   "id": "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E1",
+   "quest": "Hopes Amid the Bonfire",
+   "step": 6,
+   "lines": [
+    15,
+    16
+   ],
+   "visible_from_step": 6,
+   "text": "The originally planned location ■■ is not very convenient. Instead, the camp on the east side of the Coliseum would be better. It doesn't normally have ■■■, making it perfect for ■■ unfortunate ■■.\n■■This identity is simply too convenient. ■■ respects him greatly. Taking ■■■ away will be effortless!"
   },
   {
    "id": "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E2",
@@ -2532,6 +2367,17 @@
    ],
    "visible_from_step": 6,
    "text": "(Read Leon's Journal (Fragment))\n(Much of this journal was ripped out in a frenzy. Just the last two pages remain—discarded here, as if by accident.)\nPage One:\nTch. So it's settled—the scraps of fabric in that suitcase aren't Juliet's. What a pathetic performance. Nowhere near the grief I staged to prove it. That's the best you've got?\nThen by all means—come at me. I'll take your ignorance and rewrite the very rules of victory."
+  },
+  {
+   "id": "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E5",
+   "quest": "Miss Detective, I Want to Become a Columnist!",
+   "step": 6,
+   "lines": [
+    34,
+    34
+   ],
+   "visible_from_step": 6,
+   "text": "(Epilogue Notes: Since I received the forbidden manuscript, I founded Threadstar and built its legacy over a hundred years. What does it matter if hunters came for the stars? As long as one lets go, obliterating the past completely, rebirth will come! Now my great work lacks but a single element—Madame Julie! When that day comes, I'll teach you all what true worship means. And that day... is almost upon us!)"
   },
   {
    "id": "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E6",
@@ -3018,6 +2864,17 @@
    "text": "Nikki: You told us that you're from Dreamvale, right? But according to what we discovered, Dreamvale... only exists in a fairy tale...\nLulukko: A fairy tale?\nNikki told Lulukko the story from Dreamvale Tales...\nLulukko: O Great Fairy! Fairy Nikki, you're incredible! You even mastered the \"All-Knowing Spell!\"\nMomo: All-Knowing Spell?\nLulukko: You've seen through my veil... My pathetic lies can't hold up anymore... I'm sorry, Fairy Nikki! Please let me explain everything!"
   },
   {
+   "id": "Once_Upon_a_Destined_Encounter.lulukko_from_fairy_tale.E7",
+   "quest": "Once Upon a Destined Encounter",
+   "step": 23,
+   "lines": [
+    0,
+    0
+   ],
+   "visible_from_step": 23,
+   "text": "(Quest description) Lulukko is a character from the fairy tale book \"Dreamvale Tales,\" though she remains unaware of it! While many mysteries surround her, the greatest of all is the looming threat of the Slumber Sheep. Hurry and summon Pappetto to learn where the Slumber Sheep might be hiding!"
+  },
+  {
    "id": "Once_Upon_a_Destined_Encounter.barnaby_summoned_lulukko.E1",
    "quest": "Once Upon a Destined Encounter",
    "step": 6,
@@ -3205,6 +3062,17 @@
    "text": "Astrid: Is it... No, not possible. Medael was clearly healthy.\nAstrid: Found it! The request list for Dragonbreath Potion! Looks like she applied...\nAstrid: ...Fourteen times?!\nAstrid: How?! She was in agony that whole time? So, what I said was... No, I've got to do something!\n(Approach Astrid's second memory)\nAstrid: There just has to be a way!\nAstrid: Maybe there's early research I haven't seen yet. Keep searching, Astrid!\nAstrid: Not here... No, not here either...\nAstrid: It's not over yet. If I can't find it, I'll do it myself!\n(Approach Astrid's third memory)\nAstrid: Are you alright? I...\nAstrid: Yeah... Even so, I destroyed Medael in the end.\nAstrid: I was the one who led her astray.\nAstrid: I can't... I don't deserve to be a mentor.\nNikki: (Could her teachings have led Medael...? That's why she left the Cultivarium, saying she'd never mentor again.)"
   },
   {
+   "id": "Please_Help_Me_Find.medael_was_astrid_student.E5",
+   "quest": "Please, Help Me Find...",
+   "step": 29,
+   "lines": [
+    25,
+    27
+   ],
+   "visible_from_step": 29,
+   "text": "Do you like this ending, Mentor Astrid?\nSoon, the Parksolians will be rid of the shackles imposed upon us by our god. We shall be free!\nIf we can't remove the shackles, it's better to destroy them through death. That's what you taught me, Mentor."
+  },
+  {
    "id": "Please_Help_Me_Find.medael_caused_disaster.E1",
    "quest": "Please, Help Me Find...",
    "step": 27,
@@ -3326,6 +3194,39 @@
    "text": "Momo: So many old photos... Nikki, look at this one! It's a group photo of the three people who were singing before. They're with their companions.\nNikki: The person in the front row looks really familiar... Isn't that the performer who suddenly appeared at the Club?\nMomo: You're right! They look exactly the same!\nMomo: There's some writing on the back of the photo: Renita's Birthday Party. Could that be her name?\nNikki: Renita... Do Renita and the three performers we saw earlier all belong to the same troupe?"
   },
   {
+   "id": "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E2",
+   "quest": "Recitative of Eternal Echoes",
+   "step": 18,
+   "lines": [
+    10,
+    10
+   ],
+   "visible_from_step": 18,
+   "text": "A promotional photo of an actress from Lorelei Troupe, born from a beautiful mistake. A reporter had confused the Lorelei Troupe with another well-known troupe and accidentally sent out an interview invitation. When the actress realized the mix-up, she didn't turn it down. Instead, she saw it as a rare chance to introduce their small, overlooked troupe to a wider audience. She went to the interview and asked if the magazine could include a feature on the Lorelei Troupe. Though the published article was short, it sparked a surprisingly warm response. The troupe stepped into the spotlight and built a faithful fan base. Meanwhile, the actress's elegant image from that photo appeared on countless posters around the city, becoming a memorable part of the streetscape. Her name, Renita, soon became familiar to theater fans everywhere."
+  },
+  {
+   "id": "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E3",
+   "quest": "Recitative of Eternal Echoes",
+   "step": 18,
+   "lines": [
+    14,
+    23
+   ],
+   "visible_from_step": 18,
+   "text": "(Optional, read A Letter to My Sister Renita)\nDear Renita,\nI hope this letter finds you well.\nSummer is coming to an end, and autumn is about to arrive in Florawish. The leaves are already painted with the colors of the sunset. I still remember when I was little and asked you, rather foolishly, why leaves turn red in autumn. You told me it's because leaves love the sun the most in autumn and can't wait to take on its color. I believed you then, never imagining that when we grew up, you would truly become that leaf chasing the sun.\nI heard the Lorelei Troupe is touring all across the Heartcraft Kingdom, and I'm so happy for you! Just think the lead actress standing under the spotlight is my beloved sister. What could make me prouder than that? If it weren't for Mom and Dad still holding a grudge about you leaving home, I'd be shouting \"\"My sister has become a great star!\"\" in their room every morning by now. But from what I observe, even though they don't mention you, they actually care a lot about you. I once saw a Lorelei Troupe poster by Mom's bedside, and your name was circled in the cast list. Maybe they care about you more than they say.\nI'm planning something big recently. It's not finished yet, but I couldn't wait to tell you! Actually, I designed a costume for the lead actress in one of the Lorelei Troupe's plays. I've been learning from a tailor around the corner for over half a year now, and he has taught me a lot. If I didn't know anything before, at least now I know how to make clothes. I know my design isn't very trendy, but I've attached the sketches with this letter. You better not laugh at me!\nUnfortunately, because of the tight schedule, this costume might not be ready for the next tour. I wish I were faster with my work. The tailor comforted me, saying it could be worn next year, next season. The fabric is strong enough to last for years. Hearing that made me feel better. Even if it can't be worn on tour, it can be a keepsake in the wardrobe. I really hope that when I see you next time, you'll be wearing this dress. That way, my feelings will truly be passed on to you.\nHow's the weather there? Autumn always brings some chill, remember to dress warmly and don't get sick.\nWaiting for you to come home,\nVino"
+  },
+  {
+   "id": "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E4",
+   "quest": "Recitative of Eternal Echoes",
+   "step": 18,
+   "lines": [
+    28,
+    36
+   ],
+   "visible_from_step": 18,
+   "text": "(Optional, read An Unfinished Letter)\nDear Vino,\nI hope this letter finds you well.\nAutumn is coming, I realize. Lately, I've been rehearsing at the theater almost every day and hardly going out. Maybe I should take a day to go see the red leaves on the streets. Like you, sometimes when I see the leaves, I think of that autumn we spent at our grandmother's house—running after the red leaves together, playing and chasing the sunset on the horizon. Even now, I'm still chasing the sun in my heart. Vino, my dear little brother, I'm sure you will find your own morning sun too.\n\"My sister has become a great star.\" Honestly, I'm not that amazing. I only stand on the stage because of hard work, passion, and countless lucky breaks. If I can become a great theater actress, leading the Lorelei Troupe to bigger cities and attracting more young people to enjoy theater, then I guess I won't have many regrets in life. I want to invite the whole family to watch the tour. Would they like it? Would they be proud of me? Maybe it's because it's been so long since we shared a meal or talked together that I feel unsure about how to get along with them. I don't know what to say or even how to smile. Don't laugh at me... I've even imagined how I'd greet them at home, but the more I think about it, the more nervous I get. Repairing the cracks from the past is hard, but I want to take that first step. Next time, I'll save the best seats and invite you all to the show.\nBy then, I'm sure the costume you designed will be ready. I'm so looking forward to it. I've already pictured it in my mind just from the sketches. I've worn many beautiful costumes for performances, but none compare to the one you designed. Have more confidence in yourself, Vino. Your design is neither old-fashioned nor rough like you said, it's the best dress in my heart. When I finally get it, I'm afraid I won't even want to wear it for fear of damaging it. Maybe on one of the tours, when the whole family is sitting in the audience, I'll wear it and thank everyone on stage with all the troupe members.\nThat's all for now. The troupe leader is calling me back to rehearsal. After this tour ends, I have so much to tell you!\n...\n(The letter ends here.)"
+  },
+  {
    "id": "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E5",
    "quest": "Recitative of Eternal Echoes",
    "step": 19,
@@ -3379,6 +3280,17 @@
    ],
    "visible_from_step": 10,
    "text": "(Talk to the dancing woman)\nMomo: What a powerful pose! Such strong, graceful moves!\n???: The eternal song has never faded...\nNikki: And such a beautiful voice. Is this what they call an all-around performer?\nMomo: Singing and dancing at the same time. Looks exhausting.\nNikki: But she doesn't seem tired at all. She just kept repeating the same dance move without any pause just now.\nMomo: Yeah, aren't you tired?\n???: We will reunite, on the other side where the melodies echo...\nMomo: Is this what it means to have the soul of a dancer? She was completely immersed in her art.\n(Talk to the singing man)\nNikki: Hello?\n???: Her voice still lingers...\nMomo: That... sounds really nice... Sir, do you know where we are?\n???: Amidst the endless harmonies, she shall remain...\nMomo: He's so focused, I don't even think he's noticed us.\nNikki: Strange... I guess making art really does require your full attention, huh?\n(Talk to the violinist)\n???: Violin... violin...\nNikki: Excuse me, miss. Hello?\n???: Violin... violin... performance...\nMomo: Her posture is so weird...\nNikki: Seems like she's... playing an instrument?! Sounds like she's looking for a \"violin!\""
+  },
+  {
+   "id": "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E3",
+   "quest": "Recitative of Eternal Echoes",
+   "step": 12,
+   "lines": [
+    1,
+    1
+   ],
+   "visible_from_step": 12,
+   "text": "A stack of ornate stage costumes lies folded together. The once-lustrous fabrics have faded over time, now carrying a subtle yellowed tint. Up close, worn stitching at the cuffs reveals careful repairs, likely from the troupe's struggling days, when these treasured costumes were repeatedly adjusted to fit the ever-changing figures of the performers. Yet somehow, the needlework ceased. The performers have kept wearing these costumes year after year, and somehow, they still fit perfectly."
   },
   {
    "id": "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E4",
@@ -3489,127 +3401,6 @@
    ],
    "visible_from_step": 19,
    "text": "Vino: Until my sister reappeared... I wanted to catch Mr. Ennio and ask him what was really going on, but he was so vague and evasive...\nVino: I knew something was off... I felt like he was hiding something. I can't avoid it anymore. I want to uncover the truth about what happened to my sister!"
-  },
-  {
-   "id": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.E1",
-   "quest": "Recitative of Eternal Echoes",
-   "step": 15,
-   "lines": [
-    6,
-    9
-   ],
-   "visible_from_step": 15,
-   "text": "Momo: And it's all blackened, like... like BBQ that's been charred in a big fire!\nNikki: Hey, Momo, look! There's some writing on this!\nMomo: Let me see! \"The Lorelei Troupe\"...\nNikki: Could these items belong to The Lorelei Troupe? But why are they here in the Evermelody Troupe's theater?"
-  },
-  {
-   "id": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.E2",
-   "quest": "Recitative of Eternal Echoes",
-   "step": 16,
-   "lines": [
-    40,
-    47
-   ],
-   "visible_from_step": 16,
-   "text": "Nikki: Let's take another look at those burnt things...\nMomo: The stuff in the photo is all burnt and charred. It seems like something terrible happened...\nNikki: Why are The Lorelei Troupe's belongings all mixed up in the Evermelody Troupe's stuff?\nMomo: Speaking of which, that plan for the \"Grand Miraland Tour\" mentioned a fireworks show. I thought it was part of the Evermelody Troupe's special performance.\nMomo: But now that I think about it, neither the club nor \"the Box Theater\" has enough indoor space for a fireworks show.\nMomo: Maybe it wasn't made for the Evermelody Troupe at first, but for The Lorelei Troupe instead!\nNikki: Maybe there used to be a group named the Lorelei Troupe, but after some accident on their tour, they became the Evermelody Troupe.\nMomo: What do you think happened to them? My gut says it whatever it was... wasn't good..."
-  },
-  {
-   "id": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.E4",
-   "quest": "Recitative of Eternal Echoes",
-   "step": 19,
-   "lines": [
-    39,
-    40
-   ],
-   "visible_from_step": 19,
-   "text": "Nikki: Was the troupe called \"The Lorelei Troupe\"?\nVino: How do you know that?! Yes, it was The Lorelei Troupe. But after the fire, they disbanded."
-  },
-  {
-   "id": "Sin_in_the_Suitcase.coolyn_stole_suitcase.E1",
-   "quest": "Sin in the Suitcase",
-   "step": 9,
-   "lines": [
-    1,
-    3
-   ],
-   "visible_from_step": 9,
-   "text": "Liora: This looks like Threadstar's ledger...\nNikki: It really was them who stole the suitcase! Let's look around and see if there's anything unusual here...\nNikki: The latest entry says the trades have gone underground... Looks like Threadstar isn't wiped out yet after all!"
-  },
-  {
-   "id": "Sin_in_the_Suitcase.coolyn_stole_suitcase.E2",
-   "quest": "Sin in the Suitcase",
-   "step": 13,
-   "lines": [
-    14,
-    19
-   ],
-   "visible_from_step": 13,
-   "text": "Nikki: Ah, it's Ripple Estate! They're about to host the Ripple Estate Soiree, so it'll be really busy and filled with new detergent scents that could mask their own scent traces.\nNikki: Where do Pieceys gather with lots of hidden spots...it must be...\nNikki & Liora: The Ripple Wine Cellar!\nNikki: Exactly! The most dangerous place might actually be the safest. The thief must think the Ripple Wine Cellar is the spot we'd least expect.\nMomo: Wow! Impressive, Detective Nikki! Such a clever thief! Without the birds' help, even if we searched everywhere, we'd probably end up at the Estate last and never think to check there!"
-  },
-  {
-   "id": "Sin_in_the_Suitcase.coolyn_stole_suitcase.E3",
-   "quest": "Sin in the Suitcase",
-   "step": 14,
-   "lines": [
-    3,
-    5
-   ],
-   "visible_from_step": 14,
-   "text": "Nikki: How is everyone doing? Have all the staff inside of the Ripple Wine Cellar been evacuated to safety?\nLiora: Yes, it's already been cleared out. They said they saw a Piecey escape through the side door of the Ripple Wine Cellar. The layout of that production track is very complex, so we must be extra careful.\nNikki: No time to waste. Leave the pursuit of the Threadstar remnants to me!"
-  },
-  {
-   "id": "Sin_in_the_Suitcase.coolyn_stole_suitcase.E4",
-   "quest": "Sin in the Suitcase",
-   "step": 15,
-   "lines": [
-    1,
-    1
-   ],
-   "visible_from_step": 15,
-   "text": "Liora: So it's been you all along! Coolyn, this time you won't get away!"
-  },
-  {
-   "id": "Sin_in_the_Suitcase.coolyn_stole_suitcase.E5",
-   "quest": "Sin in the Suitcase",
-   "step": 15,
-   "lines": [
-    7,
-    13
-   ],
-   "visible_from_step": 15,
-   "text": "Nikki: Coolyn, you've got nowhere left to run.\nRaggy: Tell us where the fabric is, or do you want to taste my fist again?\nNightshade Coolyn: Ha!\nLiora: Finally... we've got you! Your Threadstar goons have been so cruel to the Pieceys... now, it's time for you to pay.\nNikki: Spill it! How did you poison everyone? And how did you steal the suitcase?\nNikki: The entire time the suitcase had been stolen, you were with Tommy and Pomey!\nMomo: Right! Spill it! How'd you pull it off?!"
-  },
-  {
-   "id": "Sin_in_the_Suitcase.coolyn_stole_suitcase.E6",
-   "quest": "Sin in the Suitcase",
-   "step": 15,
-   "lines": [
-    16,
-    19
-   ],
-   "visible_from_step": 15,
-   "text": "Nightshade Coolyn: Julie is still alive? No way...\nNikki: But the suitcase thief is here... so who's going to attack Madame Julie? Ah!\nNikki: You've got accomplices, don't you?! You're not the only Threadstar remnants hiding throughout the Ripple Estate!\nNightshade Coolyn: Heh."
-  },
-  {
-   "id": "Sin_in_the_Suitcase.coolyn_stole_suitcase.E8",
-   "quest": "Sin in the Suitcase",
-   "step": 18,
-   "lines": [
-    27,
-    29
-   ],
-   "visible_from_step": 18,
-   "text": "Nikki: At least we caught Coolyn, found out she's part of Threadstar's remnants, and know she definitely has an accomplice! They're the ones who attacked Madame Julie.\nNikki: She needed help to pull off the suitcase theft... Her alibi back then was just a trick. We underestimated her.\nMomo: Ugh! One Piecey did the poisoning, the other one stole the suitcase, and they worked together so smoothly. They almost fooled us!"
-  },
-  {
-   "id": "Sin_in_the_Suitcase.coolyn_stole_suitcase.E10",
-   "quest": "Sin in the Suitcase",
-   "step": 18,
-   "lines": [
-    43,
-    45
-   ],
-   "visible_from_step": 18,
-   "text": "Momo: But Coolyn didn't have any time either. That only leaves the patchy Piecey, right? But she was the one who saved Madame Julie!\nNikki: I'm a bit confused now... We must have missed some key information.\nNikki: It seems like the patchy Piecey's identity and motive might be the key to all this! Let's hope the truth comes out when she finally wakes up..."
   },
   {
    "id": "Sin_in_the_Suitcase.coolyn_poisoned_detergent.E1",
@@ -4371,6 +4162,17 @@
    "text": "Nikki: However, the matter isn't fully resolved yet... The mastermind behind all this isn't Benny, or Coolyn. It's someone hiding deep in the shadows...\nNikki: Until we've caught them, Threadstar could still hurt Madame Julie or any one of us!"
   },
   {
+   "id": "The_Full_Moon_and_the_Truth.full_moon_is_real.E1",
+   "quest": "The Full Moon and the Truth",
+   "step": 0,
+   "lines": [
+    0,
+    0
+   ],
+   "visible_from_step": 0,
+   "text": "(Quest description) The Fearless Adventurers preparing to explore Queen Philomia's Palace Ruins have found a strange note. The riddle on the note seems to point to a \"Full Moon\"..."
+  },
+  {
    "id": "The_Full_Moon_and_the_Truth.full_moon_is_real.E2",
    "quest": "The Full Moon and the Truth",
    "step": 1,
@@ -4591,59 +4393,15 @@
    "text": "Nikki: Ahem... Speaking of the Chromatic Guards... In Kongming Gorge, we found the true culprit behind the Moonflares... Shi Gandang! We should report him to the guards and have him kept under surveillance..."
   },
   {
-   "id": "The_Incomplete_Moon.curse_is_life_itself.E1",
-   "quest": "The Incomplete Moon",
-   "step": 10,
+   "id": "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E1",
+   "quest": "The Sorrow Beneath Yin Yuan",
+   "step": 1,
    "lines": [
-    8,
-    9
+    24,
+    25
    ],
-   "visible_from_step": 10,
-   "text": "Little Jade: \"The stone statues had no thoughts, no feelings... their shattering meant nothing. But one day, they became aware of pain... their sorrowful cries filling the air.\"\nLittle Jade: \"Chroma heard their cries and gathered the stone statues' fragments. She bound them with amber, then wrapped them in wood and grass. This eased their pain, and thus 'we' were born.\""
-  },
-  {
-   "id": "The_Incomplete_Moon.curse_is_life_itself.E2",
-   "quest": "The Incomplete Moon",
-   "step": 10,
-   "lines": [
-    20,
-    21
-   ],
-   "visible_from_step": 10,
-   "text": "Little Jade: I heard them say... \"Our voices... cause Chromafaces great pain... We share the same origin... We were born of stone statues... Therefore, we are forever bound in agony.\"\nNikki: Wait... you're saying the Chromafaces are also made of stone, like you?"
-  },
-  {
-   "id": "The_Incomplete_Moon.curse_is_life_itself.E3",
-   "quest": "The Incomplete Moon",
-   "step": 14,
-   "lines": [
-    7,
-    12
-   ],
-   "visible_from_step": 14,
-   "text": "Shi Gandang: But Nikki, don't you think it's strange? Mya always followed the rules. She lived according to the script... So why did she grow a mask, too?\nShi Gandang: Chroma only said the Wanxiang Power could lift the curse, but when did She ever say what the curse truly was?\nShi Gandang: It was only after I read that ancient text that I understood. We were stone statues to begin with, and The Dark's curse was life itself. Life gave us consciousness...\nNikki: How could life be a curse...?\nMomo: If that's true, then when Chroma said she would \"lift the curse...\" she meant she'd turn everyone back into stone?\nNikki: But ever since the Moonflares began, the Chromafaces have been getting weaker. That's undeniable... There must still be some truths we haven't uncovered. You can't just devour the moon..."
-  },
-  {
-   "id": "The_Incomplete_Moon.curse_is_life_itself.E4",
-   "quest": "The Incomplete Moon",
-   "step": 15,
-   "lines": [
-    4,
-    6
-   ],
-   "visible_from_step": 15,
-   "text": "Nikki: Do they remember anything about the curse? Maybe they know if it's true... That life itself is the curse?\nLittle Jade: Hmm... All they can remember is Chroma once saying, \"The Wanxiang Power springs from life.\"\nMomo: Wait a minute... I'm confused. One side says that The Dark's curse is life itself, and the other side says that the power that lifts the curse comes from life... Somebody's gotta be wrong here!"
-  },
-  {
-   "id": "The_Incomplete_Moon.curse_is_life_itself.E5",
-   "quest": "The Incomplete Moon",
-   "step": 15,
-   "lines": [
-    11,
-    12
-   ],
-   "visible_from_step": 15,
-   "text": "Nikki: I think I understand why \"life is the curse\" now. The Dark gave the statues life, but trapped them within their stone forms...\nNikki: The true curse isn't life itself. It's the pain of being alive, yet unable to grow. It is the struggle against stillness. They've been imprisoned here this entire time, unable to make their voices heard by other Chromafaces. They must be in so much pain."
+   "visible_from_step": 1,
+   "text": "Although Gou appears burly and rough, he's actually quite deft and meticulous, and is one of the best at making Xiang Bao fillings. Gou usually keeps to himself, but has long been at odds with Jin Sangzi, a neighbor who earned his enmity. Jin is easygoing and compassionate. He makes an effort to avoid conflicts, yet somehow always ends up arguing over every trivial matter with Gou. For that reason, Gou is suspicious of Jin for turning his hoe to ink. A hoe is far from valuable enough to warrant hostility, yet it's not the case between these two. I fear I may be caught in the crossfire if I intervene.\n(A note is neatly written below) I visited Guo a few days ago, who expressed his suspicions of Jin. I still don't have a clue why the hoe turned to ink."
   },
   {
    "id": "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E2",
@@ -4754,6 +4512,17 @@
    ],
    "visible_from_step": 1,
    "text": "Of all the recent strange happenings, this one is perhaps the most puzzling. The Liu family's daughter, Liu Xiaozhi, has been missing for several days. Her mother, Liu Cangxia, has searched every corner of Inkville but found no trace of her.\nLiu Cangxia is a great farmer and a capable merchant. She's proficient at promoting her goods with her silver tongue. However, when it comes to her daughter Liu Xiaozhi, she tends to be overly strict, and this has often caused friction between them. Once, following an argument, Liu Xiaozhi even came to me, saying she wanted to learn painting with Nikki. I knew she said it in the spur of the moment, so I took her to play with Artisan Blue, who got along with her quite well. Unfortunately, the artisans have confirmed that Liu Xiaozhi didn't go to them this time. I hope the child has simply run away from home out of frustration, and that we'll be able to find her in the next few days. That would be the best outcome...\n(A note is neatly written below) I visited the Liu Family's house yesterday. Still no news on Liu Xiaozhi.\nMiss Bai: Also, the Liu family's little girl hasn't been seen in days. Everyone's saying she's likely gone missing... just like Meng Xiuzhu and the others."
+  },
+  {
+   "id": "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E2",
+   "quest": "The Sorrow Beneath Yin Yuan",
+   "step": 20,
+   "lines": [
+    0,
+    0
+   ],
+   "visible_from_step": 20,
+   "text": "(Quest description) It's been heard that the Liu family's little girl hasn't been seen in days. Everyone's saying she's likely gone missing, just like Meng Xiuzhu and the others from the village. Lives are at stake, this matter cannot be delayed. It's best to visit the Liu family first and ask about the situation."
   },
   {
    "id": "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E3",
@@ -5649,181 +5418,6 @@
    ]
   },
   {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.c1",
-   "split": "core",
-   "proposition": "The mural in the cave is a gateway to a supernatural Mythic Realm.",
-   "question": "Is the mural in the cave a gateway to a supernatural Mythic Realm?",
-   "quest": "A Millennium in Colors",
-   "proposition_id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm",
-   "checkpoint": 1,
-   "checkpoint_heading": "Dialogue > Wake up the fainted girl",
-   "accessible_evidence_ids": [
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E1"
-   ]
-  },
-  {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.c1.neg",
-   "split": "negated",
-   "paired_with": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.c1",
-   "proposition": "It is false that the mural in the cave is a gateway to a supernatural Mythic Realm.",
-   "question": "Is it false that the mural in the cave is a gateway to a supernatural Mythic Realm?",
-   "quest": "A Millennium in Colors",
-   "proposition_id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm",
-   "checkpoint": 1,
-   "checkpoint_heading": "Dialogue > Wake up the fainted girl",
-   "accessible_evidence_ids": [
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E1"
-   ]
-  },
-  {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.c9",
-   "split": "core",
-   "proposition": "The mural in the cave is a gateway to a supernatural Mythic Realm.",
-   "question": "Is the mural in the cave a gateway to a supernatural Mythic Realm?",
-   "quest": "A Millennium in Colors",
-   "proposition_id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm",
-   "checkpoint": 9,
-   "checkpoint_heading": "Dialogue > Show Jin Zhuyu a styling themed \"Colorful, Clever, and Crafty\"",
-   "accessible_evidence_ids": [
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E1",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E2",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E3"
-   ]
-  },
-  {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.c9.neg",
-   "split": "negated",
-   "paired_with": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.c9",
-   "proposition": "It is false that the mural in the cave is a gateway to a supernatural Mythic Realm.",
-   "question": "Is it false that the mural in the cave is a gateway to a supernatural Mythic Realm?",
-   "quest": "A Millennium in Colors",
-   "proposition_id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm",
-   "checkpoint": 9,
-   "checkpoint_heading": "Dialogue > Show Jin Zhuyu a styling themed \"Colorful, Clever, and Crafty\"",
-   "accessible_evidence_ids": [
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E1",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E2",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E3"
-   ]
-  },
-  {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.c12",
-   "split": "core",
-   "proposition": "The mural in the cave is a gateway to a supernatural Mythic Realm.",
-   "question": "Is the mural in the cave a gateway to a supernatural Mythic Realm?",
-   "quest": "A Millennium in Colors",
-   "proposition_id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm",
-   "checkpoint": 12,
-   "checkpoint_heading": "Dialogue > Redeem the toolbox",
-   "accessible_evidence_ids": [
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E1",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E2",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E3",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E5",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E6"
-   ]
-  },
-  {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.c12.neg",
-   "split": "negated",
-   "paired_with": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.c12",
-   "proposition": "It is false that the mural in the cave is a gateway to a supernatural Mythic Realm.",
-   "question": "Is it false that the mural in the cave is a gateway to a supernatural Mythic Realm?",
-   "quest": "A Millennium in Colors",
-   "proposition_id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm",
-   "checkpoint": 12,
-   "checkpoint_heading": "Dialogue > Redeem the toolbox",
-   "accessible_evidence_ids": [
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E1",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E2",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E3",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E5",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E6"
-   ]
-  },
-  {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.c13",
-   "split": "core",
-   "proposition": "The mural in the cave is a gateway to a supernatural Mythic Realm.",
-   "question": "Is the mural in the cave a gateway to a supernatural Mythic Realm?",
-   "quest": "A Millennium in Colors",
-   "proposition_id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm",
-   "checkpoint": 13,
-   "checkpoint_heading": "Dialogue > Bring the toolbox to Guan Wangzhen",
-   "accessible_evidence_ids": [
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E1",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E2",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E3",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E5",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E6",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E7",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E9"
-   ]
-  },
-  {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.c13.neg",
-   "split": "negated",
-   "paired_with": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.c13",
-   "proposition": "It is false that the mural in the cave is a gateway to a supernatural Mythic Realm.",
-   "question": "Is it false that the mural in the cave is a gateway to a supernatural Mythic Realm?",
-   "quest": "A Millennium in Colors",
-   "proposition_id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm",
-   "checkpoint": 13,
-   "checkpoint_heading": "Dialogue > Bring the toolbox to Guan Wangzhen",
-   "accessible_evidence_ids": [
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E1",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E2",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E3",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E5",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E6",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E7",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E9"
-   ]
-  },
-  {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.c16",
-   "split": "core",
-   "proposition": "The mural in the cave is a gateway to a supernatural Mythic Realm.",
-   "question": "Is the mural in the cave a gateway to a supernatural Mythic Realm?",
-   "quest": "A Millennium in Colors",
-   "proposition_id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm",
-   "checkpoint": 16,
-   "checkpoint_heading": "Dialogue > Talk to Guan Wangzhen and help color the mural",
-   "accessible_evidence_ids": [
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E1",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E2",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E3",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E5",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E6",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E7",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E9",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E10",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E11"
-   ]
-  },
-  {
-   "id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.c16.neg",
-   "split": "negated",
-   "paired_with": "A_Millennium_in_Colors.mural_leads_to_mythic_realm.c16",
-   "proposition": "It is false that the mural in the cave is a gateway to a supernatural Mythic Realm.",
-   "question": "Is it false that the mural in the cave is a gateway to a supernatural Mythic Realm?",
-   "quest": "A Millennium in Colors",
-   "proposition_id": "A_Millennium_in_Colors.mural_leads_to_mythic_realm",
-   "checkpoint": 16,
-   "checkpoint_heading": "Dialogue > Talk to Guan Wangzhen and help color the mural",
-   "accessible_evidence_ids": [
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E1",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E2",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E3",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E5",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E6",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E7",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E9",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E10",
-    "A_Millennium_in_Colors.mural_leads_to_mythic_realm.E11"
-   ]
-  },
-  {
    "id": "A_Millennium_in_Colors.shiyin_restored_mural.c1",
    "split": "core",
    "proposition": "Lady Shiyin restored the mural in the cave.",
@@ -5862,6 +5456,7 @@
    "accessible_evidence_ids": [
     "A_Millennium_in_Colors.shiyin_restored_mural.E1",
     "A_Millennium_in_Colors.shiyin_restored_mural.E2",
+    "A_Millennium_in_Colors.shiyin_restored_mural.E3",
     "A_Millennium_in_Colors.shiyin_restored_mural.E4"
    ]
   },
@@ -5878,6 +5473,7 @@
    "accessible_evidence_ids": [
     "A_Millennium_in_Colors.shiyin_restored_mural.E1",
     "A_Millennium_in_Colors.shiyin_restored_mural.E2",
+    "A_Millennium_in_Colors.shiyin_restored_mural.E3",
     "A_Millennium_in_Colors.shiyin_restored_mural.E4"
    ]
   },
@@ -5893,6 +5489,7 @@
    "accessible_evidence_ids": [
     "A_Millennium_in_Colors.shiyin_restored_mural.E1",
     "A_Millennium_in_Colors.shiyin_restored_mural.E2",
+    "A_Millennium_in_Colors.shiyin_restored_mural.E3",
     "A_Millennium_in_Colors.shiyin_restored_mural.E4",
     "A_Millennium_in_Colors.shiyin_restored_mural.E5"
    ]
@@ -5910,6 +5507,7 @@
    "accessible_evidence_ids": [
     "A_Millennium_in_Colors.shiyin_restored_mural.E1",
     "A_Millennium_in_Colors.shiyin_restored_mural.E2",
+    "A_Millennium_in_Colors.shiyin_restored_mural.E3",
     "A_Millennium_in_Colors.shiyin_restored_mural.E4",
     "A_Millennium_in_Colors.shiyin_restored_mural.E5"
    ]
@@ -5926,6 +5524,7 @@
    "accessible_evidence_ids": [
     "A_Millennium_in_Colors.shiyin_restored_mural.E1",
     "A_Millennium_in_Colors.shiyin_restored_mural.E2",
+    "A_Millennium_in_Colors.shiyin_restored_mural.E3",
     "A_Millennium_in_Colors.shiyin_restored_mural.E4",
     "A_Millennium_in_Colors.shiyin_restored_mural.E5",
     "A_Millennium_in_Colors.shiyin_restored_mural.E6",
@@ -5945,6 +5544,7 @@
    "accessible_evidence_ids": [
     "A_Millennium_in_Colors.shiyin_restored_mural.E1",
     "A_Millennium_in_Colors.shiyin_restored_mural.E2",
+    "A_Millennium_in_Colors.shiyin_restored_mural.E3",
     "A_Millennium_in_Colors.shiyin_restored_mural.E4",
     "A_Millennium_in_Colors.shiyin_restored_mural.E5",
     "A_Millennium_in_Colors.shiyin_restored_mural.E6",
@@ -6334,6 +5934,7 @@
    "accessible_evidence_ids": [
     "About_Detergents.liora_at_barrel_home.E1",
     "About_Detergents.liora_at_barrel_home.E2",
+    "About_Detergents.liora_at_barrel_home.E4",
     "About_Detergents.liora_at_barrel_home.E5",
     "About_Detergents.liora_at_barrel_home.E6",
     "About_Detergents.liora_at_barrel_home.E7"
@@ -6352,6 +5953,7 @@
    "accessible_evidence_ids": [
     "About_Detergents.liora_at_barrel_home.E1",
     "About_Detergents.liora_at_barrel_home.E2",
+    "About_Detergents.liora_at_barrel_home.E4",
     "About_Detergents.liora_at_barrel_home.E5",
     "About_Detergents.liora_at_barrel_home.E6",
     "About_Detergents.liora_at_barrel_home.E7"
@@ -6369,6 +5971,7 @@
    "accessible_evidence_ids": [
     "About_Detergents.liora_at_barrel_home.E1",
     "About_Detergents.liora_at_barrel_home.E2",
+    "About_Detergents.liora_at_barrel_home.E4",
     "About_Detergents.liora_at_barrel_home.E5",
     "About_Detergents.liora_at_barrel_home.E6",
     "About_Detergents.liora_at_barrel_home.E7",
@@ -6390,6 +5993,7 @@
    "accessible_evidence_ids": [
     "About_Detergents.liora_at_barrel_home.E1",
     "About_Detergents.liora_at_barrel_home.E2",
+    "About_Detergents.liora_at_barrel_home.E4",
     "About_Detergents.liora_at_barrel_home.E5",
     "About_Detergents.liora_at_barrel_home.E6",
     "About_Detergents.liora_at_barrel_home.E7",
@@ -8424,152 +8028,6 @@
    ]
   },
   {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.c4",
-   "split": "core",
-   "proposition": "Alesiya died from an attack by Sith the Serpent.",
-   "question": "Did Alesiya die from an attack by Sith the Serpent?",
-   "quest": "Every Tear Remembers",
-   "proposition_id": "Every_Tear_Remembers.sith_killed_alesiya",
-   "checkpoint": 4,
-   "checkpoint_heading": "Dialogue > Go to the location of the Tear Bottle Vendor",
-   "accessible_evidence_ids": [
-    "Every_Tear_Remembers.sith_killed_alesiya.E1"
-   ]
-  },
-  {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.c4.neg",
-   "split": "negated",
-   "paired_with": "Every_Tear_Remembers.sith_killed_alesiya.c4",
-   "proposition": "It is false that alesiya died from an attack by Sith the Serpent.",
-   "question": "Is it false that Alesiya died from an attack by Sith the Serpent?",
-   "quest": "Every Tear Remembers",
-   "proposition_id": "Every_Tear_Remembers.sith_killed_alesiya",
-   "checkpoint": 4,
-   "checkpoint_heading": "Dialogue > Go to the location of the Tear Bottle Vendor",
-   "accessible_evidence_ids": [
-    "Every_Tear_Remembers.sith_killed_alesiya.E1"
-   ]
-  },
-  {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.c11",
-   "split": "core",
-   "proposition": "Alesiya died from an attack by Sith the Serpent.",
-   "question": "Did Alesiya die from an attack by Sith the Serpent?",
-   "quest": "Every Tear Remembers",
-   "proposition_id": "Every_Tear_Remembers.sith_killed_alesiya",
-   "checkpoint": 11,
-   "checkpoint_heading": "Dialogue > Find Deanna and ask about the scale bracelet",
-   "accessible_evidence_ids": [
-    "Every_Tear_Remembers.sith_killed_alesiya.E1",
-    "Every_Tear_Remembers.sith_killed_alesiya.E2",
-    "Every_Tear_Remembers.sith_killed_alesiya.E3",
-    "Every_Tear_Remembers.sith_killed_alesiya.E4"
-   ]
-  },
-  {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.c11.neg",
-   "split": "negated",
-   "paired_with": "Every_Tear_Remembers.sith_killed_alesiya.c11",
-   "proposition": "It is false that alesiya died from an attack by Sith the Serpent.",
-   "question": "Is it false that Alesiya died from an attack by Sith the Serpent?",
-   "quest": "Every Tear Remembers",
-   "proposition_id": "Every_Tear_Remembers.sith_killed_alesiya",
-   "checkpoint": 11,
-   "checkpoint_heading": "Dialogue > Find Deanna and ask about the scale bracelet",
-   "accessible_evidence_ids": [
-    "Every_Tear_Remembers.sith_killed_alesiya.E1",
-    "Every_Tear_Remembers.sith_killed_alesiya.E2",
-    "Every_Tear_Remembers.sith_killed_alesiya.E3",
-    "Every_Tear_Remembers.sith_killed_alesiya.E4"
-   ]
-  },
-  {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.c17",
-   "split": "core",
-   "proposition": "Alesiya died from an attack by Sith the Serpent.",
-   "question": "Did Alesiya die from an attack by Sith the Serpent?",
-   "quest": "Every Tear Remembers",
-   "proposition_id": "Every_Tear_Remembers.sith_killed_alesiya",
-   "checkpoint": 17,
-   "checkpoint_heading": "Dialogue > Follow the key's guidance and explore echoes of those who once lived",
-   "accessible_evidence_ids": [
-    "Every_Tear_Remembers.sith_killed_alesiya.E1",
-    "Every_Tear_Remembers.sith_killed_alesiya.E2",
-    "Every_Tear_Remembers.sith_killed_alesiya.E3",
-    "Every_Tear_Remembers.sith_killed_alesiya.E4",
-    "Every_Tear_Remembers.sith_killed_alesiya.E5",
-    "Every_Tear_Remembers.sith_killed_alesiya.E6",
-    "Every_Tear_Remembers.sith_killed_alesiya.E7"
-   ]
-  },
-  {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.c17.neg",
-   "split": "negated",
-   "paired_with": "Every_Tear_Remembers.sith_killed_alesiya.c17",
-   "proposition": "It is false that alesiya died from an attack by Sith the Serpent.",
-   "question": "Is it false that Alesiya died from an attack by Sith the Serpent?",
-   "quest": "Every Tear Remembers",
-   "proposition_id": "Every_Tear_Remembers.sith_killed_alesiya",
-   "checkpoint": 17,
-   "checkpoint_heading": "Dialogue > Follow the key's guidance and explore echoes of those who once lived",
-   "accessible_evidence_ids": [
-    "Every_Tear_Remembers.sith_killed_alesiya.E1",
-    "Every_Tear_Remembers.sith_killed_alesiya.E2",
-    "Every_Tear_Remembers.sith_killed_alesiya.E3",
-    "Every_Tear_Remembers.sith_killed_alesiya.E4",
-    "Every_Tear_Remembers.sith_killed_alesiya.E5",
-    "Every_Tear_Remembers.sith_killed_alesiya.E6",
-    "Every_Tear_Remembers.sith_killed_alesiya.E7"
-   ]
-  },
-  {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.c18",
-   "split": "core",
-   "proposition": "Alesiya died from an attack by Sith the Serpent.",
-   "question": "Did Alesiya die from an attack by Sith the Serpent?",
-   "quest": "Every Tear Remembers",
-   "proposition_id": "Every_Tear_Remembers.sith_killed_alesiya",
-   "checkpoint": 18,
-   "checkpoint_heading": "Dialogue > Venture deep into the Serpentine Ruins",
-   "accessible_evidence_ids": [
-    "Every_Tear_Remembers.sith_killed_alesiya.E1",
-    "Every_Tear_Remembers.sith_killed_alesiya.E2",
-    "Every_Tear_Remembers.sith_killed_alesiya.E3",
-    "Every_Tear_Remembers.sith_killed_alesiya.E4",
-    "Every_Tear_Remembers.sith_killed_alesiya.E5",
-    "Every_Tear_Remembers.sith_killed_alesiya.E6",
-    "Every_Tear_Remembers.sith_killed_alesiya.E7",
-    "Every_Tear_Remembers.sith_killed_alesiya.E8",
-    "Every_Tear_Remembers.sith_killed_alesiya.E9",
-    "Every_Tear_Remembers.sith_killed_alesiya.E10",
-    "Every_Tear_Remembers.sith_killed_alesiya.E11"
-   ]
-  },
-  {
-   "id": "Every_Tear_Remembers.sith_killed_alesiya.c18.neg",
-   "split": "negated",
-   "paired_with": "Every_Tear_Remembers.sith_killed_alesiya.c18",
-   "proposition": "It is false that alesiya died from an attack by Sith the Serpent.",
-   "question": "Is it false that Alesiya died from an attack by Sith the Serpent?",
-   "quest": "Every Tear Remembers",
-   "proposition_id": "Every_Tear_Remembers.sith_killed_alesiya",
-   "checkpoint": 18,
-   "checkpoint_heading": "Dialogue > Venture deep into the Serpentine Ruins",
-   "accessible_evidence_ids": [
-    "Every_Tear_Remembers.sith_killed_alesiya.E1",
-    "Every_Tear_Remembers.sith_killed_alesiya.E2",
-    "Every_Tear_Remembers.sith_killed_alesiya.E3",
-    "Every_Tear_Remembers.sith_killed_alesiya.E4",
-    "Every_Tear_Remembers.sith_killed_alesiya.E5",
-    "Every_Tear_Remembers.sith_killed_alesiya.E6",
-    "Every_Tear_Remembers.sith_killed_alesiya.E7",
-    "Every_Tear_Remembers.sith_killed_alesiya.E8",
-    "Every_Tear_Remembers.sith_killed_alesiya.E9",
-    "Every_Tear_Remembers.sith_killed_alesiya.E10",
-    "Every_Tear_Remembers.sith_killed_alesiya.E11"
-   ]
-  },
-  {
    "id": "Every_Tear_Remembers.shadows_are_sith_memories.c5",
    "split": "core",
    "proposition": "The shadows appearing around the Blue Tears are Sith's memories.",
@@ -8764,8 +8222,8 @@
   {
    "id": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty.c3",
    "split": "core",
-   "proposition": "The man Mirina is waiting for is about thirty years old.",
-   "question": "Is the man Mirina is waiting for about thirty years old?",
+   "proposition": "The man Mirina is waiting for is still about thirty years old today.",
+   "question": "Is the man Mirina is waiting for still about thirty years old today?",
    "quest": "Goodbye, Until We Meet Again",
    "proposition_id": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty",
    "checkpoint": 3,
@@ -8779,8 +8237,8 @@
    "id": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty.c3.neg",
    "split": "negated",
    "paired_with": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty.c3",
-   "proposition": "It is false that the man Mirina is waiting for is about thirty years old.",
-   "question": "Is it false that the man Mirina is waiting for is about thirty years old?",
+   "proposition": "It is false that the man Mirina is waiting for is still about thirty years old today.",
+   "question": "Is it false that the man Mirina is waiting for is still about thirty years old today?",
    "quest": "Goodbye, Until We Meet Again",
    "proposition_id": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty",
    "checkpoint": 3,
@@ -8793,8 +8251,8 @@
   {
    "id": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty.c5",
    "split": "core",
-   "proposition": "The man Mirina is waiting for is about thirty years old.",
-   "question": "Is the man Mirina is waiting for about thirty years old?",
+   "proposition": "The man Mirina is waiting for is still about thirty years old today.",
+   "question": "Is the man Mirina is waiting for still about thirty years old today?",
    "quest": "Goodbye, Until We Meet Again",
    "proposition_id": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty",
    "checkpoint": 5,
@@ -8809,8 +8267,8 @@
    "id": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty.c5.neg",
    "split": "negated",
    "paired_with": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty.c5",
-   "proposition": "It is false that the man Mirina is waiting for is about thirty years old.",
-   "question": "Is it false that the man Mirina is waiting for is about thirty years old?",
+   "proposition": "It is false that the man Mirina is waiting for is still about thirty years old today.",
+   "question": "Is it false that the man Mirina is waiting for is still about thirty years old today?",
    "quest": "Goodbye, Until We Meet Again",
    "proposition_id": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty",
    "checkpoint": 5,
@@ -8824,8 +8282,8 @@
   {
    "id": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty.c6",
    "split": "core",
-   "proposition": "The man Mirina is waiting for is about thirty years old.",
-   "question": "Is the man Mirina is waiting for about thirty years old?",
+   "proposition": "The man Mirina is waiting for is still about thirty years old today.",
+   "question": "Is the man Mirina is waiting for still about thirty years old today?",
    "quest": "Goodbye, Until We Meet Again",
    "proposition_id": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty",
    "checkpoint": 6,
@@ -8841,8 +8299,8 @@
    "id": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty.c6.neg",
    "split": "negated",
    "paired_with": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty.c6",
-   "proposition": "It is false that the man Mirina is waiting for is about thirty years old.",
-   "question": "Is it false that the man Mirina is waiting for is about thirty years old?",
+   "proposition": "It is false that the man Mirina is waiting for is still about thirty years old today.",
+   "question": "Is it false that the man Mirina is waiting for is still about thirty years old today?",
    "quest": "Goodbye, Until We Meet Again",
    "proposition_id": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty",
    "checkpoint": 6,
@@ -8857,8 +8315,8 @@
   {
    "id": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty.c7",
    "split": "core",
-   "proposition": "The man Mirina is waiting for is about thirty years old.",
-   "question": "Is the man Mirina is waiting for about thirty years old?",
+   "proposition": "The man Mirina is waiting for is still about thirty years old today.",
+   "question": "Is the man Mirina is waiting for still about thirty years old today?",
    "quest": "Goodbye, Until We Meet Again",
    "proposition_id": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty",
    "checkpoint": 7,
@@ -8875,8 +8333,8 @@
    "id": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty.c7.neg",
    "split": "negated",
    "paired_with": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty.c7",
-   "proposition": "It is false that the man Mirina is waiting for is about thirty years old.",
-   "question": "Is it false that the man Mirina is waiting for is about thirty years old?",
+   "proposition": "It is false that the man Mirina is waiting for is still about thirty years old today.",
+   "question": "Is it false that the man Mirina is waiting for is still about thirty years old today?",
    "quest": "Goodbye, Until We Meet Again",
    "proposition_id": "Goodbye_Until_We_Meet_Again.beloved_is_about_thirty",
    "checkpoint": 7,
@@ -9185,6 +8643,70 @@
    ]
   },
   {
+   "id": "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.c6",
+   "split": "core",
+   "proposition": "The impostor intends to sacrifice the Shroomseras as an offering to The Dark.",
+   "question": "Does the impostor intend to sacrifice the Shroomseras as an offering to The Dark?",
+   "quest": "Hopes Amid the Bonfire",
+   "proposition_id": "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice",
+   "checkpoint": 6,
+   "checkpoint_heading": "Dialogue > Investigate clues related to Aventura > Read the dropped paper",
+   "accessible_evidence_ids": [
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E1",
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E2",
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E3"
+   ]
+  },
+  {
+   "id": "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.c6.neg",
+   "split": "negated",
+   "paired_with": "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.c6",
+   "proposition": "It is false that the impostor intends to sacrifice the Shroomseras as an offering to The Dark.",
+   "question": "Is it false that the impostor intends to sacrifice the Shroomseras as an offering to The Dark?",
+   "quest": "Hopes Amid the Bonfire",
+   "proposition_id": "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice",
+   "checkpoint": 6,
+   "checkpoint_heading": "Dialogue > Investigate clues related to Aventura > Read the dropped paper",
+   "accessible_evidence_ids": [
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E1",
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E2",
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E3"
+   ]
+  },
+  {
+   "id": "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.c8",
+   "split": "core",
+   "proposition": "The impostor intends to sacrifice the Shroomseras as an offering to The Dark.",
+   "question": "Does the impostor intend to sacrifice the Shroomseras as an offering to The Dark?",
+   "quest": "Hopes Amid the Bonfire",
+   "proposition_id": "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice",
+   "checkpoint": 8,
+   "checkpoint_heading": "Dialogue > Talk to Pi-27 about the clues",
+   "accessible_evidence_ids": [
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E1",
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E2",
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E3",
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E4"
+   ]
+  },
+  {
+   "id": "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.c8.neg",
+   "split": "negated",
+   "paired_with": "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.c8",
+   "proposition": "It is false that the impostor intends to sacrifice the Shroomseras as an offering to The Dark.",
+   "question": "Is it false that the impostor intends to sacrifice the Shroomseras as an offering to The Dark?",
+   "quest": "Hopes Amid the Bonfire",
+   "proposition_id": "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice",
+   "checkpoint": 8,
+   "checkpoint_heading": "Dialogue > Talk to Pi-27 about the clues",
+   "accessible_evidence_ids": [
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E1",
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E2",
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E3",
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E4"
+   ]
+  },
+  {
    "id": "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.c11",
    "split": "core",
    "proposition": "The impostor intends to sacrifice the Shroomseras as an offering to The Dark.",
@@ -9196,6 +8718,8 @@
    "accessible_evidence_ids": [
     "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E1",
     "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E2",
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E3",
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E4",
     "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E5",
     "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E6"
    ]
@@ -9213,6 +8737,8 @@
    "accessible_evidence_ids": [
     "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E1",
     "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E2",
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E3",
+    "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E4",
     "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E5",
     "Hopes_Amid_the_Bonfire.impostor_plans_sacrifice.E6"
    ]
@@ -9227,6 +8753,7 @@
    "checkpoint": 6,
    "checkpoint_heading": "Dialogue > Investigate clues related to Aventura > Read the dropped paper",
    "accessible_evidence_ids": [
+    "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E1",
     "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E2"
    ]
   },
@@ -9241,6 +8768,7 @@
    "checkpoint": 6,
    "checkpoint_heading": "Dialogue > Investigate clues related to Aventura > Read the dropped paper",
    "accessible_evidence_ids": [
+    "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E1",
     "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E2"
    ]
   },
@@ -9254,6 +8782,7 @@
    "checkpoint": 8,
    "checkpoint_heading": "Dialogue > Talk to Pi-27 about the clues",
    "accessible_evidence_ids": [
+    "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E1",
     "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E2",
     "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E3"
    ]
@@ -9269,6 +8798,7 @@
    "checkpoint": 8,
    "checkpoint_heading": "Dialogue > Talk to Pi-27 about the clues",
    "accessible_evidence_ids": [
+    "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E1",
     "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E2",
     "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E3"
    ]
@@ -9283,6 +8813,7 @@
    "checkpoint": 10,
    "checkpoint_heading": "Dialogue > Use the Gigantification Ability to destroy the wooden crates and rescue Aventura",
    "accessible_evidence_ids": [
+    "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E1",
     "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E2",
     "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E3",
     "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E4",
@@ -9300,6 +8831,7 @@
    "checkpoint": 10,
    "checkpoint_heading": "Dialogue > Use the Gigantification Ability to destroy the wooden crates and rescue Aventura",
    "accessible_evidence_ids": [
+    "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E1",
     "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E2",
     "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E3",
     "Hopes_Amid_the_Bonfire.aventura_held_coliseum_east.E4",
@@ -9958,7 +9490,8 @@
     "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E1",
     "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E2",
     "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E3",
-    "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E4"
+    "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E4",
+    "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E5"
    ]
   },
   {
@@ -9975,7 +9508,8 @@
     "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E1",
     "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E2",
     "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E3",
-    "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E4"
+    "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E4",
+    "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E5"
    ]
   },
   {
@@ -9992,6 +9526,7 @@
     "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E2",
     "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E3",
     "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E4",
+    "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E5",
     "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E6",
     "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E7"
    ]
@@ -10011,6 +9546,7 @@
     "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E2",
     "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E3",
     "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E4",
+    "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E5",
     "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E6",
     "Miss_Detective_I_Want_to_Become_a_Columnist.leon_gave_coolyn_orders.E7"
    ]
@@ -10789,7 +10325,8 @@
     "Once_Upon_a_Destined_Encounter.lulukko_from_fairy_tale.E3",
     "Once_Upon_a_Destined_Encounter.lulukko_from_fairy_tale.E4",
     "Once_Upon_a_Destined_Encounter.lulukko_from_fairy_tale.E5",
-    "Once_Upon_a_Destined_Encounter.lulukko_from_fairy_tale.E6"
+    "Once_Upon_a_Destined_Encounter.lulukko_from_fairy_tale.E6",
+    "Once_Upon_a_Destined_Encounter.lulukko_from_fairy_tale.E7"
    ]
   },
   {
@@ -10808,7 +10345,8 @@
     "Once_Upon_a_Destined_Encounter.lulukko_from_fairy_tale.E3",
     "Once_Upon_a_Destined_Encounter.lulukko_from_fairy_tale.E4",
     "Once_Upon_a_Destined_Encounter.lulukko_from_fairy_tale.E5",
-    "Once_Upon_a_Destined_Encounter.lulukko_from_fairy_tale.E6"
+    "Once_Upon_a_Destined_Encounter.lulukko_from_fairy_tale.E6",
+    "Once_Upon_a_Destined_Encounter.lulukko_from_fairy_tale.E7"
    ]
   },
   {
@@ -11234,6 +10772,41 @@
    ]
   },
   {
+   "id": "Please_Help_Me_Find.medael_was_astrid_student.c29",
+   "split": "core",
+   "proposition": "Medael was a student of Astrid.",
+   "question": "Was Medael a student of Astrid?",
+   "quest": "Please, Help Me Find...",
+   "proposition_id": "Please_Help_Me_Find.medael_was_astrid_student",
+   "checkpoint": 29,
+   "checkpoint_heading": "Dialogue > Explore Bones's memories",
+   "accessible_evidence_ids": [
+    "Please_Help_Me_Find.medael_was_astrid_student.E1",
+    "Please_Help_Me_Find.medael_was_astrid_student.E2",
+    "Please_Help_Me_Find.medael_was_astrid_student.E3",
+    "Please_Help_Me_Find.medael_was_astrid_student.E4",
+    "Please_Help_Me_Find.medael_was_astrid_student.E5"
+   ]
+  },
+  {
+   "id": "Please_Help_Me_Find.medael_was_astrid_student.c29.neg",
+   "split": "negated",
+   "paired_with": "Please_Help_Me_Find.medael_was_astrid_student.c29",
+   "proposition": "It is false that medael was a student of Astrid.",
+   "question": "Is it false that Medael was a student of Astrid?",
+   "quest": "Please, Help Me Find...",
+   "proposition_id": "Please_Help_Me_Find.medael_was_astrid_student",
+   "checkpoint": 29,
+   "checkpoint_heading": "Dialogue > Explore Bones's memories",
+   "accessible_evidence_ids": [
+    "Please_Help_Me_Find.medael_was_astrid_student.E1",
+    "Please_Help_Me_Find.medael_was_astrid_student.E2",
+    "Please_Help_Me_Find.medael_was_astrid_student.E3",
+    "Please_Help_Me_Find.medael_was_astrid_student.E4",
+    "Please_Help_Me_Find.medael_was_astrid_student.E5"
+   ]
+  },
+  {
    "id": "Please_Help_Me_Find.medael_caused_disaster.c26",
    "split": "core",
    "proposition": "Medael caused the disaster of five years ago.",
@@ -11522,6 +11095,39 @@
    ]
   },
   {
+   "id": "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.c18",
+   "split": "core",
+   "proposition": "The Renita who performs with the Evermelody Troupe is Vino's sister.",
+   "question": "Is the Renita who performs with the Evermelody Troupe Vino's sister?",
+   "quest": "Recitative of Eternal Echoes",
+   "proposition_id": "Recitative_of_Eternal_Echoes.renita_is_vinos_sister",
+   "checkpoint": 18,
+   "checkpoint_heading": "Dialogue > Leave the Box Theater",
+   "accessible_evidence_ids": [
+    "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E1",
+    "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E2",
+    "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E3",
+    "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E4"
+   ]
+  },
+  {
+   "id": "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.c18.neg",
+   "split": "negated",
+   "paired_with": "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.c18",
+   "proposition": "It is false that the Renita who performs with the Evermelody Troupe is Vino's sister.",
+   "question": "Is it false that the Renita who performs with the Evermelody Troupe is Vino's sister?",
+   "quest": "Recitative of Eternal Echoes",
+   "proposition_id": "Recitative_of_Eternal_Echoes.renita_is_vinos_sister",
+   "checkpoint": 18,
+   "checkpoint_heading": "Dialogue > Leave the Box Theater",
+   "accessible_evidence_ids": [
+    "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E1",
+    "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E2",
+    "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E3",
+    "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E4"
+   ]
+  },
+  {
    "id": "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.c19",
    "split": "core",
    "proposition": "The Renita who performs with the Evermelody Troupe is Vino's sister.",
@@ -11532,6 +11138,9 @@
    "checkpoint_heading": "Dialogue > Talk to Vino",
    "accessible_evidence_ids": [
     "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E1",
+    "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E2",
+    "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E3",
+    "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E4",
     "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E5",
     "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E6",
     "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E7"
@@ -11549,6 +11158,9 @@
    "checkpoint_heading": "Dialogue > Talk to Vino",
    "accessible_evidence_ids": [
     "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E1",
+    "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E2",
+    "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E3",
+    "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E4",
     "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E5",
     "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E6",
     "Recitative_of_Eternal_Echoes.renita_is_vinos_sister.E7"
@@ -11595,6 +11207,7 @@
    "accessible_evidence_ids": [
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E1",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E2",
+    "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E3",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E4",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E5"
    ]
@@ -11612,6 +11225,7 @@
    "accessible_evidence_ids": [
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E1",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E2",
+    "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E3",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E4",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E5"
    ]
@@ -11628,6 +11242,7 @@
    "accessible_evidence_ids": [
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E1",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E2",
+    "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E3",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E4",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E5",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E6"
@@ -11646,6 +11261,7 @@
    "accessible_evidence_ids": [
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E1",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E2",
+    "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E3",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E4",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E5",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E6"
@@ -11663,6 +11279,7 @@
    "accessible_evidence_ids": [
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E1",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E2",
+    "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E3",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E4",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E5",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E6",
@@ -11682,6 +11299,7 @@
    "accessible_evidence_ids": [
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E1",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E2",
+    "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E3",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E4",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E5",
     "Recitative_of_Eternal_Echoes.box_performers_are_puppets.E6",
@@ -11814,200 +11432,6 @@
     "Recitative_of_Eternal_Echoes.ennio_harmed_performers.E4",
     "Recitative_of_Eternal_Echoes.ennio_harmed_performers.E5",
     "Recitative_of_Eternal_Echoes.ennio_harmed_performers.E6"
-   ]
-  },
-  {
-   "id": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.c15",
-   "split": "core",
-   "proposition": "The Evermelody Troupe is the former Lorelei Troupe under a new name.",
-   "question": "Is the Evermelody Troupe the former Lorelei Troupe under a new name?",
-   "quest": "Recitative of Eternal Echoes",
-   "proposition_id": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody",
-   "checkpoint": 15,
-   "checkpoint_heading": "Dialogue > Investigate the backstage area > Photograph the strange floor",
-   "accessible_evidence_ids": [
-    "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.E1"
-   ]
-  },
-  {
-   "id": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.c15.neg",
-   "split": "negated",
-   "paired_with": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.c15",
-   "proposition": "It is false that the Evermelody Troupe is the former Lorelei Troupe under a new name.",
-   "question": "Is it false that the Evermelody Troupe is the former Lorelei Troupe under a new name?",
-   "quest": "Recitative of Eternal Echoes",
-   "proposition_id": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody",
-   "checkpoint": 15,
-   "checkpoint_heading": "Dialogue > Investigate the backstage area > Photograph the strange floor",
-   "accessible_evidence_ids": [
-    "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.E1"
-   ]
-  },
-  {
-   "id": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.c16",
-   "split": "core",
-   "proposition": "The Evermelody Troupe is the former Lorelei Troupe under a new name.",
-   "question": "Is the Evermelody Troupe the former Lorelei Troupe under a new name?",
-   "quest": "Recitative of Eternal Echoes",
-   "proposition_id": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody",
-   "checkpoint": 16,
-   "checkpoint_heading": "Dialogue > Organize the collected clues",
-   "accessible_evidence_ids": [
-    "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.E1",
-    "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.E2"
-   ]
-  },
-  {
-   "id": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.c16.neg",
-   "split": "negated",
-   "paired_with": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.c16",
-   "proposition": "It is false that the Evermelody Troupe is the former Lorelei Troupe under a new name.",
-   "question": "Is it false that the Evermelody Troupe is the former Lorelei Troupe under a new name?",
-   "quest": "Recitative of Eternal Echoes",
-   "proposition_id": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody",
-   "checkpoint": 16,
-   "checkpoint_heading": "Dialogue > Organize the collected clues",
-   "accessible_evidence_ids": [
-    "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.E1",
-    "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.E2"
-   ]
-  },
-  {
-   "id": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.c19",
-   "split": "core",
-   "proposition": "The Evermelody Troupe is the former Lorelei Troupe under a new name.",
-   "question": "Is the Evermelody Troupe the former Lorelei Troupe under a new name?",
-   "quest": "Recitative of Eternal Echoes",
-   "proposition_id": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody",
-   "checkpoint": 19,
-   "checkpoint_heading": "Dialogue > Talk to Vino",
-   "accessible_evidence_ids": [
-    "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.E1",
-    "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.E2",
-    "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.E4"
-   ]
-  },
-  {
-   "id": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.c19.neg",
-   "split": "negated",
-   "paired_with": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.c19",
-   "proposition": "It is false that the Evermelody Troupe is the former Lorelei Troupe under a new name.",
-   "question": "Is it false that the Evermelody Troupe is the former Lorelei Troupe under a new name?",
-   "quest": "Recitative of Eternal Echoes",
-   "proposition_id": "Recitative_of_Eternal_Echoes.lorelei_became_evermelody",
-   "checkpoint": 19,
-   "checkpoint_heading": "Dialogue > Talk to Vino",
-   "accessible_evidence_ids": [
-    "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.E1",
-    "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.E2",
-    "Recitative_of_Eternal_Echoes.lorelei_became_evermelody.E4"
-   ]
-  },
-  {
-   "id": "Sin_in_the_Suitcase.coolyn_stole_suitcase.c13",
-   "split": "core",
-   "proposition": "Coolyn herself stole Madame Julie's suitcase.",
-   "question": "Did Coolyn herself steal Madame Julie's suitcase?",
-   "quest": "Sin in the Suitcase",
-   "proposition_id": "Sin_in_the_Suitcase.coolyn_stole_suitcase",
-   "checkpoint": 13,
-   "checkpoint_heading": "Dialogue > Talk with Liora to obtain new clues",
-   "accessible_evidence_ids": [
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E1",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E2"
-   ]
-  },
-  {
-   "id": "Sin_in_the_Suitcase.coolyn_stole_suitcase.c13.neg",
-   "split": "negated",
-   "paired_with": "Sin_in_the_Suitcase.coolyn_stole_suitcase.c13",
-   "proposition": "It is false that coolyn herself stole Madame Julie's suitcase.",
-   "question": "Is it false that Coolyn herself stole Madame Julie's suitcase?",
-   "quest": "Sin in the Suitcase",
-   "proposition_id": "Sin_in_the_Suitcase.coolyn_stole_suitcase",
-   "checkpoint": 13,
-   "checkpoint_heading": "Dialogue > Talk with Liora to obtain new clues",
-   "accessible_evidence_ids": [
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E1",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E2"
-   ]
-  },
-  {
-   "id": "Sin_in_the_Suitcase.coolyn_stole_suitcase.c15",
-   "split": "core",
-   "proposition": "Coolyn herself stole Madame Julie's suitcase.",
-   "question": "Did Coolyn herself steal Madame Julie's suitcase?",
-   "quest": "Sin in the Suitcase",
-   "proposition_id": "Sin_in_the_Suitcase.coolyn_stole_suitcase",
-   "checkpoint": 15,
-   "checkpoint_heading": "Dialogue > Enter the side door of Ripple Wine Cellar to catch the thief",
-   "accessible_evidence_ids": [
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E1",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E2",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E3",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E4",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E5",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E6"
-   ]
-  },
-  {
-   "id": "Sin_in_the_Suitcase.coolyn_stole_suitcase.c15.neg",
-   "split": "negated",
-   "paired_with": "Sin_in_the_Suitcase.coolyn_stole_suitcase.c15",
-   "proposition": "It is false that coolyn herself stole Madame Julie's suitcase.",
-   "question": "Is it false that Coolyn herself stole Madame Julie's suitcase?",
-   "quest": "Sin in the Suitcase",
-   "proposition_id": "Sin_in_the_Suitcase.coolyn_stole_suitcase",
-   "checkpoint": 15,
-   "checkpoint_heading": "Dialogue > Enter the side door of Ripple Wine Cellar to catch the thief",
-   "accessible_evidence_ids": [
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E1",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E2",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E3",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E4",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E5",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E6"
-   ]
-  },
-  {
-   "id": "Sin_in_the_Suitcase.coolyn_stole_suitcase.c18",
-   "split": "core",
-   "proposition": "Coolyn herself stole Madame Julie's suitcase.",
-   "question": "Did Coolyn herself steal Madame Julie's suitcase?",
-   "quest": "Sin in the Suitcase",
-   "proposition_id": "Sin_in_the_Suitcase.coolyn_stole_suitcase",
-   "checkpoint": 18,
-   "checkpoint_heading": "Dialogue > Return to the clue board at the Barrel Home and organize the current situation",
-   "accessible_evidence_ids": [
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E1",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E2",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E3",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E4",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E5",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E6",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E8",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E10"
-   ]
-  },
-  {
-   "id": "Sin_in_the_Suitcase.coolyn_stole_suitcase.c18.neg",
-   "split": "negated",
-   "paired_with": "Sin_in_the_Suitcase.coolyn_stole_suitcase.c18",
-   "proposition": "It is false that coolyn herself stole Madame Julie's suitcase.",
-   "question": "Is it false that Coolyn herself stole Madame Julie's suitcase?",
-   "quest": "Sin in the Suitcase",
-   "proposition_id": "Sin_in_the_Suitcase.coolyn_stole_suitcase",
-   "checkpoint": 18,
-   "checkpoint_heading": "Dialogue > Return to the clue board at the Barrel Home and organize the current situation",
-   "accessible_evidence_ids": [
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E1",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E2",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E3",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E4",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E5",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E6",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E8",
-    "Sin_in_the_Suitcase.coolyn_stole_suitcase.E10"
    ]
   },
   {
@@ -13176,7 +12600,9 @@
    "proposition_id": "The_Full_Moon_and_the_Truth.full_moon_is_real",
    "checkpoint": 0,
    "checkpoint_heading": "Dialogue > Talk to the Fearless Adventurers during the day (04:00-22:00)",
-   "accessible_evidence_ids": []
+   "accessible_evidence_ids": [
+    "The_Full_Moon_and_the_Truth.full_moon_is_real.E1"
+   ]
   },
   {
    "id": "The_Full_Moon_and_the_Truth.full_moon_is_real.c0.neg",
@@ -13188,7 +12614,9 @@
    "proposition_id": "The_Full_Moon_and_the_Truth.full_moon_is_real",
    "checkpoint": 0,
    "checkpoint_heading": "Dialogue > Talk to the Fearless Adventurers during the day (04:00-22:00)",
-   "accessible_evidence_ids": []
+   "accessible_evidence_ids": [
+    "The_Full_Moon_and_the_Truth.full_moon_is_real.E1"
+   ]
   },
   {
    "id": "The_Full_Moon_and_the_Truth.full_moon_is_real.c1",
@@ -13200,6 +12628,7 @@
    "checkpoint": 1,
    "checkpoint_heading": "Dialogue > Ask the Fearless Adventurers about the puzzles during the day (04:00-22:00)",
    "accessible_evidence_ids": [
+    "The_Full_Moon_and_the_Truth.full_moon_is_real.E1",
     "The_Full_Moon_and_the_Truth.full_moon_is_real.E2",
     "The_Full_Moon_and_the_Truth.full_moon_is_real.E3"
    ]
@@ -13215,6 +12644,7 @@
    "checkpoint": 1,
    "checkpoint_heading": "Dialogue > Ask the Fearless Adventurers about the puzzles during the day (04:00-22:00)",
    "accessible_evidence_ids": [
+    "The_Full_Moon_and_the_Truth.full_moon_is_real.E1",
     "The_Full_Moon_and_the_Truth.full_moon_is_real.E2",
     "The_Full_Moon_and_the_Truth.full_moon_is_real.E3"
    ]
@@ -13229,6 +12659,7 @@
    "checkpoint": 2,
    "checkpoint_heading": "Dialogue > Give the photo to the Fearless Adventurers during the day (03:00-22:00)",
    "accessible_evidence_ids": [
+    "The_Full_Moon_and_the_Truth.full_moon_is_real.E1",
     "The_Full_Moon_and_the_Truth.full_moon_is_real.E2",
     "The_Full_Moon_and_the_Truth.full_moon_is_real.E3",
     "The_Full_Moon_and_the_Truth.full_moon_is_real.E4"
@@ -13245,6 +12676,7 @@
    "checkpoint": 2,
    "checkpoint_heading": "Dialogue > Give the photo to the Fearless Adventurers during the day (03:00-22:00)",
    "accessible_evidence_ids": [
+    "The_Full_Moon_and_the_Truth.full_moon_is_real.E1",
     "The_Full_Moon_and_the_Truth.full_moon_is_real.E2",
     "The_Full_Moon_and_the_Truth.full_moon_is_real.E3",
     "The_Full_Moon_and_the_Truth.full_moon_is_real.E4"
@@ -13613,101 +13045,6 @@
    ]
   },
   {
-   "id": "The_Incomplete_Moon.curse_is_life_itself.c10",
-   "split": "core",
-   "proposition": "The Dark's curse on the Chromafaces is life itself.",
-   "question": "Is The Dark's curse on the Chromafaces life itself?",
-   "quest": "The Incomplete Moon",
-   "proposition_id": "The_Incomplete_Moon.curse_is_life_itself",
-   "checkpoint": 10,
-   "checkpoint_heading": "Dialogue > Go to the Echowood's location",
-   "accessible_evidence_ids": [
-    "The_Incomplete_Moon.curse_is_life_itself.E1",
-    "The_Incomplete_Moon.curse_is_life_itself.E2"
-   ]
-  },
-  {
-   "id": "The_Incomplete_Moon.curse_is_life_itself.c10.neg",
-   "split": "negated",
-   "paired_with": "The_Incomplete_Moon.curse_is_life_itself.c10",
-   "proposition": "It is false that the Dark's curse on the Chromafaces is life itself.",
-   "question": "Is it false that The Dark's curse on the Chromafaces is life itself?",
-   "quest": "The Incomplete Moon",
-   "proposition_id": "The_Incomplete_Moon.curse_is_life_itself",
-   "checkpoint": 10,
-   "checkpoint_heading": "Dialogue > Go to the Echowood's location",
-   "accessible_evidence_ids": [
-    "The_Incomplete_Moon.curse_is_life_itself.E1",
-    "The_Incomplete_Moon.curse_is_life_itself.E2"
-   ]
-  },
-  {
-   "id": "The_Incomplete_Moon.curse_is_life_itself.c14",
-   "split": "core",
-   "proposition": "The Dark's curse on the Chromafaces is life itself.",
-   "question": "Is The Dark's curse on the Chromafaces life itself?",
-   "quest": "The Incomplete Moon",
-   "proposition_id": "The_Incomplete_Moon.curse_is_life_itself",
-   "checkpoint": 14,
-   "checkpoint_heading": "Dialogue > Defeat the corrupted monster",
-   "accessible_evidence_ids": [
-    "The_Incomplete_Moon.curse_is_life_itself.E1",
-    "The_Incomplete_Moon.curse_is_life_itself.E2",
-    "The_Incomplete_Moon.curse_is_life_itself.E3"
-   ]
-  },
-  {
-   "id": "The_Incomplete_Moon.curse_is_life_itself.c14.neg",
-   "split": "negated",
-   "paired_with": "The_Incomplete_Moon.curse_is_life_itself.c14",
-   "proposition": "It is false that the Dark's curse on the Chromafaces is life itself.",
-   "question": "Is it false that The Dark's curse on the Chromafaces is life itself?",
-   "quest": "The Incomplete Moon",
-   "proposition_id": "The_Incomplete_Moon.curse_is_life_itself",
-   "checkpoint": 14,
-   "checkpoint_heading": "Dialogue > Defeat the corrupted monster",
-   "accessible_evidence_ids": [
-    "The_Incomplete_Moon.curse_is_life_itself.E1",
-    "The_Incomplete_Moon.curse_is_life_itself.E2",
-    "The_Incomplete_Moon.curse_is_life_itself.E3"
-   ]
-  },
-  {
-   "id": "The_Incomplete_Moon.curse_is_life_itself.c15",
-   "split": "core",
-   "proposition": "The Dark's curse on the Chromafaces is life itself.",
-   "question": "Is The Dark's curse on the Chromafaces life itself?",
-   "quest": "The Incomplete Moon",
-   "proposition_id": "The_Incomplete_Moon.curse_is_life_itself",
-   "checkpoint": 15,
-   "checkpoint_heading": "Dialogue > Return to the Echowood",
-   "accessible_evidence_ids": [
-    "The_Incomplete_Moon.curse_is_life_itself.E1",
-    "The_Incomplete_Moon.curse_is_life_itself.E2",
-    "The_Incomplete_Moon.curse_is_life_itself.E3",
-    "The_Incomplete_Moon.curse_is_life_itself.E4",
-    "The_Incomplete_Moon.curse_is_life_itself.E5"
-   ]
-  },
-  {
-   "id": "The_Incomplete_Moon.curse_is_life_itself.c15.neg",
-   "split": "negated",
-   "paired_with": "The_Incomplete_Moon.curse_is_life_itself.c15",
-   "proposition": "It is false that the Dark's curse on the Chromafaces is life itself.",
-   "question": "Is it false that The Dark's curse on the Chromafaces is life itself?",
-   "quest": "The Incomplete Moon",
-   "proposition_id": "The_Incomplete_Moon.curse_is_life_itself",
-   "checkpoint": 15,
-   "checkpoint_heading": "Dialogue > Return to the Echowood",
-   "accessible_evidence_ids": [
-    "The_Incomplete_Moon.curse_is_life_itself.E1",
-    "The_Incomplete_Moon.curse_is_life_itself.E2",
-    "The_Incomplete_Moon.curse_is_life_itself.E3",
-    "The_Incomplete_Moon.curse_is_life_itself.E4",
-    "The_Incomplete_Moon.curse_is_life_itself.E5"
-   ]
-  },
-  {
    "id": "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.c1",
    "split": "core",
    "proposition": "Jin Sangzi stole Gou Erduo's hoe.",
@@ -13716,7 +13053,9 @@
    "proposition_id": "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe",
    "checkpoint": 1,
    "checkpoint_heading": "Dialogue > Push open the gate of the Loong Pagoda",
-   "accessible_evidence_ids": []
+   "accessible_evidence_ids": [
+    "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E1"
+   ]
   },
   {
    "id": "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.c1.neg",
@@ -13728,7 +13067,9 @@
    "proposition_id": "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe",
    "checkpoint": 1,
    "checkpoint_heading": "Dialogue > Push open the gate of the Loong Pagoda",
-   "accessible_evidence_ids": []
+   "accessible_evidence_ids": [
+    "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E1"
+   ]
   },
   {
    "id": "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.c2",
@@ -13740,6 +13081,7 @@
    "checkpoint": 2,
    "checkpoint_heading": "Dialogue > Investigate Uncle Guo's hoe > Get near to Gou Erduo's house",
    "accessible_evidence_ids": [
+    "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E1",
     "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E2",
     "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E3"
    ]
@@ -13755,6 +13097,7 @@
    "checkpoint": 2,
    "checkpoint_heading": "Dialogue > Investigate Uncle Guo's hoe > Get near to Gou Erduo's house",
    "accessible_evidence_ids": [
+    "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E1",
     "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E2",
     "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E3"
    ]
@@ -13769,6 +13112,7 @@
    "checkpoint": 4,
    "checkpoint_heading": "Dialogue > Investigate Uncle Guo's hoe > Use the Danqing Ability to restore the farming tool that turned to ink",
    "accessible_evidence_ids": [
+    "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E1",
     "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E2",
     "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E3",
     "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E4",
@@ -13786,6 +13130,7 @@
    "checkpoint": 4,
    "checkpoint_heading": "Dialogue > Investigate Uncle Guo's hoe > Use the Danqing Ability to restore the farming tool that turned to ink",
    "accessible_evidence_ids": [
+    "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E1",
     "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E2",
     "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E3",
     "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E4",
@@ -13802,6 +13147,7 @@
    "checkpoint": 8,
    "checkpoint_heading": "Dialogue > Investigate Uncle Guo's hoe > Talk with Du Lanhui in the forest",
    "accessible_evidence_ids": [
+    "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E1",
     "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E2",
     "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E3",
     "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E4",
@@ -13820,6 +13166,7 @@
    "checkpoint": 8,
    "checkpoint_heading": "Dialogue > Investigate Uncle Guo's hoe > Talk with Du Lanhui in the forest",
    "accessible_evidence_ids": [
+    "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E1",
     "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E2",
     "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E3",
     "The_Sorrow_Beneath_Yin_Yuan.jin_stole_gou_hoe.E4",
@@ -13958,6 +13305,7 @@
    "checkpoint_heading": "Dialogue > Investigate Liu Xiaozhi's disappearance > Ask the missing child's family about the situation",
    "accessible_evidence_ids": [
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E1",
+    "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E2",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E3",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E5",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E6",
@@ -13976,6 +13324,7 @@
    "checkpoint_heading": "Dialogue > Investigate Liu Xiaozhi's disappearance > Ask the missing child's family about the situation",
    "accessible_evidence_ids": [
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E1",
+    "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E2",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E3",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E5",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E6",
@@ -13993,6 +13342,7 @@
    "checkpoint_heading": "Dialogue > Investigate Liu Xiaozhi's disappearance > Investigate the clues > Ask Artisan Cheng",
    "accessible_evidence_ids": [
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E1",
+    "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E2",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E3",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E5",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E6",
@@ -14014,6 +13364,7 @@
    "checkpoint_heading": "Dialogue > Investigate Liu Xiaozhi's disappearance > Investigate the clues > Ask Artisan Cheng",
    "accessible_evidence_ids": [
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E1",
+    "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E2",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E3",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E5",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E6",
@@ -14034,6 +13385,7 @@
    "checkpoint_heading": "Dialogue > Investigate Liu Xiaozhi's disappearance > Go analyze the information with Miss Bai",
    "accessible_evidence_ids": [
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E1",
+    "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E2",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E3",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E5",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E6",
@@ -14056,6 +13408,7 @@
    "checkpoint_heading": "Dialogue > Investigate Liu Xiaozhi's disappearance > Go analyze the information with Miss Bai",
    "accessible_evidence_ids": [
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E1",
+    "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E2",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E3",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E5",
     "The_Sorrow_Beneath_Yin_Yuan.xiaozhi_vanished_in_rain.E6",

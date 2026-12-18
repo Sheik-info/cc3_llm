@@ -3,7 +3,8 @@
 For every proposition of cases/<quest>.json:
   1. fetch the text of each evidence passage from data/documents.jsonl (step, first_line..last_line)
   2. rule 2 - keep only what every player sees: drop the lines that depend on a player choice
-     (indented replies of a [Choice], except "(Correct Answer)" choices that everyone must pick)
+     (indented lines under a [Choice] or an "(If ...)" condition, except "(Correct Answer)" choices
+     that everyone must pick)
      every passage inside a [Branch: ...] block is dropped (only some players see it)
   3. rule 1 - drop a checkpoint with no evidence yet when the question names something the
      player has not met yet (the question itself would spoil);
@@ -48,7 +49,7 @@ def common_lines(lines, a, b):
     out, header = [], None
     for j in range(b + 1):
         line = lines[j]
-        if line.lstrip().startswith("[Choice]"):
+        if line.lstrip().startswith(("[Choice]", "(If ")):  # a choice or a condition: indented lines below vary
             header = line
             continue
         if not line.startswith("  "):
@@ -70,7 +71,7 @@ def build_proposition(p, lines, log):
     for e in p["evidence"]:
         e = dict(e)
         e["text"] = "\n".join(common_lines(lines[e["step"]], e["first_line"], e["last_line"])).strip()
-        if not re.search(r"^[^()\[\n][^:\n]{0,40}:", e["text"], flags=re.M):
+        if not e["text"]:  # nothing left once choice-specific lines are removed
             log.append(f"{pid}/{e['eid']}: dropped (only choice-specific lines)")
             continue
         if branch_of(lines[e["step"]], e["first_line"]):

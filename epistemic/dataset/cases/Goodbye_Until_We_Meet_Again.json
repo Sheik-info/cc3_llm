@@ -3,9 +3,9 @@
  "propositions": [
   {
    "pid": "beloved_is_about_thirty",
-   "proposition": "The man Mirina is waiting for is about thirty years old.",
-   "question": "Is the man Mirina is waiting for about thirty years old?",
-   "negated_question": "Is it false that the man Mirina is waiting for is about thirty years old?",
+   "proposition": "The man Mirina is waiting for is still about thirty years old today.",
+   "question": "Is the man Mirina is waiting for still about thirty years old today?",
+   "negated_question": "Is it false that the man Mirina is waiting for is still about thirty years old today?",
    "evidence": [
     {
      "eid": "E1",

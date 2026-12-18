@@ -149,54 +149,6 @@
     13,
     16
    ]
-  },
-  {
-   "pid": "curse_is_life_itself",
-   "proposition": "The Dark's curse on the Chromafaces is life itself.",
-   "question": "Is The Dark's curse on the Chromafaces life itself?",
-   "negated_question": "Is it false that The Dark's curse on the Chromafaces is life itself?",
-   "evidence": [
-    {
-     "eid": "E1",
-     "step": 10,
-     "first_line": 8,
-     "last_line": 9,
-     "first_text": "Little Jade: \"The stone statues had no thoughts, no feelings... their shattering meant nothing. But one day, they became aware of pain... their sorrowful cries filling the air.\""
-    },
-    {
-     "eid": "E2",
-     "step": 10,
-     "first_line": 20,
-     "last_line": 21,
-     "first_text": "Little Jade: I heard them say... \"Our voices... cause Chromafaces great pain... We share the same origin... We were born of stone statues... Therefore, we are forever bound in agony.\""
-    },
-    {
-     "eid": "E3",
-     "step": 14,
-     "first_line": 7,
-     "last_line": 12,
-     "first_text": "Shi Gandang: But Nikki, don't you think it's strange? Mya always followed the rules. She lived according to the script... So why did she grow a mask, too?"
-    },
-    {
-     "eid": "E4",
-     "step": 15,
-     "first_line": 4,
-     "last_line": 6,
-     "first_text": "Nikki: Do they remember anything about the curse? Maybe they know if it's true... That life itself is the curse?"
-    },
-    {
-     "eid": "E5",
-     "step": 15,
-     "first_line": 11,
-     "last_line": 12,
-     "first_text": "Nikki: I think I understand why \"life is the curse\" now. The Dark gave the statues life, but trapped them within their stone forms..."
-    }
-   ],
-   "checkpoints": [
-    10,
-    14,
-    15
-   ]
   }
  ]
 }
