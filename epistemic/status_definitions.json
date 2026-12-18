@@ -1,0 +1,13 @@
+{
+  "version": "1",
+  "source": "epistemic/CODEBOOK.md",
+  "status_definitions": {
+    "UNKNOWN": "The available passages give no evidence bearing directly on the exact proposition. Absence of mention, or the fact that nobody saw something, is not evidence that it is false. Evidence about a related proposition does not count unless it bears directly on this one.",
+    "TENTATIVE": "There is evidence leaning one way (a report, rumour, suspicion, hedged hypothesis such as 'it might have been', clues that must be interpreted, or a conclusion that is only inferred by the reader), but nothing in the story settles the exact proposition and there is no two-sided conflict (see DISPUTED). A report that someone said P does not establish P. The answer must say whether the evidence leans for or against.",
+    "DISPUTED": "One in-story source asserts the exact proposition and another asserts its negation, the two cannot both be true, and nothing settles which is right. A reported claim counts as an assertion by its original source. A confident judgement with a reason ('it shouldn't be there, nothing survives there') or a denial counts as an assertion. Hedged guesses ('maybe', 'might', 'I wonder'), questions, and clues that must be interpreted do not: those are TENTATIVE. Do not resolve a dispute by judging which source is more credible.",
+    "CONFIRMED": "The story itself establishes the exact proposition at this checkpoint: an observation, a character stating it as a resolution, or a firm (not hedged) conclusion by the protagonist or the Clue Notebook. A single character's claim that is contradicted or unverified is not enough, and neither is a conclusion inferred only by the reader.",
+    "REFUTED": "The story itself establishes the negation of the exact proposition at this checkpoint: an observation, a character stating it as a resolution, or a firm (not hedged) conclusion by the protagonist or the Clue Notebook. Failure to confirm is not refutation."
+  },
+  "negation_rule": "If the question asks 'Is it false that P?', the proposition to label is 'not P': if P is established, answer REFUTED; if not-P is established, answer CONFIRMED. UNKNOWN, TENTATIVE and DISPUTED are unchanged. The written answer must agree with the label.",
+  "tie_break": "When hesitating, choose the less committed label: TENTATIVE over DISPUTED, TENTATIVE over CONFIRMED or REFUTED."
+}
