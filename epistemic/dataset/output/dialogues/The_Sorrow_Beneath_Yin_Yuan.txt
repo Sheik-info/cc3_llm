@@ -1,0 +1,934 @@
+
+=== STEP 0: Dialogue > Head to the Loong Pagoda with Miss Bai
+0.0	(Quest description) The Eye-Dotting Ceremony failed, setting off an unusual phenomenon. Ms. Cui connected this to the strange events in the village and suspects that the Loong guarding Danqing Island may be in danger. To get to the bottom of it, it would be wise to visit Loong Pagoda with Miss Bai and investigate further.
+0.1	Nikki: The Yin Yuan Festival is the most anticipated event... and now it's been ruined. I can't imagine how disappointed everyone is.
+0.2	Miss Bai: You shouldn't dwell on this. It's not your fault. Besides... the interruption of the Yin Yuan Festival may be fate, in its own way.
+0.3	Nikki: Fate? What makes you say that?
+0.4	Miss Bai: The Yin Yuan we form are precious, but every Yin Yuan carries the weight of parting, change, and sorrow...
+0.5	Miss Bai: This unexpected incident may give folks a pause for thought, sparing them from tying knots they may later come to regret.
+0.6	Nikki: Miss Bai... have you experienced something like that?
+0.7	Miss Bai: People come and go; colliding and breaking apart... It's simply that I've... seen too much of the world.
+0.8	(Optional - Talk to Cai Yunheng)
+0.9	Cui Yanheng: Since you're willing, go with Miss Bai to check out Loong Pagoda. I'll return to the village in a bit and see if I can learn more about what's going on.
+0.10	(Continue down the path)
+0.11	Nikki: Miss Bai, have you ever seen Loong?
+0.12	Miss Bai: Never with my own eyes.
+0.13	Miss Bai: The Loong Painting used on Yin Yuan Festivals is kept on the lowest floor of the pagoda. I come for it before every ceremony... But if Loong chooses not to appear, even the Painting Guardian can't see It.
+0.14	Miss Bai: According to the village elders, Loong has been with us since the founding of our village. In the early days, Loong would descend to celebrate the Yin Yuan Festival with us.
+0.15	Miss Bai: But for nearly a century now, Loong has remained secluded within the pagoda.
+0.16	(Approach the pagoda)
+0.17	Nikki: These red ribbons...
+0.18	Miss Bai: The villagers believe these ribbons are formed from the ties that bind us. So long as there are Yin Yuan, the red ribbons endure.
+0.19	Miss Bai: The Loong Pagoda didn't look like this before. One day, without warning, red ribbons suddenly began to wrap around it.
+0.20	Miss Bai: At first, they were as thin as threads. Then slowly, they multiplied, twisting and curling, until they became like this.
+
+=== STEP 1: Dialogue > Push open the gate of the Loong Pagoda
+1.0	(Cutscene starts)
+1.1	  Nikki: This is...
+1.2	(Cutscene ends)
+1.3	Momo: Nikki!
+1.4	Nikki: We... we just came back from the Loong Pagoda...
+1.5	Cui Yanheng: Are you alright? When you suddenly showed up with Momo and Miss Bai, I was worried sick!
+1.6	Miss Bai: We're fine.
+1.7	Nikki: All I remember is touching the Pagoda entrance, then hearing Loong's roar. After that, everything... went blank.
+1.8	Miss Bai: I felt the same. Either Loong refused to meet us, or... something happened to It.
+1.9	Momo: Well... So much for hoping Loong could help us.
+1.10	Nikki: It's... it's okay! If that path's closed, we'll start with the strange things in the village.
+1.11	Cui Yanheng: That determined look of yours, you wear the same one when you're painting. I knew you wouldn't give up so easily. Miss Bai and I have been going over everything we know.
+1.12	Cui Yanheng: The most unusual things happened over the past few months. I tried to look into them, I even collected rain from the places where the tales began, but found nothing useful. Miss Bai and I just reviewed everything we know. Take a look.
+1.13	(Read First Strange Tale)
+1.14	  Meng Xiuzhu, a brush artisan, mysteriously disappeared ten years ago due to reasons unknown.
+1.15	Xiuzhu was a tall, slender man, whose posture was as upright as his character. He adopted an orphaned girl out of compassion, lifting her up like the firm and gentle bamboo he was named after. His adopted daughter, Fu Ling, was intelligent and kind, and much adored by her neighbors. However, she was frail since birth and required a constant supply of rare herbs for long-term nourishment. The cost of her medicine was high, which Xiuazhu only managed to afford with the help of the kind healer Qiao Yuniang, as well as the income from his daily bamboo logging and brush crafting work.
+1.16	Ten years ago, Xiuzhu went out to log bamboo as usual, but was unexpectedly met with heavy rain. When he did not return the first night, people assumed he was sheltering in the mountains. But when he failed to return the next day, too, worry spread. Fu Ling, who was only eight years old at the time, dragged her ailing body around to ask the villagers for help. People searched every corner of the bamboo forest, but Xiuzhu was nowhere to be found. This became the first case of the Inkville anomalies. Fu Ling turned eighteent his year, yet Xiuzhu's whereabouts still remain unknown. How pitiful...
+1.17	(Scattered Notes) Don't go out in the rain; without an umbrella, don't listen to the wind... What does the rain have to do with the missing person cases?
+1.18	(Scattered Nots) The last Eye-Dotting Ceremony was held before Xiuzhu went missing... Nikki still made mistakes despite her skills. Perhaps these two incidents are linked... Although, it hasn't rained in a while...
+1.19	Cui Yanheng: As you heard, the first person affected was the Brush Artisan, Meng Xiuzhu. He vanished ten years ago, and his family's struggled ever since.
+1.20	Cui Yanheng: I'll be heading to his home soon to check in on his foster daughter, Fu Ling. Poor girl...
+1.21	Miss Bai: Right before he disappeared, someone saw something turn into ink. The shock left them completely bedridden for days.
+1.22	(Read Recent Strange Tales I)
+1.23	  Two days ago, farmer Guo Erduo's hoe suddenly turned to ink.
+1.24	Although Gou appears burly and rough, he's actually quite deft and meticulous, and is one of the best at making Xiang Bao fillings. Gou usually keeps to himself, but has long been at odds with Jin Sangzi, a neighbor who earned his enmity. Jin is easygoing and compassionate. He makes an effort to avoid conflicts, yet somehow always ends up arguing over every trivial matter with Gou. For that reason, Gou is suspicious of Jin for turning his hoe to ink. A hoe is far from valuable enough to warrant hostility, yet it's not the case between these two. I fear I may be caught in the crossfire if I intervene.
+1.25	(A note is neatly written below) I visited Guo a few days ago, who expressed his suspicions of Jin. I still don't have a clue why the hoe turned to ink.
+1.26	Miss Bai: Since then, three more strange incidents happened.
+1.27	Miss Bai: Just two days ago, Uncle Gou's hoe suddenly turned to ink. I visited his house, but didn't find anything else unusual.
+1.28	(Read Recent Strange Tales II)
+1.29	  Three days ago, the heirloom box Qiao Yuniang left for her daughter Yun suddenly turned to ink.
+1.30	Though only nineteen, Yun is mature, steady, and remarkably skilled in medicine, earning her the respect of all the villagers. But I still remember how lively and msichievous she was before. As a kid, she used to skip Granny Yao's medicine lessons all the time to play with the other kids outside. Later, after her father passed away and her mother fell severely ill, she devoted herself wholeheartedly to studying medicine. Despite her efforts she failed to cure Qiao Yuniang... Nowadays, Granny Yao's mind is growing dull due to her advanced age, which leaves Yun to manage the household all by herself. It pains me to see the toll it takes on her. I'm sure it'll ease her mind if we can somehow restore the heirloom her mother left her.
+1.31	(Scattered Notes) I heard that the box was kept out of the rain, but it turned to ink all the same... People say it's the weird rain that takes people away, so how come some objects have disappeared on their own...?
+1.32	Miss Bai: Something similar happened to the healer, Yun. A box of keepsakes from her late mother, Yuniang, dissolved into ink before her eyes.
+1.33	Cui Yanheng: Her mother passed away a while ago, and now without her keepsakes, she's very upset. She hasn't seen a patient in days.
+1.34	(Read Recent Strange Tales III)
+1.35	  Of all the recent strange happenings, this one is perhaps the most puzzling. The Liu family's daughter, Liu Xiaozhi, has been missing for several days. Her mother, Liu Cangxia, has searched every corner of Inkville but found no trace of her.
+1.36	Liu Cangxia is a great farmer and a capable merchant. She's proficient at promoting her goods with her silver tongue. However, when it comes to her daughter Liu Xiaozhi, she tends to be overly strict, and this has often caused friction between them. Once, following an argument, Liu Xiaozhi even came to me, saying she wanted to learn painting with Nikki. I knew she said it in the spur of the moment, so I took her to play with Artisan Blue, who got along with her quite well. Unfortunately, the artisans have confirmed that Liu Xiaozhi didn't go to them this time. I hope the child has simply run away from home out of frustration, and that we'll be able to find her in the next few days. That would be the best outcome...
+1.37	(A note is neatly written below) I visited the Liu Family's house yesterday. Still no news on Liu Xiaozhi.
+1.38	Miss Bai: Also, the Liu family's little girl hasn't been seen in days. Everyone's saying she's likely gone missing... just like Meng Xiuzhu and the others.
+1.39	Nikki: These stories are all strange... We'll need to investigate each one and find a way to resolve them.
+1.40	Miss Bai: You're right. Artist Nikki, I'd like to help with your investigation. Where do you want to go first?
+1.41	[Choice] Farmer's House
+1.42	  Nikki: Let's head to Uncle Gou's place first. It happened recently, so the clues might still be fresh.
+1.43	[Choice] Healer's House
+1.44	  Nikki: Let's check in on Yun. As the village healer, if she's not seeing anyone, it's bad for her patients.
+1.45	[Choice] Liu's House
+1.46	  Nikki: Let's go to the Liu's house first. A missing person's case can't wait.
+1.47	Cui Yanheng: Alright. Since Miss Bai is going with you, I can rest a little easier. I'll visit Meng's family to check in on them. If you find anything, meet me later by the bridge behind the village!
+
+=== STEP 2: Dialogue > Investigate Uncle Guo's hoe > Get near to Gou Erduo's house
+2.0	(Quest description) Two days ago, Uncle Gou's hoe suddenly turned to ink. With the incident still fresh, there may be clues left behind. Best to start the investigation at Uncle Gou's place.
+2.1	(Spot Jin Sangzi and Gou Erduo)
+2.2	Momo: Wait... Are they arguing over a hoe?
+2.3	Miss Bai: That's Uncle Gou, the one we came to see. *sigh* Seems he's in another tiff with Uncle Jin.
+2.4	Nikki: Looks like before we can ask anything we'll need to break this up. Come on, let's go.
+2.5	(Approach Jin Sangzi and Gou Erduo)
+2.6	Gou Erduo: Jin Sangzi! You stole my hoe, now give it back!
+2.7	Jin Sangzi: Cut it out, Gou Erduo! Who would want that busted old thing?
+2.8	Gou Erduo: You stole it!
+2.9	Jin Sangzi: Ridiculous!
+2.10	Gou Erduo & Jin Sangzi: You!
+2.11	Nikki: Please calm down! There's no need to get so worked up. Just talk this out.
+2.12	Gou Erduo & Jin Sangzi: No one can calm us down! Wait... Artist Nikki and Miss Bai?
+2.13	Momo: You two are so in sync!
+2.14	Gou Erduo: Miss Bai, didn't you stop by just a few days ago?
+2.15	Miss Bai: I did, but I've come back. I wanted to show Nikki your hoe. Uncle Gou, why are you arguing with Uncle Jin again?
+2.16	Gou Erduo: It's all because of that hoe! Perfect! You two can help settle this!
+2.17	Nikki: Okay, we're listening.
+2.18	Gou Erduo: Jin Sangzi's hoe broke recently, that much I know. But today, I saw him out with a new one. It looked real familiar, so I took a closer look. Sure enough, I smelled a floral scent that only comes from my yard!
+2.19	Gou Erduo: Everyone knows I've got a sharp sense of smell. I'm definitely right! So, I'm certain he stole my hoe. And this whole "turning into ink" thing? Just some nonsense he cooked up to cover his tracks.
+2.20	Jin Sangzi: Hey! I stay quiet for one second and you just spew nonsense, huh? Sure, my old hoe was broken, but the one I've got now is definitely the one I found at home this morning.
+2.21	Jin Sangzi: I thought, since it was inside the house, it must've been bought by either my wife or my daughter Ziyan, so I just used it. Then this guy storms in, yelling that I stole it!
+2.22	Gou Erduo: You took it! And you didn't ask!
+2.23	Jin Sangzi: Quit making stuff up!
+2.24	Gou Erduo & Jin Sangzi: You!
+2.25	Miss Bai: Gentlemen, arguing like this won't solve anything. Please, calm down...
+2.26	[Choice] Gently persuade
+2.27	  Nikki: Uncle Gou, Uncle Jin, please listen to Miss Bai and take a deep breath. We don't even know if the turning-to-ink thing is real. As for the hoe, maybe it's just a mixup.
+2.28	  Nikki: How about you let us look into it? Once we figure out the truth, we'll lay it out for both of you.
+2.29	[Choice] Firmly reprimand
+2.30	  Nikki: Uncle Gou, the ink issue hasn't been fully investigated yet. You can't just accuse Uncle Jin like that. And Uncle Jin, there's no need to get so worked up either. Please calm down.
+2.31	  Nikki: Why not let us look into it? Once we get to the bottom of it, we'll spell it all out for the both of you.
+2.32	Jin Sangzi: Gou Erduo, you hear that? The truth isn't even out, so don't go pointing fingers!
+2.33	Gou Erduo: You!
+2.34	Sun Xiaoxian: Jin Sangzi!!! Are you going to keep arguing here forever? If I spot even one weed in the field, you're in for it!
+2.35	Jin Sangzi: Uh.. Hehe... Xiaoxian. Right away...
+2.36	Du Caiping: Erduo, go home and make the Xiang Bao.
+2.37	Gou Erduo: Caiping... Y... Yes...
+2.38	Momo: Wow... a real case of "there's always a bigger fish?"
+2.39	Du Caiping: Artist Nikki, Miss Bai, sorry about that.
+2.40	Sun Xiaoxian: Hehe... So embarrassing. Those two are such a pain. They're probably sworn enemies from a past life, who kept it going in this one!
+2.41	Miss Bai: Enemies from a past life...?
+2.42	Nikki: Even if they were, there's no rule saying they can't get along in this life.
+2.43	Nikki: From what I just heard, I think I've got the gist of things. Uncle Gou's hoe turned to ink, and Uncle Jin suddenly had a hoe appear out of nowhere.
+2.44	Nikki: Auntie Caiping, I'd like to start with the hoe at your place. Would you mind showing us?
+2.45	Du Caiping: No problem. Follow me.
+2.46	Sun Xiaoxian: If I hadn't already promised to meet up with the girls at the Music Hall, I'd gladly pitch in. I'll need to leave it up to you two.
+2.47	Nikki: Ok! Leave it to Miss Bai and me.
+
+=== STEP 3: Dialogue > Investigate Uncle Guo's hoe > Follow Du Caiping to investigate the missing farming tool
+3.0	(Optional - Talk to Jin Sangzi)
+3.1	Jin Sangzi: Hmph, if it weren't for Xiaoxian showing up, I would've given him a real talking-to! Let's see who's really in the right!
+3.2	Jin Sangzi: It is odd though... Why does my hoe smell like the flowers they grow? I just can't figure it out...
+
+=== STEP 4: Dialogue > Investigate Uncle Guo's hoe > Use the Danqing Ability to restore the farming tool that turned to ink
+4.0	Momo: Whoa! Just like the raft from before! This hoe looks like it came out of a painting!
+4.1	Nikki: But it hasn't completely disappeared... Maybe I can use my Danqing Ability to restore it?
+4.2	(Optional - Talk to Du Caiping)
+4.3	Du Caiping: This is the hoe that turned to ink. Do you mind taking another look at it?
+4.4	(After restoring the hoe)
+4.5	Nikki: Auntie Caiping, I tried restoring the hoe. Can you take a look? Does it belong to Uncle Gou?
+4.6	Du Caiping: That's it. Without a doubt.
+4.7	Du Caiping: You've become quite impressive, Nikki. Thank you.
+4.8	Nikki: Don't mention it! Actually, I wanted to ask... Before the hoe changed, did anything strange happen?
+4.9	Du Caiping: Hmm... Nothing I can think of.
+4.10	Du Caiping: It changed overnight. When morning came, it looked completely different.
+4.11	Miss Bai: Just like before, this "turning into ink" thing happens with no warning. Ms. Cui and I tried to find a pattern before, but... nothing.
+4.12	Nikki: At least we know Uncle Jin's hoe and Uncle Gou's inked hoe... aren't the same hoe.
+4.13	Momo: So then, where did Uncle Jin's hoe come from? All these mix-ups are making my head spin!
+4.14	Miss Bai: No idea. Usually things will go missing, but this is the first time that something's just appeared out of nowhere.
+4.15	Nikki: Since Uncle Jin said he found the hoe at his house, why don't we go check it out? Maybe we'll spot something useful.
+4.16	Miss Bai: Yes, let's go.
+
+=== STEP 5: Dialogue > Investigate Uncle Guo's hoe > Investigate at Jin Sangzi's house
+5.0	(Optional - Talk to Du Caiping)
+5.1	Du Caiping: It's really turned back to normal... It's like nothing ever happened.
+5.2	Du Caiping: But now I'm wondering... where did Uncle Jin's hoe even come from...?
+
+=== STEP 6: Dialogue > Investigate Uncle Guo's hoe > Ask Jin Ziyan about the farming tool
+6.0	(Enter the yard)
+6.1	Momo: Huh? Looks like someone's home after all.
+6.2	Miss Bai: It's Miss Ziyan. Perfect! Maybe she can tell us more.
+6.3	(Talk to Jin Ziyan)
+6.4	Miss Bai: Miss Ziyan, it's rare to catch you at home. Are you off today?
+6.5	Jin Ziyan: Yes... you could say that. Speaking of rare, it's not every day I see you and Artist Nikki together. What brings you two here?
+6.6	Nikki: Uncle Jin told us he found an extra hoe in the house this morning. You didn't happen to buy it, did you?
+6.7	Jin Ziyan: No... It wasn't me... and I don't think my mother bought it either.
+6.8	Momo: Weird. How could it have just popped in out of thin air?
+6.9	Jin Ziyan: Nikki... did you say my father and Uncle Gou got into another fight?
+6.10	Nikki: It was just a misunderstanding! Uncle Gou smelled flowers on that hoe and assumed he stole it. That's how it all started.
+6.11	Nikki: But we already restored the hoe, which proves your father didn't take anything. Once we get to the bottom of this, we'll clear things up between them.
+6.12	Jin Ziyan: *sigh* Those two...
+6.13	Miss Bai: I understand your concern. The grudge between Uncle Gou and your father didn't start yesterday. For them, making peace won't be easy.
+6.14	Jin Ziyan: But what I don't get is... my father actually respects him.
+6.15	Momo: Huh? Really!? That's not the vibe I got at all!
+6.16	Jin Ziyan: You don't know this, but every time I buy one of Uncle Gou's Xiang Bao, even if Dad grumbles and sneezes, he'll still ask to take a closer look.
+6.17	Jin Ziyan: He just can't swallow his pride. The moment he runs into Uncle Gou, he gets all wound up and says awful things. And Uncle Gou's no better...
+6.18	Jin Ziyan: We've tried talking to them over and over, but nothing ever changes. My mother says they were sworn enemies in a past life, and honestly, I believe her.
+6.19	Miss Bai: "Harboring ill will in a past life, will haunt the present one." Grudges form easily, but are hard to resolve. Going from that to harmony is even harder.
+6.20	[Choice] Stay optimistic
+6.21	  Nikki: I still believe that even if they were enemies in a past life, this life is a brand-new start. Who knows what might change given the right chance?
+6.22	[Choice] Comfort them both
+6.23	  Nikki: Ziyan, Miss Bai, don't feel too sad. Nothing's set in stone. The past is the past, and this life is full of new possibilities.
+6.24	Miss Bai: "New possibilities..." Easier said than done...
+6.25	Nikki: Maybe what they really need is the right moment. When that time comes, maybe they'll finally sit down and talk things out.
+6.26	Jin Ziyan: The right moment...
+6.27	[Branch: Pingping's Xiang Bao]
+6.28	Nikki: Exactly. Look, this is a Xiang Bao Pingping gave me. It was a gift from the Yin Yuan Festival. That one little gesture gave me the chance to understand her better, and now we're even closer.
+6.29	Jin Ziyan: A Xiang Bao...
+6.30	Nikki: Ziyan?
+6.31	Jin Ziyan: Nikki, Miss Bai... I need to apologize to the both of you.
+6.32	Jin Ziyan: I just... lied.
+6.33	Jin Ziyan: The truth is... after hearing that our hoe was broken, Lanhui went and bought us a new one. I didn't dare tell my parents, so I quietly brought it home and hid it away where no one would notice.
+6.34	Jin Ziyan: And unfortunately, before I could come up with an excuse, my father found it... And, well, you know the rest.
+6.35	Miss Bai: Wait, did you just say... Du Lanhui?
+6.36	Jin Ziyan: Uh huh...
+6.37	Miss Bai: No wonder you kept it quiet. With his temper, if he found out that hoe came from Uncle Gou's son...
+6.38	Nikki: One wrong word and boom! Another fight... We really need to think carefully about how best to tell them about all this.
+6.39	Jin Ziyan: About that... would you three be willing to swing by the woods near my house tomorrow at dusk? I'd like to sit down with you and Lanhui and figure things out.
+6.40	Miss Bai: If this is your request, of course we'll come.
+6.41	Nikki: We will too! See you then, Ziyan.
+6.42	[Branch: Else]
+6.43	Jin Ziyan: Thank you, Nikki. As for my father and Uncle Gou... I'll keep thinking about it.
+6.44	Nikki: No need to thank us! But now we're back to square one, where do we go from here?
+6.45	Momo: That hoe couldn't have really appeared out of thin air, right?
+6.46	Miss Bai: I have a hunch. There should be one other person who knows where it came from.
+6.47	Nikki: Do you mean...
+6.48	[Choice] The one who used the hoe
+6.49	  Nikki: The person who used it? You mean... we should ask Uncle Jin again?
+6.50	  Miss Bai: Uncle Jin... Sorry to be blunt, but he's not the most detail-oriented man. I doubt we'll get much out of him.
+6.51	  Momo: That's right, he didn't even know where that hoe came from. He just picked it right up and used it.
+6.52	  Nikki: So that means...
+6.53	[Choice] The one who sold the hoe
+6.54	Nikki: The hoe seller! The person who sold the hoes would definitely know where it came from and where it was heading.
+6.55	Miss Bai: Exactly. If I remember correctly, the only person in the village who deals in farming tools is Wu Dalang. When it's daytime we could go ask him at his stall.
+6.56	Momo: Good idea! Nikki, When it's daytime, let's go to Wu Dalang's stall to look for him!
+
+=== STEP 7: Dialogue > Investigate Uncle Guo's hoe > Look for Wu Dalang and ask questions during the day (04:00–22:00)
+7.0	(Talk to Wu Dalang)
+7.1	Wu Dalang: The sun is warm, and the fields grow long! Scythes, hoes, and sickles for the price of a song! Need a tool? Don't dare stall, ol' Dalang has it all!
+7.2	Wu Dalang: Oh, if it isn't Miss Bai and Artist Nikki! A sight for sore eyes! If it's a farming tool you're after, I'll find the perfect one for you!
+7.3	[Choice] Ask about the hoe
+7.4	  Nikki: Hi, Mr. Wu. We actually need to ask you something about a hoe.
+7.5	[Choice] Politely ask about prices
+7.6	  Nikki: I like your sales pitch. I'm almost tempted to buy something! How much Bling for a hoe?
+7.7	  Momo: Nikki, we're not here for a shopping spree! Focus on the task at hand!
+7.8	  Nikki: I just got swept up in the moment... ahem. Mr. Wu, we're here to ask you about a hoe.
+7.9	Wu Dalang: Oh! I was wondering why you two were here. I thought our little artist might be interested in some farming tools for her paintings! Hehehe....
+7.10	Wu Dalang: Well, you've come to the right place. I know exactly who's bought them, who's broken them, who's mended them, and who's lost them in the village... Just ask Dalang!
+7.11	Nikki: Classic Mr. Wu! We actually want to ask... Has anyone recently bought a hoe?
+7.12	Wu Dalang: A hoe? Well, the only person to buy one lately was that young lad, Du Lanhui. Wait... Actually, he came twice.
+7.13	Wu Dalang: About a week ago. He said the hoe he bought from me was working so well, he wanted another one just like it. I looked for ages and dug up the last one.
+7.14	Wu Dalang: Then, a few days later, he came back for another one! I had to tell him he'd have to wait for me to make a whole new one.
+7.15	Miss Bai: Du Lanhui? Wait, isn't that Uncle Gou's son...?
+7.16	Momo: Wh.. .What?! Oh wow. This is getting confusing now...
+7.17	[Choice] Bold guess
+7.18	  Nikki: I don't have solid proof, and I can't figure out his intentions, but my gut's telling me... that hoe at Uncle Jin's place is the same one Lanhui bought.
+7.19	[Choice] Careful guess
+7.20	  Nikki: If it were someone else, it wouldn't be a big deal. But since it's Uncle Gou's son... I can't help but feel that the hoe at Uncle Jin's place is the same one Lanhui bought.
+7.21	Miss Bai: Well then... It looks like we'll need to ask Du Lanhui a few more questions. I just don't know if he's at home or at the stall...
+7.22	Wu Dalang: Oh, I actually ran into him earlier in the woods by Uncle Jin's place. He was pacing around all alone, brows furrowed. No idea what he was worried about.
+7.23	Nikki: Thanks, Mr. Wu! We'll head there now.
+7.24	(Optional - Talk to Wu Dalang)
+7.25	Wu Dalang: Artist Nikki, if you're looking for Du Lanhui, maybe try checking the woods near Uncle Jin's place.
+7.26	Wu Dalang: *sigh* I just hope that everything's okay. He looks much better with a silly grin than a worried look!
+
+=== STEP 8: Dialogue > Investigate Uncle Guo's hoe > Talk with Du Lanhui in the forest
+8.0	[Branch: Pingping's Xiang Bao]
+8.1	(Approach the rock)
+8.2	Du Lanhui: You're finally here! Ziyan filled me in. I never imagined buying that hoe would start another argument between my dad and Uncle Jin. Ugh, I was just trying to help.
+8.3	Jin Ziyan: Nikki, Miss Bai, thank you both for coming. I'm really sorry for pulling you into all this.
+8.4	Nikki: Don't worry about it, Ziyan. And Lanhui, don't blame yourself. I'd already promised Uncle Gou and Uncle Jin I'd get to the truth.
+8.5	[Branch: Else]
+8.6	(Approach the rock)
+8.7	Du Lanhui: Ziyan, you won't believe! The other day I went around the mountain to try and find a way up... I didn't find a path, but I did spot a white figure floating by! It was so mysterious!
+8.8	Jin Ziyan: I've told you, the backside of the mountain is dangerous these days. Why would you go there alone again?!
+8.9	Du Lanhui: Hehe... I was just passing by and couldn't resist... Huh? Nikki, and Miss Bai?
+8.10	Du Lanhui: Ah! Fancy running into you here, ha ha!
+8.11	Miss Bai: Lanhui, you... why are you with Miss Ziyan?
+8.12	Du Lanhui: I-I was just... oh! I heard my dad and Uncle Jin arguing again, but I wasn't there when it started, so I came to ask Zi... Miss Ziyan!
+8.13	Jin Ziyan: Ahem... So, what brings you here this time?
+8.14	[Choice] Direct
+8.15	  Nikki: I'll get straight to it. Lanhui, that extra hoe at Uncle Jin's place... you bought it from Mr. Wu, right?
+8.16	[Choice] Tactful inquiry
+8.17	  Nikki: So, about that hoe. Lanhui, we asked Mr. Wu, somebody bought a hoe from him recently. That was you, right?
+8.18	Du Lanhui: Oh no! I forgot about him... I-I, um, well that's... actually...
+8.19	Jin Ziyan: Ugh... Seems I can't hide it anymore. Nikki, Miss Bai, I'm sorry. Earlier I... I lied.
+8.20	Jin Ziyan: You guessed right. After hearing that our hoe was broken, Lanhui went and bought us a new one. I didn't dare tell my parents. I brought it home quietly and hid it somewhere no one would notice.
+8.21	Jin Ziyan: But before I could come up with an excuse, my father found it... And, well, you know the rest.
+8.22	Miss Bai: I see. No wonder you kept quiet. With Uncle Jin's temper, if he found out the hoe came from Lanhui...
+8.23	Du Lanhui: We thought the same. But in the end, it just led to yet another argument, and Ziyan had to go out of her way to help me cover it up. Ugh... It all went so wrong.
+8.24	Nikki: Don't be too hard on yourself, Lanhui. But now that things have come this far, I think it's time we tell Uncle Gou and Uncle Jin the truth.
+8.25	Du Lanhui: You're right, of course, but what Ziyan and I are worried about is how to tell them while also keeping them calm.
+8.26	Nikki: Don't worry! How about you just start by telling us how the bad blood between your fathers started?
+8.27	Miss Bai: Yes, if we can figure out the root of the problem, maybe we can actually fix it.
+8.28	Du Lanhui: Really, it's all just a bunch of small misunderstandings! When we first moved here, my dad gave Uncle Jin a Xiang Bao as a gift. Nobody knew it would make him sneeze for over a week! It only cleared up thanks to Miss Qiao, the healer.
+8.29	Jin Ziyan: Also, my father does singing excercises early in the morning. Most folks don't mind, some even like waking up to it, but Uncle Gou couldn't sleep through it. He even thought my dad was doing to get back at him.
+8.30	Du Lanhui: Then later, my father planted flowers that attracted bugs... which stung Uncle Jin!
+8.31	Jin Ziyan: Another time, my father got so wrapped up in singing with his friends that he accidentally trampled Uncle Gou's flowers...
+8.32	Momo: Oh wow, all this is making me start to sweat!
+8.33	Nikki: Yeah, it's a bunch of little misunderstandings that snowballed into a big grudge... But I remember Ziyan once saying that Uncle Jin actually likes the Xiang Bao Uncle Gou made.
+8.34	Du Lanhui: He does! But Uncle Jin's too proud to admit it. He's never even stepped foot in our shop. Honestly though, my father's the same. It's frustrating!
+8.35	[Choice] A chance presents itself
+8.36	  Nikki: Huh... hearing all this, I have an idea. I think this may be exactly what's needed to help them finally make peace.
+8.37	[Choice] Not necessarily a bad thing
+8.38	  Nikki: But maybe... this isn't entirely a bad thing. If we handle it right, it could be just the opportunity we need to help them make peace.
+8.39	Miss Bai: Do you mean... While telling the truth about the hoe, we should use it as an opportunity to help them see how they really feel about each other?
+8.40	Nikki: Exactly! Both of them have been too proud to back down. And they both believe the other is wrong.
+8.41	Nikki: So why not use this to move things along? We reveal the truth about the hoe, and clear up the old misunderstandings too?
+8.42	Du Lanhui: Nikki's right! I want to try one more time, not just for me and Ziyan, but for my father and Uncle Jin. I want them to become real friends!
+8.43	Jin Ziyan: Me too. But... just in case something goes wrong, maybe we should tell just one of them first and see how they react. If it doesn't go well, we might still have a chance to fix things.
+8.44	Miss Bai: I think Miss Ziyan is right. In that case, Nikki, who do you think we should tell first?
+8.45	[Choice] Every choice unveils a tale of Yin Yuan.
+8.46	[Choice] Tell Uncle Gou first
+8.47	  Nikki: Let's tell Uncle Gou first. After all, he was the one who wrongly accused Uncle Jin this time.
+8.48	  Du Lanhui: Alright! And I'll talk to my father. Either way, come to my place tomorrow at noon and I'll update you.
+8.49	[Choice] Tell Uncle Jin first
+8.50	  Nikki: Let's tell Uncle Jin first. This time, he is the one who was wrongly accused.
+8.51	  Jin Ziyan: Alright! And I'll talk to my father. Whatever happens, come to Lanhui's house tomorrow at noon and I'll update you.
+
+=== STEP 9: Dialogue > Investigate Uncle Guo's hoe > Check the results at Gou Erduo's house
+9.0	[Branch: Uncle Gou]
+9.1	Sun Xiaoxian: Whoa, look at the crowd! See? Everyone else showed up on time, while you were still at home dilly dallying!
+9.2	Jin Sangzi: I... I did not! Besides, what could that loudmouth even have to say? Uh... anyway, since we're all here, Gou Erduo, if you've got something to say, spit it out!
+9.3	Gou Erduo & Jin Sangzi: ...
+9.4	Gou Erduo: This time, I misunderstood and wrongly accused you... I'm sorry.
+9.5	Jin Sangzi: You...
+9.6	Gou Erduo: Also, here's this Xiang Bao as an apology. Don't worry, this one won't make you sneeze.
+9.7	Du Lanhui: Uncle Jin, my father's always felt bad about the Xiang Bao he gave you. He's been wanting to apologize, and this one is specially made by him, it's fully sneezeproof!
+9.8	Gou Erduo: You... you talk too much!
+9.9	Jin Sangzi: Between the apology and the gift, now... Now I'm not sure what to say.
+9.10	Jin Sangzi: Alright, okay, it's not a big deal! And if we're being honest, I... I owe you an apology too!
+9.11	Jin Sangzi: You see, it's my habit to warm up my voice in the morning. I didn't know you had to care for the flowers at night, and I wound up disturbing your sleep. That's my fault.
+9.12	Jin Ziyan: Uncle Gou, after that, my father moved his singing further away, just so he wouldn't disturb your rest again.
+9.13	Jin Sangzi: Oh, my girl, why are you selling your old man out like that!
+9.14	Gou Erduo & Jin Sangzi: Hahaha!
+9.15	Du Lanhui: Nikki, Miss Bai, thanks so much for your help! If it wasn't for you, Ziyan and I might've really given up this time.
+9.16	Gou Erduo: And you! You really ought to thank them properly! And if you're going to see Ziyan, do it with your head held high. She's a wonderful girl, and you'd better treat her right. If you don't, forget Uncle Jin, I'll be the one to set you straight.
+9.17	Jin Sangzi: Haha! Give it a rest! Lanhui is way more reliable than you ever were.
+9.18	Du Lanhui: Hehe, so, you two already knew about me and Ziyan?
+9.19	Jin Ziyan: Stop giggling!
+9.20	Miss Bai: Hate turned into fate... It really happened.
+9.21	Nikki: It's a really good thing! Miss Bai, aren't you happy?
+9.22	Miss Bai: Of course I'm happy. It's just... I always thought changing a Yin Yuan was like rowing against the current, requiring tremendous effort and sacrifice. I never expected... it could be resolved so smoothly.
+9.23	Nikki: Each Yin Yuan has its own rhythm, and new connections always bring unexpected changes. Sometimes, without us even noticing, the threads that seemed broken are quietly mended.
+9.24	Miss Bai: Maybe you're right...
+9.25	[Branch: Uncle Jin]
+9.26	(Approach Gou Erduo's house)
+9.27	Jin Sangzi: Gou Erduo, come out! You'd better apologize to me today!
+9.28	Jin Ziyan: Father! Don't...
+9.29	Gou Erduo: Jin Sangzi, what are you shouting about now?
+9.30	Jin Sangzi: Hey, I'm not shouting! Nikki and Miss Bai got to the bottom of it. Turns out this hoe was a gift from your son to my family!
+9.31	Jin Sangzi: But without cause, you went ahead and accused me anyway. So, apologize!
+9.32	Du Lanhui: Father, let me explain...
+9.33	Gou Erduo: Explain what? You... You really...
+9.34	Jin Sangzi: Haha, Gou Erduo, there's so much evidence, just admit it already!
+9.35	Gou Erduo: You!
+9.36	Miss Bai: Uncle Jin may have had a point, but the way he handled it only made Uncle Gou dig in his heels. The two of them started arguing again, and with neither of their wives around, no one could stop them. Things quickly got out of hand... and it turned into a fight.
+9.37	Miss Bai: What no one expected was that in the midst of the scuffle, the commotion would shake loose tiles from the eaves. They fell and struck everyone. Nikki was knocked unconscious.
+9.38	Miss Bai: After that, more and more people and things started to disappear from Danqing Island... Until one day, Nikki also vanished without a trace.
+9.39	Momo: Nikki, watch out... Huh? Wh-why are we here? What about Uncle Gou and Uncle Jin? Weren't they just arguing?!
+9.40	Nikki: Hmm... I can feel a strange power. It's like time rewound. Maybe it's giving us a chance to go back and make a better choice.
+9.41	Nikki: No matter what, at least we know one thing... We can't tell Uncle Jin first. We have to find Lanhui and Ziyan as soon as possible.
+
+=== STEP 10: Dialogue > Investigate Uncle Guo's hoe > Chat with Du Lanhui and Jin Ziyan
+10.0	Du Lanhui: Huh? Nikki, what brings you back?
+10.1	Nikki: I... gave it some more thought. Uncle Jin has a short fuse, if he finds out, I'm afraid he'll go straight to Uncle Gou, and we might not be able to stop him.
+10.2	Jin Ziyan: Tch... Nikki's right. I didn't think it through. And my mother will be at the music hall tonight, I probably wouldn't be able to stop him on my own.
+10.3	Nikki: So, I think it's better if we tell Uncle Gou first. Auntie Caiping will be there, so she can help Lanhui talk some sense into him.
+10.4	Du Lanhui: Makes sense! With my mother there, my dad will be sure to listen! Alright then, let's meet at my place at noon tomorrow.
+
+=== STEP 11: Dialogue > Investigate Uncle Guo's hoe > Wait at Gou Erduo's house to check the results
+11.0	(Proceed to "Tell Uncle Guo" dialogue)
+
+=== STEP 12: Dialogue > Investigate Yun's keepsake box > Go ask Yun questions
+12.0	(Quest description) The healer Yun also experienced an ink incident. Her late mother's keepsake box mysteriously turned into ink. Deeply troubled, Yun hasn't been able to see patients for several days. It might be best to begin the investigation at her home.
+12.1	(Optional - Talk to Miss Bai)
+12.2	Miss Bai: Ever since the incidents with the inked objects in the village, Yun had been feeling down.
+12.3	Miss Bai: I went to check in on her once, but it turned out she was gathering herbs that day.
+12.4	Miss Bai: This time though, we're traveling together, so I'll be sure to ask how she's doing.
+12.5	(Talk to Yun and Granny Yao)
+12.6	Granny Yao: Yuniang... Yuniang, don't cry! Come here, have you heard this old song? "In the mountains... a pavilion, in the pavilion... a painting. In the painting... a mountain..."
+12.7	Yun: Grandmother, it's me, Yun, not my mother... You forgot again...
+12.8	Granny Yao: Oh... it's you, Yun...
+12.9	Granny Yao: Hey! I remember all of you! You're Nikki, the one who draws with sticks, and you're Bai, the one who dances so beautifully!
+12.10	Yun: Artist Nikki, Miss Bai... You must be busy with the Yin Yuan Festival, right? What brings you here? Are you feeling alright?
+12.11	Yun: I haven't been feeling myself lately, so I'm seeing fewer patients. I'm worried my diagnoses might be off too.. .
+12.12	[Choice] Ask about Yun
+12.13	  Nikki: We are all fine, but Yun, you look worn down...
+12.14	  Yun: Strange things have been happening at home. Objects have turned into ink. I'm sure you've both heard about it...
+12.15	[Choice] Straight to the point
+12.16	  Nikki: Yun, we're here to look into the ink incidents.
+12.17	Yun: That box... It was the last thing my mother left for me.
+12.18	Yun: That winter, my mother's health had already taken a turn for the worse. I was preparing medicine by the fire, but I nodded off...
+12.19	Yun: She came over, and carried me back to my room. She kept murmuring about how she was worried about me, that she wanted to leave something behind for me.
+12.20	Yun: Before she passed, my mother gave me that box, making me swear not to open it until I was of age. I kept that promise in my heart.
+12.21	Yun: A few days ago, when the weather was clear, I was sorting through my medicinal herbs and decided to take the box out to clean it. But suddenly it started to darken... inch by inch it turned to ink... and now... I can't open it anymore.
+12.22	Miss Bai: Losing someone and feeling their Yin Yuan fade... those memories turning to nothing... it's hard to bear.
+12.23	Nikki: But love doesn't fade when a person leaves. Yun, your mother's love must have been much more than just a box.
+12.24	Granny Yao: Yes! That's right! Yuniang loves Yun! Grandma loves you both! Don't cry, Yunia... Oh!... I mean, Yun...
+12.25	Yun: Thank you so much... Artist Nikki, Miss Bai. That's all I know... I'm not sure if it will be of any help to you.
+12.26	Miss Bai: From what you've said, one thing has been made clear: "turning into ink" has nothing to do with the weather and doesn't follow a specific pattern.
+12.27	Nikki: I'd like to see the box with my own eyes. Maybe I can find a way to help you restore it.
+12.28	Yun: Artist Nikki... You can... Can you really restore it? Right now the box is in the clutter pile...
+12.29	Momo: Huh? How could something so important be put in a clutter pile?
+12.30	Yun: I'm ashamed to say... My mother never told me where the box was hidden. She only asked Auntie Chun to keep a few things for my future birthdays.
+12.31	Yun: Auntie Chun said that the box wasn't with her, so I had no clue where it could be...
+12.32	Yun: While I was organizing my herbs, I happened to notice the moonlight shining on a corner of the clutter pile. Something seemed to be glowing. When I cleared the area, I saw it was a box.
+12.33	Miss Bai: What a coincidence...
+12.34	Yun: Come to think of it, it's exactly the kind of thing my mother would do. When I was little, she used to take me up the mountains to gather herbs. She liked to hide little items in the grass for me to find.
+12.35	Yun: Only this time, I... I failed to protect her dying wish.
+12.36	Nikki: Yun... Don't worry, I'll do everything I can to restore this precious treasure.
+12.37	Yun: Thank you, Artist Nikki. The box is behind the house, you'll spot it when you get close. Go ahead, I'll stay and comfort Grandma, then join.
+12.38	(Optional - Talk to Granny Yao again)
+12.39	Granny Yao: In the mountains... a pavilion, in the pavilion... a painting. In the painting... a mountain... And in that mountain, another pavilion...
+12.40	Granny Yao: In the pavilion... another painting, and in the painting... another... another... what was it?
+
+=== STEP 13: Dialogue > Investigate Yun's keepsake box > Use the Danqing Ability to restore the box
+13.0	(Optional - Talk to Yun and Granny Yao)
+13.1	Granny Yao: Yuniang... Where is she? Did she go play with Chun again?
+13.2	Yun: Grandma, Mom... Mom will be back later.
+13.3	Granny Yao: Oh! Alright then... Once the moon comes out, we'll see her again.
+13.4	(Optional - Talk to Miss Bai)
+13.5	Miss Bai: This whole "turning into ink" phenomenon doesn't seem to follow any clear pattern. It's as if some mysterious force is at play...
+13.6	Miss Bai: The items left by Yuniang from years ago ended up in the cluttered pile... It feels a bit off. I can only hope I'm overthinking it...
+13.7	(Restore the box)
+13.8	Yun: It... It really came back... Artist Nikki, I could never possibly thank you enough!
+13.9	Nikki: Yun, I'm not sure if it's just my imagination... but this box feels a bit too light...
+13.10	Miss Bai: Earlier, I had a feeling something was off... Yuniang was always so thoughtful, there's no way something that meant so much to her would've been left in a junk pile by accident.
+13.11	Yun: I'm old enough now. Whatever the truth is, I have to open it and see for myself.
+13.12	Yun: So, back then... It had already...
+13.13	Nikki: Yun... What does the letter say?
+13.14	(Read For Yun's eyes only:)
+13.15	  I cut some fabric a while back and wanted to make some new clothes for you while I still had the energy. When I finished the rough draft, I found that the sleeves had become so much longer compared to last year. My dear Yun, you're like the bamboo shoots in our back yard, growing taller and taller by the day. You'll turn into a fine maiden in no time.
+13.16	However, I don't know if I'll have the opportunity to see it with my own eyes.
+13.17	So many things come too late in life. I wish I could stay around longer to spend a few more birthdays with you, but my body is growing weaker by the day. I'm practically surviving on medicine now, and have already started making arrangements. I asked Auntie Chun to lend our family a hand in the future. As for the rest, I'll save it for another time so as to keep this letter brief.
+13.18	I originally planned on giving our family heirloom, the ███, as your coming-of-age gift. Unfortunately, something strange happened while I was crossing the bridge the other day. The basket I was carrying suddenly lost all color like a faded painting, and the heirloom fell into the river. I went to search for it several times but to no avail. I think it will be easier to spot under the bright moonlight, so I'll search by the river again at night. This life is too short, and I hate that I can't stay by your side for longer, so I want to leave as many things behind as I can and let them accompany you in my stead. However, if I still can't find that heirloom, I'll have no choice but to let it go.
+13.19	The elders always say that unfinished bonds will be renewed in the next life. I had never taken it seriously before, but recently I started hoping it's true. If there is a next life, I wish to turn into the moon and watch over you every night, keeping you safe, and catching up on all the things I missed...
+13.20	I still have many things I want to say to you, but fatigue has set in, so I'll stop here.
+13.21	When I'm gone, be sure to take care of yourself.
+13.22	You still have so many days ahead of you. I only hope that you'll stay safe and live in peace.
+13.23	Mom
+13.24	█/█
+13.25	Nikki: So that's what happened... The gift your mother prepared for you was lost in the river back then. Her basket had already turned to ink.
+13.26	Momo: She didn't have time to prepare another one... No wonder the box ended up in the clutter pile.
+13.27	Miss Bai: Seeing it this way, "turning into ink" started long ago.
+13.28	Yun: To be honest, I'd already suspected as much... I just didn't want to believe it.
+13.29	Yun: Mother used to say that the moon can shine on the ones we miss... Once, when I was very ill, she was so frightened that she held me all night by the window, whispering...
+13.30	Yun: "When Yun gets better, we'll go catch the moon."
+13.31	Yun: And now... It's like trying to grab the moon in a pool of water, a dream that slips away.
+13.32	Nikki: Even if it is just chasing the moon's reflection... If you don't try, how will you know?
+13.33	Nikki: According to what Auntie Yu wrote in her letter, the gift might be easier to find in the moonlight. Why don't we go to the riverside tonight and try our luck?
+13.34	Momo: But after all these years, wouldn't it be damaged by the water by now?
+13.35	Miss Bai: Yuniang went back to look for it, so it must've been something that could withstand water. If it was swept ashore or settled in one of the bends, maybe it's still there.
+13.36	Yun: Yes! My mother once said she had to give up the search because of her health... but I can do it! No matter how many times it takes, I'll keep searching.
+13.37	Miss Bai: The only problem is, she never mentioned which side of the bridge it fell from. There are bends both upstream and downstream...
+13.38	[Choice] Every choice unveils a tale of Yin Yuan
+13.39	[Choice] Let's head upstream
+13.40	  Nikki: Since Auntie Yu couldn't find it before, it might have drifted to an unexpected spot. Let's start by checking upstream.
+13.41	  Yun: Got it! I'll get ready too. Let's meet by the upstream side of the small bridge tonight.
+13.42	[Choice] Let's head downstream
+13.43	  Nikki: Given the current, it's likely drifted downstream. Let's start by checking that side.
+13.44	  Yun: Got it! I'll get ready too. Let's meet by the downstream side of the small bridge tonight.
+
+=== STEP 14: Dialogue > Investigate Yun's keepsake box > Meet Yun by the river at night
+14.0	[Branch: Pingping's Tuan Shan]
+14.1	(Talk to Yun, Lin Mianchun, and Miss Bai)
+14.2	Yun: Artist Nikki, Auntie Chun came too! She heard about the box and wants to help...
+14.3	Yun: Thank you all so much. No matter what happens tonight, I'll always remember your kindness.
+14.4	Nikki: Don't worry about it, Yun. You've helped so many in the village, so of course we'd be here for you when you need it.
+14.5	Lin Mianchun: Exactly. We're all from the same village, no need to thank us. And besides, your mother and I were like sisters. It's the least we can do.
+14.6	Lin Mianchun: I could tell you've been worried about the box, and it's been weighing on my mind. I was ready to close up shop just to stay by your side through this. Thankfully, Artist Nikki's amazing skills brought Yuniang's box back to us!
+14.7	Nikki: Auntie Chun, if you don't stop flattering me my head will grow too big.
+14.8	Lin Mianchun: I know, I know! If you ever need my help, say the word!
+14.9	Nikki: Perfect timing! I was going to ask you something.
+14.10	Nikki: For this year's Yin Yuan Festival, Pingping gave me a Tuan Shan as a Yin Yuan Gift.
+14.11	Nikki: It made me think, surely the memento Auntie Yu left for Yun must have a special meaning too. If we could work out what it looks like, it'd really help with our search.
+14.12	Lin Mianchun: A Tuan Shan... I first met Yuniang during a Yin Yuan Festival as well. Her Tuan Shan was swept away by the wind and happened to land right in my arms.
+14.13	Lin Mianchun: When I ran after her to return it, she said, "The moon waxes and wanes, and people meet and part. If it fell into your arms, then it must be fate."
+14.14	Lin Mianchun: Later, when she became really ill, she often said, "A Tuan Shan looks just like the full moon. Someday, if you miss me, just look at the Tuan Shan... and remember me." I always thought she'd leave that Tuan Shan to Yun as something to remember her by.
+14.15	Lin Mianchun: But in the end, she held my hand tightly and said that because her body was weak, she had to urge Yun to grow up fast.
+14.16	Lin Mianchun: She feared that if she died, Yun would have nothing to lean on, so she wanted to leave something Yun could take with her while practicing medicine, something to give her comfort and support...
+14.17	Lin Mianchun: Thinking about it now, that must be it. But as for what it actually is... I'm not sure either.
+14.18	Miss Bai: It sounds like she left behind something Yun could use in her medical work.
+14.19	Momo: That's great! With this clue, we have a much better shot at finding it!
+14.20	Nikki: No time to waste! Let's split up and search. We'll check the riverbank. Maybe we can fish it out!
+14.21	[Branch: Else]
+14.22	(Talk to Yun, Lin Mianchun, and Miss Bai)
+14.23	Yun: Artist Nikki, Auntie Chun came too! She heard about the box and wants to help...
+14.24	Yun: Thank you all so much. No matter what happens tonight, I'll always remember your kindness.
+14.25	Nikki: Don't worry about it, Yun. You've helped so many in the village, so of course we'd be here for you when you need it.
+14.26	Lin Mianchun: Exactly. We're all from the same village, no need to thank us. And besides, your mother and I were like sisters. It's the least we can do.
+14.27	Lin Mianchun: You were worried about the box. I couldn't let it go, so I closed up shop to join you.
+14.28	Lin Mianchun: This though... Artist Nikki, your hands truly work wonders! You've completely restored the box!
+14.29	Nikki: Auntie Chun, if you don't stop flattering me my head will grow too big.
+14.30	Lin Mianchun: I know, I know! If you ever need my help, say the word!
+14.31	Nikki: Perfect timing! I wanted to ask you something, Auntie Chun.
+14.32	Nikki: Do you happen to know what Auntie Yu intended to leave for Yun? If we can figure that out, it'll give us a better idea of what we're looking for.
+14.33	Lin Mianchun: Yuniang once said that because her body was weak, her daughter had to grow up fast.
+14.34	Lin Mianchun: She feared that if she died, Yun would have nothing to lean on, so she wanted to leave something Yun could take with her while practicing medicine, something to give her comfort and support...
+14.35	Lin Mianchun: Thinking about it now, that must be it. But as for what it actually is... I'm not sure either.
+14.36	Miss Bai: It sounds like she left behind something Yun could use in her medical work.
+14.37	Momo: That's great! With this clue, we have a much better shot at finding it!
+14.38	Nikki: No time to waste! Let's split up and search. We'll check the riverbank. Maybe we can fish it out!
+
+=== STEP 15: Dialogue > Investigate Yun's keepsake box > Investigate the riverbank
+15.0	(Optional - Talk to Miss Bai)
+15.1	Miss Bai: Nothing on the bank so far.
+15.2	Miss Bai: I'll check in the river in a bit.
+15.3	(Optional - Talk to Yun)
+15.4	Yun: I thought I hid my feelings well. I didn't want Mother to worry while she was sick...
+15.5	Yun: I suppose it's not surprising. Even as a child, she'd immediately notice the slightest change in me... Mother was like a bright moon in the sky, gentle and clear, illuminating everything inside you.
+15.6	Yun: Sorry, I didn't mean to bring up old memories again. Thank you so much for your help tonight, Artist Nikki... I'll also search carefully around the river bend.
+15.7	(Optional - Talk to Lin Mianchun)
+15.8	Lin Mianchun: Seeing you like this, Artist Nikki, I think Ms. Cui can finally rest easy.
+15.9	Lin Mianchun: She came to the shop a few days ago to order some braised snacks. She was worried your mind was only in painting and that you didn't understand the ways of the world. But now, it's clear you've grown a lot since then.
+15.10	Lin Mianchun: Elders always end up worrying too much... Yuniang was always like this.
+15.11	Lin Mianchun: Miss Bai's theory makes sense. Yuniang must've left something useful for Yun's medicine work. I'll keep searching on my end too.
+15.12	[Branch: Upstream]
+
+=== STEP 16: Dialogue > Investigate Yun's keepsake box > Catch the Cloudtail Koi that ate the birthday gift
+16.0	(Approach the water)
+16.1	Momo: Huh? Am I seeing things?! That fish over there looks really different!
+16.2	Nikki: Was the keepsake Auntie Yu left behind eaten by a fish?! Let me try using my Fishing Ability to reel it in!
+16.3	(After catching Cloudtail Koi that ate the birthday gift, obtain Mortar)
+
+=== STEP 17: Dialogue > Investigate Yun's keepsake box > Give the mortar to Yun
+17.0	Momo: We fished it out! It looks like... a mortar for grinding medicine?
+17.1	Momo: Let's take it to Yun and show her!
+17.2	(Talk to Yun)
+17.3	Nikki: Yun, I pulled this out of the river... Could it be what your mother left you?
+17.4	Yun: This is...
+17.5	Yun: My mother used to grind herbs late into the night. Her tapping on the mortar was as soft as raindrops, and I'd always doze off at the table. When I woke, I'd see her under the moonlight, gently brushing my hair. Her hands dusted in medicinal powder, she'd say...
+17.6	Yun: "Yun, be like this mortar. Plain in form yet strong within. Blunt the sharp, soften the fierce. Grind down troubles, and stay unshaken amidst the rain."
+17.7	Lin Mianchun: This small size and those patterns... The shape is exactly the same as her old mortar, but isn't the color a bit... different?
+17.8	Yun: I recognize every fine line, each and every mark on it. Somehow though, it looks steeped in moonlight... but I know I'm not mistaken.
+17.9	Yun: Maybe... this really is what she meant to leave for me, a memento to keep with me.
+17.10	Momo: I thought the same thing too! When I saw it gleaming in the water, it looked just like the reflection of the moon!
+17.11	Yun: Fishing for the moon in the water... Mother, you always used to say, "The moon speaks no words, yet it reflects countless thoughts."
+17.12	Yun: There was once a time, when the rain felt endless, and I cried for the moon. You lit a lamp and held up a Tuan Shan, casting a round shadow under the light. You soothed me by saying, "Look, the moon is right over here. It never truly left."
+17.13	Yun: I wonder... Could it be that the moon is now watching me?
+17.14	Yun: Mother, if you've truly become that moon in the sky, please watch over me often. From now on, I'll take good care of myself. I won't live in sadness, making you worry.
+17.15	Yun: And if reincarnation does exist... Then, in the next life, I hope to become a pool of water on the moon. That way, I can nestle once again in your embrace.
+17.16	Miss Bai: They say when people leave, the Yin Yuan they had vanish too... Perhaps, Yuniang really did become the moon in the sky, just as she wished.
+17.17	Nikki: Even if someone is gone, it doesn't mean their Yin Yuan disappears...
+17.18	Nikki: Moonlight spans all across the world. Where hearts align, paths may yet entwine.
+17.19	(Optional - Talk to Lin Mianchun)
+17.20	Lin Mianchun: So it really was her old mortar that Yuniang left behind...
+17.21	Lin Mianchun: May the bonds of this world be like that mortar, worn by time, yet still strong and enduring.
+17.22	(Optional - Talk to Miss Bai)
+17.23	Miss Bai: Will those who are meant to meet come together again one day? Broken Yin Yuan are like shattered jade, difficult to piece together, and hard to make whole again...
+17.24	Miss Bai: Perhaps I'm overthinking it... It's best to trust that the gods have a plan.
+17.25	(Optional - Talk to Yun again)
+17.26	Yun: Now, the knot in my heart is untied... Thank you for your help, Nikki.
+17.27	Yun: I've delayed treatment for a few days, and I truly owe the villagers an apology. Starting tomorrow, I'll reopen my clinic.
+17.28	Yun: May this year's Yin Yuan Festival run smoothly. Mother will surely be happy while watching from above...
+17.29	[Branch: Downstream]
+
+=== STEP 18: Dialogue > Investigate Yun's keepsake box > Use the Fishing Ability at the lake
+18.0	(Use the Fishing Ability)
+18.1	Nikki: Got a bite! Wait... something's wrong... It's too strong! I can't hold it...
+18.2	Momo: What even is that thing?! Nikki, Quick! Let go!
+18.3	Miss Bai: As a terrifying dark purple shadow erupted from the water, all I could do was watch helplessly as it sent white-capped waves crashing toward Nikki. She didn't have time to dodge and was swept into the river...
+18.4	Miss Bai: By the time I reached the shore, only faint ripples remained. Nikki was gone...
+18.5	Momo: Waaah! Nikki, hurry! Huh? Wait, didn't we fall into the water?
+18.6	Nikki: Hmm... I can feel a strange power. It's like time rewound. Maybe it's giving us a chance to go back and make a better choice.
+18.7	Nikki: No matter what, at least we now know it's dangerous downstream. Let's avoid it. We need to hurry to tell Yun now.
+
+=== STEP 19: Dialogue > Investigate Yun's keepsake box > Ask Yun about the situation
+19.0	Yun: Hmm? Artist Nikki, you're back already?
+19.1	Nikki: I... I was thinking, since Auntie Yu couldn't find it before, it might have drifted to an unexpected spot. Let's start by checking upstream.
+19.2	Yun: That hadn't occurred to me. That's a good idea though. Let's meet by the upstream side of the small bridge tonight.
+19.3	(Proceed to Upstream dialogue)
+
+=== STEP 20: Dialogue > Investigate Liu Xiaozhi's disappearance > Go to the missing kid's home
+20.0	(Quest description) It's been heard that the Liu family's little girl hasn't been seen in days. Everyone's saying she's likely gone missing, just like Meng Xiuzhu and the others from the village. Lives are at stake, this matter cannot be delayed. It's best to visit the Liu family first and ask about the situation.
+
+=== STEP 21: Dialogue > Investigate Liu Xiaozhi's disappearance > Ask the missing child's family about the situation
+21.0	(Approach Liu Xiaozhi's home)
+21.1	Miss Bai: We're here. This is the home of the family whose child went missing.
+21.2	Momo: Huh? What's with that gross dark mark on the door?
+21.3	Nikki: It looks like... ink. But why would there be ink splashed all over the door?
+21.4	Miss Bai: That is strange... Let's ask the Liu family when we see them.
+21.5	(Optional - Talk to Tian)
+21.6	Tian: *sob* I don't believe it... It's just something grownups made up to scare us...
+21.7	Nikki: Did someone scare you?
+21.8	Tian: Artist Nikki... I'm looking for Xiaozhi. Have you seen her anywhere?
+21.9	Nikki: Xiaozhi? Sorry, I haven't...
+21.10	Tian: *sob* She's been missing for so long... Her parents have looked all over Danqing Island, but there's still no sign of her...
+21.11	Tian: Some people say she got caught in the rain... And then like the others, she just... disappeared...
+21.12	Tian: But that's not true, right? That's just a scary story! Xiaozhi probably just had a fight with her parents... Maybe she's still mad at me. She's just hiding somewhere...
+21.13	[Choice] Every choice unveils a tale of Yin Yuan
+21.14	[Choice] Tell Tian about the strange tale
+21.15	  Nikki: Disappearing in the rain? Did anyone actually see Xiaozhi get caught in it?
+21.16	  Tian: No! That's why I don't believe it either! Xiaozhi wouldn't just vanish! My dad always said my mom disappeared that way... but even he never saw it with his own eyes...
+21.17	  Tian: My dad's always going on about spooky nonsense! Xiaozhi's right, grownups love to tell scary stories about disappearing in the rain, just to scare us into behaving.
+21.18	  Tian: Adults are the worst! Her parents were always scolding her, and that day they really crossed the line... That's why she was so upset and ran off.
+21.19	  Nikki: We'll also help keep an eye out for her. But it's not safe to be out looking alone. Head home soon, okay?
+21.20	[Choice] Comfort Tian, dismiss the tale
+21.21	  Nikki: Don't worry. That stuff about people vanishing in the rain is just a story to frighten kids.
+21.22	  Tian: Yeah! Xiaozhi said the same thing. She always said the "Rain Tale" was something adults made up to control us, and she is right!
+21.23	  Tian: She's so smart, and she's really good with her hands. Every time she came up with a new Rong Hua design, she'd show it to me right away...
+21.24	  Tian: Artist Nikki, this is a cat toy Xiaozhi taught me to make. I'm not great with my hands, but thanks to her help, I managed to finish it. Look, isn't it cute?
+21.25	  Nikki: Wow, it looks like it took a lot of effort! You're amazing! Xiaozhi must be an awesome teacher!
+21.26	  Tian: If only Xiaozhi could hear you say that... Her parents never praised her. They just nagged her instead.
+21.27	  Tian: *sigh* I wonder who's been feeding Mini these past few days now that Xiaozhi is gone? Mini is really timid, but whenever it sees this toy, it goes crazy for it.
+21.28	  Tian: Xiaozhi must be missing Mini a lot too... I've been too scared of her mother yelling at me that *sob* I... I haven't dared visit... to see Mini either...
+21.29	  Tian: *sigh* Artist Nikki, If you like it, please take this cat toy. Just please... please if you hear anything at all about Xiaozhi...
+21.30	  Nikki: Thank you, Tian. I'll be on the lookout and help you find her.
+21.31	  Nikki: Maybe, once her anger passes, she'll come back on her own. But for now, you shouldn't be out searching by yourself. Go home and get some rest, okay?
+21.32	(Obtain Bamboo-Woven Cat Toy)
+21.33	(Optional - Talk to Tian again)
+21.34	Tian: If only I'd spoken up for her in front of her parents that day... Maybe she wouldn't have gotten upset and run off...
+21.35	Tian: Artist Nikki, I... I promise I'll behave and go home... Please, help me find her!
+21.36	(Talk to Liu Cangxia)
+21.37	Liu Cangxia: *sigh* That girl! You can't say a word without her storming off! And now she's run away from home...
+21.38	Nikki: Auntie Liu, please don't be so mad at Xiaozhi. Right now, the most important thing is finding her.
+21.39	Liu Cangxia: Artist Nikki, Miss Bai! We've searched everywhere over the past few days, but we still haven't seen or heard anything from Xiaozhi. Nothing at all...
+21.40	Miss Bai: Xiaozhi... she doesn't seem like the type of child to disappear for days to make her parents worry.
+21.41	Liu Cangxia: *sigh* She's never run away before. Up to now whenever she got upset, she'd just spend time with Mr. Cheng's son, Tian, tinkering around with who-knows-what.
+21.42	Liu Cangxia: The other day, we thought she'd gone to see Tian like usual. But when dinner was ready and she still hadn't come home, we started looking and couldn't find her anywhere. Tian hadn't seen her either.
+21.43	Liu Cangxia: Now her father and I are afraid something's happened to her out there... There've been cases where people just...
+21.44	Miss Bai: Hopefully, we're just overthinking it. Right now, we can only follow the small clues we have. Maybe they'll help us guess where Xiaozhi went.
+21.45	Nikki: Auntie Liu, before she went missing, can you try to remember if Xiaozhi said or did anything?
+21.46	Liu Cangxia: That morning, the three of us went to Artisan Cheng to ask him to repair Xiaozhi's umbrella.
+21.47	Liu Cangxia: Everyone says, "If there's rain, stay inside; from the wind, you must hide." If someone gets lost in the rain, even Loong can't bring them back!
+21.48	Liu Cangxia: She didn't take it seriously. We had to talk her into going with us. After the umbrella was fixed, instead of saying thank you, she argued with us and ran off!
+21.49	Liu Cangxia: Of course that evening, it just had to rain... My heart's been in knots ever since...
+21.50	Nikki: Auntie Liu, when Xiaozhi left, did she have her umbrella with her?
+21.51	Liu Cangxia: Yes! Of course! Artisan Cheng fixed it and gave it right back to her. She wouldn't have gone out in the rain without it... She just wouldn't...
+21.52	Miss Bai: If that's the case, then why would she disappear...? Miss Liu, did anything else strange happen that day?
+21.53	Liu Cangxia: Now that you mention it, there was something strange! That evening, we both heard someone knocking on the door. The knocking got louder and faster, so I rushed over and opened it, but when I did...
+21.54	Liu Cangxia: There was no one there. Just a gust of wind and raindrops rushing in! It blew past me with a "whoosh" and chilled me straight to my bones!
+21.55	Liu Cangxia: After that, we were so caught up with looking for her, we didn't even think to ask if anyone had come by and knocked on our door.
+21.56	Momo: It was stormy. Maybe it was just the wind!
+21.57	Liu Cangxia: That must be it. Who would be running around in that kind of weather anyway?
+21.58	Nikki: Since it was raining that hard, maybe she found a place to wait out the storm...
+21.59	Liu Cangxia: Oh, I really do hope so. Sigh... But it's been days and not so much as a word from her!
+21.60	Nikki: Don't worry, Miss Liu. Miss Bai and I will help you look for her. The more people looking, the better the chances of bringing her back.
+21.61	Liu Cangxia: Thank you, Artist Nikki... You're such a good girl. Xiaozhi... she's such a good girl too. I shouldn't have been so harsh with her...
+21.62	Liu Cangxia: If you find her, please tell me right away. Her father and I... we won't scold her anymore. Just... just bring her home...
+
+=== STEP 22: Dialogue > Investigate Liu Xiaozhi's disappearance > Discuss the investigation with Miss Bai
+22.0	Miss Bai: Xiaozhi's parents have searched relentlessly, but they still haven't found anything. If she didn't vanish in the rain, then where else could she have gone?
+22.1	[Choice] Investigate near Liu Xiaozhi's home
+22.2	  Nikki: Maybe we should start by checking around Xiaozhi's house. If she did run away, she might've left something behind that could help.
+22.3	  Miss Bai: That makes sense. When we're done, we should ask the Liu family's neighbors and Artisan Cheng too.
+22.4	[Choice] Ask the Liu family's neighbors
+22.5	  Nikki: The neighbors might've overheard something unusual that day. We should go check with them.
+22.6	  Miss Bai: Good point. Afterward, we should check around Xiaozhi's home, and maybe speak with Artisan Cheng too.
+22.7	[Choice] Ask Artisan Cheng about that day
+22.8	  Nikki: Maybe we should ask Artisan Cheng again and find out exactly what happened that day. I can't shake the feeling that Auntie Liu hasn't told us everything.
+22.9	  Momo: I think so too! Xiaozhi doesn't seem like the kind of kid who'd just run off for no reason. Maybe something else happened that day, and that's why she ran away.
+22.10	  Miss Bai: Makes sense. After that, let's also search around her home, and maybe talk to some of the kids nearby who knew her well.
+
+=== STEP 23: Dialogue > Investigate Liu Xiaozhi's disappearance > Investigate the clues > Investigate near Liu Xiaozhi's home
+23.0	(Go behind the house after receiving the Bamboo-Woven Cat Toy)
+23.1	Momo: Huh? Nikki, do you smell a cat?
+23.2	Nikki: Tian did mentioned a cat named "Mini." Could it be nearby?
+23.3	Momo: That's right! He said Mini was shy around strangers, but loved the toys they made.
+23.4	Momo: Nikki, let's try using that toy to lure Mini out! Maybe the cat can help us find some clues!
+23.5	(Investigate behind the house)
+23.6	(If Nikki already received the Bamboo-Woven Cat Toy)
+23.7	  Nikki: Wait... Is this Xiaozhi's Browcat?
+23.8	  Momo: It looks like it's trying to give us something. Nikki, take a look!
+23.9	(Read Liu Xiaozhi's Diary)
+23.10	  Liu Xiaozhi must be destined for something special. my parents always tell me to be humble, to learn from people like Shu, Yun, and all the others. But why should I learn from them? I just can't focus on books, that's because my skillful hands can't sit still. And yet, my parents don't understand that.
+23.11	I, Liu Xiaozhi, know everything about making Rong Hua! Tempering, dyeing, cutting, ironing and shaping, I know them all. I told my parents to go ask those bookworms if they could craft a Rong Hua like mine. As expected, all I got in return was another round of dull old nagging.
+23.12	Tian next door never argues with his dad. But he once told me his dad spends all day making umbrellas, muttering strange things like "the rain-soaked will one day vanish." Ugh... I get it. Our parents will always see us as kids.
+23.13	But Tian saw the Rong Hua I made and praised it. It really made me feel good. So I told him I can teach him now to make one.
+23.14	I must be destined for something special!
+23.15	Who else but the masters in storybooks ever stumble upon a martial arts manual? Well, I, Liu Xiaozhi, actually did! Except mine wasn't for martial arts, it was just a notebook packed with secret techniques for crafting Rong Hua. I must be the chosen one for this art! After practicing just once with the first chapter, I already found my own method: start with the framework, not just the outline. When the structure is solid, the Rong Hua takes shape on its own, antural, vivid, and full of life!
+23.16	But when I showed the Rong Hua to my parents, not a single word of praise came out. I told them, one day I'd be that amazing "someone else's kid" they always talk about, and they wouldn't have to work so hard selling vegetables to support the family anymore. But they just kept shaking their heads, that look of disbelief on their faces... Even someone like me, who's used to being let down, felt a little hurt.
+23.17	But I know I'm really getting better at this. Just give me a little more time to practice, and even my parents will have to admit it and say, "We're so proud of Xiaozhi!"... Until they say those words, though, I won't share a single word from my heart with them ever again.
+23.18	Is Liu Xiaozhi truly destined for something special?
+23.19	This notebook has many small handwritten notes. The more you read them, the more you can weave a story of fate, just like crafting Rong Hua itself. I have a feeling that the owner of this notebook is my great-grandmother, the one my mother always talks about, who was skilled at making Rong Hua. She and the young girl who hosts the Yin Yuan Festival shared a friendship that transcended generations. My great-grandmother both admired and looked after her, believing she was destined for greatness but always worried that she wouldn't take good care of herself.
+23.20	Sometimes, when my mom scolds me, I slip away to where the artist Nikki studies under Ms. Cui. I close my eyes and listen to Ms. Cui's gentle, encouraging words for Nikki, imagining how it would feel if someone spoke to me that way. Ms. Cui's heart reminds me of my great-grandmother's, full of admiration for Nikki's talents, yet also quietly burdened by the challenge of guiding her through everyday struggles.
+23.21	Why don't I have a fate like that? Is it really because I'm not as capable as others? Maybe I'm not much better than Tian, just a kid who can make Rong Hua, but one nobody really sees.
+23.22	(If Nikki already received the Bamboo-Woven Cat Toy)
+23.23	  Momo: Seems like she longs for the kind of bond you have with Ms. Cui.
+23.24	  Miss Bai: A Yin Yuan made with respect, encouragement, and promise... That truly is a very rare and precious thing.
+23.25	  Nikki: Yes! I'll always treasure the bond with my teacher.
+23.26	  Momo: Phew! We finally understand a little more about Xiaozhi. Nikki, let's look for more clues somewhere else!
+23.27	(If Nikki has not received the Bamboo-Woven Cat Toy)
+23.28	  Momo: Seems like she didn't talk with her parents that much...
+23.29	  Miss Bai: Could be... she tried, but the closer someone gets to you, the easier it is to take them for granted. That closeness can sometimes make people forget how fragile a Yin Yuan really is.
+23.30	  Nikki: Relationships need care! I hope we find her soon. Maybe they'll still have the chance to make things right.
+23.31	  Momo: Great idea! We've got to find Xiaozhi. Nikki, let's go check somewhere else for clues!
+
+=== STEP 24: Dialogue > Investigate Liu Xiaozhi's disappearance > Investigate the clues > Ask Liu Xiaozhi's neighbor
+24.0	(Talk to Shu)
+24.1	Shu: Artist Nikki, Miss Bai... Ah, and Momo! Is there... something I can help you with?
+24.2	Nikki: Actually, we're searching for Xiaozhi. Did you happen to see anything the day that she went missing?
+24.3	Shu: Xiaozhi?
+24.4	Shu: Let's see, I did hear her arguing with Tian that day. She left in a huff... Now that I think about it, that was the last time I saw her.
+24.5	Shu: Actually, I was busy sketching scenes of different people for the Yin Yuan Festival that day. Maybe you can find her in one of the pictures I sketched. What do you think, Artist Nikki?
+24.6	(Start the Photo Investigation)
+24.7	Shu: Xiaozhi is wearing blue clothes!
+24.8	Shu: Hmm... I don't think Xiaozhi is there.
+24.9	Shu: That person doesn't really look like her.
+24.10	Shu: Artist Nikki, I know you can find her—I believe in you!
+24.11	Shu: Even Artist Nikki can't find her...
+24.12	Shu: Yes, yes, that's her! That's Xiaozhi!
+24.13	(If Nikki exits the photo investigation)
+24.14	Shu: Even Artist Nikki can't find her?
+24.15	(After spotting Xiaozhi in the photo investigation)
+24.16	Shu: You know what? Now that I think about it, that person came from Artisan Cheng's place, and the figure matches her too. She didn't go far... In fact, I think she ever doubled back.
+24.17	Shu: The weather wasn't great that day, and my father called me in for dinner. I really have no idea where Xiaozhi would have gone after that. I just really hope she didn't get caught up in that storm...
+24.18	Nikki: Do you know what sort of things Xiaozhi usually likes to do? Or where she likes to go?
+24.19	[Branch: Pingping's Rong Hua]
+24.20	Shu: Erm... Well, she's really talented at making Rong Hua.
+24.21	Nikki: Rong Hua? Pingping gave me one of those. Did Xiaozhi make one for you too?
+24.22	Shu: Yes, just a few days ago actually. The one she gave me was beautiful. It's strange though, she rarely shows this skill in front of others.
+24.23	Momo: Her mother never even mentioned it to us!
+24.24	Shu: Her parents are really strict with her. They hardly ever praise her. Whenever they visit, they always tell her not to brag about her talents and to learn to be as "humble" as me.
+24.25	Shu: Over time, she just stopped talking around them altogether.
+24.26	Shu: But I've seen her work and it's really impressive. The artisans said that when she's working on those flowers, she gets super focused. They think she's got a bright future ahead of her.
+24.27	Shu: Even Tian always tags along, just so he can learn from her.
+24.28	Shu: I think, if she's put that much time and effort into it, then why shouldn't she be proud and share it more?
+24.29	Nikki: I agree with you! I think everyone should have the right to share what they love, no matter how big or small the achievement.
+24.30	Shu: Yeah... If I'm being honest, I've always admired Xiaozhi's skills, and I really liked her bright, lively spirit.
+24.31	Shu: But her parents kept comparing her to me, so she stopped coming by. And well... I'm not great at expressing myself either, so I didn't really reach out to her.
+24.32	Shu: That said, I never thought things would get so bad that she'd argue with her parents and run off...
+24.33	Nikki: Don't blame yourself, we'll find her. Besides, if it weren't for you, we wouldn't have even known about this amazing side of Xiaozhi.
+24.34	Nikki: It's just really sad. Her parents wanted her to succeed, but they also never encouraged her. Not all kids are the same. Everyone's got their own strengths and weaknesses.
+24.35	Nikki: If they'd taken more time to get to know the things she really cared about, maybe they'd see just how wonderful she really is.
+24.36	Momo: That's right. Come on, Nikki. Let's check around a bit and find some more clues! We've got to bring Xiaozhi back home!
+24.37	[Branch: Else]
+24.38	Shu: As for where she might be now... I really don't know. I just know she played with Tian all the time, and he loved learning crafts from her. But as of now, even he doesn't seem to know where she's gone.
+24.39	Shu: Me? I'm almost always here, but she would only come by when her parents would bring her along.
+24.40	Shu: Her parents are really strict with her. They hardly ever praise her. Whenever they visit, they always tell her not to brag about her talents and to learn to be as "humble" as me.
+24.41	Shu: Over time, she just stopped talking around them altogether. She stopped visiting me too.
+24.42	Nikki: *sigh* Her parents wanted her to succeed, but they also never encouraged her. Not all kids are the same. Everyone's got their own strengths and weaknesses.
+24.43	Nikki: If they'd taken more time to get to know the things she really cared about, maybe they'd see just how wonderful she really is.
+24.44	Nikki: Anyway, thank you so much, Shu! Let's go search somewhere else for more clues.
+24.45	(Optional - Talk to Shu again)
+24.46	Shu: When she comes back, I really want to talk to her, and tell her... tell her that I truly value our friendship.
+24.47	Shu: *sigh* I hope she's safe, and that Artist Nikki can find her soon.
+
+=== STEP 25: Dialogue > Investigate Liu Xiaozhi's disappearance > Investigate the clues > Ask Artisan Cheng
+25.0	(Talk to Artisan Cheng)
+25.1	Artisan Cheng: Young or old, without an umbrella... not even one of them ever come home... Are you here to buy an umbrella? This cursed rain... how many more people will it take?
+25.2	Momo: But the weather outside is fine!
+25.3	Nikki: Artisan Cheng, we're here to ask about Xiaozhi. We heard she was here to get her umbrella fixed before she disappeared.
+25.4	Artisan Cheng: *sigh* On that day, the Liu family brought their child to me to fix her umbrella. So I coated it with a special ointment we craftsmen developed. Then, the umbrella was completely waterproof, enough to withstand even that strange rain.
+25.5	Artisan Cheng: You really can't afford to lose or break an umbrella. That cursed rain... just waiting to snatch people caught without one!
+25.6	Nikki: Artisan Cheng, have you ever actually seen someone get taken by the rain?
+25.7	Artisan Cheng: Not with my own eyes. But look at the state of my family. All thanks to the rain!
+25.8	Artisan Cheng: Three lives... People say it was a carriage accident, but how is that even possible? How could it take my family?
+25.9	Artisan Cheng: Ten years ago, there was a brush artisan who vanished after a rainstorm. Back then, no one realized it was actually the rain.
+25.10	Artisan Cheng: Then one rain after another, more and more people disappeared. Who knows who's next...? Maybe you, maybe me... maybe everyone on Danqing Island...
+25.11	Nikki: But, according to Mrs. Liu, you finished fixing Xiaozhi's umbrella, and then she left with it.
+25.12	Nikki: Even if the stories about the rain are true, with her umbrella she shouldn't have been in danger.
+25.13	Artisan Cheng: That's true. I fixed it for her, but...
+25.14	Artisan Cheng: Her mother thanked me, then started scolding her, telling Xiaozhi to be more obedient, to be more like Tian.
+25.15	Artisan Cheng: We're neighbors, so I hear them bickering like that all the time. That day was no different. Xiaozhi got mad, talked back... then stormed off.
+25.16	Artisan Cheng: While dealing with another customer, I saw Tian leave without an umbrella. I went after him and overheard the two kids arguing. Xiaozhi was furious. She smashed her umbrella while shouting at Tian to stop following her.
+25.17	Miss Bai: A child without an umbrella...
+25.18	Nikki: Oh no! If Xiaozhi didn't find shelter in time, she may have...
+25.19	Nikki: Artisan Cheng, did you hear what they were arguing about? Maybe she mentioned where she was headed?
+25.20	Artisan Cheng: I heard her say her parents didn't understand her, they want her to be someone else.
+25.21	Artisan Cheng: Also... she said something like, "If only kids could choose their parents. If they want someone else's kid so bad, then I should get to choose what parents I get."
+25.22	Artisan Cheng: *sigh* Once someone disappears in that rain, they never return...
+25.23	Artisan Cheng: Tian really valued his Yin Yuan with that girl. That's why I kept this umbrella. I thought it would make a good keepsake. But Fan Feathers have been hard to come by lately, so I haven't repaired it yet.
+25.24	(If Nikki does not have any Fan Feathers)
+25.25	  Nikki: Fan Feathers are very hard to come by. Sorry I can't help...
+25.26	  Artisan Cheng: *sigh* There's no rush. The owner... won't be needing it anyway
+25.27	(If Nikki has one or more Fan Feathers)
+25.28	  [Choice] Every choice unveils a tale of Yin Yuan.
+25.29	  [Choice] Find Fan Feather x1
+25.30	    Nikki: I just happen to have some Fan Feathers. You can use them to fix Xiaozhi's umbrella!
+25.31	    Artisan Cheng took the Fan Feathers and quickly repaired the damaged umbrella.
+25.32	    Artisan Cheng: That way, we can keep out the rain...
+25.33	    Artisan Cheng: Artist Nikki, for now, keep the umbrella. When you can, please give it to Xiaozhi's parents.
+25.34	    Artisan Cheng: I don't know how to break it to them... Please, take the umbrella to them and tell them that... Xiaozhi won't be coming back...
+25.35	    Nikki: Okay. Once we've uncovered the truth about Xiaozhi, we'll be sure to give them this umbrella.
+25.36	  [Choice] Unable to help
+25.37	    Nikki: Fan Feathers are very hard to come by. Sorry I can't help...
+25.38	    Artisan Cheng: *sigh* There's no rush. The owner... won't be needing it anyway
+25.39	  Artisan Cheng: Anyway, Artist Nikki, Miss Bai, when you're out and about, be sure to take an umbrella with you. After all, who knows what happened to those people before they disappeared, or where they are now...
+25.40	  (Obtain Liu Xiaozhi's Umbrella)
+25.41	(Optional, if Artisan Cheng hadn't been given a Fan Feather - Talk to Artisan Cheng)
+25.42	Artisan Cheng: If we had some Fan Feathers, fixing this umbrella would be easy. It's just... I'm not sure if its owner will ever get to use it again.
+25.43	(If Nikki does not have any Fan Feathers)
+25.44	  Nikki: Fan Feathers are very hard to come by. Sorry I can't help...
+25.45	  Artisan Cheng: No rush. If the owner's not around, this umbrella's just a keepsake, anyway.
+25.46	(If Nikki has one or more Fan Feathers)
+25.47	  [Choice] Every choice unveils a tale of Yin Yuan
+25.48	  [Choice] Find Fan Feather x1
+25.49	    Nikki: I just happen to have some Fan Feathers. You can use them to fix Xiaozhi's umbrella!
+25.50	    (Obtain Liu Xiaozhi's Umbrella)
+25.51	    Artisan Cheng: I know it's not what anyone wants to hear, but without an umbrella and after getting caught in the rain... that child... I fear the worst.
+25.52	    Artisan Cheng: Would you mind returning this umbrella to her place? And please speak to her parents while you're at it.
+25.53	  [Choice] Unable to help
+25.54	    Nikki: Fan Feathers are very hard to come by. Sorry I can't help...
+25.55	    Artisan Cheng: No rush. If the owner's not around, this umbrella's just a keepsake, anyway.
+
+=== STEP 26: Dialogue > Investigate Liu Xiaozhi's disappearance > Go analyze the information with Miss Bai
+26.0	(Talk to Miss Bai)
+26.1	Miss Bai: Shu's memories, and the umbrella from Artisan Cheng... With these clues, we have enough for us to guess what happened to Xiaozhi that day.
+26.2	Miss Bai: Xiaozhi was at odds with her parents, and didn't play with the other children.
+26.3	[Choice] Xiaozhi's disguise
+26.4	  Nikki: Because... her parents always told her to "learn from other people's children" and rarely praised her...
+26.5	  Nikki: Xiaozhi may have tried to communicate, but she was always being ignored by her loved ones... So, she acted naughty and mischievous, all to hide her pain.
+26.6	[Choice] Xiaozhi's avoidance
+26.7	  Nikki: Because her parents wanted her to "learn from other people's children," she felt resentful and deliberately did the opposite.
+26.8	  Nikki: When "other children" were nice to her, she may have remembered what her parents said. So, she didn't want to get close to the other children.
+26.9	[Choice] Xiaozhi's true feelings
+26.10	  Nikki: Seems like.... Xiaozhi longed for praise and approval. So, that's why she envied me for having a good teacher. She wanted to forge a Yin Yuan like that.
+26.11	Momo: Artisan Cheng's son, Tian, might have been the only other kid who admired her.
+26.12	[Choice] The reason for what happened
+26.13	  Nikki: It's because... Tian saw Xiaozhi's strengths and learned craftsmanship from her.
+26.14	[Choice] The consequences
+26.15	  Nikki: So, when Xiaozhi got scolded in front of Tian, she got embarrassed and upset...
+26.16	[Choice] Xiaozhi's strengths
+26.17	  Nikki: Fact is, Xiaozhi was talented at making Rong Hua, and Tian admired her. He learned from her. She must've hoped that her parents would acknowledge her skills and praise her...
+26.18	Miss Bai: However, that day her parents brought her to visit Artisan Cheng, to repair her umbrella. While flattering Tian, they told her to be more like him.
+26.19	Momo: That must've been the last straw for her! In her parents' eyes, she wasn't even as good as Tian! She must have been furious.
+26.20	Miss Bai: And so, she had a big fight with her parents and stormed off. Although Tian chased after her, she took her rage out on him, discarded the umbrella, and ran away.
+26.21	Miss Bai: And that evening... it rained.
+26.22	[Choice] Believe Artisan Cheng's tale
+26.23	  Nikki: According to Artisan Cheng, without an umbrella, Xiaozhi disappeared like so many before her...
+26.24	  Miss Bai: Those who vanished... and never returned.
+26.25	[Choice] Doubt Artisan Cheng's tale
+26.26	  Nikki: But Artisan Cheng never actually saw anyone disappear in the rain, so maybe she is just hiding somewhere...
+26.27	  Miss Bai: But we still have no clue where she might be hiding, so things don't look hopeful. Just like those who disappeared before her...
+26.28	Nikki: Miss Bai, have those who disappeared really never come back?
+26.29	Miss Bai: No. As Artisan Cheng said, the first person who disappeared went missing ten years ago. Their chances of survival are very slim...
+26.30	Nikki: Maybe, they just went somewhere that's difficult to find, and if we search hard enough...
+26.31	Miss Bai: What's the point in trying? When a Yin Yuan is broken, it's broken.
+26.32	Miss Bai: Also, those who could travel through places such as that... are long gone.
+26.33	Miss Bai: Nikki, I can't continue to investigate Xiaozhi's situation with you. We'll meet again later.
+26.34	Nikki: Momo, let's go back to her house and see if we can figure out where she went.
+26.35	Momo: Nikki, it looks like it's going to rain!
+26.36	[Branch: Umbrella]
+26.37	Momo: Nikki, that cat that just passed by... stopped making any sound!
+26.38	Nikki: The cat... disappeared?!
+26.39	Momo: Those stories... They're real!
+26.40	Momo: Could... the cat... Really have turned into ink in the rain?
+26.41	Nikki: I'm afraid... the ink stain on the Liu family's door... was left there three days ago... by Xiaozhi.
+26.42	Momo: Nikki, are you saying that the knocking sound that day...
+26.43	Liu Xiaozhi: Mommy!
+26.44	Nikki: It must have been Xiaozhi seeking shelter from the rain, but her parents didn't open the door in time, and she got soaked.
+26.45	Momo: So, when her parents opened the door, there was no one outside...
+26.46	Nikki: And Xiaozhi, inches away, turned into ink.
+26.47	Momo: Nikki, should we tell her parents about this?
+26.48	Nikki: Let me think... We owe them an explanation. Let's head to the Liu family's house.
+26.49	[Branch: No umbrella]
+26.50	Miss Bai: The rain showed no mercy. It came without warning, never ceasing to give a traveler a chance to seek shelter, relentlessly drenching the world down to its very core.
+26.51	Miss Bai: And when the rain finally passed, beneath the eaves, upon a stone path... a pink ink stain remained on the ground.
+26.52	Miss Bai: Since then, Nikki has never been seen again.
+26.53	Momo: Aaaah! Nikki's melting in the rain! Wait, N-Nikki? Are you okay? Thank goodness... I was so scared!
+26.54	Nikki: Hmm... I can feel a strange power. It's like time rewound. Maybe it's giving us a chance to go back and make a better choice.
+26.55	Nikki: Well, at least we now know there's a sudden rainstorm coming. We'll need to find the Fan Feather and ask Artisan Cheng to repair Xiaozhi's umbrella. Once the rain starts, we can use it.
+
+=== STEP 27: Dialogue > Investigate Liu Xiaozhi's disappearance > Find Fan Feather x1 for Artisan Cheng
+27.0	Artisan Cheng: Hm? Artist Nikki, is there something else you'd like to ask?
+27.1	Nikki: I... I gave it some more thought. This umbrella is the only thing Xiaozhi left behind. Whether we ever find her or not, I'd still want to see it repaired.
+27.2	Nikki: Artisan Cheng, I've gathered the Fan Feathers. Will you please repair it now?
+27.3	(Obtain Liu Xiaozhi's Umbrella)
+27.4	Artisan Cheng took the Fan Feathers and quickly repaired the damaged umbrella.
+27.5	Artisan Cheng: That way, we can keep out the rain...
+27.6	Artisan Cheng: Artist Nikki, for now, keep the umbrella. When you can, please give it to Xiaozhi's parents.
+27.7	Artisan Cheng: I don't know how to break it to them... Please, take the umbrella to them and tell them that... Xiaozhi won't be coming back...
+27.8	Nikki: Okay. Once we've uncovered the truth about Xiaozhi, we'll be sure to give them this umbrella.
+
+=== STEP 28: Dialogue > Investigate Liu Xiaozhi's disappearance > Reveal the truth to Liu Xiaozhi's parents
+28.0	(Talk to Liu Cangxia and Liu Baili)
+28.1	Liu Cangxia: Artist Nikki! Do you have any news about Xiaozhi?
+28.2	Liu Baili: Artist Nikki, if you found anything, please tell us!
+28.3	(If Nikki helped Artisan Cheng repair the umbrella)
+28.4	  Nikki: Mr. and Mrs. Liu, this umbrella is for you...
+28.5	[Choice] Every choice unveils a tale of Yin Yuan
+28.6	[Choice] Tell the truth
+28.7	  Nikki: What I'm about to say might be hard to hear...
+28.8	  Nikki: That day, Xiaozhi didn't have an umbrella. When the rain started, she tried to come home to take shelter from it. So, that knocking sound you heard was her trying to get in...
+28.9	  Liu Cangxia: But when we opened the door, there was no one outside! My daughter... where did she go?
+28.10	  Nikki: She... didn't make it in time to avoid the rain, and got soaked... Mr. and Mrs. Liu, the ink stain by the door is what was left after she disappeared...
+28.11	  Liu Baili: Didn't make it in time? When we went to open the door... we were just one step too late!
+28.12	  Liu Cangxia: My baby! It's all our fault... We shouldn't have said those things...
+28.13	  Liu Baili: We didn't hear her knocking because we were... We were talking about how to stop belittling her in front of others...
+28.14	  Nikki: The truth is, Xiaozhi had her strengths. All she really wanted was to be praised by you.
+28.15	  Liu Cangxia: It's not that we didn't know... She showed us the Rong Hua she made. We thought she was very talented, just like her great-grandmother.
+28.16	  Liu Cangxia: We were just afraid she'd become too proud, so we never praised her...
+28.17	  Liu Baili: That day when we came back home, we felt so bad. We realized we hadn't had a proper conversation with her in so long.
+28.18	  Liu Cangxia: It was always us blaming her, or her blaming us... We planned to make it up to her when she came home. How could something like this happen?! ... How could this happen?!
+28.19	  Liu Cangxia: My baby... if I ever get a chance in the next life, I'll treat you with kindness... I'll make up for everything...
+28.20	[Choice] Tell a white lie
+28.21	  Nikki: I'm sorry... We only found the umbrella Xiaozhi lost outside the village.
+28.22	  Nikki: But the umbrella is still intact... At least, this means Xiaozhi had the umbrella with her when she left, so it's likely that nothing tragic happened.
+28.23	  Liu Baili: She might've gone to hide somewhere. We'll keep looking for her! There's still hope.
+28.24	  Liu Cangxia: She must still be angry... It's all our fault! We shouldn't have said those awful things!
+28.25	  Liu Baili: We've agreed... from now on we'll stop criticizing her.
+28.26	  Nikki: The truth is, Xiaozhi had her strengths. All she really wanted was to be praised by you.
+28.27	  Liu Cangxia: It's not like we didn't know. She showed us the Rong Hua she made. She reminds me of her great-grandmother's skills.
+28.28	  Liu Cangxia: But... we were always afraid she'd get too proud, so we never praised her.
+28.29	  Liu Baili: When we came home that day, we reflected on it. We're always saying things that upset her. We haven't just talked to her in so long.
+28.30	  Liu Cangxia: *sigh* We finally agreed that when she comes home, we'll tell her she's the most important person to us.
+28.31	  Liu Cangxia: We'll keep searching for her! Thank you, Artist Nikki!
+28.32	(Optional - Talk to Liu Cangxia)
+28.33	(If Nikki told the truth)
+28.34	  Liu Cangxia: My baby! It's all our fault... We shouldn't have said those things...
+28.35	(If Nikki told a white lie)
+28.36	  Liu Cangxia: Please, Loong, let it be that she's just found somewhere to wait out the rain. Don't let anything bad happen to her...
+28.37	  Liu Cangxia: Nikki, if you find my daughter, please tell me right away!
+28.38	(Optional - Talk to Liu Baili)
+28.39	(If Nikki told the truth)
+28.40	  Liu Baili: It's all our fault... Xiaozhi... We are so sorry...
+28.41	(If Nikki told a white lie)
+28.42	  Liu Cangxia: We feel a lot better after hearing your news, Artist Nikki. Thank you so much!
+28.43	  Liu Cangxia: Once Xiaozhi comes back, we'll definitely apologize properly and tell her she's always been our precious little girl.
+28.44	(If there are other investgations left to do)
+28.45	Miss Bai: Now that this matter's settled... Artist Nikki, where would you like to go next?
+28.46	[Choice] Farmer's House
+28.47	  Nikki: I'd like to visit Uncle Gou's house.
+28.48	  Miss Bai: Alright. A few days ago, his garden hoe suddenly turned into ink, and it hasn't completely disappeared yet. It happened recently, so there might still be clues to follow.
+28.49	[Choice] Healer's House
+28.50	  Nikki: I want to visit Yun's house. As the village healer, if she's not seeing anyone, it'll be bad for her patients.
+28.51	  Miss Bai: Good idea. Yun lost her father when she was young, and her mother passed away from illness not long after. Now, she's left with her elderly grandmother. It would be great if we could help her find her keepsake.
+28.52	[Choice] Liu's House
+28.53	  Nikki: I want to visit the Liu family. Xiaozhi has gone missing, and her parents must be terribly worried.
+28.54	  Miss Bai: I've also searched along with the other villagers, but we came up empty handed. I hope this time we'll be able to give them some answers.
+
+=== STEP 29: Dialogue > Go to the small bridge behind the village and meet up with Ms. Cui
+29.0	(Quest description) The ink incidents in the village may stem from something deeper. Clearly, the strange rain isn't the only cause. With so many mysteries still unresolved, let's meet up with Ms. Cui near the bridge behind the village and decide what to do next.
+29.1	Miss Bai: We've investigated all the strange happenings in the village. Xiaozhi's dissolving into ink in the rain storm was... truly shocking.
+29.2	Nikki: But things that turn to ink don't seem to be caused by the strange rain...
+29.3	Nikki: There are still many questions we can't answer. Miss Bai, let's head to the small bridge behind the village and meet up with Ms. Cui. Maybe she's found other clues.
+29.4	(Cutscene starts by approaching the bridge)
+29.5	  Nikki: I hope Ms. Cui brought an umbrella...
+29.6	  Miss Bai: Don't worry about that. Let's just hurry over there...
+29.7	  Nikki & Momo: Ms. Cui!
+29.8	  Cui Yanheng: Nikki...
+29.9	  Nikki: Ms. Cui!
+29.10	  A sudden anomaly erupts, and the ink swirls around Nikki, as if pulling her into another world...
+29.11	  Nikki, Nikki...
+29.12	  A familiar voice seems to be calling her name.
+29.13	(Cutscene ends)
+29.14	Miss Bai: Are you okay? What happened just now...?
+29.15	Nikki: I think I just... stepped into another realm. Everything looked like a "painting," and I saw a Loong soaring through it. Could that have been... the Inkville loong?
+29.16	Momo: Another realm?!
+29.17	Miss Bai: You saw Ms. Cui turn into ink. It must have been terrible. In your shock, you may have just seen an illusion...
+29.18	Nikki: No, it wasn't an illusion. I know I saw it... The place resembled our village, yet it was an entirely different world.
+29.19	Nikki: I saw it right where Ms. Cui vanished... I think she, along with the other missing villagers, might have been drawn into that realm.
+29.20	Nikki: I need to figure out how to get back in there and save them!
+29.21	Miss Bai: If that's true, we'll need to find the entrance to this place.
+29.22	Momo: But it's already gone. Where can we look now?
+29.23	Nikki: Inside... the painting...
+29.24	Nikki: Wait! The kids by the village entrance often sing a nursery rhyme: "In the mountains... a pavilion, in the pavilion... a painting. In the painting... a mountain..." That sounds just like what I saw in the other realm!
+29.25	Miss Bai: That nursery rhyme has been around for generations, but only bits and pieces are still known. Maybe some of the elders remember the rest.
+29.26	Momo: Granny Yao! She used to hum that rhyme. Maybe she remembers all the lyrics!
+29.27	Miss Bai: The thing is... Granny Yao is quite elderly. Her memory is touch and go. In her current state, we might not get much from her.
+29.28	Nikki: Miss Bai, could you keep an eye on her? When she's having a good day, she might remember the rest of the rhyme.
+29.29	Miss Bai: Well... Alright, I'll keep an eye on her.
+29.30	Nikki: Thank you! We'll keep hunting for more clues. We have to find a way into that realm and rescue Ms. Cui and the others!
+29.31	(Optional - Talk to Granny Yao)
+29.32	Miss Bai: Granny Yao, that lullaby you were humming earlier... Do you still remember the second half?
+29.33	Granny Yao: The second half... In the mountain pavilion, in another painting, there's... what was it again?
+29.34	Miss Bai: Granny Yao's mind seems to be wandering right now... It seems we'll have to wait a bit longer if we want to hear the rest of the nursery rhyme.

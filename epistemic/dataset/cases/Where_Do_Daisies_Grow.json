@@ -1,0 +1,181 @@
+{
+ "quest": "Where Do Daisies Grow?",
+ "propositions": [
+  {
+   "pid": "visitor_is_empire_spy",
+   "proposition": "The suspicious night visitor at the Exiles Camp is a spy from the Empire of Light.",
+   "question": "Is the suspicious night visitor at the Exiles Camp a spy from the Empire of Light?",
+   "negated_question": "Is it false that the suspicious night visitor at the Exiles Camp is a spy from the Empire of Light?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 0,
+     "first_line": 26,
+     "last_line": 30,
+     "first_text": "Nowin: *sigh* Mayor Grace was already planning the next steps for their resettlement when a new problem arose—the exiles reported spotting a suspicious person near the camp, possibly a spy from the Empire of Light."
+    },
+    {
+     "eid": "E2",
+     "step": 0,
+     "first_line": 44,
+     "last_line": 47,
+     "first_text": "  Fedele: I've heard the same. It's apparently an elderly man wearing a top hat. Do spies really need to dress so fancy these days?"
+    },
+    {
+     "eid": "E3",
+     "step": 1,
+     "first_line": 17,
+     "last_line": 23,
+     "first_text": "Hesitant Exile: I can't figure it out... When I went out at night to fetch water the other day, I saw that man, but he wasn't doing anything bad."
+    },
+    {
+     "eid": "E4",
+     "step": 1,
+     "first_line": 37,
+     "last_line": 39,
+     "first_text": "Nikki: Momo, after hearing the exiles' descriptions, I have a feeling that... this visitor might not have any malicious intent."
+    },
+    {
+     "eid": "E5",
+     "step": 2,
+     "first_line": 23,
+     "last_line": 27,
+     "first_text": "Nikki: Miss Nowin asked us to investigate a suspected Empire of Light spy. Recently, a suspicious person has been sneaking around the Exiles Camp."
+    },
+    {
+     "eid": "E6",
+     "step": 3,
+     "first_line": 29,
+     "last_line": 34,
+     "first_text": "Klay: How could I be a spy for the Empire of Light? I absolutely hate those guys!"
+    },
+    {
+     "eid": "E7",
+     "step": 4,
+     "first_line": 1,
+     "last_line": 3,
+     "first_text": "Nikki: Lyna, I've found out who has been visiting the camp! He is not a spy from the Empire of Light, but a kind-hearted man who cares deeply about all of you."
+    }
+   ],
+   "checkpoints": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "pid": "visitor_is_klay",
+   "proposition": "The night visitor bringing gifts to the Exiles Camp is Klay, the owner of the Daisy Inn.",
+   "question": "Is the night visitor bringing gifts to the Exiles Camp Klay, the owner of the Daisy Inn?",
+   "negated_question": "Is it false that the night visitor bringing gifts to the Exiles Camp is Klay, the owner of the Daisy Inn?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 1,
+     "first_line": 7,
+     "last_line": 12,
+     "first_text": "Scared Exile: I saw him from behind, and it gave me chills! His head was long and square, like the tallest boulder on the mountain in Umbraso..."
+    },
+    {
+     "eid": "E2",
+     "step": 1,
+     "first_line": 48,
+     "last_line": 51,
+     "first_text": "[Choice] Klay, the owner of the Daisy Inn (Correct Answer)"
+    },
+    {
+     "eid": "E3",
+     "step": 2,
+     "first_line": 17,
+     "last_line": 20,
+     "first_text": "Meli: When he was a mercenary, he once clashed with the Order of Dawn during an escort mission... Not only did the mission fail, but he also got a bunch of terrible scars."
+    },
+    {
+     "eid": "E4",
+     "step": 2,
+     "first_line": 27,
+     "last_line": 29,
+     "first_text": "Nikki: Combining what Miss Meli just said, I think Mr. Klay might be secretly helping the exiles."
+    },
+    {
+     "eid": "E5",
+     "step": 3,
+     "first_line": 3,
+     "last_line": 12,
+     "first_text": "Momo: So it really is Mr. Klay! Nikki, we should try talking to him!"
+    },
+    {
+     "eid": "E6",
+     "step": 3,
+     "first_line": 29,
+     "last_line": 40,
+     "first_text": "Klay: How could I be a spy for the Empire of Light? I absolutely hate those guys!"
+    }
+   ],
+   "checkpoints": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "pid": "visitor_scars_from_order_of_dawn",
+   "proposition": "The night visitor's scars were inflicted by the Order of Dawn.",
+   "question": "Were the night visitor's scars inflicted by the Order of Dawn?",
+   "negated_question": "Is it false that the night visitor's scars were inflicted by the Order of Dawn?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 0,
+     "first_line": 47,
+     "last_line": 47,
+     "first_text": "  Fedele: But then again, he's got scars that look like they were made by the Empire of Light's Order of Dawn. He can't be an ordinary person, right?"
+    },
+    {
+     "eid": "E2",
+     "step": 0,
+     "first_line": 53,
+     "last_line": 54,
+     "first_text": "  Fedele: Yeah, but this well-dressed man has scars on his body. The exiles who saw him say the scars are from the Empire of Light's Order of Dawn."
+    },
+    {
+     "eid": "E3",
+     "step": 1,
+     "first_line": 15,
+     "last_line": 20,
+     "first_text": "Hesitant Exile: That man has scars..."
+    },
+    {
+     "eid": "E4",
+     "step": 1,
+     "first_line": 39,
+     "last_line": 39,
+     "first_text": "Nikki: And he bears wounds inflicted by the Order of Dawn... sounds more like scars from battling them."
+    },
+    {
+     "eid": "E5",
+     "step": 2,
+     "first_line": 17,
+     "last_line": 18,
+     "first_text": "Meli: When he was a mercenary, he once clashed with the Order of Dawn during an escort mission... Not only did the mission fail, but he also got a bunch of terrible scars."
+    },
+    {
+     "eid": "E6",
+     "step": 5,
+     "first_line": 8,
+     "last_line": 13,
+     "first_text": "Klay: Yes, my last mission was to escort a family out of the Empire of Light."
+    }
+   ],
+   "checkpoints": [
+    0,
+    1,
+    2,
+    5
+   ]
+  }
+ ]
+}

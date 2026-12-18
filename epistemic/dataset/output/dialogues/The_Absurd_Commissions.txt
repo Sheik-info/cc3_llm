@@ -1,0 +1,527 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) Baiqiao Hall never takes a loss. Hard work is inevitable to scrape together the ridiculous commission fee. There are two clients in need of a helping hand. Time to join the grind!
+
+=== STEP 1: Dialogue > Jiuhua Bureau > Learn about the situation from the client
+1.0	(Optional, talk to Jin Zhuyu)
+1.1	Jin Zhuyu: I've prepared all the jobs for you. Take your pick on which one to do first. If you want to get paid sooner, you'd better get moving.
+1.2	(If Nikki chose to do the Jiuhua Bureau task first)
+1.3	Momo: A Character Token that forces people to take exams... That's just cruel! Nikki, let's go find this "Won't Change My Name Until I Join the Jiuhua Bureau" person, and help them escape their misery!
+1.4	(If Nikki chose to do the hotpot banquet task first)
+1.5	Momo: Hotpot might fill our bellies, but thinking of Mya's situation leaves my heart feeling empty... No, we still have one more task left! Time to pull ourselves together!
+1.6	Momo: Nikki, let's go find "Won't Change My Name Until I Join the Jiuhua Bureau" and help them escape that nightmare!
+1.7	(Talk to Nightbloom)
+1.8	???: Can't pass the Jiuhua Bureau exam, I...
+1.9	Nikki: Won't change your name until you join the Jiuhua Bureau?
+1.10	???: Huh? That's the alias I used on the request form! Don't tell me you're...
+1.11	[Choice] Baiqiao Hall, at your service!
+1.12	[Choice] We'll help you succeed!
+1.13	Nikki: Hello, I'm Nikki from Baiqiao Hall. This is my partner Momo, and my colleague, Tan Youyou.
+1.14	???: You're finally here! My name is Nightbloom, as in "one night's east wind adorns a thousand trees with flowers." Pretty easy to remember, huh?
+1.15	Nightbloom: If only my life could be as beautiful as my name. Even if I were just one among a thousand flower lanterns, I'd still shine in the dark. But instead, I got this awful character... Now my future's pitch-black!
+1.16	Nightbloom: Speaking of which, what are your characters?
+1.17	Momo: This one's a tough-as-nails part-time worker who's not too good at cracking jokes, and this one's a charismatic parade leader who gives the best compliments!
+1.18	Momo: And I'm a cat!
+1.19	Nightbloom: I'm so jealous! You only lost the right to tell bad jokes, and at least you get to be a cat! That's not so bad... I got an Exam Grinder as my character, and I have to pass the toughest tests to join the Jiuhua Bureau.
+1.20	Nightbloom: I'm officially on the Jiuhua Bureau's watch list! And it only took... eight tries!
+1.21	Nightbloom: I was helping out at the lantern shop just a bit ago when the Chromatic Guards caught me! They dragged me back for "re-education!" Can you believe it?
+1.22	Nikki: Are the Chromatic Guards always that strict? You were just trying to balance working and resting, right?
+1.23	Nightbloom: They used to turn a blind eye now and then... Maybe it's because the full moon's near. Everyone's pushing themselves harder now, and once enough Wanxiang Power is gathered, Chroma can finally put everything right!
+1.24	Tan Youyou: Still, the darkness before the dawn always lasts longer than you think.
+1.25	Nightbloom: You're telling me! I overheard the Chromatic Guards saying there have been frequent "Moonflares" lately. Sounds like someone's stirring up trouble! No wonder every Chromaface is busier than ever these days.
+1.26	Nightbloom: It's not like I want to fail the exams and make things harder for them... *sigh* I just thought that once I passed the exam, the Chromatic Guards would stop keeping tabs on me, and I'd finally have time to make lanterns again...
+1.27	Nightbloom: Uh, what I really want to say is... Once I get into the Jiuhua Bureau, I'll reward myself a little, making sure to stay in character, of course! I want to do my part to finish the script properly. Please, you've got to help me!
+1.28	Nightbloom: You see... I've got two weaknesses when it comes to exams: physical tests and written ones.
+1.29	Tan Youyou: As far as I know, the Jiuhua Bureau has only two rounds: first the physical exam, then the written one. They really singled you out with those tests, huh?
+1.30	Momo: Isn't your character supposed to be good at compliments?
+1.31	Nightbloom: For me, crafting is the most physically strenuous thing I've ever done in my life... But I'm really good at it! Last time, I was the "Lantern Maker" character, and I had the time of my life!
+1.32	Nightbloom: I was this close to becoming a Lantern Master! It felt like a dream... If I didn't have to wake from it, Nightbloom's lanterns would've bloomed across all of Cai Ye, brightening every night...
+1.33	Nightbloom: The written exam is even harder! The questions were really tricky to understand, and they had so many blanks for me to fill in. I kept getting distracted when I should have been filling in my answers, and before I knew it, I'd turned my answer sheet into lantern parts...
+1.34	Tan Youyou: Well, you've got a few days left. That'll give you ample time to learn some light footwork and hop across a few Meihua Poles to impress the examiner. As for those rigid fill-in-the-blank questions, just memorize your mistakes and you'll be fine.
+1.35	Tan Youyou: Is there anything I can do for you, my good colleague? If not, I'll find another way to earn some Wanxiang Coins. We need to build up Momo's surgery fund.
+1.36	[Choice] I'll teach everything
+1.37	  Tan Youyou: I'll leave it to you, then. I'll be sure to gather more intel on The Dark while I'm making more money. Don't worry! I promise not to slack off, okay?
+1.38	[Choice] Handle the written test
+1.39	  Tan Youyou: Okay. I'm practically overflowing with knowledge, so once you're done with her physical training, leave the written test to me.
+
+=== STEP 2: Dialogue > Jiuhua Bureau > Help with physical test preparation near the Meihua Poles
+2.0	(Talk to Nightbloom)
+2.1	Nightbloom: That looks so hard! Nikki! Maybe you could go first and show me how it's done?
+2.2	[Choice] Let's begin
+2.3	[Choice] Wait a moment
+
+=== STEP 3: Dialogue > Jiuhua Bureau > Demonstrate jumping over the Meihua Poles to Nightbloom
+3.0	(Optional, talk to Nightbloom)
+3.1	Nightbloom: That looks so hard! Nikki! Maybe you could go first and show me how it's done?
+3.2	[Choice] Let's begin
+3.3	[Choice] Wait a moment
+3.4	(After jumping on the third Meihua Pole)
+3.5	Nightbloom: You're so graceful, Nikki! I think I've got the gist just from watching you. Maybe I really can do this!
+3.6	(After finishing the demonstration)
+3.7	Following Nikki's steps, Nightbloom managed to leap across every Meihua Pole.
+3.8	Nikki: That's amazing! If I were the proctor, I would definitely pass you!
+3.9	Little Jade: No proctor can jump and teach like Nikki! If I had Miss Nightbloom's long arms and legs, I'd want to try jumping, too!
+3.10	Momo: That's what they say, "From great teachers come great students!" But don't scare me like that, okay? All that speaking out of nowhere! And you're jealous of long legs now? Please! Okay, better let that thought simmer a while in all the wisdom I have inside me.
+3.11	Nightbloom: Haha, Momo doing a comedy double act... that's pretty impressive, too!
+3.12	Nightbloom: Looks like the physical exam is good to go, but... To be honest, I don't feel as happy as I thought I would.
+3.13	Nightbloom: I just suddenly got a wonderful idea for a lantern—I could paint Nikki's graceful leaps on all four sides, so that when it spins, it looks like she's dancing in the light!
+3.14	Nightbloom: Everybody will say, "What a dazzling lantern!" Ahh... Just imagining it makes me feel so happy! *sigh* But I suppose I need to study for the written exam now, right?
+3.15	Nikki: Yes... The Chromatic Guards caught you the last time you snuck off to make a lantern.
+3.16	Nightbloom: I know... We're not supposed to do anything outside of what the script allows.
+3.17	Nightbloom: That's just the fate of "Won't Change My Name Until I Join the Jiuhua Bureau," huh!
+3.18	(If Nikki is helping Nightbloom for the written exam)
+3.19	  Nightbloom: Still, I feel a lot more confident about the written exam now that you're helping me. With you, getting ready for the exam actually feels... bearable! There's a cozy little spot near my house that's perfect for studying. Let's head there, Nikki!
+3.20	(If Tan Youyou is helping Nightbloom for the written exam)
+3.21	  Nightbloom: Alright, let's head back home! Mr. Tan gave me a little book called "Exam Tips & Tricks." If I study it well, I'll be a flawless Exam Grinder!
+
+=== STEP 4: Dialogue > Jiuhua Bureau > Talk to Nightbloom and help with the written exam
+4.0	(Talk to Nightbloom)
+4.1	Nightbloom: Here you go! All eight of my failed exams. Nikki, could you go through them with me?
+4.2	[Choice] Let's begin
+4.3	  (Begin deduction)
+4.4	[Choice] Wait a moment
+
+=== STEP 5: Dialogue > Jiuhua Bureau > Help with written test preparation near Nightbloom's place
+5.0	(Begin deduction)
+5.1	[Choice] Lady Chroma created the Wanxiang Realm high above Linlang's sea of clouds. Here, Chromafaces live, play out Character Tokens, and learn the ways of life. It's the only way to gather Wanxiang power and break the curse. Lady Chroma declared that the progress of Wanxiang Power gathering would be shown through the moon phase. In recent years, the moon began to slow, nearly to a halt.
+5.2	It's not hard to reach a conclusion based on Tan Youyou's intel and what I saw when drawing tokens ont he island.
+5.3	[Choice] Floating high above Linlang's se of clouds, there exists the Wanxiang Realm, which was create dby Lady Chroma. Under Lady Chroma's guidance, Chromafaces live and adopt personalities as described in their Character Tokens. This is done to gather Wanxiang Power, so that they can break the curse they bear. But in recent years, progress has been far from encouraging, manifesting as a stagnation of the moon phase.
+5.4	[Choice] The Chromatic Guards are tasked with safeguarding the Wanxiang Realm and ensuring that every Chromaface follows their assigned Character Token. As the situation in recent years has grown increasingly dire, Lady Chroma ordered faster character rotations, instructing hte Guards to pay special attention to Chromfaces struggling to adapt to the new identity. As another round of Character Token draws approaches, Moonflare incidents have begun to occur more frequently. In response, the Chromatic Guards must not only monitor the well-being of the residents, but also urge each Chromaface to compelte their current role as swiftly as possible, so they can transition smoothly into their next identity.
+5.5	Thinking back, the drawn Character Token clearly laid out two guidelines, one describing the identity, the other the personality.
+5.6	[Choice] Apart from keeping everyone safe, the Chromatic Guards also need to maintain the order in which Chromafaces play out Character Tokens. Due to the less-than-ideal Wanxiang Power gathering progress and the frequent Moonflare occurrences recently, they have palced more focus on Chromafaces who have a hard time adapting to their identity, hoping to help everyone finish playing this round of identities quickly so that they can draw a new one as soon as possible.
+5.7	[Choice] Chromafaces of all identities share one thing in common: they all take part in the joyous preparation for the grandest festival in the Wanxiang Realm, hoping to cast off misfortune and welcome the new year. Festival customs include making new clothes, setting off fireworkes, and having reunion dinners. When their identities place them in business-related scenarios, all transactions are carried out using Wanxiang Coins, a currency named after the ancient coinage of Linlang.
+5.8	Based on my experience in Miraland and the life of the Chromafaces, I'm sure this is the answer to the question!
+5.9	[Choice] All of their Character Tokens state that they are engaged in joyous preparations for the festival, eagerly anticipating the new year. To properly play out their roles, they must be familiar with the festival's traditions. When doing business, all payments are made using Wanxiang Coins, named after ancient Linlang coinage.
+5.10	Following the orders of Lady Chroma, the Chromafaces play out their assigned Character Tokens to gather Wanxiang Power and break the curse. Upholding this system is a key responsibility of the Chromatic Guards. However, progress in gathering Wanxiang Power has been far from ideal, and the Chromatic Guards now face immense challenges.
+5.11	(If Nikki completed a section correctly)
+5.12	Momo: These are super easy questions for Nikki!
+5.13	(If Nikki completed a section with some errors)
+5.14	Momo: Nikki! The right answer is probably hiding in those clues we overlooked!
+5.15	(If Nikki completed the deduction with some errors)
+5.16	Nightbloom: Huh? It feels like some strange knowledge just entered my brain...
+5.17	(If Nikki successfully completed the deduction)
+5.18	Nightbloom: Wow! You used that clue and got the right answer! That makes sense... Huh! I guess that means I don't have to memorize everything anymore!
+5.19	(After completing the deduction)
+5.20	Nightbloom: I don't totally understand it, but I think I have it memorized... More or less!
+5.21	Nightbloom: Maybe... Maybe I'm just not cut out for studying. If only I'd gotten Zhong's character instead...
+5.22	Nikki: Zhong's character? What's he like?
+5.23	Nightbloom: It's pretty much blank! I guess his character is more of a free spirit?
+5.24	Nightbloom: But you'll never guess what he did... That guy refused to sit around. He went to Kongming Gorge and collected stones every day.
+5.25	Nightbloom: There are hardly any Chromafaces there, only that strange Echowood. What a waste of such a relaxing character! If it were me, I'd have used all that free time to make hundreds of lanterns by now.
+5.26	Momo: You really did get the wrong characters, huh? Nikki can't even tell corny jokes or cheesy puns! What a waste!
+5.27	Nightbloom: Thankfully, the next drawing day isn't far off. Here's hoping I get a character that suits me better this time... Anyway, let's focus on the exam first. Thank you both for helping me.
+
+=== STEP 6: Dialogue > Jiuhua Bureau > Return to Nightbloom's place for a mock interview
+6.0	(Approach Tan Youyou, Nightbloom, and Garron)
+6.1	Garron: I'm Garron of the Jiuhua Bureau. Here to conduct an inspection of Nightbloom's study progress.
+6.2	Garron: If your performance is unsatisfactory, I am required to take you in for extra training.
+6.3	Nightbloom: Just my luck! Garron is the strictest examiner there is. Oh, Nikki... I'm doomed! I... I think my life just flashed before my eyes!
+6.4	Nikki: Don't panic!
+6.5	Nikki: Hello, Mr. Garron. We're Nightbloom's study partners. She really wants to do her character justice, so she's been very serious about preparing. She might be a bit nervous, seeing as this test came out of nowhere.
+6.6	Nikki: But she's been much more confident in her performance when she's practiced with us! Could you possibly make an exception for her and let me present the exam questions to her instead?
+6.7	Garron: Hmm... I suppose that would be fine. Strange things have been happening lately, and I've got a lot going on. If she does well, that's one less thing for me to worry about.
+6.8	Garron: At key points, if she's stuck... well, give her a few hints during the exam. I'm in a hurry, so let's get started.
+6.9	[Choice] Ready!
+6.10	  (Begin interview)
+6.11	[Choice] Wait a moment
+6.12	  Nikki: Calm down! We've got time. Just breathe and trust yourself.
+6.13	(Optional, talk to Nightbloom after exiting the interview)
+6.14	Nightbloom: Are we starting now, Nikki? Haha, we might as well rip the bandage off, right? Wait... What if I don't wanna rip it off?! Ahh! Just fail me and let me crawl into a hole already!
+6.15	[Choice] Ready!
+6.16	  (Begin interview)
+6.17	[Choice] Wait a moment
+6.18	  Nikki: Calm down! We've got time. Just breathe and trust yourself.
+6.19	Nikki: Tell us about the most memorable team experience you've ever had, Nightbloom! What goes into succeeding as a team?
+6.20	Nightbloom: I haven't had many characters that let me work with other Chromafaces... Oh! But when I was a lantern maker, we once made a grand lantern together!
+6.21	Nightbloom: We drew up a rough sketch, picked a style and moved on to making blueprints. I even built a simple lantern frame to help us visualize exactly what we were trying to create.
+6.22	Nightbloom: Our success was thanks to everyone's hard work. We gave tasks to those who were best equipped to handle them. On the big day, everything was ready to go. After a few finishing touches, some patching-up here and there. BAM! The perfect lantern was complete!
+6.23	[Choice] Correct the approach
+6.24	  Nikki: Sounds like the perfect team, Nightbloom! Though... The Chromatic Guards may not be familiar with making lanterns... I know! Maybe they'll understand if you explain your process!
+6.25	  Nightbloom: Hmm... With the Jiuhua Bureau Handbook phrasing, I think it means... aligning all nine colors to form different combinations of light!
+6.26	[Choice] Approve of the answer
+6.27	  Nikki: Great! I know the real secret to teamwork... Aligning your attacks to form a combo strike!
+6.28	Nikki: Picture this: a client asks you to organize an event promoting the Wanxiang Power, and they want "colorful black" as the theme. How would you do that?
+6.29	Nightbloom: Simple! I'd organize a huge lantern fair! All those lanterns floating in the sky and shining through the darkness would paint a picture bursting with color, while still being surrounded by night.
+6.30	[Choice] Correct the approach
+6.31	  Nikki: Nightbloom, try to express the spiritual essence of this event in more professional terms. They'll be more likely to approve your proposal if you give them more information!
+6.32	  Nightbloom: Hmm... Every lantern stands at its post, shining its light as they all come together to form a brilliantly colored night.
+6.33	  Nightbloom: It's just as Chroma taught us: never lose track of your character, and complete the Wanxiang together!
+6.34	[Choice] Approve of the answer
+6.35	  Nikki: I see what you mean! This isn't just a lantern festival, it's a tribute to every Chromaface who has stayed true to their character and contributed to the Wanxiang.
+6.36	  Nikki: Without all of their light, the "colorful black" theme wouldn't work.
+6.37	Nikki: If you joined the Jiuhua Bureau and found there weren't enough employees and too much work, would you be willing to take on extra duties when needed?
+6.38	Nightbloom: Huh? But couldn't we just hire more employees? My Character Token says I should study for exams, not work extra after passing them!
+6.39	[Choice] Correct the approach
+6.40	  Nikki: The key to interviews is willingness. Think in-character: as a Chromaface aspiring to join the Jiuhua Bureau, would you offer to help out when things get busy?
+6.41	  Nightbloom: Oh! Of course! The Jiuhua Bureau would be like a second home. I'd do my best to burn bright and light it up!
+6.42	[Choice] Approve of the answer
+6.43	  Tan Youyou: Don't you see, Mr. Garron? Nightbloom is an honest, rule-abiding Chromaface. She is the perfect candidate for the Jiuhua Bureau.
+6.44	  Tan Youyou: In fact, she always says that the Bureau is her future home, and that she'll do her very best to burn bright and light it up!
+6.45	Nikki: Nightbloom, what are your strengths and weaknesses? You're incredibly talented, so try not to be too modest!
+6.46	Nightbloom: My strength is definitely my craftsmanship. Everyone says my lanterns are wonderful! As for weaknesses... maybe I lack time management skills? There's just never enough time! If only I could squeeze in more things...
+6.47	[Choice] Correct the approach
+6.48	  Nikki: Losing track of time just means that you're a highly focused worker who wants every detail to be perfect! Let's try again... What are your real weaknesses?
+6.49	  Nightbloom: Ah, you're right. Let's see... When I polish the bamboo strips for a lantern, I always want every single one to be flawless. Then, before I know it, it's dawn! I guess that means... My weakness is being a perfectionist!
+6.50	[Choice] Approve of the answer
+6.51	  Tan Youyou: No, it's because your perfectionism leads you to lose track of time! You get so caught up in the small details.
+6.52	Nikki: If you pass the interview and join the Jiuhua Bureau, how do you see your future?
+6.53	Nightbloom: Wow... I would definitely spend my time outside of work making lanterns with all of my friends! Oh, and I would love to have my own lantern exhibition, if I ever got the chance!
+6.54	[Choice] Correct the approach
+6.55	  Nikki: Nightbloom, let's think about what you'll do at work before thinking about being off the clock! Imagine your career path!
+6.56	  Nightbloom: Hmm... In that case, I'd want the Jiuhua Bureau to create a lantern-making department! I'd surely do an excellent job there!
+6.57	  [Choice] Correct the approach
+6.58	    Nikki: Who says making lanterns isn't a great way to develop professional skills? I'm sure you've learned many workplace principles from lantern-making, haven't you?
+6.59	    Nightbloom: Yeah, I think everyone can see that the path of work and the process of making lanterns are the same! You've got to follow the rules, solidify your foundation, make sure to add the finishing touches, and then let them shine with purpose!
+6.60	  [Choice] Approve of the answer
+6.61	    Tan Youyou: For Nightbloom, it seems that the beauty of lanterns both nourishes her spirit and provides her with wisdom that benefits her work. That must be why she answered the question like that.
+6.62	[Choice] Approve of the answer
+6.63	  Tan Youyou: That's a creative answer! I'm sure you could even expand on your proposal to develop a brand-new department!
+6.64	Nightbloom: Phew, thank goodness for your guidance! I can hardly believe I was able to answer so confidently!
+6.65	Garron: Nightbloom, tidy yourself up. You're coming with me to the Jiuhua Bureau.
+6.66	Nightbloom: Huh? D-Did I not answer well enough? Mr. Garron, I swear I'll study twice as hard. Please give me another chance!
+6.67	Garron: I think you misunderstand me. You did well and you're officially qualified to take the exam now.
+6.68	Encouraged by Nikki and Tan Youyou, Nightbloom sets out for the Jiuhua Bureau to take her exam...
+6.69	Tan Youyou: She's all set. Nightbloom shouldn't fail for the ninth time.
+6.70	[Choice] Worry about the outcome
+6.71	  Nikki: But... what if the examiner she faces turns out to be stricter than Mr. Garron, and she gets nervous and messes up the test?
+6.72	  Tan Youyou: Then let's hope she gets luckier with her next character, shall we?
+6.73	[Choice] Imagine the best outcome
+6.74	  Nikki: Like she said, hopefully everything will be better once she passes. But we all know Nightbloom has something she wants more than anything.
+6.75	  Tan Youyou: Unfortunately, according to their rules, no one can decide their own fates. You can only get a character that's right for you.
+6.76	Nikki: Chroma ordered them to play their characters and gather the Wanxiang Power. But... what is this Wanxiang Power?
+6.77	Little Jade: It must be something wonderful! Those glowing marks on Miss Nikki's body are so warm and full of strength... There are just so many... Uh, possibilities!
+6.78	Little Jade: Maybe the Wanxiang Power just makes everyone stronger. Perhaps it's powerful enough to do all kinds of amazing things!
+6.79	Nikki: So, Little Jade... since Nightbloom has been working so hard to play the character of someone determined to pass the Jiuhua Bureau exam, has she become any brighter?
+6.80	Little Jade: Now that you mention it... that is very strange! When Nightbloom talked about her lanterns, I saw faint glimmers of light appear on her, a little like Nikki's. Though not many, and not very bright...
+6.81	Little Jade: But when she said goodbye to us just now, she... went completely dim.
+6.82	Momo: Huh? Does that mean her Wanxiang Power is decreasing somehow?
+6.83	Little Jade: Hmm...
+6.84	Nikki: But why? Nightbloom followed Chroma's orders and even gave up her beloved lantern-making for now... How could her Wanxiang Power be decreasing?
+6.85	Tan Youyou: Tsk... Between the moon, the Chromatic Guards on high alert, and this decrease in Wanxiang Power... This place is an absolute mess compared to last time.
+6.86	Tan Youyou: We'll just take things one step at a time. Oh, and Nikki, it might be best not to mention this weakening power to the other Chromafaces just yet.
+6.87	Tan Youyou: Until we figure out what the Wanxiang Power actually is, saying anything could cause panic... or worse, trouble!
+6.88	Nikki: Agreed. Anyway, right now, the most urgent thing is to gather enough Wanxiang Coins for Momo's surgery.
+6.89	Tan Youyou: Right, let's check on Nightbloom's exam results at the Jiuhua Bureau later. Let's hope she passes without issue. We need good reviews, and our payment!
+
+=== STEP 7: Dialogue > Jiuhua Bureau > Wait for the test results at the administrative office (04:00–18:00)
+7.0	(Talk to Nightbloom outside of 04:00–18:00)
+7.1	Nightbloom: This time it should be fine, right? Lady Chroma, please bless me so I can pass the exam!
+7.2	(Approach Tan Youyou and Nightbloom)
+7.3	Garron: Nightbloom, your exam results are in...
+7.4	Nightbloom: They are?! Wait, why are you here instead of the examiner? He said he was very satisfied with my answers...
+7.5	Garron: Shi Gandang left in a rush, so I'll be delivering your results instead. This was your ninth attempt. You are well aware of the consequences of another failure, especially given your assigned character.
+7.6	Garron: Thankfully, you've passed. Congratulations.
+7.7	Nightbloom: N-Nikki, Momo, Tan Youyou! Did you hear that? I did it! I finally passed! Thank you for all your help! Thank you, Chroma! And thank the heavens!
+7.8	Nikki & Momo & Tan Youyou: Congratulations!
+7.9	Nightbloom: Hehe, no more exam prep at last! Finally, I'll have some free time. I can teach you all how to make lanterns! Then, when the festival comes...
+7.10	Garron: Free time? You do realize that after joining the Jiuhua Bureau, you'll still have your probationary evaluation, monthly check-ins, quarterly assessments, and annual review, right? Here, this is your study packet for the probation exam. Learning never ends, so keep it up!
+7.11	Nightbloom: W-What?! I quit!
+7.12	(Empty Dialogue Interval)
+7.13	Nightbloom: Ahh, Chroma, please don't be angry at me! I'll start studying right away...
+7.14	Tan Youyou: Everyone bear witness! We're law-abiding citizens! Whether we're working, studying, or performing, we don't slack off. That Moonflare has nothing to do with us!
+7.15	Garron: Chromatic Guards, come with me. We're going to help the sick Chromafaces affected by the Moonflare. It's happening more each day... and with more severity. Stick to your character scripts. If anything happens, report to the Jiuhua Bureau.
+7.16	Nightbloom: Ugh... my headache is bad enough without having to read all these books, too...
+7.17	Momo: That's rough! May you be reborn as a little kitty in your next life. No exams, no jobs, just naps and being cute!
+7.18	Nightbloom: That all sounds wonderful, but I think I'd rather be a little lantern-making kitty! After all this time, creating lanterns is the most fulfilling thing I've ever done.
+7.19	Nightbloom: I'll definitely make a lantern to thank you for your help, Nikki. Never forget that you're the one who inspired me the most!
+7.20	Nikki: Deal! But tell me, do we really have to finish our assigned characters before we can chase our own dreams? You clearly love making lanterns the most, and you're so good at it...
+7.21	Nightbloom: Ah... so that's what they call a "dream," is it? We Chromafaces don't really understand that stuff. When we first came to be, we didn't even know how to walk. Chroma was the one who gave us our characters. It was only then that we slowly learned how to live.
+7.22	Nightbloom: The idea of becoming a lantern master... That only came to me after I got the relevant character. Everyone's still trying their best to play their parts... How could I say that my own dream matters more?
+7.23	Nightbloom: Anyway, thank you for all your help. This is the customer feedback form! I'll need to keep studying hard for my exams, so wish me luck, okay?
+7.24	(Obtain Nightbloom's Letter of Gratitude)
+
+=== STEP 8: Dialogue > Hotpot Banquet > Learn about the situation from the client
+8.0	(Optional, talk to Jin Zhuyu)
+8.1	Jin Zhuyu: I've prepared all the jobs for you. Take your pick on which one to do first. If you want to get paid sooner, you'd better get moving.
+8.2	(If Nikki chose to do the hotpot banquet task first)
+8.3	Momo: A hotpot banquet, huh? Mmm... It's making me crave some spicy broth... But let's get back to business! Nikki, we need to find Mya!
+8.4	(If Nikki chose to do the Jiuhua Bureau task first)
+8.5	Momo: Good thing I'm just Momo, so I don't have to take any exams... Let's hope Nightbloom's next one goes more smoothly.
+8.6	Momo: Nikki, do you think we should move on to the next task? I think we need to visit Mya's Workshop and help Mya prepare for the hotpot banquet.
+8.7	(Talk to Mya)
+8.8	???: The material's sturdy and durable, but... still a little uncomfortable to wear. He's very busy at the Jiuhua Bureau, so his under-armor really should be softer. If only I still had some Rouge Feathers...
+8.9	Nikki: Excuse me! Are you Boss Mya, the owner of Mya's Workshop? Sorry to keep you waiting. We're from Baiqiao Hall, here to lend a hand.
+8.10	Mya: Ah, thank you so much! No need to call me "Boss." Mya is just fine!
+8.11	Momo: Mya, your mask looks amazing! I've never seen one like it. Where can I buy one?
+8.12	Mya: Well... I'm afraid they aren't for sale. This mask is actually Chromaface-paint, so it can't be removed, undone, or sold. Fortunately, it has no other effects.
+8.13	Tan Youyou: Huh? That's strange... When I last visited the Wanxiang Realm, I didn't see anyone with one of those.
+8.14	Mya: The mask thing is fairly recent. They've only appeared in the past few decades. You must've come here before that.
+8.15	Mya: Listen to me rambling! I almost forgot why you're here. Jin must've told you about my request, right?
+8.16	Nikki: That's right. If I'm remembering correctly, you need help preparing the hotpot banquet, inviting your friends, and collecting fresh ingredients, right?
+8.17	Momo: Why would you need to call in Baiqiao Hall for something as simple as having friends over for dinner?
+8.18	[Choice] Too busy
+8.19	  Nikki: Or maybe it's because there's just too much work at Mya's Workshop? When every day's busy, people have no time or energy left. It's only natural to need a little help.
+8.20	  Mya: That's true. I only mend old things at the workshop each day, so it's not that bad. But... it's this "workshop owner" character that's been troubling me.
+8.21	[Choice] Doesn't match Character Token
+8.22	  Nikki: So, Mya, you're not finding it easy to host a hotpot banquet? Is it because it doesn't match your Character Token or something?
+8.23	  Mya: *sigh* That's right. My "workshop owner" character has made things fairly difficult.
+8.24	Mya: The friends I want to invite are all old acquaintances. We're all friends, but they're not in the workshop owner's friendship circle. So, the Jiuhua Bureau won't allow me to approach them directly.
+8.25	Little Jade: But... it's just a simple gathering with friends! Isn't the Jiuhua Bureau being a bit over the top?
+8.26	Mya: It's because of that horrible curse. One Chromaface's personal desires can't outweigh everyone else's fates, you know? And... Well, it's been that way for millennia. You get used to it eventually...
+8.27	Mya: So I've entrusted this task to you. Please, just do your best. There's no need to force anything.
+8.28	Nikki: Mya, life and death may be grave matters, but that doesn't mean a Chromaface's heart should be silenced. Leave the hotpot banquet to me. I'll make sure you and your friends share a fun, warm meal together!
+8.29	Mya: Okay, then I'll leave it to you, Nikki.
+8.30	Mya: But... there's actually one more thing that's troubling me... It's the real reason I asked Baiqiao Hall for help.
+8.31	Mya: One of my friends, Lan Caier, is even more rigid about Character Tokens than the Jiuhua Bureau. This time, Lan got the character of a "dumpling-loving street vendor," and he really won't eat anything but dumplings for every meal.
+8.32	Mya: Last time I invited him for hotpot, he turned me down. But some of the others I want to invite have characters who "dislike dumplings"... It's a bit of a conundrum.
+8.33	Nikki: That is a tricky situation. But don't worry, every problem always has a solution!
+8.34	Mya: You have an idea? That's wonderful! Nikki, I need to restock a few things, so I can go with you under the guise of buying supplies. I'll leave persuading Mr. Lan to you, though.
+
+=== STEP 9: Dialogue > Hotpot Banquet > Invite Lan Caier to eat hotpot
+9.0	(Talk to Lan Caier)
+9.1	Lan Caier: Ahh, what a fine sunny day, perfect for guests! Step right up, step right up! How about a sprig of little daisies to embroider your pouch, or a Crimson Plum branch to fill your whole room with fragrance? Look here, the petals are still glistening with dew!
+9.2	Mya: Ahem... Lan, do you still have any Rouge Feathers left?
+9.3	Lan Caier: I'm sorry, Miss. I only sell flowers and herbs here. If you're after Rouge Feathers, you'll have better luck somewhere else.
+9.4	Mya: Alright then... One more thing. Lan, I'd like to invite you to a hotpot banquet with Auntie Meow and Candice. All of our friends, together again! What do you say?
+9.5	Lan Caier: Oh Mya, I don't eat hotpot, only dumplings. If we're going to meet up, we can just go have dumplings instead!
+9.6	Nikki: You really love dumplings that much? You can't miss even a single meal?
+9.7	Lan Caier: It's not about love or hate. Dumplings, hotpot, it's all the same to me. But Chroma gave me a character that says, "I love dumplings," so I must only love dumplings. It's as simple as that.
+9.8	Lan Caier: Honestly, it's not half bad! I never stress over what I'll have for my next meal, and there's no risk of eating anything out of the ordinary... Because dumplings are the ordinary! It's nice!
+9.9	Momo: I get it! You don't even have to think anymore!
+9.10	[Choice] Hotpot's also a kind of dumpling
+9.11	[Choice] You can choose ingredient
+9.12	  Nikki: I actually thought about the same thing. When I'm trying something new, I never know if it'll taste good or bad, so I suppose it's safer to stick with foods I'm familiar with.
+9.13	  Nikki: What if you're the one picking all the ingredients for the hotpot? You'd feel comfortable eating with us, right?
+9.14	  Lan Caier: I'd better not. Picking ingredients takes ages. And besides, hotpot is still hotpot. It's not dumplings. I don't eat hotpot, I eat dumplings.
+9.15	  Momo: Alright, we're back to going in circles. Nikki, maybe we should try rationalizing with him some other way!
+9.16	Nikki: Then, what if we said... hotpot is also a kind of dumpling?
+9.17	Lan Caier: What...?
+9.18	Nikki: What is a dumpling? A tasty filling wrapped in dough. But consider this: the ancients once said, "When cooking, one's heart must be open and their imagination free!"
+9.19	Nikki: Therefore! The "wrapping" can be dough, or it can be a pot, and the "filling" can be meat and vegetables, or the broth and what you cook in it!
+9.20	Nikki: See! Hotpot is simply a free-spirited dumpling!
+9.21	Tan Youyou: Pfft! Hahaha! You're absolutely right! Who's to say the next dumpling a Chromaface eats can't be some hotpot?
+9.22	Lan Caier: Hmm... Really? We can be that free? But what if the Jiuhua Bureau finds out...?
+9.23	Nikki: Even if they do, they can't find a flaw in my dumpling theory. And if they do, I've got an even stronger one!
+9.24	Nikki: Meat can boil, vegetables can simmer, everything gets cooked in one pot. Everything, including dumplings!
+9.25	Lan Caier: You know, that almost makes sense. Alright, fine! Since you've gone to such lengths, I'll come. Who knows when I'll get another chance to see Mya again...?
+9.26	Little Jade: That's the spirit! Friends should meet up often and enjoy each other's company!
+9.27	Mya: You're so clever, Nikki. Thank goodness you're here. Otherwise, I really might've ended up inviting everyone for dumplings instead...
+9.28	Nikki: All in a day's work! Now then Mya, weren't there a few more friends you wanted to invite?
+9.29	Mya: Yes, could you visit Candice and Auntie Meow next? Then, you can buy the ingredients from Shi Laotao. He's got the best deals!
+9.30	Tan Youyou: Anything else I can handle for you, my good colleague? If you wanna do everything yourself, I'll go find another job. I can earn a bit more for Momo's surgery fund.
+9.31	[Choice] I'll handle everything
+9.32	  Tan Youyou: Alright then, good luck! I'll look into this mask matter in the meantime. Don't worry, I'll keep making money too.
+9.33	[Choice] Go invite the others
+9.34	  Tan Youyou: Fine. Just don't forget to haggle when you buy the ingredients. Every coin saved counts!
+
+=== STEP 10: Dialogue > Hotpot Banquet > Talk to Shi Laotao to prepare ingredients
+10.0	(Optional, talk to Lan Caier)
+10.1	Lan Caier: Hotpot dumplings, dumpling hotpot... It sounds alright. It shouldn't taste that bad, right?
+10.2	Lan Caier: No, no, no! Stop overthinking... Focus on setting up the stall first. Ahem, the Crimson Plum brings good fortune! Wealth follows the New Bloom Festival!
+10.3	(Talk to Shi Laotao)
+10.4	Shi Laotao: This is a surprise! It's been ages since I've seen a guest from the outside. So, young lady, what brings you to my stall? Are you looking to buy yourself a tasty treat?
+10.5	Nikki: I'd like to buy some hotpot ingredients, please. I'll need a good variety to feed about five Chromafaces.
+10.6	Shi Laotao: Ah, see, that's where things get interesting! When you buy from me, it is you who has to search for what you need. I don't simply bring it out to you!
+10.7	Nikki: Huh? What do you mean?
+10.8	Shi Laotao: As the saying goes, "Walk a bit, run a bit, and the meal tastes twice as good." Every day, I scatter fresh vegetables and goodies throughout the streets and alleys, and my customers must find them on their own.
+10.9	Momo: That sounds exhausting! Do any Chromafaces actually buy from you?
+10.10	Shi Laotao: Hah! Don't underestimate me! When it comes to the freshest greens or the juiciest meatballs in the Wanxiang Realm, no one beats my stall!
+10.11	Shi Laotao: Don't worry, your hard work won't be in vain! The one who finds their ingredients the fastest will get a nice discount on their produce! So, would you like to give it a try?
+10.12	Momo: Nikki, let me handle it this time! With my agility, I'll snatch up every tasty treat in sight!
+10.13	[Choice] Go, Momo!
+10.14	  Nikki: Alright then, I'll wait for your triumphant return!
+10.15	  (Play Flavor Frenzy)
+10.16	[Choice] Maybe later.
+10.17	  Nikki: Hold on, Momo. Let's prepare some more first.
+
+=== STEP 11: Dialogue > Hotpot Banquet > Join Momo's challenge to obtain ingredients
+11.0	(Optional, talk to Shi Laotao outside of the minigame)
+11.1	Shi Laotao: All set? Want to give it a go?
+11.2	Momo: Nikki, I can't wait any longer!
+11.3	[Choice] Go, Momo!
+11.4	  Nikki: Alright then, I'll wait for your triumphant return!
+11.5	  (Play Flavor Frenzy)
+11.6	[Choice] Maybe later
+11.7	  Nikki: Hold on, Momo. Let's prepare some more first.
+
+=== STEP 12: Dialogue > Hotpot Banquet > Talk to Shi Laotao to get the ingredients
+12.0	(Talk to Shi Laotao)
+12.1	Shi Laotao: Wow! Such an agile little guy! Congratulations, this lot is on the house!
+12.2	Nikki: Great work, Momo! We're one step closer to helping out Miss Mya!
+12.3	Shi Laotao: And... Here you go. Your ingredients are all packed and ready. Come again anytime, you two!
+
+=== STEP 13: Dialogue > Hotpot Banquet > Invite Mya's friends > Invite Candice
+13.0	(Talk to Candice)
+13.1	Candice: *sigh* Why won't anyone buy my tanghulu? Huh? Wait, customers!
+13.2	Candice: Come on over, little lady! Try a skewer of tanghulu! All freshly made by yours truly!
+13.3	Nikki: Sorry, Candice. We're not here to buy sweets. Mya sent us to invite you to a hotpot banquet.
+13.4	Candice: Mya? Well, that's wonderful! It's been so long since we've seen each other. If she's hosting a hotpot banquet, I'll bring some tanghulu along!
+13.5	Candice: Let's see... One skewer of Starlight Scallops, one of Floof Yarns, and my new creation—Cloudtail Koi tanghulu!
+13.6	Momo: Wait... What?! Tanghulu in the Wanxiang Realm comes in these kinds of flavors?!
+13.7	Nikki: Umm, Candice... No offense, but these are some pretty... "original" flavors. They might not be the best gift for someone.
+13.8	Nikki: Like those Starlight Scallops... they're as tough as rocks. They can't be very popular. Floof Yarn makes nice clothes, but I don't know if it's even edible... And as for the Cloudtail Koi...
+13.9	Momo: And if there's fish in it... it better not be candied.
+13.10	Candice: By Chroma! Your advice is worth ten years of snack-making experience! I thought anything coated in syrup could be tanghulu... But it appears that is not the case!
+13.11	Candice: Case solved! No wonder no one ever came to my stall... Please, O great Tanghulu Master, tell me... how do I make proper tanghulu?
+13.12	Nikki: No problem. Bring them over here, I'll sort them out!
+13.13	Candice: Tanghulu Master, between Starlit Plums and Jade Hoppers, which should I use?
+13.14	[Choice] Starlit Plums
+13.15	[Choice] Jade Hoppers
+13.16	  Momo: Nikki, she said Jade Hoppers! In tanghulu form?! Ugh, no thanks! If you're making tanghulu, go with juicy, safe Starlit Plums!
+13.17	Candice: And what about Blings or Woolfruit? Are either of those good for tanghulu?
+13.18	[Choice] Blings
+13.19	  Momo: Nikki, even if Blings can't be used in this realm, let's not eat them, alright? Stick with reliable Woolfruit. They'll never go wrong with tanghulu!
+13.20	[Choice] Woolfruits
+13.21	Candice: I see... That's the true essence of tanghulu! I finally understand! Thank you both, kind Nikki and Momo!
+13.22	Nikki: No need to thank us! Spreading the joy of classic tanghulu is everyone's duty! We'll get going now. Don't forget the hotpot banquet, Miss Candice!
+13.23	Candice: I'll be there! I've been feeling restless and drained with all the Moonflare madness lately... That hotpot will do me some good!
+13.24	(Optional, talk to Candice again)
+13.25	Candice: Starlit Plums are fine, Jade Hoppers are not... Woolfruit is fine, Blings are not! Don't worry, Nikki. I've got the true essence of making tanghulu firmly memorized!
+13.26	Candice: Now, before Mya's hotpot banquet, I'll definitely figure out the classic, perfect tanghulu you told me about!
+
+=== STEP 14: Dialogue > Hotpot Banquet > Invite Mya's friends > Invite Auntie Meow
+14.0	(Talk to Auntie Meow)
+14.1	Auntie Meow: Step aside! Lift your paw, move your leg, let me sweep the floor! Wanxiang Records are treasures that shine bright when clean and polished!
+14.2	Nikki: Sorry to interrupt, Auntie Meow, but could I borrow you for a moment? I'm Nikki. Mya sent us to speak with you.
+14.3	Auntie Meow: Mya? Well now, that's a surprise! The last I heard of that girl was a century ago... many, many Character Token draws ago.
+14.4	Auntie Meow: So tell me, what does she need from me?
+14.5	Nikki: She's been thinking about all of her old friends and wants everyone to reunite over a nice hotpot banquet!
+14.6	Auntie Meow: Oooh, hotpot you say? Wonderful! All that bubbling heat and spicy flavor. I just love... Oh no, wait, I can't! I'm busy! I'm still missing the last piece of my Wanxiang Record collection!
+14.7	Auntie Meow: Those treasures are one of a kind in the Wanxiang Realm. Just looking at them brings joy to a Chromaface's heart, but their greatest achievement is that they can record our voices!
+14.8	Auntie Meow: They're just so precious, and I've been collecting the whole set. But now I'm stuck. There's one left, and no matter how hard I look, I can't find it! It's driving me nuts!
+14.9	Nikki: Don't worry, Auntie Meow. Momo and I will help you look. With three of us searching, I'm sure we'll find it somewhere!
+14.10	Auntie Meow: Nikki, you're such a sweet, kind girl! I won't stand on ceremony then. The ones I haven't checked yet are just nearby. Remember to give them a good polish before you look. That's how you spot the real thing!
+
+=== STEP 15: Dialogue > Hotpot Banquet > Invite Mya's friends > Collect Auntie Meow's unpolished Wanxiang Record: Horse
+15.0	(Optional, talk to Auntie Meow)
+15.1	Auntie Meow: Nikki, dear, there's an unfound Wanxiang Record nearby. With your help, I might actually complete the whole set!
+
+=== STEP 16: Dialogue > Hotpot Banquet > Invite Mya's friends > Give the polished Wanxiang Record to Auntie Meow
+16.0	(Talk to Auntie Meow)
+16.1	Nikki: Auntie Meow, is this the one you're looking for?
+16.2	Auntie Meow: Yes, that's it! That's the one! I swear, Nikki, you're my lucky charm. You found it in one go! I don't even know how to thank you properly!
+16.3	Nikki: You're too kind. Miss Mya just wanted to make sure you could still enjoy the hotpot feast!
+16.4	Auntie Meow: Wonderful! I can't wait to see her again, and when I do, I'll make sure to go on and on about how incredible you both are!
+16.5	(Optional, talk to Auntie Meow)
+16.6	Auntie Meow: Nikki, you really are my lucky star. Just thinking about collecting all those Wanxiang Records... Oh my, my heart is bursting with fireworks!
+16.7	Auntie Meow: When we get to the hotpot banquet, I'll definitely sing your praises with Mya!
+
+=== STEP 17: Dialogue > Hotpot Banquet > Meet Mya at the hotpot house
+17.0	(Approach Tan Youyou, Shi Gandang, and Mya)
+17.1	???: Mya, my stove fell apart again. Think a little syrup will fix it?
+17.2	Mya: Syrup melts with heat, so probably not... Maybe you could stew scallops with some Rouge Lotus! Remember that time I simmered them on low for three days? The broth got so thick... The spoon got stuck and wouldn't come out.
+17.3	???: Oh! That explains it! I took one sip last time, and my mouth was glued shut. I couldn't talk for half a month!
+17.4	Mya: Nikki, come here! Let me introduce you. This is my brother, Shi Gandang. Gandang, this is Nikki, the one I told you about.
+17.5	Shi Gandang: Mya already told me everything. Thank you for all the trouble you went through with this hotpot banquet! If I weren't so tied up with patrol duty lately, I'd have come to help myself.
+17.6	Nikki: You're too kind. Helping others is what we do over at Baiqiao Hall. When we accept a task, we make sure to do it properly!
+17.7	Shi Gandang: Regardless, you've done my sister a big favor, and that means I owe you, too. If you ever need my help, just say the word, and I will be there!
+17.8	Momo: Whoa... you two really do sound like siblings! Were you really just recently paired up by pure chance?
+17.9	Mya: Actually, a long time ago, Gandang and I were a pair of siblings who were down on our luck. We were begging for food and getting soaked in the rain together, with no place to call home. After a while, we became each other's homes.
+17.10	Mya: We'd still meet up whenever we could, if our new Character Tokens allowed us to. It really felt like I had a younger brother.
+17.11	Shi Gandang: I feel the same way! Character Token or not, to me, Mya is my sister, and always will be.
+17.12	Mya: You... You'd still call me your sister, even if your character had nothing to do with mine? I used to worry you'd get caught by the Jiuhua Bureau for that.
+17.13	Shi Gandang: No way, Mya. I'm a Chromatic Guard now. No one's going to arrest me.
+17.14	Mya: In any case, being siblings with Gandang again is such a blessing to me, especially now that I have grown a mask...
+17.15	Nikki: Mya, your blessings don't end there. Candice and Auntie Meow have both missed you dearly. They've agreed to come to the hotpot banquet too!
+17.16	Mya: Really? I was worried it might be too much trouble for you guys... That's wonderful news!
+17.17	Mya: Nikki, a simple thank-you doesn't feel appropriate. So, I'd like to invite you to the hotpot banquet too. It's both my thanks and a welcome to a friend from afar.
+17.18	Nikki: I'd never say no to an invitation like that! All-you-can-eat hotpot, here we come!
+17.19	Mya: Haha, hearing that gives me all the energy I need to get ready. See you at the hotpot banquet, Nikki.
+17.20	Little Jade: Aww, that's so wonderful! Did you catch that, Nikki? When Mya and Shi Gandang spoke about each other, their light shone a little brighter!
+17.21	Nikki: How interesting... Does that mean that Chroma's scripts really help them evoke their Wanxiang Power?
+17.22	Nikki: And if that's the case, why has the formation of that power slowed down after so many centuries?
+17.23	Tan Youyou: There must be some kind of interference going on. Instead of racking our brains over something even Chroma can't solve, maybe we should figure out what to bring to the banquet.
+17.24	Nikki: Yes! Candice and Auntie Meow are both bringing presents. We can't show up empty-handed!
+17.25	Nikki: I remember Mya saying she wanted to craft armor using Rouge Feathers. Why don't we get her some as a gift? That way, she can finish it faster!
+17.26	Tan Youyou: That's perfect! I'll look for a few other bits and bobs, too. I'll see you at the banquet!
+
+=== STEP 18: Dialogue > Hotpot Banquet > Bring the gift to the hotpot house (22:00–04:00)
+18.0	(Approach Tan Youyou, Shi Gandang, and Mya)
+18.1	Nikki: Mya, we're not late, are we?
+18.2	Mya: You're actually the first ones here. Gandang just finished delivering the hotpot base. Come on in and take a load off, won't you?
+18.3	Nikki: No rush. I have a gift for you, Mya. I heard you were short on Rouge Feathers, so we went to find some for you. Hope they'll be of help!
+18.4	Mya: These... these are fine-quality Rouge Feathers... Nikki, thank you.
+18.5	Mya: Looks like I'll have to bring out my reunion gift earlier than planned.
+18.6	Little Jade: Wow, what beautiful wristguards!
+18.7	Mya: Nikki, you've helped me so much. I don't want to treat this as just another commission.
+18.8	Mya: So, I made you these wristguards. May they keep you company and ensure your safety on your journeys!
+18.9	Nikki: Mya... thank you. With your kind words, I'm sure my path ahead will be smooth.
+18.10	Mya: It will be.
+18.11	Mya: Alright, go inside and sit down. It's getting late, I should start cooking. Gandang, keep an eye on the pot and call me back in half an hour.
+18.12	Shi Gandang: Got it!
+18.13	Momo: Huh? Mya, which ingredients take that long to cook? Half an hour?
+18.14	Mya: You can't rush a hotpot, Momo. Each ingredient needs to cook for at least half an hour, or you'll end up with a stomachache.
+18.15	Nikki: Wait, Mya, you Chromafaces always eat hotpot like that?
+18.16	Mya: Of course. Why? Is there a problem?
+18.17	[Choice] You can't eat hotpot like this
+18.18	  Nikki: To be honest...There's a big problem! Boiling it that long is way too much!
+18.19	  Momo: That's right! A whole half hour! The meat would be too tough to chew, and the vegetables would dissolve into the broth!
+18.20	  Mya: Really? But isn't that how hotpot works?
+18.21	  Nikki: How about this: Let me cook for us. Then you can see what I mean! How does that sound?
+18.22	[Choice] I have a completely different way
+18.23	  Nikki: I would love to show you my way of eating hotpot. I want you to taste it for yourself!
+18.24	  Momo: Yes! Mya, Nikki's way is amazing. You have to try it!
+18.25	Mya: Well... alright then. Please show me your way, Nikki.
+
+=== STEP 19: Dialogue > Hotpot Banquet > Hotpot
+19.0	(Optional, talk to Mya outside of the minigame)
+19.1	Mya: So you don't have to cook hotpot ingredients for that long? That's actually new to me... Nikki, we'll watch carefully—please show us how it's done.
+
+=== STEP 20: Dialogue > Hotpot Banquet > Enjoy hotpot with Mya
+20.0	Hotpot master Nikki has perfect control over the cooking time. Every bite she takes from the pot is cooked just right!
+20.1	Candice: Mmm... delicious! So good! Nikki, you're not just a tanghulu master, you're a hotpot master too!
+20.2	Auntie Meow: Ahh! So spicy and refreshing! You know what, I want to try cooking like Nikki, too!
+20.3	Lan Caier: ...
+20.4	Lan Caier: I can't put my finger on it, but goodness, does this remind me of the good ol' days! Everyone sitting together, chatting, laughing, and sharing delicious food... It's so lively!
+20.5	Lan Caier: I... I just realized. I really like this kind of warm atmosphere.
+20.6	Momo: Hehe, good thing Nikki talked you into coming! Otherwise, you wouldn't even have the chance to regret missing out.
+20.7	Lan Caier: Yeah! If you hadn't insisted, I'd probably be sitting at home, munching on dumplings.
+20.8	Lan Caier: Mya, Nikki, thank you. It's all thanks to...
+20.9	Momo: Ahhhh! His face... is... is that a mask?!
+20.10	Little Jade: Is he... not moving?
+20.11	Nikki: What in the world...
+20.12	Mya: I'm sorry, Nikki. I didn't want to drag you into all this or make you worry about our problems. But at this point, I can't keep it from you anymore...
+20.13	Mya: You probably know that we Chromafaces have been following the script given by Chroma, collecting the Wanxiang Power to break the curse. But the curse is still here, and it's grown more powerful over the years...
+20.14	Nikki: So the mask is actually...
+20.15	Mya: ...A symptom of the curse, yes. Another is entering into a state of stillness.
+20.16	Mya: Once in that state, only the consciousness remains awake. Some say they're trapped in darkness, some see fragments of their past. As for me... I see a bright place.
+20.17	Tan Youyou: Conscious yet unable to move... it's like being trapped in your own personal prison. How cruel...
+20.18	Mya: It's true. But even so, Chroma has never abandoned us. Those who grow masks are sent to the Jiuhua Pavilion to rest. In two days, it'll be my turn to go there.
+20.19	Shi Gandang: Mya...
+20.20	Mya: It's not like you'll never see me again. Besides, I heard the Jiuhua Pavilion is lots of fun. Once I get there, I'll be able to relax and enjoy myself. Don't worry.
+20.21	Nikki: No wonder Chroma sped up the character rotations. With the curse deepening, She must be trying to gather the Wanxiang Power even faster.
+20.22	Tan Youyou: That's right, but who knows if things will go as planned or not.
+20.23	(Obtain Mya's Letter of Gratitude)
+20.24	(Optional, talk to Mya and Shi Gandang)
+20.25	Mya: I hope our hotpot here in Wanxiang Realm suits your taste. Save some room and eat plenty when the time comes!
+20.26	Shi Gandang: Don't worry, Mya. With me here, there'll be no leftovers.
+
+=== STEP 21: Dialogue > Go to Baiqiao Hall and collect your reward
+21.0	Nikki: Now that the odd jobs are all done, we should head back to report to Ms. Jin. I just hope the Wanxiang Coins we earned will be enough to cover Momo's surgery...
+21.1	Tan Youyou: Hopefully, she'll be generous and give us some extra for the good reviews, instead of being stingy like that old miser Mr. Spindle.
+21.2	(Enter the Baiqiao Hall courtyard)
+21.3	Nikki: The more I learn about the Wanxiang Realm, the more questions I have. The curse, the Moonflare, the Wanxiang Power... I still can't figure out what's really going on.
+21.4	Tan Youyou: Maybe staying in Cai Ye just isn't enough to uncover the truth.
+21.5	Tan Youyou: If only that Li Dong kid were still around. It'd be a lot easier having a local with us rather than wandering blindly on our own. Tch, who knows where he's run off to now...
+
+=== STEP 22: Dialogue > Talk to Jin Zhuyu to get paid
+22.0	(Talk to Jin Zhuyu)
+22.1	Jin Zhuyu: These records don't match up. Ugh, more and more people are heading to the Jiuhua Pavilion. Looks like those debts will never be repaid. That's just great...
+22.2	Nikki: Ms. Jin, we're back! We finished everything with no problems. Here's the customer review form!
+22.3	Jin Zhuyu: You work quick! Looks like those two tasks didn't give you much trouble at all.
+22.4	Tan Youyou: We've finished everything you asked for. Any news about that request of mine?
+22.5	Jin Zhuyu: Tracing someone's past identity is already against the rules, and with the recent Moonflares putting the guards on high alert, things have been moving a bit slowly. But don't worry, I committed to the task, so I'll see it through. Just give it a bit more time.
+22.6	Nikki: Moonflare... We ran into one, too... And Mya's friend suddenly grew a mask while eating hotpot. Ms. Jin, what exactly are the Wanxiang Power and the curse?
+22.7	Jin Zhuyu: Hmm... Is that so...?
+22.8	Jin Zhuyu: For the Wanxiang Power, only Chroma could truly explain it. But the curse... You've probably noticed it by now... Every Chromaface on this island is cursed.
+22.9	Jin Zhuyu: While we don't really ever die, the curse follows us like a shadow. One day, your body just stiffens, a mask grows on your face, and eventually you freeze completely, like a stone statue.
+22.10	Jin Zhuyu: The worst part is that your consciousness doesn't fade. You're trapped in your unmoving body, aware of everything, day after day, suffering endlessly... and the Abyss of The Dark feeds on that pain.
+22.11	Nikki: The Dark? So this curse was cast by The Dark...
+22.12	Tan Youyou: No wonder the Dark Essence is so strong here. I found an old record in the Stylist's Guild archives that mentioned something like this.
+22.13	Tan Youyou: At the end of the War of Heavens, The Dark tried to invade the border of Linlang, but was driven back by a powerful Geomancer. Even though it was defeated, The Dark left behind a curse in this land.
+22.14	Momo: Did the record say how to lift the curse?
+22.15	Tan Youyou: Haha, well... that's the embarrassing part. I lost that old book the last time I went to Kongming Gorge. It was already falling apart and full of scribbles, anyhow. I could barely make sense of any of it.
+22.16	Little Jade: W-Wait! I remember this story! That Geomancer... she wielded the "Wanxiang Power"!
+22.17	Nikki: Little Jade! Do you remember anything else?
+22.18	Little Jade: Geomancer... Geoman... Huh... why am I... so sleepy...
+22.19	Nikki: Little Jade? Little Jade!
+22.20	Tan Youyou: This doesn't look good. We need to get Little Jade out fast. Ms. Jin...
+22.21	Jin Zhuyu: You're still a bit short, but you're in luck! A mysterious client dropped something off at my shop in the middle of the night.
+22.22	Jin Zhuyu: Deliver this "package" to the area near the houses outside the city. The job pays well, and once you're done, I'll remove what's inside this little kitty's belly.
+22.23	Nikki: I'll make sure it's delivered safely and on time!
+22.24	Jin Zhuyu: Because you worked so quickly, I'll give you a little tip.
+22.25	Jin Zhuyu: Your Character Token isn't just about the float parade. The Chromatic Guards have their eyes on you. If you don't want to be escorted off the island...
+22.26	Tan Youyou: Thanks for the heads-up. Looks like break time is over, folks. Nikki, I'll leave this task to you. Once I'm done with things here, I'll meet up with you again.
+22.27	(Obtain )
+22.28	(Optional, talk to Jin Zhuyu again)
+22.29	Jin Zhuyu: Deliver this "package" to the area near the houses outside the city. The job pays well, and once you're done, I'll remove what's inside this little kitty's belly.

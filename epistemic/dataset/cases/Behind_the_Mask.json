@@ -1,0 +1,201 @@
+{
+ "quest": "Behind the Mask",
+ "propositions": [
+  {
+   "pid": "chroma_is_unwell",
+   "proposition": "Chroma is unwell (ill or injured).",
+   "question": "Is Chroma unwell (ill or injured)?",
+   "negated_question": "Is it false that Chroma is unwell (ill or injured)?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 2,
+     "first_line": 28,
+     "last_line": 31,
+     "first_text": "  Nikki: Do you think we'll see Chroma when we reach the Jiuhua Pavilion?"
+    },
+    {
+     "eid": "E2",
+     "step": 5,
+     "first_line": 9,
+     "last_line": 13,
+     "first_text": "Nikki: But the Wanxiang Power has nearly converged! Chroma will surely lift the curse on everyone now. When that time comes, everyone will return... You and your daughter will reunite!"
+    },
+    {
+     "eid": "E3",
+     "step": 11,
+     "first_line": 19,
+     "last_line": 25,
+     "first_text": "Little Jade: Ugh... it hurts... I want... the hand that carved the jade stone... to pat my head again..."
+    }
+   ],
+   "checkpoints": [
+    1,
+    2,
+    5,
+    11
+   ]
+  },
+  {
+   "pid": "li_dong_fully_petrified",
+   "proposition": "Li Dong has completely turned to stone.",
+   "question": "Has Li Dong completely turned to stone?",
+   "negated_question": "Is it false that Li Dong has completely turned to stone?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 4,
+     "first_line": 20,
+     "last_line": 22,
+     "first_text": "Aero: But, Nikki... try to stay positive. Four days ago, Li Dong began to turn to stone. He came here for a bowl of hot soup, but I haven't seen him since. I'm afraid he's..."
+    },
+    {
+     "eid": "E2",
+     "step": 5,
+     "first_line": 17,
+     "last_line": 25,
+     "first_text": "Ms. Su: Li Dong? He..."
+    },
+    {
+     "eid": "E3",
+     "step": 6,
+     "first_line": 13,
+     "last_line": 14,
+     "first_text": "Ruan Awan: He hung around here for a while, but one day, out of nowhere, he slammed the table and said he'd made up his mind about something..."
+    },
+    {
+     "eid": "E4",
+     "step": 8,
+     "first_line": 3,
+     "last_line": 6,
+     "first_text": "Nikki hesitated for a moment, then shared everything she discovered."
+    },
+    {
+     "eid": "E5",
+     "step": 8,
+     "first_line": 7,
+     "last_line": 12,
+     "first_text": "Nikki: There's a belief in the Wanxiang Realm... They say that once someone turns into stone, their consciousness gets trapped inside. They're unable to cry, unable to laugh, and that's how they pass the next few millennia. How terrifying that must be!"
+    }
+   ],
+   "checkpoints": [
+    3,
+    4,
+    5,
+    8
+   ]
+  },
+  {
+   "pid": "shi_gandang_disguised_as_dancer",
+   "proposition": "Shi Gandang is disguised as a dancer in the Banquet of Bliss dance troupe.",
+   "question": "Is Shi Gandang disguised as a dancer in the Banquet of Bliss dance troupe?",
+   "negated_question": "Is it false that Shi Gandang is disguised as a dancer in the Banquet of Bliss dance troupe?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 15,
+     "first_line": 1,
+     "last_line": 8,
+     "first_text": "  After days and nights of practice, I can now perform all these movements flawlessly!"
+    },
+    {
+     "eid": "E2",
+     "step": 17,
+     "first_line": 7,
+     "last_line": 14,
+     "first_text": "5. Rental Record: Li Dong... Shi Gandang."
+    },
+    {
+     "eid": "E3",
+     "step": 17,
+     "first_line": 26,
+     "last_line": 29,
+     "first_text": "Nikki: He has to be disguised as a dancer! The dance performances last until the very end of the Banquet of Bliss, so Shi Gandang will have plenty of time to stay close and wait for the right moment to strike."
+    },
+    {
+     "eid": "E4",
+     "step": 20,
+     "first_line": 0,
+     "last_line": 1,
+     "first_text": "Momo: Nikki, those two dancers over there... They're sneezing!"
+    },
+    {
+     "eid": "E5",
+     "step": 22,
+     "first_line": 43,
+     "last_line": 49,
+     "first_text": "Nikki: Alright, alright, I'll let you off the hook this time. The performance is about to start anyway. Let's focus on giving Chroma a beautiful dance."
+    }
+   ],
+   "checkpoints": [
+    14,
+    15,
+    17,
+    20,
+    22
+   ]
+  },
+  {
+   "pid": "cloudwell_is_shi_gandang",
+   "proposition": "The dancer Cloudwell is Shi Gandang in disguise.",
+   "question": "Is the dancer Cloudwell Shi Gandang in disguise?",
+   "negated_question": "Is it false that the dancer Cloudwell is Shi Gandang in disguise?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 20,
+     "first_line": 0,
+     "last_line": 1,
+     "first_text": "Momo: Nikki, those two dancers over there... They're sneezing!"
+    },
+    {
+     "eid": "E2",
+     "step": 21,
+     "first_line": 5,
+     "last_line": 5,
+     "first_text": "Cloudwell: Achoo! If it weren't for this blasted cold, I'd be up there performing as the lead dancer!"
+    },
+    {
+     "eid": "E3",
+     "step": 21,
+     "first_line": 24,
+     "last_line": 26,
+     "first_text": "  Nikki: Maybe we should check with their practice partner to confirm their story?"
+    },
+    {
+     "eid": "E4",
+     "step": 21,
+     "first_line": 28,
+     "last_line": 31,
+     "first_text": "Nikki: Oh? Were you the ones practicing in the courtyard just now?"
+    },
+    {
+     "eid": "E5",
+     "step": 21,
+     "first_line": 36,
+     "last_line": 44,
+     "first_text": "Cloudwell: You're such a good person! The thing is, I was planning to try the Chroma Brew at Yancha Terrace... achoo!"
+    },
+    {
+     "eid": "E6",
+     "step": 21,
+     "first_line": 47,
+     "last_line": 55,
+     "first_text": "Nikki: Oh, really? You love being on stage more than anything else, but you still chose to rush and grab tea before the Banquet of Bliss, missing your only chance to practice with everyone..."
+    },
+    {
+     "eid": "E7",
+     "step": 22,
+     "first_line": 43,
+     "last_line": 47,
+     "first_text": "Nikki: Alright, alright, I'll let you off the hook this time. The performance is about to start anyway. Let's focus on giving Chroma a beautiful dance."
+    }
+   ],
+   "checkpoints": [
+    20,
+    21,
+    22
+   ]
+  }
+ ]
+}

@@ -1,0 +1,437 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) Far from the bustling crowd, in a secluded and silent corner, lies an unconscious girl. Across a thousand years of changing tides, a hidden story stirs awake...
+
+=== STEP 1: Dialogue > Wake up the fainted girl
+1.0	Momo: Nikki! It looks like someone collapsed on the ground over there!
+1.1	Nikki: Let's go check on them!
+1.2	(Idle dialogue)
+1.3	???: Hmm... eternal... beauty...
+1.4	(Wake up the girl)
+1.5	At Nikki's call, the young girl slowly came to herself…
+1.6	???: The... The painting... Just one step away... From the Mythic Realm... I can't... Stop... Ah!
+1.7	???: Who are you? Oww... My head... It hurts. Where... am I?
+1.8	Nikki: I'm Nikki, and this is Momo! We were just passing by when we saw you'd collapsed. We came to check on you... Are you okay? What's your name?
+1.9	Guan Wangzhen: ...Guan Wangzhen. Thank you for waiting until I woke up. I'll never forget your kindness.
+1.10	Guan Wangzhen: I... I came here in search of materials for my painting... *cough* It's not finished yet, so I... I'd better hurry back.
+1.11	Nikki: You look like you might need to rest a bit more... Why don't you tell us about the painting you're making? Maybe we can help you!
+1.12	Guan Wangzhen: I haven't repaid your kindness yet. I wouldn't want to... *cough* ... trouble you further...
+1.13	Guan Wangzhen: Besides... If I told you, I'm sure you would think that... I'm not being very realistic.
+1.14	Nikki: People say I'm unrealistic when I tell them about my dreams, too. But as long as you believe in what you're doing, you shouldn't worry about what others think. Please, Miss Wangzhen. Tell us more!
+1.15	Guan Wangzhen: I want to restore... A mural that leads to the Mythic Realm.
+1.16	Guan Wangzhen: Centuries ago... Linlang was home to an artistic master who restored murals. Legend has it that when she was young, she came here and found... *cough* A mural that led to the Mythic Realm!
+1.17	Guan Wangzhen: She claimed that the mural contained eternal beauty... Flowers that never withered and an ever-vibrant afterglow... And that every dazzling moment that's ever existed was inside of it, immortalized forever and ever.
+1.18	Guan Wangzhen: A single glance was enough to shake someone to the core. Looking a little closer, it would feel like they'd traversed against countless landscapes and witnessed the splendor of a thousand years... If I could just see that Mythic Realm for myself, I... would have no regrets...
+1.19	Momo: That sounds incredible! Does it really exist?
+1.20	Guan Wangzhen: Many have set out in search of it, but they've all returned empty-handed. People say it's all a bunch of nonsense...
+1.21	Guan Wangzhen: But... If Lady Shiyin never saw the eternal beauty of that Mythic Realm, how could she have developed such extraordinary restoration techniques?
+1.22	Nikki: An eternal realm that so many people wanted to see... What a shame it would be if it were never uncovered. Miss Wangzhen, did you ever find it?
+1.23	Guan Wangzhen: *cough*... I have! Time has not been kind to it, however. Most of it is in pretty bad shape... But once I can restore it, I think that maybe... Just maybe, I'll get to see that realm for myself...
+1.24	Guan Wangzhen: Unfortunately, my health has been... *cough*... on the decline...
+1.25	Nikki: We can help! Just tell us where to go and we'll get started. I'd love to see this Mythic Realm for myself!
+1.26	Guan Wangzhen: You... You believe me? You would... help me? Good... Good!
+1.27	Guan Wangzhen: Miss Nikki... *cough*... Please, follow me. The mural is hidden in the cave ahead.
+
+=== STEP 2: Dialogue > Follow Guan Wangzhen to the cavern
+2.0	Guan Wangzhen: I've cleaned up more than half of the mural already. Soon, we'll be able to... enter the "realm"... *cough cough cough*
+2.1	Nikki: Miss Wangzhen!
+2.2	Guan Wangzhen: I'm fine... It's a chronic condition I've had since childhood. I'm used to it.
+2.3	Guan Wangzhen: Restoring the mural and entering that "realm" to see its eternal beauty... will help me forget this pain.
+2.4	(Approach the giant boulder)
+2.5	Guan Wangzhen: It should be just up ahead... Wait! This... This is the entrance to the cave. How did this giant boulder get in the way?
+2.6	Nikki: Hmm... I feel like I've seen this before... Wait a second! It's like those projected shadows!
+2.7	Nikki: The boulder is probably just a disguise. I'll try using my Shadow-Shatter ability!
+
+=== STEP 3: Dialogue > See through the rock's disguise using the Shadow-Shatter ability
+3.0	Momo: Nikki, use your Shadow-Shatter ability to deal with this thing!
+3.1	(Optional, talk to Guan Wangzhen)
+3.2	Guan Wangzhen: How strange... I clearly remember taking a path here.
+3.3	Guan Wangzhen: I have no other choice. Miss Nikki, I have to trouble you to give it a try...
+
+=== STEP 4: Dialogue > Follow Guan Wangzhen into the depths of the cavern
+4.0	Momo: Whew... The path's clear again! I can't wait to look inside!
+4.1	(Approach the cavern)
+4.2	Momo: A-Achoo! So much for the Mythic Realm. *cough* ...I've never seen so much dust!
+4.3	Nikki: As dusty as it is... It must've left countless people speechless back in its heyday. I mean, just look at the size of this thing!
+4.4	Nikki: Miss Wangzhen, is this... the mural that leads to the Mythic Realm?
+4.5	Guan Wangzhen: Indeed it is. How strange... I clearly remember carefully dusting it a few days ago...
+4.6	Guan Wangzhen: Maybe... my mind is playing tricks on me?
+4.7	Nikki: Is that so? Maybe the Mythic Realm is testing us! Since it's all covered in dust again, let's clean it one more time to show how much we care!
+4.8	Nikki: With me and Momo helping, we'll get it done in no time.
+4.9	Guan Wangzhen: Thank you, young Miss! It's just... This mural needs to be cleaned with extra care. Lady Shiyin detailed her method in some notes nearby... As long as we follow them, we shouldn't...
+4.10	Guan Wangzhen: Wait a moment... The notebook... Where did it go? I... can't seem to... remember at all...
+4.11	Momo: Hey, you just woke up! It makes sense that your memory's a little hazy...
+4.12	Momo: Come on, we'll help you look for it! It's just a notebook, after all. It's not like it flew away or anything!
+
+=== STEP 5: Dialogue > Search for the ancient notebook
+5.0	(Optional, talk to Guan Wangzhen)
+5.1	Guan Wangzhen: The notebook should be nearby, but... It's strange... I cannot recall the exact location.
+5.2	(Optional, investigate the footprints on the ground)
+5.3	Nikki: Is that... a footprint? It looks old to me...
+5.4	Nikki: It's all stained with paint. Do you think someone was already trying to restore the mural?
+5.5	(Optional, investigate a mural near the cavern entrance)
+5.6	Mural: In the making of the great statue... careful selection was made... of vermilion, green, yellow, black, and white as the principal colors, with powdered clam shell used as the base...
+5.7	After more than twenty years of labor... in the year of... it was completed, and this record was set down in commemoration.
+5.8	Nikki: It looks like something written by an artisan. It's missing a few parts though... So, this must've been built a lot earlier than we thought!
+5.9	(Investigate the rocks near the cavern entrance)
+5.10	Nikki: Miss Wangzhen, come take a look at this booklet I found! Is this the notebook you were talking about?
+5.11	Guan Wangzhen slowly walked over after hearing the news.
+5.12	Guan Wangzhen: Yes... These are Lady Shiyin's notes!
+5.13	Guan Wangzhen: I remember reading this over and over, and yet... I can't remember much of the content... Oh well, I'll just read it again. I just hope... the important parts aren't damaged...
+5.14	(Read Lady Shiyin's Notes: Fragment (1)
+5.15	  I had only intended a carefree journey, yet somehow I stumbled into this secluded, isolated place... I fear I won't be able to leave anytime soon.
+5.16	...
+5.17	Since I'm here, I'll make the best of it. Today, I discovered a mural in a nearby cave—good heavens...
+5.18	Even in this ruined state, thickly covered in dust, its majesty still shines through...
+5.19	I must be out of my mind, thinking of restoring it... My childhood training in painting—I wonder how much of it will suffice... This is no small undertaking...
+5.20	...
+5.21	Well, then.
+5.22	If I can truly bring it back to life, to witness such a Mythic Realm with my own eyes... then the journey will not have been in vain.
+5.23	Nikki: "Arriving in the mist, meeting atop the clouds"... I wonder what Lady Shiyin really saw back then...
+5.24	Guan Wangzhen: According to legend, Lady Shiyin was originally an artist. In a twist of fate, she stumbled upon this place and saw that realm... As if enlightened by what she had witnessed, her ambitions changed and she vowed to become a mural restorer.
+5.25	Guan Wangzhen: After leaving this place, she traveled across the world and dedicated her life to mural restoration. She was one of the most well-known and respected artists in Linlang history.
+5.26	Guan Wangzhen: Sadly... it's said she kept trying to find her way back to this place, but... she never quite could.
+5.27	Momo: Alright, this page says diddly-squat about cleaning a mural... Let's look at the next page!
+5.28	(Read Fallen page)
+5.29	  ■■Shifang in the City■■■
+5.30	Date:■■■/■/■
+5.31	(Handwriting below is worn and barely legible)
+5.32	Nikki: A piece of paper fell out... I can't make out what's written on it, except for a date and a few words "...Shifang in the city" Do you know what this means, Miss Wangzhen?
+5.33	Guan Wangzhen: ...I don't. Perhaps it was just something Lady Shiyin slipped in for some reason... Let's see the next page.
+5.34	(Read Lady Shiyin's Notes: Fragment (2)
+5.35	  What a huge undertaking... I must have lost my mind to take this on. Well, now that I've started, I can't just let it go unfinished.
+5.36	Today I continue standing practice, holding my breath, keeping my hands steady... Day after day of this, and I fear I could turn into a stone myself.
+5.37	Shifang's owner passed by for a few days and kept laughing at me, saying I sit in the stone cave like a hermit and calling me "Stone Hermit." Laughs aside, one day I'll leave him completely stunned!
+5.38	...
+5.39	I see now! Every raised surface must be spotless, down to the cracks, or it won't adhere properly to the base.
+5.40	The surface is manageable, a soft brush will do, but what about the cracks? How should I handle those?
+5.41	...
+5.42	(Below are some margin notes written in different handwriting, with less wear)
+5.43	Side Note:
+5.44	First, use a dust blower to remove dirt from the cracks, then carefully brush the surface with a soft brush.
+5.45	Always remember: be meticulous, keep your hands steady, and never make a mistake.
+5.46	Nikki: Huh? Look at these notes in the margins. The handwriting is a little different from the rest...
+5.47	Guan Wangzhen: This... is my handwriting! I... *cough*... I remember now...
+5.48	Guan Wangzhen: In search of the Mythic Realm, I... I dragged this frail body out to sea again and again, nearly losing my life to the storms... I thought I was dreaming at first when I saw this cave...
+5.49	Guan Wangzhen: It wasn't until I saw all of the notes left by Lady Shiyin that I finally believed I was standing before the legendary mural... And that if I restored it by following the notes, then maybe... Just maybe... The door to the Mythic Realm would appear once more...
+5.50	Guan Wangzhen: So I stayed, and dedicated my mind and body to cleaning the mural... But I had to take a lot of breaks due to my poor health, leaning against the wall to catch my breath... And often I would faint like I did today.
+5.51	Nikki: I understand how much you want to restore this mural... But please remember that your health should always be your first priority.
+5.52	Guan Wangzhen: But I have to find that Mythic Realm... It's truly all I care about.
+5.53	Guan Wangzhen: I'm still not sure how the mural got covered in dust all over again after I'd just cleaned it... But it doesn't matter. I'm going to clean every inch of it, no matter how many times it takes... *cough*
+5.54	Guan Wangzhen: I'm really sorry... I know you mean well, but I'm on my last legs over here. All I truly care about is finding a way... to restore the mural... even if it costs me my life... *cough*
+5.55	Nikki: Miss Wangzhen, please don't say that... We'll figure out a way!
+5.56	Momo: Yeah. You're not alone! We might not have any experience restoring murals, but Nikki is really smart! With her here, we'll get this mural squeaky clean in no time!
+5.57	Guan Wangzhen: Miss Nikki... Momo... It must be fate's mercy that I met you...
+5.58	Guan Wangzhen: You have... my gratitude.
+5.59	(Obtain )
+
+=== STEP 6: Dialogue > Talk to Guan Wangzhen and clean the mural using the clues in the notes
+6.0	Guan Wangzhen: Sorry to keep you waiting, Miss Nikki. The tools are ready, so let's start cleaning!
+6.1	Nikki: Okay! I can't wait to see what this mural is really like!
+6.2	Nikki: I can see some of the lines! Wow, this is gorgeous...
+6.3	Guan Wangzhen: Indeed. It reminds me of... I once saw a similar mural when I was young.
+6.4	Guan Wangzhen: My health's been poor ever since I was little. Doctors said that it'd be a miracle if I lived past twenty. So much of my life was staring at dark, black medicine bottles and glaring at the white walls of the courtyard... I thought my entire life would be like that.
+6.5	Guan Wangzhen: But... that same year, half of a nearby cliff collapsed. To everyone's surprise, behind all the rubble was a beautiful mural.
+6.6	Guan Wangzhen: Everyone rushed to see it. I... I had never seen colors like that before... It was as if the world's dreams and vastness, its rainbows, and its rivers and mountains... all had been ground into ink and painted on the stone wall.
+6.7	Guan Wangzhen: For a moment, it felt like more than a painting. It was a window into another world... I looked and looked... And for the first time, it felt like life wasn't always pale and short, but also vibrant and everlasting.
+6.8	Guan Wangzhen: Unfortunately... people back then didn't know how valuable that mural was. With no one trying to preserve it, its colors faded in the sun and wind, layer by layer... Soon, it was gone.
+6.9	Nikki: Seeing something so beautiful fade away but being unable to help... It must've been really painful for you.
+6.10	Guan Wangzhen: Indeed... It's a regret I can't shake off.
+6.11	Guan Wangzhen: That's when I decided to become a pigment artisan. I wanted to preserve the colors I saw. Everyone in my family disapproved of my decision... They said I'd be working with dangerous minerals and plants... that I would only get sicker...
+6.12	Guan Wangzhen: But what else could I do? Fate had decided I would live the life of a dewdrop, colorless and fleeting...
+6.13	Guan Wangzhen: The only thing I could hope for was to make my life as vibrant as I could, to fill it with endless color... If only for a moment.
+6.14	Nikki: What smooth lines! So lively and free... every stroke is full of life. I can't wait to see how vivid it will look once we've restored the colors!
+6.15	Guan Wangzhen: Wait a sec... It looks like the mural's flaking...
+6.16	Momo: Flaking?
+6.17	Guan Wangzhen: Look at the surface. See those small pieces peeling away from the base? We're going to need to deal with those before we can move on to coloring...
+6.18	Guan Wangzhen: With something like paper, you can just glue it back together. But with murals... What are you supposed to do?
+6.19	Nikki: Lady Shiyin wrote about flaking in her notes. I wonder if... she might have written down any helpful tips on that loose page?
+6.20	Guan Wangzhen: Shifang... in the city...
+6.21	(Read Fallen page)
+6.22	  ■■Shifang in the City■■■
+6.23	Date:■■■/■/■
+6.24	(Handwriting below is worn and barely legible)
+6.25	Nikki: Maybe we'll find something once we enter the city!
+6.26	Guan Wangzhen: Then we'd better hurry! *cough* Let's set off right away!
+
+=== STEP 7: Dialogue > Investigate the city with Guan Wangzhen
+7.0	(Approach the exit of the cave)
+7.1	Guan Wangzhen: I... I... *cough cough* I can't!
+7.2	Nikki: Miss Wangzhen!
+7.3	Guan Wangzhen: Why now... of all times...
+7.4	Guan Wangzhen: It was only... a few measly steps. Why... Why am I so... useless?
+7.5	Nikki: That's not true, Miss Wangzhen! Why don't you stay here and rest, okay? Momo and I can gather more clues!
+7.6	Guan Wangzhen: I... I can't possibly...
+7.7	Nikki: ...Don't you trust us?
+7.8	Momo: Yeah! You don't seriously think we can't handle something as simple as gathering information, right? That's our whole thing!
+7.9	Guan Wangzhen: I... didn't mean... *cough*... It's just that, this has always been my dream, and now I'm burdening the two of you—people I've only just met!
+7.10	Nikki: So you do trust us! It's settled. Momo and I will go into the city and find out what we can, and you'll stay here. Once we're back, we'll go see that realm together!
+7.11	Guan Wangzhen: ...Thank you. Maybe I could... look through the notebook for something we can use!
+7.12	Nikki: Okay! Then it's decided: two fronts, one goal! Momo, let's go check out Cai Ye!
+
+=== STEP 8: Dialogue > Go to Baiqiao Hall and talk to Jin Zhuyu
+8.0	(Idle dialogue)
+8.1	Guan Wangzhen: With flaking this serious...
+8.2	Guan Wangzhen: How can I restore the colors...
+8.3	(Optional, talk to Guan Wangzhen)
+8.4	Guan Wangzhen: *cough* ...I think I left the notebook over on the other side. Let me see...
+8.5	(Talk to Jin Zhuyu)
+8.6	Jin Zhuyu: I wasted so many Wanxiang Coins last time. If I have to ask for expert help on top of that...
+8.7	Jin Zhuyu: Ha! Heaven and earth are no match for the ingenuity of Baiqiao Hall! As long as you've got Wanxiang Coins, we'll be here to help you solve your problems guaranteed!
+8.8	Nikki: What a coincidence! I'd like to ask you something, Ms. Jin. Do you know what "Shifang in the city" is?
+8.9	Jin Zhuyu: "Shifang in the city"... Ah, yes! I've heard rumors about it around town! I'd be happy to tell you about it... if you're "sincere."
+8.10	[Choice] Fork out the money
+8.11	  Nikki: Let me check how many Wanxiang Coins we have...
+8.12	  Momo: Woah! We're gonna pay this lady, just like that?! Nikki! Can't we negotiate a bit? Think about my savings!
+8.13	  Nikki: Hmm... Ms. Jin seemed to be troubled by something just now. Maybe we can start there?
+8.14	[Choice] Find another way
+8.15	  Nikki: I remember hearing Ms. Jin grumbling about something when we came in...
+8.16	  Momo: That's right! Let's start there. We've gotta protect my savings, Nikki!
+8.17	Nikki: Oh, we're plenty "sincere," Ms. Jin... But, I couldn't help but notice you seemed troubled when we walked in. I'm sure we could help you take care of whatever's bothering you...
+8.18	Nikki: I think this "serendipitous bond" is more valuable than a couple of Wanxiang Coins, wouldn't you say?
+8.19	Jin Zhuyu: Ha! Those "experts" in Cai Ye acted like they knew everything, but not a single one gave me any useful advice!
+8.20	Jin Zhuyu: But you, my dear... You seem to have a few tricks up your sleeve... Fine! If you can solve my problem, I'll let you ask me three questions.
+8.21	Jin Zhuyu: And if you can't help... Ha ha! It'll be full price for you, little lady!
+8.22	Nikki: Deal. Just tell me what you need.
+8.23	Jin Zhuyu: Gladly! I've been thinking of renovating our storefront so that anyone can tell that we're the most famous shop in all of the Wanxiang Realm from a single glance—the "colorful, clever, and crafty" Baiqiao Hall!
+8.24	Jin Zhuyu: It has to be vibrant like the Chromafaces and exquisite like the Jiuhua Pavilion. Its brilliance must be exuberant and eye-catching without a shred of tackiness...
+8.25	Jin Zhuyu: Think you can handle all that?
+
+=== STEP 9: Dialogue > Show Jin Zhuyu a styling themed "Colorful, Clever, and Crafty"
+9.0	(Talk to Jin Zhuyu)
+9.1	Jin Zhuyu: If you can transform my "colorful, clever, and crafty" Baiqiao Hall storefront, then I'll let you ask three questions and tell you everything I know!
+9.2	[Choice] I'm ready
+9.3	  (Begin Styling Challenge)
+9.4	[Choice] Not ready
+9.5	  Jin Zhuyu: Be it through "sincerity" or "serendipitous bond," renovating a storefront takes time and dedication. I'm more than happy to wait, my darling.
+9.6	(After passing hte Styling Challenge)
+9.7	Jin Zhuyu: Hmm... Not bad! You don't see designs this creative in Cai Ye. I suppose it's time I hold up my end of the bargain. Just for today, you're allowed to ask me three questions. We at Baiqiao Hall never go back on our promises!
+9.8	Nikki: That's great! Ms. Jin, I'd like to know—
+9.9	[Choice] What's "Shifang in the city"?
+9.10	  Nikki: Mr. Jin, I'd like to ask, what is "Shifang in the city"?
+9.11	  Jin Zhuyu: Ah! You must be looking for the Shifang Pawnshop! It's the strangest in all of Cai Ye... Bring in something especially odd and you're guaranteed a good deal.
+9.12	  Jin Zhuyu: The current owner, Goldsmile, sees value in anything. He once spent one hundred coin on a broken vase.
+9.13	  Jin Zhuyu: Goodness... He may as well be running a charity with how many coins he just gives away. I wouldn't be surprised if that shop went bankrupt tomorrow!
+9.14	  Jin Zhuyu: Well, that's all I know. Anything else you'd like to ask?
+9.15	  Nikki: There is something else I'd like to know...
+9.16	[Choice] Any rumors about the mural?
+9.17	  Nikki: Ms. Jin, are there any rumors in this city about a mural?
+9.18	  Jin Zhuyu: The mural? That's funny... Whenever the locals would start to forget about that thing over the centuries, another human like you would go on and on about "the legend," and yada-yada...
+9.19	  Jin Zhuyu: I went there myself way back when to see what the fuss was about. I never saw any treasure... Just a dusty old painting!
+9.20	  Jin Zhuyu: But the shop you asked about does have a crown jewel that seems to have something to do with the mural. They say it was pawned by the first human mural restorer that found this place.
+9.21	  Jin Zhuyu: Everyone who's ever owned that shop has kept it in safe storage, claiming it's not for sale unless someone shows them a special token. They're not nearly as reasonable as I am... No amount of money will get you that jewel.
+9.22	  Momo: Reasonable? Sounds more like they're all chasing after the money!
+9.23	  Jin Zhuyu: Well, that's all I know. Anything else you'd like to ask?
+9.24	  Nikki: There is something else I'd like to know...
+9.25	[Choice] What's this note?
+9.26	  Nikki: This note looks pretty old to me... Do you recognize it, Ms. Jin?
+9.27	  Jin Zhuyu: It may be very faded, but I'd recognize one of these anywhere! It's a pawnshop receipt!
+9.28	  Jin Zhuyu: I wonder what your ancestor could have pawned? Surely it can't be valuable enough to warrant coming back for it after so many years?
+9.29	  Jin Zhuyu: Well, that's all I know. Anything else you'd like to ask?
+9.30	  Nikki: There is something else I'd like to know...
+9.31	Nikki: So this torn piece of paper is a receipt from the Shifang Pawnshop? Lady Shiyin must've pawned something there...
+9.32	Momo: Hmm... It sounds like the "crown jewel" at the pawnshop originally belonged to Lady Shiyin! We should head over there and get it back, Nikki!
+9.33	Jin Zhuyu: Just show the receipt to Goldsmile. Even though I wouldn't do business with him in a million years, he's really not a bad guy. Plus, he's got a good memory. I'm sure he'll recognize it.
+9.34	Jin Zhuyu: His shop's not far from here. Head down this street and you should see it.
+9.35	Nikki: Thank you, Ms. Jin. We'll head to the pawnshop and ask about it!
+
+=== STEP 10: Dialogue > Talk to Goldsmile at Shifang Pawnshop
+10.0	(Optional, talk to Jin Zhuyu)
+10.1	Jin Zhuyu: The current owner of Shifang Pawnshop is called Goldsmile. He's mouthy, annoying, but all in all a decent guy. You can show him the receipt and see what he knows.
+10.2	(Talk to Goldsmile)
+10.3	Goldsmile: Take a look at this colorful glaze, worth a hundred gold coins! What about this minimalist tree pattern? Incredible! One hundred! Look at this...
+10.4	Goldsmile: Ooh! This exotic pet of yours! So round, so shiny! One hundred! I'm willing to pay one hundred gold to keep this little guy as my shop's crown jewel. What do you say, dear customer?
+10.5	Momo: Only a hundred? I'm worth way more than... Hey, wait! We're not here to pawn me—
+10.6	[Choice] Pretend to agree
+10.7	  Nikki: One hundred...Wow! Think, Momo! One hundred could cover our travel expenses! Maybe you could do this for now...
+10.8	  Momo: N-No, don't leave me here!
+10.9	[Choice] Sincerely refuse
+10.10	  Nikki: Momo is my treasured companion. I'll need at least a thousand!
+10.11	  Momo: Exactly! I'm a treasure... No, wait, Nikki, don't leave me here!
+10.12	Nikki: Ahem! Mr. Goldsmile, we're actually here to reclaim an item that someone pawned here a long time ago. Here, this is the receipt.
+10.13	Goldsmile: Th-This is... By Chroma! You're trying to reclaim... our crown jewel, passed down through generations!
+10.14	Momo: Wow. I wasn't expecting this treasure of yours to actually be from Lady Shiyin. Could we just have a look, Mr. Goldsmile...?
+10.15	Goldsmile: But you see, this treasure has been handled by twelve different pawnshop owners, and none of us knew what was inside. What's even more special is that it's paired with a Wanxiang Record that was custom-made to record a super long message, but the rules state that it can only be played to the person who claims it!
+10.16	Goldsmile: And it doesn't stop there! We at Shifang Pawnshop have a centuries-old rule that both the original owner and receipt are required to reclaim any item—except for this one!
+10.17	Goldsmile: I've been cleaning this thing every day from the moment I took over this shop! I've heard every cling and clang that's rattled from inside. My heart itches to know what's in there... And today, I'll get to see it with my own eyes!
+10.18	Nikki: You've been carefully cleaning this box every day and keeping it completely scratch-free after all these years... You must really value trust.
+10.19	Goldsmile: Well, of course! The most important thing in the pawn business is to follow the rules!
+10.20	Goldsmile: Dear customer, since you came to reclaim this, it must mean you're a descendant of that human who brought it here, right? Tell me, when your ancestor came back home... Did she ever mention our little shop? Why has no one come back for it over hundreds of years?
+10.21	Goldsmile: Don't tell me she came across something even better and forgot all about the mural and her old friend here?!
+10.22	Nikki: No, no... Actually, we're here on someone else's behalf. We aren't very familiar with Lady Shiyin ourselves, but we heard that she became a master mural artist after returning to the Linlang Empire, and left behind countless masterpieces!
+10.23	Nikki: I'm sure she wanted to visit this place again, but she couldn't find her way back...
+10.24	Goldsmile: What a shame! The owner who made the deal with Lady Shiyin still visits me from time to time. She always says she's waiting for her old friend to return so they can restore that mural together...
+10.25	Goldsmile: Well, enough sad talk. Dear customers... I take it you brought enough to pay for the item, right?
+10.26	Goldsmile: I really want to find out what's inside this box! Oh, and about the Wanxiang Record, too! Please tell me you have enough...
+10.27	Nikki: Oh, I'm sorry. This receipt is so faded that we don't actually know how much we'd need...
+10.28	Goldsmile: Don't worry, this crown jewel of ours won't cost you millions. It's the same price as when the deal was made. Not a single coin more or less. All you need is 10,000 Wanxiang Coins...
+10.29	Momo: Ahh, I guess it's time to say goodbye to our Wanxiang Coins again. Alright Nikki, let's take a look at our poor lil' wallet...
+
+=== STEP 11: Dialogue > Gather Wanxiang Coins
+11.0	(Optional, talk to Goldsmile)
+11.1	Goldsmile: Not many other places use Wanxiang Coins, so we're used to people not having enough on hand! I certainly hope you're able to make up the difference quickly! Until then, I'll be planted right behind this countertop, waiting for you two to return! Now, off you go, my loyal customers!
+11.2	Goldsmile: Oh, that reminds me, Baiqiao Hall and Hotpot House are short-handed right now! I guarantee you'll earn some quick cash if you go help them out!
+
+=== STEP 12: Dialogue > Redeem the toolbox
+12.0	(Talk to Goldsmile)
+12.1	Goldsmile: Fantastic! Finally, the crown jewel returns to its rightful owner! Come, come—it's time to hear what's on the Wanxiang Record! We can play it now right? Like, right this instant?!
+12.2	Momo: ...Is that really all you care about?!
+12.3	Nikki: Seeing you so excited has got me impatient too! Go ahead and play it, Mr. Goldsmile.
+12.4	Young Woman's Voice: Please, no need for a grand farewell... People come and go, such is the way of life. I'm already extremely fortunate to have found a friend in you and to have witnessed this miracle. My only regret is failing to restore that mural.
+12.5	Momo: What?! N-Nikki, did I hear that wrong? If Lady Shiyin didn't restore the mural before she left, then—
+12.6	Nikki: Don't jump to conclusions, Momo. Let's... hear the rest of it first.
+12.7	Young Woman's Voice: I can still recall the moment when I first laid my eyes on the mural. I felt like I was gazing into a world of light and colors, as if I had stumbled upon an eternal beauty like nothing I'd ever seen...
+12.8	Young Woman's Voice: However, the paint layer of that mural was flaking, its surface curling up like scales. After clearing away the dust, I modified the tools I had into an infusion tube, mixed an adhesive, and attempted to secure the peeling flakes... but the area was difficult to control with precision.
+12.9	Young Woman's Voice: All I could do at the time is reinforce the rockface and the mural to prevent further deterioration.
+12.10	Nikki: Sounds like she ran into the same problem as us...
+12.11	Young Woman's Voice: Alas, I've done all I can. It is time for me to leave.
+12.12	Young Woman's Voice: Before coming here, I was traveling around aimlessly, unaware of my life's purpose. I felt so lost and uncertain about my future. Now, as I leave this place with regret, I can see my life's ambition, clear as day. I want to accomplish so much in the art of mural painting, but I know so little about it...
+12.13	Young Woman's Voice: ...So I must study!
+12.14	Young Woman's Voice: I'll surely get better the more I research. After a while, if I can return to this place, I'll come fetch the tools and finish what I started.
+12.15	Young Woman's Voice: If I cannot return... so be it! Eventually, someone will come who will have what it takes. When that happens, the mural will be restored, and your jaw will drop!
+12.16	Goldsmile: Oh, so that's how it is. Interesting, interesting... Hmm? Dear customers... why do you look so gloomy?
+12.17	Momo: I-I dunno what to make of it. Lady Shiyin didn't restore the mural at all, didn't even mention any realm, and that "eternal beauty" just sounded like her imagination, didn't it?
+12.18	Nikki: ...Maybe "the Mythic Realm" and "eternal beauty" were just words Lady Shiyin used to describe the mural she loved so much? The whole legend sounds like it could have come from some big misunderstanding...
+12.19	Nikki: ...What we heard just now is the real story. She left this place full of regret, but she went on to study mural restoration. That's what made her into the Lady Shiyin we all know today!
+12.20	Momo: Th-Then what do we do now? Nikki, should we tell Miss Wangzhen the truth?
+12.21	Nikki: I... don't know yet. Miss Wangzhen has been obsessing over "the Mythic Realm" for years. If she learns that the legend is all fake...
+12.22	Goldsmile: My dear customers! I'm not sure what's troubling you so, but if you ask me, nothing's more precious than that which perseveres!
+12.23	Goldsmile: An idea that can spark an obsession that lasts hundreds of years? Now that's priceless... I'll make you an offer. A hundred... no, ten thousand, and I'll take your story, along with this legend, off your hands. Ah, of course, the mural, can I also—
+12.24	Nikki: I'm afraid that's not for sale, Mr. Goldsmile! Although, you do make a good point. Now that we've got what we came for, we should head back to find our friend.
+12.25	Goldsmile: But of course. Safe travels!
+12.26	(Obtain Lady Shiyin's Toolbox)
+
+=== STEP 13: Dialogue > Bring the toolbox to Guan Wangzhen
+13.0	(Optional, talk to Goldsmile)
+13.1	Goldsmile: Fantastic, truly fantastic! Not only did I see the secret behind our crown jewel revealed, I also got to hear a centuries-old message. I'm doubly lucky today! Is there anything else you need, dear customer?
+13.2	[Choice] Say goodbye
+13.3	  Nikki: Nothing else for now. We're going back to meet our friend. Goodbye!
+13.4	[Choice] Play the recording again
+13.5	  Nikki: I'd like to hear the message on that Wanxiang Record again. Could you please play it another time?
+13.6	  Young Woman's Voice: Please, no need for a grand farewell... People come and go, such is the way of life. I'm already extremely fortunate to have found a friend in you and to have witnessed this miracle. My only regret is failing to restore that mural.
+13.7	  Young Woman's Voice: I can still recall the moment when I first laid my eyes on the mural. I felt like I was gazing into a world of light and colors, as if I had stumbled upon an eternal beauty like nothing I'd ever seen...
+13.8	  Young Woman's Voice: However, the paint layer of that mural was flaking, its surface curling up like scales. After clearing away the dust, I modified the tools I had into an infusion tube, mixed an adhesive, and attempted to secure the peeling flakes... but the area was difficult to control with precision.
+13.9	  Young Woman's Voice: All I could do at the time is reinforce the rockface and the mural to prevent further deterioration.
+13.10	  Young Woman's Voice: Alas, I've done all I can. It is time for me to leave.
+13.11	  Young Woman's Voice: Before coming here, I was traveling around aimlessly, unaware of my life's purpose. I felt so lost and uncertain about my future. Now, as I leave this place with regret, I can see my life's ambition, clear as day. I want to accomplish so much in the art of mural painting, but I know so little about it...
+13.12	  Young Woman's Voice: ...So I must study!
+13.13	  Young Woman's Voice: I'll surely get better the more I research. After a while, if I can return to this place, I'll come fetch the tools and finish what I started.
+13.14	  Young Woman's Voice: If I cannot return... so be it! Eventually, someone will come who will have what it takes. When that happens, the mural will be restored, and your jaw will drop!
+13.15	  Goldsmile: Such raw, enduring beauty. It's always a pleasure to hear it again! Now that our crown jewel is yours, I'll keep this message from the past in the shop, both as a memento and a priceless, storied treasure!
+13.16	Goldsmile: Careful on your way out! If you wish to listen to the recording again, come visit any time, dear customer!
+13.17	(Talk to Guan Wangzhen)
+13.18	Nikki: Miss Wangzhen! Look what we found!
+13.19	Guan Wangzhen: Huh? Are those... Tools for restoring murals? They look ancient... Where did you find them? They're really well-preserved!
+13.20	Nikki: These were entrusted to a friend by Lady Shiyin. The Shifang Pawnshop's been keeping them all this time, just waiting for someone with the receipt to reclaim them!
+13.21	Guan Wangzhen: So these actually belonged to Lady Shiyin! Wonderful! That means the legend is true... *Cough* Did Lady Shiyin leave any other clues? Will we be able to enter the Mythic Realm simply by restoring the mural, or is there a trick to it?
+13.22	Nikki: Hang on, Miss Wangzhen. About the Mythic Realm...
+13.23	[Choice] Bluntly say the realm is fake
+13.24	  Nikki: From what we heard, I don't think the Mythic Realm ever existed... Lady Shiyin just used "eternal beauty" to describe the mural she loved so much. The legend... isn't real after all.
+13.25	  Guan Wangzhen: It's all... fake?
+13.26	  Nikki: Miss Wangzhen...
+13.27	  Guan Wangzhen: Ah... I worked so hard to swim to the bank and follow the traces of those who came before... Seeing how narrow the cave was and that dusty mural... I felt myself starting to doubt.
+13.28	  Guan Wangzhen: I just never expected to become so obsessed...
+13.29	[Choice] Tactfully say the legend is exaggerated
+13.30	  Nikki: I'm afraid the legend you heard isn't Lady Shiyin's personal experience, but a story created by generations of people who only knew parts of her story...
+13.31	  Guan Wangzhen: ...Miss Nikki? Please continue!
+13.32	  Nikki: Lady Shiyin's message... actually didn't mention any kind of supernatural realm, just a beautiful mural.
+13.33	  Guan Wangzhen: Ah... I worked so hard to swim to the bank and follow the traces of those who came before... Seeing how narrow the cave was and that dusty mural... I felt myself starting to doubt.
+13.34	  Guan Wangzhen: So the Mythic Realm is fake... right? A hoax, a made-up legend, nothing more to it?
+13.35	Guan Wangzhen: How fitting. The answer I've been searching for all my life turned out to be... nothing. All the beauty in this world will eventually fade... an inevitable end.
+13.36	Nikki: Wait a minute... I don't think "eternal beauty" means that something will never fade or gather dust...
+13.37	Nikki: Take this mural and the one you saw as a kid. They're both traces left by people from a thousand years ago... But they're still so incredibly awe-inspiring today to the people who see them!
+13.38	Guan Wangzhen: Painted spirits that have endured a thousand years of erosion, ideas that connect people of today to those of the past...
+13.39	Nikki: That's right. Even after so much time has passed, this mural's beauty still captivates us and everyone who sees it... Doesn't that mean these strokes of the past still live on?
+13.40	Guan Wangzhen: You're... you're absolutely right! How... how could I not see it!
+13.41	Guan Wangzhen: I saw that eroded mural when I was young and felt compelled to pursue eternal beauty... I couldn't comprehend the meaning behind it, but I could tell it would be such a shame for its stunning beauty to be lost in time...
+13.42	Guan Wangzhen: That was when I devoted myself to the craft of pigments and the study of murals. When I saw this mural and Lady Shiyin's notes, I felt like I was carrying her torch, her legacy. How can we let treasures like these sit in the dark, covered in dust? This eternal beauty must be revealed for all to see...
+13.43	Nikki: Exactly! Being eternal doesn't have to mean remaining untouched by time. It can also mean... something maintained through generations. Just look at how well these restoration tools have been preserved!
+13.44	Guan Wangzhen: Right when I turned twenty, when the doctor said I would die, I stumbled upon this place... Maybe fate was leading me here to finish what Lady Shiyin started.
+13.45	Guan Wangzhen: If I can help preserve this mural with my power so that its beauty touches the hearts of future generations... I think I'll have found the eternity I've been searching for after all.
+13.46	Guan Wangzhen: These tools that Lady Shiyin left behind... They might be pretty, but their design is also old.
+13.47	Nikki: So... can you still use them?
+13.48	Guan Wangzhen: I can. The only trouble is controlling the amount of adhesive. It wasn't until about a decade ago that someone found inspiration in a child's toy... a little hand-pump bulb. By fitting such a bulb onto the infusion tube, we'll be able to control the flow with exquisite precision...
+13.49	Guan Wangzhen: I have the modification method written down in one of my notebooks! Let me see...
+13.50	Guan Wangzhen: Strange, it's not here. I took it with me on an outing to search for suitable materials—oh... I remember now. I must've dropped it in the forest near the cave!
+13.51	Nikki: Don't worry! We'll go with you!
+
+=== STEP 14: Dialogue > Search for the lost package with Guan Wangzhen
+14.0	(Approach the marked location)
+14.1	Guan Wangzhen: I remember... Tripping and falling somewhere around here... *cough* Maybe that's when I lost the book... *cough cough*
+14.2	Nikki: Miss Wangzhen! You're coughing harder than you were before... And you look really pale!
+14.3	Guan Wangzhen: I-I'm fine... *cough* ...I'm probably just a little *cough* ...tired from walking so fast.
+14.4	Nikki: Don't push yourself too hard. You should get some more rest. Momo and I will search around, okay?
+14.5	Guan Wangzhen: ...Okay. I'll leave it to you.
+
+=== STEP 15: Dialogue > Blow away the piles of leaves and find the lost package
+15.0	Momo: Achoo! So many dried leaves... Maybe the book is hiding under them. Nikki, why not blow the piles of leaves away?
+15.1	(Optional, talk to Guan Wangshen)
+15.2	Guan Wangzhen: I remember... I tripped and fell somewhere around here... *cough cough* Perhaps I lost the book then...
+15.3	Guan Wangzhen: *cough cough* I... *cough* ...I'll leave it to you...
+15.4	(Optional, blow away the middle pile)
+15.5	Momo: Let's see... There's nothing here, Nikki. Let's try the other leaf piles.
+15.6	(Optional, blow away the pile closest to the Crimson Plum Blossom)
+15.7	Momo: *cough* So dusty! The book isn't here either... Nikki, let's try the other leaf piles!
+15.8	(Blow away the pile closest to the cliff wall)
+15.9	Momo: Nikki, look! Over here... This looks like a book! *cough* It's so... *cough* dusty!
+15.10	Nikki: Maybe all that wind covered it in dust... Let's bring it to Miss Wangzhen!
+15.11	Guan Wangzhen: ...So this... is how it is. I... I should've known...
+15.12	Nikki: Miss Wangzhen! We found the book... Wait, what's in that...
+15.13	Guan Wangzhen: Ah, n-nothing... I'm glad you found it.
+15.14	Guan Wangzhen: As for this... This is the paint I made... Seeing it brought back a few memories.
+15.15	Guan Wangzhen: When I first started learning to make pigments, my hands... weren't strong enough to hold a pestle. I started to get blisters, which popped and formed scabs. Those tore and then...
+15.16	Momo: Ugh... Sounds painful!
+15.17	Guan Wangzhen: My mother would cry and try to get me to stop. She'd say I wasn't just grinding down the ores, but her heart and my own life, too... But... If I'd stopped, I would have gone back to how I was before. That was no way to live.
+15.18	Nikki: I see... So, that must be why you've been rushing to get this done. You're afraid that if you don't, you won't be able to hold your tools or see any colors for much longer...
+15.19	Guan Wangzhen: In the end... it was all for naught. This box of paint has... all dried up.
+15.20	Nikki: Miss Wangzhen... it's fine! We'll make new paint with you after we restore the mural!
+15.21	Guan Wangzhen: Miss Nikki, please don't worry. I... I'm not upset over it.
+15.22	Guan Wangzhen: What a life I've lived... The first half was spent confined to that small courtyard, with my medicine as my only company. Then, I finally saw the mural... That made me yearn for so much more...
+15.23	Guan Wangzhen: I drifted from place to place, searching for the Mythic Realm... The journey was rough but fulfilling.
+15.24	Nikki: As long as you have achieved your dream... I'd say you've had a life well lived.
+15.25	Guan Wangzhen: Indeed. Besides, fate has been... really kind to me.
+15.26	Guan Wangzhen: To think... Right before my end, I got to meet people as kind and compassionate as you. If it weren't for your help... I'm afraid I would still be obsessing over that mural.
+15.27	Momo: Nikki and I are glad to have met you too!
+15.28	Guan Wangzhen: Now that the mural is about to be restored to its former glory, my wish has been fulfilled. I have no regrets. A simple thank you cannot express my gratitude...
+15.29	Nikki: Miss Wangzhen... why are you talking like that?
+15.30	Guan Wangzhen: *cough* I think I just... got really excited knowing that soon... we'll finally get to recolor this mural.
+15.31	Nikki: Then let's finish the tools as soon as we can!
+15.32	Following the method recorded in the book, Guan Wangzhen and Nikki modified the tools.
+
+=== STEP 16: Dialogue > Talk to Guan Wangzhen and help color the mural
+16.0	(Talk to Guan Wangzhen)
+16.1	Guan Wangzhen: It feels like only yesterday that I saw the mural and sailed across the sea... Miss Nikki... Momo... I'm so fortunate to have met you...
+16.2	Guan Wangzhen: With the pigments finally prepared, the mural's rich light and color will once again be revealed to the world...
+16.3	[Choice] Start painting
+16.4	[Choice] Give me a moment
+16.5	  Nikki: Wait a moment please. I'm not ready yet.
+16.6	  Guan Wangzhen: It's fine... I've waited so long for this moment already. *cough*... there's no need to hurry at the last step.
+16.7	(Cutscene starts by completing the mural)
+16.8	  (Light shines from the restored mural. Nikki, Momo, and Guan Wangzhen gaze upon it in wonder.)
+16.9	  Guan Wangzhen: So beautiful...
+16.10	  Nikki: It is...
+16.11	  (Before their eyes, the mural begins to move. A figure from the mural floats in front of Nikki before she notices that Guan Wangzhen has disappeared. Fog surrounds her and Momo as they look around for Guan Wangzhen.)
+16.12	  Nikki: Miss Wangzhen?!
+16.13	  Guan Wangzhen: I fell for colors and this mural... obsessed, until... a kindred spirit... eased my heart... and fulfilled my dream.
+16.14	  Guan Wangzhen: Shining like a rainbow... guiding me home...
+16.15	  Guan Wangzhen: May your life... be like these apsaras... light and free... ethereal... unrestrained.
+16.16	  Guan Wangzhen: Thank you, Nikki... Thank you. I have no regrets.
+16.17	  (The fog disperses and the two find themselves in the cave once again.)
+16.18	(Cutscene ends)
+16.19	Momo: Nikki, what happened to Miss Wangzhen? She just disappeared!
+16.20	Nikki: She said she was obsessed with making paint for the mural. Maybe what we really saw was... A manifestation of her obsession over not being able to restore the mural when she found it?
+16.21	Nikki: No wonder... That must be why the mural was covered in that thick layer of dust, even though she said she'd just finished cleaning most of it!
+16.22	Nikki: The notes she left in the margins, the dried-up paint... She must have found this mural a very long time ago...
+16.23	Momo: How could that be? Then... then she didn't make it past twenty after all...
+16.24	Momo: Does that mean... all her hard work was for nothing?
+16.25	Nikki: I don't think so. This mural... It wouldn't be here without her.
+16.26	Nikki: Miss Wangzhen kept saying that her poor health held her back from achieving all that she wanted to.
+16.27	Nikki: But she managed to travel across the sea and find this lost mural, even though all she had was her childhood inspiration and a legend she didn't know was true or not.
+16.28	Nikki: To restore it and preserve it... So that future generations would get to experience its majesty.
+16.29	Nikki: Miss Wangzhen... is this what you wished for people to see?
+16.30	Momo: Nikki, do you think Miss Wangzhen finally found eternal beauty?
+16.31	Nikki: I think... Nothing in this world is eternal in and of itself. Murals erode. Paint fades. Even legends start to blur after years of retelling them...
+16.32	Nikki: But there have always been people as pure of heart as Miss Wangzhen, who never stop pursuing and preserving what they cherish. That's how beauty endures through generations... Their love makes it eternal.
+16.33	Nikki: Maybe she's part of that Mythic Realm now... Surrounded by vibrant colors and ethereal clouds as she walks through the millennia.
+16.34	Nikki: Miss Wangzhen, I will restore the rest of the mural.
+16.35	Nikki: One day, someone else will stand before it, tracing its lines, guessing its story, dreaming of journeying through a Mythic Realm beyond this wall of stone...

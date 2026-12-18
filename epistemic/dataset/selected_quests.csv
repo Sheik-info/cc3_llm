@@ -1,0 +1,28 @@
+rank,title,version,score,decision,reason,kept_propositions,read_by
+1,Every Tear Remembers,1.7,57,kept,"Several competing accounts about a legend (the Serpent, Alesiya, the shadows) discussed over many steps.",4,agent
+2,The Devotion of Suspect Pieceys,1.10,54,kept,Interrogation quest: suspects' testimonies and alibis are asserted and denied over many steps.,4,agent
+3,Before Dawn Arrives,1.11,45,kept,Investigation of Ms. Glove's past: accusations and competing accounts about the Queen and the orphanage fire.,3,agent
+4,Murder on the Choo-Choo Train,1.10,45,kept,"Investigation of a stolen journal and a stolen suitcase, with several suspects among the guests.",2,agent
+5,The Sorrow Beneath Yin Yuan,1.8,42,kept,"Three village investigations: a theft accusation and denial, an object of unknown origin, a rumour about a missing girl.",4,agent
+6,About Detergents,1.10,38,kept,"Testimonies about where suspects were when hallucinations began, and talk of a possible murder.",4,agent
+7,The Full Moon and the Truth,1.3,36,kept,"Short quest with two characters giving opposite explanations of the same event, and a hypothesis about the moon.",2,agent
+8,"Miss Detective, I Want to Become a Columnist!",1.10,32,kept,"Leon's role is pieced together from gossip, testimony and written notes.",3,agent
+9,"Please, Help Me Find...",2.6,31,kept,"Investigation into Bones's identity and her link to Medael, with reports, hypotheses and accusations.",4,agent
+10,Sin in the Suitcase,1.10,31,kept,Suspicions about who stole the suitcase and who poisoned the detergent; questions about Threadstar today.,4,agent
+11,Behind the Mask,2.2,29,kept,"A rumour about Chroma, fears about Li Dong, and a search for a disguised person among suspects.",4,agent
+12,"Goodbye, Until We Meet Again",2.6,28,kept,Mirina's account of the person she waits for is questioned over several steps.,2,agent
+13,Recitative of Eternal Echoes,1.9,26,kept,"Questions about a theatre troupe, its performers and its director.",4,agent
+14,The Absurd Commissions,2.2,26,kept,Two commissions; a character hides something about her mask.,1,agent
+15,Aria of the Tragic Finale,1.9,23,kept,"The past of a troupe destroyed by a fire, and opposite claims about its performers.",4,agent
+16,Once Upon a Destined Encounter,1.6,23,kept,Claims by a mysterious girl about who she is and where she comes from.,4,agent
+17,Where Do Daisies Grow?,1.2,23,kept,A night visitor to the Exiles Camp: suspicions and opposite opinions about who he is.,3,agent
+18,Who Took My Blings?,2.9,23,kept,Scam investigation with an accusation and a denial.,2,agent
+19,A Magical Night at Summer Camp,2.9,22,kept,"Ghost stories at a camp, a mysterious figure and a manuscript.",4,agent
+20,The Incomplete Moon,2.2,22,kept,"Accusations about who causes the Moonflares, and claims about a curse.",3,agent
+21,A Millennium in Colors,2.2,21,kept,A legend about a mural and the people linked to it.,4,agent
+22,In the Depths of Night,1.3,20,kept,"Rumours about ghosts, a curse and a sealed palace in the ruins.",3,agent
+23,Dreamvale Tales: Fairy Lalabelle & Magic Bottle,1.6,18,kept,Fears that a storybook wizard has come into the real world.,1,agent
+24,Hopes Amid the Bonfire,2.9,18,kept,Doubts about what a professor really said and about his intentions.,3,agent
+25,Incredible Mystery: Puppet House,2.1,17,kept,"A rumour about a Puppet Master in the woods, repeated by several characters.",2,agent
+67,Photo Investigation: The Creepy Ghost Photo,1.7,9,rejected,"Added manually (short ghost-story quest)",,agent
+313,Photo Investigation: Midnight Stories,1.3,1,rejected,Added manually (short ghost-story quest),,agent

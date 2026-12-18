@@ -1,0 +1,376 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) The last commission involves a mysterious package. Something seems off about it, but it must be delivered before Little Jade can be extracted from Momo's body.
+
+=== STEP 1: Dialogue > Deliver the package to the village outside the city
+1.0	(Walk up the path towards the marked location)
+1.1	Momo: This package is pretty mysterious... someone just dropped it off in the middle of the night, offered a lot of coins for us to deliver it to a super remote place...? What if there's something bad in there?
+1.2	Nikki: It is suspicious... but whatever it is, we should still follow the instructions and make sure it's delivered safely.
+1.3	(Cutscene starts by dropping off the package)
+1.4	  (Nikki, Momo, and Little Jade arrive at the delivery location and look around.)
+1.5	  Nikki: Is this it?
+1.6	  Little Jade: Something inside... feels off.
+1.7	  (As Little Jade squirms in discomfort, the package in Nikki's hands shakes.)
+1.8	  Nikki: What was that?
+1.9	  Momo: ...It's coming from inside the box!
+1.10	  Little Jade: It's so painful...
+1.11	  Momo: Is it... is it dangerous?! Nikki, throw it away!
+1.12	  (Nikki throws the package away. It explodes and releases a shockwave that knocks Little Jade away and affects some Chromafaces nearby. As it settles, a Chromaface looks up at the sky.)
+1.13	  Startled Chromaface: The moon... the moon!
+1.14	  (Nikki, Momo, and Little Jade look up at the moon. Part of the moon has been shattered as it flickers from a Moonflare.)
+1.15	(Cutscene ends)
+1.16	Garron: That's right. That shock wave came from here!
+1.17	Serene: It's that human again! The last time the Moonflare happened was when she came to get her token!
+1.18	Flicky: Every time things happen lately, she's right there... very suspicious. Seal off the area and detain the suspect!
+1.19	Garron: Yes, Captain!
+1.20	Nikki: Wait! We didn't do anything! I'm only here to deliver a package from Baiqiao Hall. I promise!
+1.21	Shi Gandang: Miss Nikki?
+1.22	Shi Gandang: Captain, there must be a mistake! There's no way that Miss Nikki is behind this!
+1.23	Shi Gandang: Besides, things like this have happened in the Wanxiang Realm for a while, long before Miss Nikki ever even got here!
+1.24	Flicky: Get out of my way, Shi Gandang. I don't care how many times this happened before. I only care about what's happening now!
+1.25	Flicky: You know what's happening. The group draw is imminent, and the collection of Wanxiang Power cannot be disrupted!
+1.26	Flicky: This human is the only suspect on-site. Guards! Bring her in for questioning!
+1.27	Despite their explanations, Nikki and Momo were taken away by the Chromatic Guards and locked in a mountain cave...
+
+=== STEP 2: Dialogue > Find a way to leave the cell
+2.0	Nikki: We've been... arrested?
+2.1	Momo: Why we were framed, Nikki! Why? None of this makes sense!
+2.2	Momo: That secretive client who never shows up, the package that emits sound waves, and now part of the moon has really exploded...
+2.3	Nikki: Little Jade's reaction to all of this was also pretty strange. It felt like she was affected by whatever was in that package... This has to be connected somehow. But we can't do any more investigating if we're locked up!
+2.4	Shi Gandang: Nikki... Miss Nikki!
+2.5	Nikki: Shi Gandang? Has the case been resolved? Does it have anything to do with us...
+2.6	Shi Gandang: I know you're innocent. You helped my sister, and you're good people. The Chromatic Guards shouldn't imprison good people. I... I'll help you get out.
+2.7	Momo: Whoa, whoa, whoa, whoa! You mean... A prison break?!
+2.8	Shi Gandang: Yes! Just trust me. Once they uncover the truth and realize Miss Nikki isn't the culprit, they won't go after you anymore!
+2.9	Nikki: I hope so. What do we do now?
+2.10	Shi Gandang: There's a hidden opening on the right side of the cave that leads to a cliff outside. Any other Chromaface wouldn't be able to cross it... Ms. Jin said you're incredibly skilled, so I'm confident you can find a way through.
+2.11	Shi Gandang: I'll distract the patrols around here so you can have time to escape! If you can't get out, I'll find another way to help, okay?
+2.12	Nikki: Thank you!
+
+=== STEP 3: Dialogue > Find a way to leave the Jiuhua Penitentiary
+3.0	(Exit the cave cell)
+3.1	Momo: Nikki, there's a familiar presence in the air... Try using the Shadow-Shatter ability to break through its disguise!
+3.2	(Climb onto the main ground)
+3.3	Momo: Ow... ow!
+3.4	Nikki: Momo, are you alright?
+3.5	Momo: My belly hurts... but I'm fine! I don't go down that easily!
+3.6	Little Jade: I'm sorry... this is all my fault...
+3.7	Nikki: Don't say that, Little Jade. Neither of you wanted this to happen. What matters now is getting you two separated as soon as possible.
+3.8	Nikki: With the island under The Dark's curse, more and more Chromafaces are turning to stone... I'm afraid there might be something bigger going on behind the scenes.
+3.9	Momo: And that Character Token has everyone's hands tied. No one can do anything!
+3.10	Nikki: That's why we can't stop here...
+3.11	(If spotted by a Chromatic Guard)
+3.12	Nikki was spotted by the Chromatic Guards. After shaking off her pursuers, she returned to her previous location...
+3.13	(Cutscene starts by reaching the marked location)
+3.14	  (Nikki and Momo run down the path as Chromatic Guards spot and begin to chase after them.)
+3.15	  Anxious Chromatic Guard: They went this way! Go!
+3.16	  (Nikki and Momo cross the bridge, only to run into another group of Chromatic Guards.)
+3.17	  Tan Youyou: Nikki, over here!
+3.18	  Nikki: Tan Youyou?!
+3.19	  (Tan Youyou, now changed out of his float parade outfit, calls out to Nikki from the side of the road.)
+3.20	  Tan Youyou: Come this way!
+3.21	  (Nikki and Momo follow him, narrowly escaping the pursuing Chromatic Guards by jumping across rocky terrain. From the top of a cliff, they look down at a trio of Chromatic Guards.)
+3.22	  Tan Youyou: I'll distract the guard for you. Head into the city.
+3.23	  Tan Youyou: There are a lot of guards in the city, be careful. We'll meet up over there later.
+3.24	  (Tan Youyou jumps down and lands in front of the Chromatic Guards, drawing them away from Nikki and Momo. Nikki surveys the streets of Cai Ye.)
+3.25	  Nikki: Okay... looks like I'll need to disguise myself to sneak through.
+3.26	  Little Jade: Nikki... I can help you!
+3.27	  (Little Jade appears and circles around Nikki, transforming her outfit into Where Wanxiang Weaves Life. Little Jade disappears again and Nikki and Momo leap down and enter the city.)
+3.28	(Cutscene ends)
+
+=== STEP 4: Dialogue > Pass the Chromatic Guard's examination by shapeshifting > Pass the patrolling Chromatic Guard's examination
+4.0	(Optional, approach the patrolling Chromatic Guard without being shapeshifted or with the wrong shapeshift form)
+4.1	Patrolling Chromatic Guard: Stop right there! You! You look like you're up to something suspicious! Come to think of it... Haven't I seen you somewhere before?
+4.2	Momo: This is bad! Nikki, let's get out of here before he remembers!
+4.3	Momo: Looks like we'll need a disguise. Nikki, maybe you should try dressing in a way that makes people trust you more.
+4.4	(Approach the patrolling Chromatic Guard)
+4.5	Patrolling Chromatic Guard: Hm? You there...
+4.6	(If Nikki is using the third shapeshift form)
+4.7	  Nikki: Hello, sir. How can I help you?
+4.8	  Patrolling Chromatic Guard: You look pretty familiar... seeing you somehow feels comforting. Ugh, if I weren't busy hunting down a suspect right now, I'd probably stop to have a good heart-to-heart with you...
+4.9	  Patrolling Chromatic Guard: You calling me "sir" warms my heart, but I shouldn't waste your time. For your own safety, young lady, you'd better leave this area quickly.
+4.10	  (If Nikki is using the fourth shapeshift form)
+4.11	  Nikki: What can I do for you?
+4.12	  Patrolling Chromatic Guard: Uh... nothing! Nothing at all! My apologies! You look so dignified. You must be a pretty important person doing something really... important! Haha... You can't be a suspect!
+4.13	  Patrolling Chromatic Guard: Especially with that dignified look in your eyes, it makes me feel ashamed of myself! Please, carry on with your duties. I'll stand guard right here!
+
+=== STEP 5: Dialogue > Pass the Chromatic Guard's examination by shapeshifting > Pass the strict Chromatic Guard's examination
+5.0	(Approach the vigilant Chromatic Guard without being shapeshifted or with the wrong shapeshift form)
+5.1	Vigilant Chromatic Guard: Jiuhua Bureau inspection... Huh? Those drooping eyes... They look a lot like the suspect's description...
+5.2	Momo: Oh no! Nikki, let's beat it before she's fully convinced!
+5.3	Momo: Looks like we need a new disguise... Nikki, maybe try something that makes your eyes lift up a little higher.
+5.4	(Approach the vigilant Chromatic Guard)
+5.5	Vigilant Chromatic Guard: Jiuhua Bureau inspection. Miss, please stop.
+5.6	(If Nikki is using the first shapeshift form)
+5.7	  Vigilant Chromatic Guard: Jiuhua Bureau inspection. Miss, please stop.
+5.8	Nikki: Oh, the Jiuhua Bureau! Of course I'll cooperate.
+5.9	  Vigilant Chromatic Guard: Looking at the way you carry yourself, Miss, your presence is truly remarkable. Every word and gesture reflects the grace of a float parade leader. You're surely someone of exceptional talent who works diligently day and night, and pays no mind to the petty ruckus of the world outside.
+5.10	  Vigilant Chromatic Guard: Rest assured, Miss. We're doing everything we can to track down the fugitive. You're under our protection now.
+5.11	(If Nikki is using the second shapeshift form)
+5.12	  Nikki: Wow, is this what they call a spot check? Like in a detective story? It's my first time running into one.
+5.13	  Vigilant Chromatic Guard: You've got that curious spark in your eyes... It's impossible to miss. You must be someone who likes exploring. But there's a suspect on the run nearby, so stay safe and away from any dark corners, alright?
+5.14	  Vigilant Chromatic Guard: No need to worry. With the Chromatic Guards here, you'll be safe.
+
+=== STEP 6: Dialogue > Meet with Tan Youyou while hiding your identity using the ability outfit
+6.0	(Cutscene starts by approaching the marked location)
+6.1	  (Nikki, still dressed in Where Wanxiang Weaves Life, and Momo catch their breath at the meetup location.)
+6.2	  Nikki: Phew... We did it!
+6.3	  (Tan Youyou lands on a nearby rooftop and applauds the two, then jumps down to meet them.)
+6.4	  Tan Youyou: Well done!
+6.5	  Nikki: You're not bad yourself!
+6.6	  (Down on the street, two Chromatic Guards pass by and spot the three.)
+6.7	  Pursuing Chromatic Guard: There they are!
+6.8	  Tan Youyou: Oh no... They caught up again, run!
+6.9	  (The three begin running across rooftops and jumping between buildings in the midst of celebratory fireworks with the Chromatic Guards in hot pursuit.)
+6.10	  Pursuing Chromatic Guard: Stop!
+6.11	  (Nikki glances up at the moon and notices that it's undergoing a Moonflare. The Chromatic Guards slow down.)
+6.12	  Flicky: Another Moonflare?!
+6.13	  Astonished Chromatic Guard: So they're not connected to this human?
+6.14	  (Flicky brings a hand to her head in frustration as she thinks about it.)
+6.15	  Flicky: ...Let's go to the new crime scene!
+6.16	  (Nikki, Momo, and Tan Youyou watch the Chromatic Guards leave and return to street level. Sharing a look, the three also return to street level to return to Baiqiao Hall.)
+6.17	(Cutscene ends)
+
+=== STEP 7: Dialogue > Report back to Baiqiao Hall
+7.0	Momo: So are we... cleared now?
+7.1	Tan Youyou: For now, yeah. No idea who that "kind soul" was that helped us out, but at least we've got some time to move.
+7.2	Tan Youyou: So, what's next, Detective Nikki?
+7.3	Nikki: Let's head back to Baiqiao Hall. We need to get Little Jade out of Momo, for his sake, and figure out what's really going on.
+7.4	(Talk to Jin Zhuyu)
+7.5	Jin Zhuyu: Oh, look who finally decided to show up.
+7.6	Nikki: Ms. Jin, about that delivery job...
+7.7	Tan Youyou: Ahem!
+7.8	Tan Youyou: It went perfectly. Smooth as silk, no issues at all!
+7.9	Jin Zhuyu: Hmph. Think you can fool me? I hear news faster than the Chromatic Guards themselves.
+7.10	Jin Zhuyu: Letting you two work off your debt was already a bad deal for me. And then you manage to land yourselves in jail? You really know how to make trouble!
+7.11	Nikki: Heh... so you already knew.
+7.12	Jin Zhuyu: Of course I did! I just got back from paying your fine to the Guards. Do you have any idea how much I shelled out? 8,000,000 coins! Can you believe it?!
+7.13	Jin Zhuyu: And right after I finished paying, I heard you broke out of prison!
+7.14	Momo: W-We've also already been cleared of any suspicion!
+7.15	Jin Zhuyu: Obviously! Otherwise, you'd still be behind bars and not standing in the middle of my shop!
+7.16	Jin Zhuyu: But even if you are cleared, breaking out is still a crime. To smooth things over, I had to pay another big bail fee... out of pocket.
+7.17	Jin Zhuyu: Your previous wages barely cover the commission, but that bail money... you'll need to pay that back separately!
+7.18	Tan Youyou: Money's not a problem. I'll work double. I'll keep up my duties as a float parade leader and help out here too, until it's all paid off. But please, Ms. Jin, help get the jade stone out of Momo first.
+7.19	Jin Zhuyu: Working two jobs at once? You might have some skill, but don't make promises you can't keep.
+7.20	Nikki: Don't worry about that! He can even handle three jobs if need be.
+7.21	Tan Youyou: You really didn't have to say that...
+7.22	Jin Zhuyu: Fine, fine! I'll be reasonable... But if you want to get that jade out, we'll need some special material first.
+7.23	Nikki: What kind of material? Where do we find it?
+7.24	Jin Zhuyu: Kongming Gorge. There's something called an Echowood. Treasure hunters sometimes collect pieces of it and sell them to me.
+7.25	Jin Zhuyu: Its energy resonates with the little jade stone inside your friend. With it, we can use Whimtech to get the stone out safely.
+7.26	Nikki: Echowood? What is it?
+7.27	Jin Zhuyu: It's a massive, troublesome creature... They say when you get close, it fills your head with countless chaotic voices, enough to drive you mad.
+7.28	Tan Youyou: So that's what it was. I saw it last time I visited. I think its sounds might only affect Chromafaces...
+7.29	Jin Zhuyu: Just in case, take this. It'll protect you. You're working for me now, so if something happens to you, I'll have to fill out a workers' compensation form...
+7.30	Tan Youyou: You really think ahead, Ms. Jin. Nikki, I'll keep making us money. Kongming Gorge is all yours. Be careful out there.
+
+=== STEP 8: Dialogue > Ask the Chromaface where the target is
+8.0	(Talk to Zhong)
+8.1	Zhong: Ninety-seven thousand three hundred thirty... ninety-seven thousand three hundred thirty-one... Wait, pause the counting! You've come all the way to Kongming Gorge? You must have a lot of questions and troubles!
+8.2	Zhong: If there's anything I can help with, just say the word! Picking flowers? Climbing trees? Massages? Counting how many rocks there are on Kongming Gorge? Whatever you need, I can do it all!
+8.3	Momo: Huh... That's an... odd list of services...
+8.4	Nikki: Let me guess, your script says "find joy in helping others," right?
+8.5	Zhong: No, no, no. The script I got actually tells me to do nothing and just wander around...
+8.6	Momo: Wait a sec, why does that sound familiar? Ugh, aren't you the one Nightbloom was talking about! So unfair!
+8.7	[Choice] I'm jealous
+8.8	  Nikki: I agree, it sounds really enviable!
+8.9	  Nikki: However, every time you set off on a new journey, you're bound to meet new friends and encounter all sorts of interesting or troublesome things... yet in the end, you always find yourself on the move.
+8.10	[Choice] I'm not jealous
+8.11	  Nikki: Feels like when I try to do nothing, it just makes me more restless... and wandering freely doesn't feel so free anymore.
+8.12	Zhong: Exactly! I hate sitting around doing nothing... It makes me feel so empty inside!
+8.13	Zhong: Only when I'm helping someone do I really feel alive. Even if it's small, I just need to do something!
+8.14	Nikki: Then, can you tell me where to find the Echowood?
+8.15	Zhong: Oh! So you got a Treasure Hunter character. That's not an easy one! You'll need to get close to it and dig up some herbs nearby.
+8.16	Zhong: They say those herbs can cure the curse, though no one knows for sure. Anyway, besides guiding you there, is there anything else you want me to help with?
+8.17	[Choice] I want some Pouch Grass
+8.18	  Zhong: Are you sure there's nothing else you need help with? Nothing at all?
+8.19	  Zhong: Then, take this Pouch Grass! Ugh, let's go...
+8.20	[Choice] Compliment Momo and me
+8.21	  Zhong: Wait, that's it? Just a compliment? Well, you two are just wonderful! The best human and the best kitty. And thanks to you, I finally have something to do again!
+8.22	  Momo: Oh, I agree, but somehow, that didn't really feel like... a compliment?
+8.23	  Nikki: Still, thanks, Zhong.
+8.24	  Zhong: No, really, thank you! Oh, and here... take this Pouch Grass. Keep it safe! Now, let's head to the Echowood!
+8.25	[Choice] Show us the way
+8.26	  Zhong: You've got it! I actually come here from Cai Ye every so often to pick different flowers and herbs, just in case someone needs them someday!
+8.27	  Nikki: You really are an amazing Chromaface! Thank you, Zhong!
+8.28	  Zhong: Huh? I should be thanking you! Come on, I'll take you to the Echowood right now!
+8.29	(Obtain Pouch Grass x1)
+
+=== STEP 9: Dialogue > Follow Zhong to find the Echowood
+9.0	Zhong: It's all because my Character Token says, "wander the mountains and rivers," and Kongming Gorge is the only place that actually has both. I've been stuck here for ages. I've only ever met one treasure hunter, and he didn't even need my help!
+9.1	Zhong: I guess it makes sense. Nightbloom used to hide here and make lanterns. She would toss the lanterns deep into the gorge before the Chromatic Guards could catch her.
+9.2	(Approach Dazzleboom Meadow)
+9.3	Zhong: ...
+9.4	Nikki: Thanks, Zhong. We can take it from here. If you go any further, the Echowood's voice might hurt you.
+9.5	Zhong: If only I were like that new treasure hunter! He doesn't seem bothered by the Echowood's sound at all... Anyway, if you ever need help again, promise you'll remember me!
+9.6	After saying goodbye to Zhong, Nikki followed the direction he'd given and finally arrived at Echowood...
+
+=== STEP 10: Dialogue > Go to the Echowood's location
+10.0	(Approach the Echowood)
+10.1	Little Jade: Don't... sigh...
+10.2	Nikki: What? Who's sighing?
+10.3	Little Jade: Wait, Nikki, Momo! You can't hear that? I think that huge... thing... is talking.
+10.4	Nikki: A what? Isn't it just a tree?
+10.5	Little Jade: They said, "Stone statues."
+10.6	Little Jade: They said, "The Geomancer... to guard a Linlang city, forged stone statues as conduits, channeling the people's... Wanxiang Power... to repel The Dark."
+10.7	Nikki: That's what Tan Youyou found in the ancient records...
+10.8	Little Jade: "The stone statues had no thoughts, no feelings... their shattering meant nothing. But one day, they became aware of pain... their sorrowful cries filling the air."
+10.9	Little Jade: "Chroma heard their cries and gathered the stone statues' fragments. She bound them with amber, then wrapped them in wood and grass. This eased their pain, and thus 'we' were born."
+10.10	Nikki: Those Amberwood Fragments Ms. Jin asked us to find... could they be a way to heal you...?
+10.11	Nikki: Is that why you've been sighing...? It must hurt a lot.
+10.12	Momo: Nikki, we should talk to Ms. Jin. Maybe there's another way to help them!
+10.13	Little Jade: "Amber naturally fuses with other matter, growing and shedding on its own... But the Chromafaces use pickaxes to harvest it, damaging the stone statues."
+10.14	Little Jade: "The lunar rupture left us unable to heal... and lately, a particularly persistent individual has been excavating all the amber. They've even stolen ancient texts..."
+10.15	Momo: Yeesh! Talk about greedy!
+10.16	Little Jade: They say that treasure hunter is a strange one. After mining the amber, he heads deep into Kongming Gorge where no Chromafaces dwell! Do you think we might find him there?
+10.17	Nikki: If we return the "Amberwood Fragments" that were taken, maybe it'll ease their pain?
+10.18	Little Jade: Exactly! They even said they'd share some of the amber from the fragments they collected to say thank-you! With those, I might be able to finally escape from Momo's belly!
+10.19	Nikki: Alright, let's go looking!
+10.20	Little Jade: I heard them say... "Our voices... cause Chromafaces great pain... We share the same origin... We were born of stone statues... Therefore, we are forever bound in agony."
+10.21	Nikki: Wait... you're saying the Chromafaces are also made of stone, like you?
+10.22	Little Jade: *sigh*... I'm sorry, Nikki. They're too tired to speak anymore...
+10.23	Nikki: Then, we have to hurry! Let's find that treasure hunter and return the Echowood's healing amber!
+
+=== STEP 11: Dialogue > Explore the strange outpost
+11.0	Momo: Looks like there's been some Chromaface activity around here. Let's go check it out! Maybe those stolen materials are here!
+11.1	(Investigate and read the Fragmented Ancient Tome)
+11.2	  After the great battle had ended, the city held the New Bloom Festival, and the people celebrated with joy. Yet at that very moment, black clouds loomed over the city, and Dark Essence surged forth... The Geomancer drew upon the strength of the city's inhabitants and wove extraordinary magic...
+11.3	Though The Dark was driven back, its resentment had already taken root, and the curse...
+11.4	(The blank space contains numerous scattered annotations, faintly showing words like "stone statue," "The Dark," and repeated sketches of "curse." The handwriting appears to have been added recently.)
+11.5	Nikki: The Echowood said that the treasure hunter dug up a "text"... Looks like we've found the right place!
+11.6	Nikki: The writing's all scattered, but I can still make out "Dark," "Curse," "Geomancer..." Could this be the ancient text Tan Youyou lost?
+11.7	Momo: We should take it back. Then we can laugh at him about it! Ha!
+11.8	Little Jade: "From all the beings of Linlang, draw upon the power of the Wanxiang..."
+11.9	Nikki: Huh? Where did you see that written, Little Jade?
+11.10	Little Jade: It's... It's right here! Just like your Character Token, Nikki. You can't see it, but I can!
+11.11	Little Jade: It also says "Chromatic Colors... Morning Star... Abyss..." It sounds just like this Whim incantation I've heard before... Hmm...
+11.12	Nikki: Little Jade, are you alright?
+11.13	Little Jade: The sun... It's so bright...
+11.14	Momo: The sun? Uh, Little Jade... That's definitely the moon above us. Nikki, don't tell me there's something wrong with my belly!
+11.15	Nikki: Momo, don't you remember? We also saw a really bright sunny place when we first arrived in the Wanxiang Realm.
+11.16	Nikki: What do you see? Can you describe it to us?
+11.17	Little Jade: I... I can't remember. I don't know where it is... There were so many stone statues... It all felt so familiar...
+11.18	Nikki: It's alright. Let's put this ancient text away for now. We should take it back to Ms. Jin, or maybe one of the Chromafaces can help us read it.
+11.19	(Obtain Tan Youyou's Lost Ancient Book)
+11.20	(Investigate and read My Store of Stratagems)
+11.21	  Stratagem 1: Deceive the Heavens to Cross the Sea
+11.22	There is no sea here, so as long as I hide my Whimtech inside a bundle, the heavens won't see what I'm doing, and surely the moon in the sky would be none the wiser either.
+11.23	However, carrying the bundle myself through Lantern Street is far too conspicuous. It doesn't fit the script, and I would certainly be caught. If only I could ask someone else to deliver the bundle to an empty lot instead...
+11.24	Stratagem 2: Passing off Fake as Genuine
+11.25	After several days of fishing, not a single fish took the bait. It seems adorning my clothes with fish eyes alongside pearls was not what this strategy was meant to imply after all.
+11.26	To avoid being captured, I'll still need to borrow that potion.
+11.27	Stratagem 3: Take Aim with Purpose
+11.28	A good plan should strike its target directly. In other words, since the target is so clear, why not simply shoot it down with a bow and arrow?
+11.29	Postscript: I tried several ways to make the arrow fly farther—none were sufficient. The bow broke.
+11.30	...
+11.31	Final Stratagem: Solar Eclipse
+11.32	First, a sufficient amount of Amberwood Fragments must be extracted to serve as the catalyst for controlling the cauldron...
+11.33	Nikki: "Solar Eclipse..." Hmm? It's not finished. But the Chromafaces told us there have been more Moonflares than usual lately, and that a chunk of the moon went missing during the last incident...
+11.34	(Investigate the bow)
+11.35	Nikki: These bows and arrows are ruined... Looks like they've been used plenty of times, but what would he have been shooting around here?
+
+=== STEP 12: Dialogue > Review the clues with Momo
+12.0	(Start the discussion with Momo)
+12.1	Momo: No matter how much I dig, I can't find any other buried stuff! Nikki, does this camp seem a little strange to you?
+12.2	  Nikki: I'm surprised we can't find anything else around here! This has to be the treasure hunter's base that Echowood told us about... But there's no trace of the Amberwood he was mining.
+12.3	  Nikki: And his notes say, "First, mine sufficient Amberwood Fragments to serve as the catalyst for controlling the cauldron..."
+12.4	[Choice] Strange plan
+12.5	  Nikki: The last line says just that: "Mine sufficient Amberwood Fragments to serve as the catalyst for controlling the cauldron." That's what the treasure hunter has been up to, right?
+12.6	  Nikki: Yet somehow, we haven't found a single piece of Amberwood around here.
+12.7	Momo: Wait... What if he's already carrying out his master plan?! "Solar Eclipse..." That must be why there have been so many Moonflares lately!
+12.8	Little Jade: No! We can't let the moon shatter!
+12.9	Momo: If the moon breaks apart... the Chromafaces in the city will be in grave danger!
+12.10	Nikki: We can't let that happen. We have to stop him! Momo, let's search nearby for any clues left by the treasure hunter.
+
+=== STEP 13: Dialogue > Hide to observe the Chromaface stranger
+13.0	Nikki: There's a Chromaface over there... Quick, hide!
+13.1	(Hide and observe)
+13.2	???: Discern its color and grain, then chisel... If I use that method to read the grain's direction in reverse, it should make the moon chip apart faster!
+13.3	???: *sigh* I asked Baiqiao Hall to deliver the materials for the cauldron to cover my tracks, but it backfired instead. So strange... Those materials shouldn't have exploded without the Amberwood Fragments I collected as a catalyst!
+13.4	???: Harming others is wrong, and harming good people is even worse. If you've done wrong, admit it. If you know your mistake, then correct it... From now on, I'll get my own hands dirty.
+13.5	Nikki: Just like when the package exploded!
+13.6	???: Just one more strike... And the moon will shatter! Then, I'll seal it inside my cauldron!
+13.7	???: If I hadn't read that ancient text, and hadn't entered that strange place... I would've been deceived by Chroma and the moon forever, until I turned back to stone...
+13.8	Nikki: He... he wants to completely devour the moon! We have to stop him!
+13.9	Momo: Rawr!!!
+13.10	Shi Gandang: *gasp*!!!
+13.11	Nikki: Shi Gandang!?
+13.12	Momo: Nikki, I'll hold this guy down with everything I've got! The rest is up to you!
+
+=== STEP 14: Dialogue > Defeat the corrupted monster
+14.0	(After defeating the monster)
+14.1	Shi Gandang: It's okay... I... I can fix this! Maybe my craftsmanship isn't as good as my sister's, but I'll still fix it... I have to fix it!
+14.2	Nikki: Shi Gandang...
+14.3	Shi Gandang: I can fix this. Back when I was a stonemason, when I first tried to sculpt a self-portrait "me," I felt just as lost.
+14.4	Shi Gandang: "Is this really what I look like?" "Should I smile... Maybe cry?" I've finally figured out the hardest sculpture of all... How to carve a "me" that truly looks like me.
+14.5	Shi Gandang: I'm sure I'll find a way to devour the moon, too. If I could just take a bite, Mya could be saved...
+14.6	Nikki: Shi Gandang! Creating an Esseling to devour the moon... How could that possibly save anyone?! The ancient text says to gather the Wanxiang Power to resist The Dark...
+14.7	Shi Gandang: But Nikki, don't you think it's strange? Mya always followed the rules. She lived according to the script... So why did she grow a mask, too?
+14.8	Shi Gandang: Chroma only said the Wanxiang Power could lift the curse, but when did She ever say what the curse truly was?
+14.9	Shi Gandang: It was only after I read that ancient text that I understood. We were stone statues to begin with, and The Dark's curse was life itself. Life gave us consciousness...
+14.10	Nikki: How could life be a curse...?
+14.11	Momo: If that's true, then when Chroma said she would "lift the curse..." she meant she'd turn everyone back into stone?
+14.12	Nikki: But ever since the Moonflares began, the Chromafaces have been getting weaker. That's undeniable... There must still be some truths we haven't uncovered. You can't just devour the moon...
+14.13	Shi Gandang: But Mya can't wait any longer!
+14.14	Shi Gandang: All I know is, when I finished my first sculpture, and when I first got to call her my sister... I was happy.
+14.15	Shi Gandang: Even if we are only stones, I want to live. I want to sculpt my own shape with my own hands... I want to take back our lives from Chroma, mine and Mya's.
+14.16	Shi Gandang: If I can't devour the moon, I'm going to the Jiuhua Pavilion to confront Chroma myself...
+14.17	Nikki: Shi Gandang!
+14.18	Little Jade: He caused the Moonflares... He said Nikki didn't cause them, and that she was a good person, so... doesn't that make him the bad guy? Shouldn't he be stopped?
+14.19	Little Jade: But, he's shining too...
+14.20	Nikki: We need to find out the truth before we decide what to do.
+14.21	Nikki: We've never even seen Chroma's true form. We've only ever heard about Her. She isn't going to be easy for Shi Gandang to find.
+14.22	Nikki: Before then, we need to bring the materials back and perform the operation. Then we can get Little Jade out of Momo's belly. That's the priority.
+14.23	Momo: Yeah! Luckily, everything he dug up was spit out by the cauldron! Let's return these Amberwood Fragments to the Echowood, and have them separate everything!
+14.24	(Obtain Amberwood Fragment)
+
+=== STEP 15: Dialogue > Return to the Echowood
+15.0	(Approach the platform in front of the Echowood)
+15.1	Little Jade: These fragments of broken amber... They say, "Thank you, Nikki!"
+15.2	Nikki: I'm just glad they're recovering. Momo and I owe them thanks, too!
+15.3	Little Jade: It's as if... some new memories have awakened within them.
+15.4	Nikki: Do they remember anything about the curse? Maybe they know if it's true... That life itself is the curse?
+15.5	Little Jade: Hmm... All they can remember is Chroma once saying, "The Wanxiang Power springs from life."
+15.6	Momo: Wait a minute... I'm confused. One side says that The Dark's curse is life itself, and the other side says that the power that lifts the curse comes from life... Somebody's gotta be wrong here!
+15.7	Little Jade: That question seems hard for them to answer, because their lives aren't whole.
+15.8	Little Jade: Their bodies were destroyed, so they can't even comprehend the vastness of heaven and earth. Their minds are so fragmented that they don't even understand how time passes...
+15.9	Little Jade: Chroma said, "They can perceive the Wanxiang, but they cannot give birth to the Wanxiang Power..."
+15.10	Momo: Wahhh, even I can sense how much they're hurting...
+15.11	Nikki: I think I understand why "life is the curse" now. The Dark gave the statues life, but trapped them within their stone forms...
+15.12	Nikki: The true curse isn't life itself. It's the pain of being alive, yet unable to grow. It is the struggle against stillness. They've been imprisoned here this entire time, unable to make their voices heard by other Chromafaces. They must be in so much pain.
+15.13	Little Jade: No... not anymore. Chroma has already repaired them, and you healed their new wounds. They're not in pain anymore.
+15.14	Nikki: But, pain and suffering aren't the same thing...
+15.15	Little Jade: They've been growing all along, Nikki. The worn straw sandals, the broken pickaxe, the fragments of masks used to pray for their loved ones... the lanterns blown away by the mind and shattered statues...
+15.16	Little Jade: Amber wraps around these things. So, "we are also the memories of those who came and went."
+15.17	Nikki: Ah! Is that what it means to "perceive the Wanxiang?"
+15.18	Little Jade: Nikki, they say, "We remember you, like the stars in the night sky... Those marks of healing are yours alone."
+15.19	Nikki: And I'll remember you too... I'm glad we met.
+15.20	Nikki: Now that we've healed our friend here, we've just got one more surgery to perform. Momo, let's bring all these materials back to Baiqiao Hall.
+15.21	(Obtain Amber)
+
+=== STEP 16: Dialogue > Return to Baiqiao Hall
+16.0	(Talk to Jin Zhuyu)
+16.1	Jin Zhuyu: With a capable assistant like you, Baiqiao Hall is bound to become the biggest business in Cai Ye... Too bad the Banquet of Bliss is just around the corner. Let's focus on the surgery first, shall we?
+16.2	Jin Zhuyu leads Momo into a back room. Meanwhile, Tan Youyou arrives at the door of Baiqiao Hall, and the two exchange info...
+16.3	Nikki: There's news about Li Dong?! That's amazing!
+16.4	Tan Youyou: Yes! If what you say is true, Shi Gandang's plan was foiled, and the Wanxiang Realm is safe, for now. We'll be able to uncover the whole truth once we find Li Dong.
+16.5	Momo: You've lived in my belly for so long, and I haven't even charged you BBQ rent! Ahh, Nikki!
+16.6	Nikki: Momo, you're okay! That's great news! Thank goodness for Ms. Jin's miracle hands and the money we earned.
+16.7	Jin Zhuyu: Keep that up and I'll report you to the Chromatic Guards for profit!
+16.8	Nikki: Ahem... Speaking of the Chromatic Guards... In Kongming Gorge, we found the true culprit behind the Moonflares... Shi Gandang! We should report him to the guards and have him kept under surveillance...
+16.9	Momo: W-What?! Another Moonflare?!
+16.10	Little Jade: Ugh... It hurts... so much... I want to go home... I don't want this...
+16.11	Momo: Why do you look so miserable? No, don't tell me, don't tell me... It's because you don't have my belly to protect you!
+16.12	Nikki: Or maybe... this Moonflare isn't like the ones before. Ms. Jin, is there any way we can get to the Jiuhua Pavilion?
+16.13	Nikki: Shi Gandang claims he's going there to confront Chroma himself. Maybe he's behind this new Moonflare... Or maybe something really has happened to Chroma!
+16.14	Jin Zhuyu: You want to go to the Jiuhua Pavilion? I swear, that's nothing but a losing gamble. Still... Chroma's been missing for a while. They say She only appears during the Banquet of Bliss.
+16.15	Jin Zhuyu: And besides, your friend is there too.
+16.16	Nikki: Li Dong... Has he also grown a mask?
+16.17	Tan Youyou: He used to be the type who could throw an entire street into chaos, but ever since he came to the Wanxiang Realm, he's vanished without a trace. I'd already suspected as much.
+16.18	Jin Zhuyu: Hmph... Even though this trip will cost more than it earns, I'll take the job anyway.
+16.19	Jin Zhuyu: For centuries, we feared being trapped in these stone bodies, waiting for this very full moon. No matter how afraid we are, this has to come to an end somehow.
+16.20	Jin Zhuyu: Nikki, this mess is all our fault. We shouldn't have dragged you into all of this. And yet, you stepped in with both skill and kindness... If you're still willing, I would like to lend a hand!
+16.21	Nikki: Thank you, Ms. Jin! Actually... I feel like something has been drawing me to the Wanxiang Realm for a long time. You're right, this is a mess... But, because of you, Nightbloom, and Mya, I've truly come to understand...
+16.22	Nikki: So, it's not just for everyone else. I want to find out the truth for myself.
+16.23	Tan Youyou: And me! You'll need a helper. You can't leave me behind!
+16.24	Jin Zhuyu: Good! Then, when the Banquet of Bliss begins in a while, the floats from the Jiuhua Pavilion will come to pick up the newly masked Chromafaces. When that time comes, return to Baiqiao Hall. I'll have everything ready.

@@ -1,0 +1,290 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) Join group chats, grab red packets. Pay Bling, get merch? Elderwood Forest's anti-scam campaign can't wait. Your Excellency, strike hard!
+
+=== STEP 1: Dialogue > Learn about Chagaga and Chiagaga's club
+1.0	(Talk to Chagaga and Chiagaga)
+1.1	Nikki: We could hear the excitement from way over there! Are you promoting a club?
+1.2	Chagaga: Wow! It's the Saintess and His Meowliness! You're just in time! Come on over and take a look! We're doing a recruitment drive for the Chit-Chat Shroomling Club!
+1.3	Nikki: Chit-Chat... So, what's your club all about?
+1.4	Chiagaga: My sister, Chagaga, and I have pooled everything we know and distilled it into two shroomtastic gossip "how to" guides:
+1.5	Chagaga: "Intel Gathering" helps you stay sharp-eyed and keeps your gossip 100% legit!
+1.6	Chiagaga: "The Art of Conversation" helps you sweet-talk like a pro, and keeps the gossip flowing!
+1.7	Momo: That sounds impressive... But it's like you're just teaching others how to gossip and spread rumors!
+1.8	Chagaga: No, no, no, Your Meowliness, that's not it at all! The art of gossip is vast and profound!
+1.9	Chiagaga: My sister and I have decided to dedicate our lives to the infinite pursuit of gossip. And trust us, to do this right, you need real skill!
+1.10	Chagaga: Take "The Art of Conversation" for instance... it teaches you the art of picking exactly the right words for any occasion.
+1.11	Chiagaga: Don't worry if you get tongue-tied from time to time, Your Meowliness. Once you've read this, you'll be able to speak with shroomy finesse and charm!
+1.12	Chagaga: How about you, Your Excellency? Would you like to try putting "The Art of Conversation" into practice? After all, theory without practice is just talk!
+
+=== STEP 2: Dialogue > Talk with Chiagaga and simulate practicing "The Art of Conversation"
+2.0	(Talk to Chiagaga)
+2.1	Chiagaga: Are you ready, Your Excellency?
+2.2	[Choice] I'm ready
+2.3	  (Proceed to quiz)
+2.4	[Choice] Maybe later
+2.5	  Chiagaga: Take your time! Chagaga and I will be right here trying to get the word out about our club. Come find us when you're ready!
+2.6	Chiagaga: Imagine this: you want to invite a shy Shroomling to a tea party, but they keep hesitating. You would...
+2.7	[Choice] Appeal to their interests
+2.8	  Nikki: I heard they'll be serving your famous Shroomberry Balls at this tea party, and everyone's been dying to meet the genius who makes them!
+2.9	  Chiagaga: Leading with one of their strengths, taking the pressure off, and giving them something to look forward to... Now that's a shroom-tastically perfect invitation!
+2.10	[Choice] Take a step back
+2.11	  Nikki: Don't worry, there's no pressure! Just come sit with us for a little while. If it's not your thing, you can slip out whenever you want.
+2.12	  Chagaga: Giving them a sense of security and an easy exit takes all the pressure off. That's a smart way to extend an invitation.
+2.13	[Choice] Take matters into your own hands
+2.14	  Nikki: Stop overthinking it! I already told everyone you'd be there. They're all waiting for you! Come on, let's go!
+2.15	  Momo: W-Wait! Isn't that a bit too aggressive? It might scare them right out the door!
+2.16	Chiagaga: Your friend excitedly shares their newest doodle with you. It's... very abstract, to say the least. They're looking at you with wide, expectant eyes, hoping for feedback. You would...
+2.17	[Choice] Shift the focus
+2.18	  Nikki: Look at all those bold colors! What's the story behind this piece?
+2.19	  Chiagaga: Nice! Cleverly avoiding any direct criticism of the actual piece, and instead focusing on the creative process and their intent—that encourages them to keep sharing!
+2.20	[Choice] Gently offer some advice
+2.21	  Nikki: Hmm... It's definitely creative! Maybe next time you could try making the lines a little sharper?
+2.22	  Chagaga: Leading with a compliment, then following up with something concrete to work on—now that's how you give honest feedback.
+2.23	[Choice] Be very direct
+2.24	  Nikki: What even is this? I can't make heads or tails of it. Did a snail just crawl across it or something?
+2.25	  Momo: No way! That's way too harsh! You might just snuff out their creative spark for good!
+2.26	Chiagaga: Imagine this: His Meowliness comes back after clearly being chased all over the town by an Esseling, but swears he took on ten of them single-handedly. You would...
+2.27	[Choice] Smooth it over
+2.28	  Nikki: Don't worry about it, Momo! We'll train together, and eventually you'll be able to take on a hundred of them all by yourself!
+2.29	  Momo: Hehe, I guess I still have a lot to learn... Hold on. HOLD ON. What kind of scenario is this?! As if I would ever be chased around by ONE lousy Esseling!
+2.30	[Choice] Play along
+2.31	  Nikki: Wow, you're amazing, Momo! Truly the bravest warrior in all of Miraland!
+2.32	  Momo: You're pouring it on a little thick, aren't you... Hold on. HOLD ON. What kind of scenario is this?! As if I would ever be chased around by ONE lousy Esseling!
+2.33	[Choice] Call him out
+2.34	  Nikki: Huh? I could've sworn I heard someone crying for help in the distance... Was that my imagination?
+2.35	  Momo: Ouch! That was really cold, Nikki... Hold on. HOLD ON. What kind of scenario is this?! As if I would ever be chased around by ONE lousy Esseling!
+2.36	(If Nikki chose "Appeal to their interests," "Shift the focus," and "Smooth it over")
+2.37	  Chiagaga: Your Excellency, you are truly a once-in-a-century... no, a once-in-a-millennium master of the art of conversation!
+2.38	(If Nikki didn't choose all three of "Appeal to their interests," "Shift the focus," and "Smooth it over")
+2.39	  Chiagaga: Hmm, not bad... Pretty average, though. Still, it's more than enough for chatting with His Meowliness, who possesses zero tact!
+2.40	(If Nikki chose "Take matters into your own hands," "Be very direct," and "Call him out")
+2.41	  Chiagaga: We've found the perfect candidate for "The Art of Conversation"! Ahem, we promise we won't use your answers as examples of what NOT to do...
+2.42	Momo: Okay, okay, okay! I get what "The Art of Conversation" is all about! But what about "Intel Gathering"? Are we talking stealth missions? Stakeouts? Or Interrogations?!
+2.43	Chagaga: Nope, none of the above! True intel gathering means becoming one with the environment itself and picking up key information without anyone even noticing. That means having sharp ears and graceful moves!
+2.44	Chiagaga: Wait for the perfect moment, then naturally approach your target. And remember—angle is everything! Chatting face-to-face only gets you surface-level info, but approaching them from behind... you'd be surprised what you can pick up!
+2.45	Chagaga: Don't worry, Your Excellency! All the Shroomlings chatting away in the area? They're all volunteers from our club. Gossip is our shared passion!
+2.46	Chiagaga: It's time to put your skills to the test. Try approaching the Shroomlings from behind and see what intel you can pick up!
+
+=== STEP 3: Dialogue > Gather some intel behind the Shroomling's back
+3.0	Momo: Shh... Over there, those Shroomlings. Nikki, let's approach them from behind and see what they're saying.
+3.1	(Optional, talk to Chiagaga and Chagaga)
+3.2	Chiagaga: I just know you'll come back with a mountain of intel, Your Excellency! I'm already on the edge of my seat waiting for some jaw-dropping gossip!
+3.3	Chagaga: Remember, this isn't an interrogation! Act natural, be careful, and listen quietly from behind.
+3.4	(Optional, try to listen in on the red Shroomling and the orange Shroomling from the front)
+3.5	Gossip-Spreading Shroomling: Ahem... Gotta say, the sunshine at the camp these past few days has been wonderful. My shroomcap's opened right up!
+3.6	Gossip-Gathering Shroomling: Right? Oh, hey, now that you mention it, your shroomcap really is something else! Haha...
+3.7	Momo: Nikki, this isn't getting us anywhere. Let's try approaching them from behind and listening in.
+3.8	(Listen in on the red Shroomling and the orange Shroomling from behind)
+3.9	Gossip-Spreading Shroomling: Everyone says hugging the Shroomling King brings good luck. Also, I heard that if you can jump on his Shroomcap, your luck doubles!
+3.10	Gossip-Gathering Shroomling: Really? But how would you even get up that high...
+3.11	Gossip-Spreading Shroomling: How about we give it a try the next time he goes for a bath?
+3.12	Momo: Nikki, should we give it a try too? No, wait, focus! We didn't hear anything important. Let's try somewhere else.
+3.13	(Optional, listen in on the two red Shroomlings from the front)
+3.14	Saintess-Worshipping Shroomling: So this is the legendary summer camp! I feel like I could learn so much here...
+3.15	Saintess-Supporting Shroomling: It's a shame there's no club dedicated to learning everything there is to know about the Saintess... Like, what's her favorite food? What does she like to drink?
+3.16	Saintess-Worshipping Shroomling: Right?! If only they'd start a club dedicated to the Saintess at summer camp!
+3.17	Momo: Nikki, this isn't getting us anywhere. Let's try approaching them from behind and listening in.
+3.18	(Listen in on the two red Shroomlings from behind)
+3.19	Saintess-Supporting Shroomling: Phew... I stayed up all night yesterday and gathered a whole bag of sparkling Blings by the river! The Saintess will be so happy!
+3.20	Saintess-Worshipping Shroomling: Well... I'm not very good at collecting stuff. I only gathered a small bag of Blings, but for the sake of the Saintess, I'll keep trying!
+3.21	Saintess-Supporting Shroomling: The Saintess said that if we can bring her enough Blings, she'll save us a spot at the summer camp! Not only that, we'd even have a chance to get a limited-edition autograph. I can't wait!
+3.22	Momo: Nikki, this "Saintess" they're talking about... that's not you, is it? Since when did you ever tell anyone to collect Blings for you? Something's off. Let's go find out what's going on!
+3.23	Nikki: Excuse me, I was just passing by and overheard you saying... something about offering Blings to the Saintess? What's that about?
+3.24	Saintess-Supporting Shroomling: What?! How did that information get out?! Hold on... don't tell me you want to join the Saintess Fan Club and support her as well?
+3.25	Saintess-Supporting Shroomling: I mean... it's natural for a Shroomling to become a fan of Her Excellency, but that does mean there's somebody else to compete with for the limited-edition autograph...
+3.26	Saintess-Worshipping Shroomling: Wait a second... is it just me, or has anybody ever told you that you look exactly like... the Saintess?!
+3.27	Momo: Or... could it possibly be that she actually IS the "Saintess" you've been going on about this whole time?
+3.28	Saintess-Worshipping Shroomling: Oh my shrooms! Tell me this isn't a dream...
+3.29	Saintess-Supporting Shroomling: Don't worry, Your Excellency! We've been working very hard collecting Blings just like you asked us to!
+3.30	Nikki: Wait... I asked you to?
+3.31	Saintess-Supporting Shroomling: It's what you said in the Pear-Pal group chat! Collect enough Blings, hand them over to you, and we get priority access to summer camp, plus a shot at a limited-edition autograph!
+3.32	Saintess-Supporting Shroomling: Look, Your Excellency, we've collected so many Blings! Please, take them.
+3.33	Momo: Hold on! Nikki would never say something like that! You're definitely being tricked!
+3.34	Saintess-Supporting Shroomling: Tricked? B-But we worked so hard to collect all these Blings...
+3.35	Saintess-Worshipping Shroomling: Think about it though... the "Saintess" in the group chat said she's been very busy lately and could only communicate with us via Pear-Pal. But the actual Saintess is right here...
+3.36	Nikki: Summer camp has always been free and open to everyone. I've never created any fan club group chat, and I would never ask anyone to collect Blings on my behalf.
+3.37	Nikki: That means the "Saintess" who created that group chat is a scammer pretending to be me!
+3.38	Momo: Nobody drags Nikki's name through the mud and gets away with it! Quick, before this scammer can delete their account and disappear, add Nikki to the Pear-Pal group! We're going to deal with this "fake Saintess" ourselves!
+3.39	Saintess-Supporting Shroomling: The "Saintess"... is a scammer? Oh my! Sorry, that came out all wrong. Hold on, Your Excellency, let me add you to the chat group right now!
+3.40	Saintess-Worshipping Shroomling: They... they're gone! Did the "Saintess" just... vanish into thin air?!
+3.41	Saintess-Supporting Shroomling: So... all those Blings I worked so hard to collect... and the Saintess's autograph... it's all just... gone? Just like that...?
+3.42	Saintess-Worshipping Shroomling: *sob* It was all a scam! A scam! I knew something was off... How could the Saintess possibly spend all day in a group chat asking for stuff?! I just wanted to help the Saintess so badly that I ignored all the warning signs...
+3.43	Nikki: Listen to me, don't lose hope yet! We'll figure out a way to get those Blings back. Now think... did any of you ever see this scammer around? Is there anything you can remember about what they look like?
+3.44	Saintess-Worshipping Shroomling: No... they never showed their face. We couldn't tell you the first thing about them.
+3.45	Saintess-Supporting Shroomling: However, in the group chat, they did tell us to take a boat to Shell Island and drop off the Blings there. They said that was the only way to prove our devotion to the Saintess!
+3.46	Nikki: Shell Island? That must mean they're around there somewhere.
+3.47	Momo: That's right. No matter how sneaky this scammer is, they're no match for the dynamic duo of Nikki and Momo. Looks like that guide by Chagaga and Chiagaga really paid off. Now, let's head over to Shell Island and put a stop to this scammer once and for all!
+3.48	Momo: First we'll use "Intel Gathering" to uncover important clues, then we'll use "The Art of Conversation" to get them talking and expose their true identity!
+
+=== STEP 4: Dialogue > Go to Shell Island and ask around for clues about the scammer
+4.0	(Optional, talk to the Saintess-worshipping Shroomlings)
+4.1	Saintess-Worshipping Shroomling: I just... I still can't believe it! How could the "Saintess" have been a scammer this whole time...
+4.2	Saintess-Supporting Shroomling: Trying to impersonate someone as perfect as the Saintess? What is this world coming to?
+4.3	(Investigate the papers)
+4.4	  MM/DD – Income: 50 Blings
+4.5	Such a remote place. If I hadn't been sentenced to ten years in prison back in Cicia, I would never have fled here.
+4.6	But every cloud has a silver lining—the Shroomlings here are incredibly naive. I heard they worship a human called the "Saintess." I randomly sent out a message saying, "I am the Saintess. Give me 50 Blings, and I'll bless you to grow taller than Elderwood Trees," and a Shroomling actually transferred the money instantly. This is way too easy! I heard these Shroomlings are hosting some kind of summer camp soon. Saintess bless me, my chance to strike it rich has arrived!
+4.7	MM/DD – Income: 500 Blings
+4.8	I didn't expect things to go so smoothly. I changed my name and profile picture to "Her Excellency" and started a group chat, and the Shroomlings completely mistook me for the real deal. Not only do they speak to me with absolute reverence, but they also hand over their Blings without a second thought. These Shroomlings are such idiots, and their pockets are deep!
+4.9	MM/DD – Income: 0 Blings
+4.10	Almost got exposed! A Shroomling actually wanted to challenge me to a styling duel. I quickly made up an excuse and kicked them out of the group chat.
+4.11	MM/DD – Income: 10,000 Blings
+4.12	I made a fortune selling summer camp tickets and fake autographs. But, being "Her Excellency" actually feels pretty good. I wonder how she managed to trick these Shroomlings out of so much genuine devotion...
+4.13	Momo: That's awful! This guy didn't just trick the Shroomlings out of their Blings; he even toyed with their feelings. Nikki, we have to teach him a lesson!
+4.14	(Obtain The "Saintess's" Ledger)
+4.15	(Talk to the photo-loving adventurer)
+4.16	Photo-Loving Adventurer: Eyes on the camera! Yes, that's perfect! Oh, Shroomlings are truly the most adorable creatures in the world!
+4.17	Nikki: Hi there, sorry to interrupt. Since you've been taking photos here, have you happened to notice anyone acting suspicious nearby?
+4.18	Momo: You know, the type! The kind that sneaks around using fake identities to con innocent Shroomlings out of their hard-earned Blings!
+4.19	Photo-Loving Adventurer: What?! You mean a scammer?! Someone is actually out there conning these sweet, innocent little Shroomlings?! That's absolutely unforgivable!
+4.20	Nikki: I agree. That's why we can't let them get away with this. So, have you seen anyone suspicious?
+4.21	Photo-Loving Adventurer: Well, to be honest... I've been so captivated by the Shroomlings' charm that I literally haven't taken my eyes off of them...
+4.22	Photo-Loving Adventurer: Wait! I may not have noticed anything, but my camera captured everything that happened around me!
+4.23	[Choice] Investigate the photo
+4.24	  (Begin photo investigation)
+4.25	[Choice] Maybe later
+4.26	Photo-Loving Adventurer: This is the one I just took...
+4.27	(If picking the wrong spot)
+4.28	Photo-Loving Adventurer: There doesn't seem to be anything unusual here.
+4.29	Photo-Loving Adventurer: Nothing suspicious about this one.
+4.30	(If leaving the photo investigation)
+4.31	Photo-Loving Adventurer: Giving up already?
+4.32	(After picking the right spot)
+4.33	Photo-Loving Adventurer: This person definitely looks shady.
+4.34	(After completing the photo investigation)
+4.35	Photo-Loving Adventurer: I can't believe I actually caught the scammer on camera... Looking more closely, he was definitely watching the Shroomlings who had just arrived on the island. Very suspicious behavior.
+4.36	Photo-Loving Adventurer: This is an important clue. Please, take the photo. Use it as evidence.
+4.37	Photo-Loving Adventurer: Oh, those poor little Shroomlings, tricked so mercilessly... If only I could heal their broken hearts!
+4.38	Nikki: Thank you so much! This photo is a huge breakthrough. We'll take it from here!
+4.39	(Obtain Photo of a Suspicious Figure)
+4.40	(Optional, talk to the photo-loving adventurer again)
+4.41	Photo-Loving Adventurer: I hope you bring that scammer to justice soon... Honestly, how could anyone scam a Shroomling? They're just too adorable...
+4.42	(Talk to the stubborn Grannyshroom)
+4.43	Stubborn Grannyshroom: 98, 99... Just a few more and I'll be able to get that limited-edition autograph from the Saintess!
+4.44	Momo: It's a good thing you're still a few Blings short. Otherwise you'd have nothing left at all.
+4.45	Nikki: Excuse me, did you also see the message in the Pear-Pal group about giving Blings to the "Saintess" in exchange for summer camp admission and an autograph?
+4.46	Stubborn Grannyshroom: Hold on a second... how do you know about that? Why are you even asking?! You'd better not be eyeing my Blings! Go away! I'll only give my Blings to the Saintess's official envoy!
+4.47	Momo: Granny, listen to me, you're being scammed! The "Saintess" in that group chat is an imposter! The real Saintess is right here in front of you!
+4.48	Stubborn Grannyshroom: Nonsense! They gave me a receipt! You're the scammer! Both of you are scammers!
+4.49	Momo: Huh? How did we suddenly become the bad guys? The Saintess is standing right in front of you, and you don't even know it. Nikki, good thing we just read up on "The Art of Conversation." There must be a way to get through to her!
+4.50	[Choice] Raise your voice and repeat yourself
+4.51	  Nikki: Granny, the "Saintess" in that group chat is an imposter!
+4.52	Take a closer look at me... Don't I look familiar to you at all?
+4.53	  Stubborn Grannyshroom: Just because my Shroomling-eyes aren't what they used to be doesn't mean I'm stupid! I don't care if I can't see or hear clearly. I won't be fooled so easily!
+4.54	  Momo: Nikki... I don't think we're getting through to her. Maybe we should try something else?
+4.55	[Choice] Put "The Art of Conversation" to work
+4.56	Nikki: Please don't misunderstand. Seeing how carefully you were counting your Blings, I can tell every single one of them was hard-earned.
+4.57	Nikki: That's a very precious thing, and it shouldn't be taken advantage of or exploited by anyone.
+4.58	Nikki: If I were really a scammer as you say, think about it... what would I want most right now?
+4.59	Stubborn Grannyshroom: To trick me out of my Blings?
+4.60	Nikki: Exactly. But I haven't asked you for a single Bling. In fact, I'm telling you to keep them safe. Meanwhile, that person in the group chat has been urging you to hand over your Blings as fast as possible, right?
+4.61	Nikki: A scammer desperately wants your Blings. Someone who actually cares about you would tell you to keep them safe.
+4.62	Nikki: You've lived a long time and had plenty of life experiences. So tell me... which one of us is acting like the scammer here?
+4.63	Stubborn Grannyshroom: By the Mothershroom! Was I really being scammed this whole time?! Then that means you're... the real Saintess and His Meowliness?! Oh, what a silly shroom I've been!
+4.64	Nikki: Don't worry, Granny. Everything's going to be okay. What matters is that you know the truth, and your Blings are still safe and sound.
+4.65	Momo: Leave the rest to us. We'll make sure this scammer gets what's coming to him!
+4.66	Stubborn Grannyshroom: Good! Don't let that good-for-nothing get off so easily! Ahem... Your Excellency, if I may, even an old Shroomling like me can be of help.
+4.67	Stubborn Grannyshroom: The Saintess's envoy... No, that scammer! He actually messaged me on my Pear-Pal by the name of Skymo.
+4.68	Stubborn Grannyshroom: He said if I could scrape together a few more Blings, he'd give me that limited-edition autograph.
+4.69	Stubborn Grannyshroom: We are to meet after midnight, under the streetlamp by the elevator on Shell Island.
+4.70	Momo: Perfect, now we've got a time and a place! Nikki, the second that scammer shows up, let's "introduce" ourselves, shall we?
+4.71	Stubborn Grannyshroom: Listen closely, Your Excellency. The passphrase is... "Shimmering Blings, For the Saintess!" That scammer is slippery and won't show unless you get it exactly right. Not a single word can be incorrect!
+4.72	Stubborn Grannyshroom: Also, this is the "receipt" Skymo left me the first time he collected my Blings.
+4.73	Stubborn Grannyshroom: Honestly, I can't make heads or tails of all the squiggles on it, but maybe... it could be used as evidence to prove he scammed us out of our Blings?
+4.74	Nikki: This is going to be a huge help going forward. Thank you so much, Granny, for sharing all of this with us.
+4.75	Stubborn Grannyshroom: I'm going to contact the guards right now. Tonight, we'll all be there when you catch the scammer! Please, be careful, Your Excellency!
+4.76	(Obtain Grannyshroom's Testimony and Receipt from the "Saintess")
+4.77	(Optional, talk to the stubborn Grannyshroom again)
+4.78	Stubborn Grannyshroom: I'm such a foolish old Shroomling...
+4.79	Stubborn Grannyshroom: Your Excellency, we'll all be there. Tonight, after midnight, we'll put an end to that scammer once and for all!
+
+=== STEP 5: Dialogue > Go to the location at night to ambush the scammer (00:00-03:59)
+5.0	Momo: That should be enough evidence! Nikki, let's hide near the streetlamp and wait for that scammer to walk into our trap!
+5.1	(Wait at the ambush spot)
+5.2	Momo: Nikki, remember what Granny said? The scammer won't show unless he hears the correct passphrase. Let's give it a try!
+5.3	[Choice] Sweet Shroomberries...
+5.4	  Nikki: Sweet Shroomberries...
+5.5	  Momo: That doesn't seem to be right. Nothing's happening...
+5.6	[Choice] Shimmering Blings...
+5.7	Nikki: Shimmering Blings...
+5.8	Momo: Nikki, look! I think there's somebody over there.
+5.9	???: For the Saintess!
+5.10	After hearing the correct passphrase, the scammer stepped out from the shadows, only to be surrounded by Nikki, Momo, and a bevy of guards.
+5.11	Nikki & Momo: We caught you!
+5.12	Skymo: W-Wait, who are you?! What do you want from me?!
+5.13	Nikki: Funny how you had no problem pretending to be the "Saintess" all this time, but now you suddenly can't tell who's standing in front of you?
+5.14	Momo: The one and only Saintess and His Meowliness, in the flesh! The jig's up, scammer. You're going down!
+5.15	Skymo: I-I don't know of any Saintess or His Meowliness! I'm warning you, stop making such baseless accusations!
+
+=== STEP 6: Dialogue > Expose the liar
+6.0	(Talk to the liar)
+6.1	Nikki: There's nowhere for you to run, scammer. We have all the evidence we need. It's over.
+6.2	[Choice] Start questioning
+6.3	  (Begin interrogation)
+6.4	[Choice] Wait a moment
+6.5	Nikki: Talk. What have you been up to on Shell Island? How many Shroomlings have you scammed out of their Blings?
+6.6	Skymo: Scammed?! Me?! I have no idea what you're talking about! I only just arrived on Shell Island! I'm an innocent, law-abiding tourist!
+6.7	Momo: Typical scammer, lying to our faces without even batting an eye. Nikki, let's expose his lies!
+6.8	(Discuss with Momo)
+6.9	  Momo: Good thing we came prepared! Nikki, check your backpack. There should be evidence that proves he's been coming and going from Shell Island this whole time!
+6.10	(Present the wrong piece of evidence)
+6.11	  Momo: His story has more holes in it than an old sock, but we don't seem to have enough evidence...
+6.12	  Skymo: Listen here, young lady, don't go around playing detective if you haven't got the evidence to back it up. You can't prove anything!
+6.13	(Present Photo of a Suspicious Figure)
+6.14	Nikki: Just arrived? That's funny, because a photographer snapped you lurking around Shell Island days ago. That doesn't exactly line up with what you just told us, does it?
+6.15	Skymo: I was just... just taking a walk! Shell Island has fantastic scenery, so I visited a few extra times. Is that a crime?!
+6.16	Nikki: Care to explain this, Mr. Scammer? This is your ledger, isn't it? What do you have to say for yourself now?
+6.17	Skymo: I've never seen that ledger before in my life. I'm not a businessman. There are so many tourists on this island; anyone could've dropped it. What makes you think it's mine? Is my name on it?!
+6.18	Momo: He's right. His name isn't on it... Hold on. The name on the ledger is "the Saintess." What, are you seriously trying to convince us that the scammer is the Saintess?
+6.19	(Present the wrong piece of evidence)
+6.20	  Skymo: I already told you, I've never seen that ledger before in my life! Who are you trying to kid? That piece of junk has nothing to do with me!
+6.21	(Present Receipt from the "Saintess")
+6.22	Nikki: See this? This is the receipt you gave to Granny. The handwriting on it is identical to what's in the ledger. That proves they were both written by the same person... you!
+6.23	Skymo: Drat! O-Okay, so maybe the handwriting is similar! But I don't know any "Granny"! You're making this all up!
+6.24	Nikki: Oh? So you're saying you don't know Granny at all. Is that right?
+6.25	Skymo: YES! All these mushroom folk look the same to me! I can't tell one from the other, and I have absolutely no idea who this "Granny" of yours is!
+6.26	Momo: Enough! Come clean now and we just may go easy on you. Continuing to lie will only make things worse.
+6.27	(Present the wrong piece of evidence)
+6.28	  Skymo: You're grasping at straws here! How does that prove I know that Shroomling?!
+6.29	(Present Grannyshroom's Testimony)
+6.30	Nikki: If Granny didn't know you, how would she have known the passphrase and the exact time that you'd appear? Remember? That's how we caught you! We have witnesses and evidence. What do you have to say for yourself now?
+6.31	Skymo: I, I...
+6.32	Nikki: The evidence is staring you straight in the face, Mr. Scammer. Are you still going to deny that you conned those Shroomlings out of their Blings?
+6.33	Nikki: Besides, if you really have nothing to hide, why don't you pull out your Pear-Pal and show everyone whether or not you're logged in as "the Saintess"!
+6.34	Left speechless by Nikki's interrogation, the scammer had nothing left to say. Before long, the Shroomlings who had been scammed, along with Raltett, Chiagaga, and Chagaga, arrived on the scene.
+6.35	Raltett: This is the place! The moment we heard a Shroomling filed a report, we came right away. Deliberately trying to disrupt our summer camp? Unforgivable!
+6.36	Skymo: I-I'm sorry... I shouldn't have scammed you all out of your Blings...
+6.37	Nikki: If you're really sorry, you'll return every last Bling you've stolen back to its original owner. Not one short!
+6.38	Saintess-Supporting Shroomling: Wait! Just returning the Blings isn't enough! Where's the limited-edition Saintess autograph I was promised? And my exclusive Saintess collectibles?
+6.39	Momo: Are you serious?! You're still worried about the merch? It was fake! It was ALL fake!
+6.40	Saintess-Supporting Shroomling: I don't care! I want my collectibles! Get him, everyone! Get him!!
+
+=== STEP 7: Dialogue > (Optional) Talk to the deceived Shroomling
+7.0	(Talk to the Saintess-worshipping Shroomling)
+7.1	Saintess-Worshipping Shroomling: For shroom's sake... How did I get tricked again...
+7.2	Saintess-Worshipping Shroomling: Your Excellency, I feel awful... Why do we always fall for these things?
+7.3	Momo: Come to think of it, you guys really do get fooled every single day, and it's a different scam each time...
+7.4	Saintess-Worshipping Shroomling: Your Excellency... are we just too naïve, or did we do something wrong? Those people seemed so genuine, but everything they said... it was all lies. Maybe... maybe it's better if we just don't trust anyone ever again...
+7.5	Nikki: It's not like that. The ones at fault here are those who prey on others' goodwill, not the ones who generously offered it.
+7.6	Nikki: Whether it's protecting the Mothershroom, making a friend smile, or lending someone a hand, including me... your sincerity is something beautiful and precious.
+7.7	Nikki: If you hide away your warmth and passion out of fear of being tricked and deceived, then you've handed this world over to those with bad intentions.
+7.8	Nikki: Don't let their ways change who you are.
+7.9	Saintess-Worshipping Shroomling: Then... we didn't do anything wrong?
+7.10	Nikki: Of course not. But even kindness needs a little armor to keep it safe.
+7.11	Nikki: From now on, if something feels off, take a step back and think. Before you decide to trust someone, do a little bit of digging first, or reach out to Momo and me via your Pear-Pal, okay?
+7.12	Saintess-Worshipping Shroomling: I understand, Your Excellency! From now on, if something seems suspicious, we'll figure it out together!
+
+=== STEP 8: Dialogue > Talk to Chagaga and Chiagaga
+8.0	Momo: Hey, isn't that Chagaga and Chiagaga? They got here so fast! Well, what else would you expect from the camp's top gossip experts! Nikki, let's go say hi.
+8.1	(Talk to Chagaga and Chiagaga)
+8.2	Chiagaga: Your Excellency! Your Meowliness! The moment Chagaga and I heard about the scammer being caught, we hopped on a snail and rushed right over. I'm glad we didn't miss the best part!
+8.3	Chagaga: The latest news? Word is the scammer's been shipped off to Parkya Lakeheart Island to dig mud! Sounds like he won't be going anywhere until he's properly reformed!
+8.4	Chiagaga: Applying "Intel Gathering" to lock onto a target, then using "The Art of Conversation" to get a confession. That was... a textbook perfect execution!
+8.5	Chagaga: Our club's got potential, sis! We need to take this art of gossip to even greater heights!
+8.6	Momo: And that's their takeaway from all this?
+8.7	Nikki: Chiagaga, Chagaga, it's thanks to your club that Momo and I ended up cracking this case wide open.
+8.8	Nikki: Still, if something like this happens again in the future, I may not be around to help everyone. That's why the Shroomlings need to learn to keep their guard up and protect themselves.
+8.9	Momo: Right, right! Nikki, let's hurry and post in the group chat about the scammer and that he's been caught before any more Shroomlings try to send him their Blings!
+8.10	Momo: Exclusive merch? Can't help you there. But if anyone wants the recipe for my secret BBQ sauce, I might be persuaded to share!
+8.11	Nikki: Your devotion truly touches my heart... but from now on, please don't be so quick to believe everything that someone says, okay?

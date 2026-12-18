@@ -1,0 +1,292 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) On this night, the bonfire illuminated not only the camp, but also the Shroomseras' hopes for the future.
+
+=== STEP 1: Dialogue > Wait for Aventura and the Shroomseras to return
+1.0	Momo: Nikki, Professor Aventura and the Shroomseras haven't come back yet.
+1.1	Nikki: They might be on their way back. Let's wait a bit longer.
+
+=== STEP 2: Dialogue > Continue waiting for Aventura and the Shroomseras
+2.0	Everyone continued waiting, but Aventura and the Shroomseras were still nowhere to be seen.
+2.1	Momo: That's weird. Nikki could have made a whole trip to Florawish and back by now.
+
+=== STEP 3: Dialogue > Continue waiting for Aventura and the Shroomseras
+3.0	Everyone waited for a while longer, but there was still no sign of Aventura or the Shroomseras.
+3.1	Pi-27: Nikki, there's something I've been wanting to tell you, but I didn't know how to bring it up. Now that there's an emergency, I can't afford to wait any longer.
+3.2	Nikki: Okay, go ahead. I'm listening.
+3.3	Pi-27: So... The reason I left camp wasn't entirely because of the Snail Caretakers Club or the leg injury from gathering herbs. The real reason was... Professor Aventura.
+3.4	Pi-27: That day, I asked him if Shroomseras like us are tiny and powerless when facing the world.
+3.5	Pi-27: He nodded right away. He even said that all life is microscopic, and that in the grand faces of time and destiny, the efforts of all tiny creatures are futile. Everything will eventually come to an end.
+3.6	Pi-27: After hearing that, I wanted to go straight back to Heaven's Reach and find a familiar place to hide. Not just to escape, but also because I didn't know how to face that answer...
+3.7	Pi-27: I ran off in a daze, and by the time I snapped out of it, I was already surrounded by Esselings. The rest, you already know.
+3.8	Nikki: Uhh... Pi-27, are you sure Professor Aventura said that to you?
+3.9	Pi-27: Yeah! Right next to his tent.
+3.10	Nikki: That just doesn't sound like him... The Professor Aventura I know would never answer a child who loves life by talking about things like futility and endings.
+3.11	Momo: It's almost like he was possessed by something! But this isn't the Boneyard!
+3.12	Nikki: Pi-27, did he say anything else? Or was there anything strange about him?
+3.13	Pi-27: He kept smiling while he spoke, but there was no warmth in his eyes. His tone was certain, but so icy. He was nowhere near as approachable as he was during our very first club event.
+3.14	Nikki: Something's wrong. This isn't like him. We must have overlooked something.
+3.15	Raltett: Oh no, this is terrible, there's no sign of them by the shore!
+3.16	Nikki: Don't panic, Raltett. Could you please take a few of the Shroomlings to keep an eye on the docks and the main crossroads? If you see Professor Aventura there, politely ask him to come over to the bonfire.
+3.17	Nikki: Don't alarm anyone for now. Handle this quietly.
+3.18	Raltett: Understood! Rest assured, Your Excellency, I'll get everything sorted right away!
+3.19	Nikki: Pi-27, I need to check the professor's tent for clues about what might have happened to him. Would you like to come with me?
+3.20	Pi-27: Yes! I'd love to!
+
+=== STEP 4: Dialogue > Investigate clues related to Aventura
+4.0	(Optional, talk to Raltett)
+4.1	Raltett: It really is just one thing after another!
+4.2	Raltett: But please don't worry, Your Excellency, I've personally ordered our Shroomlings to set up a tight defense line at the docks!
+4.3	(Optional, talk to Abutata)
+4.4	Abutata: Phew, it's a good thing Pi-27 made it back safe and sound. But what on earth happened to Professor Aventura?
+4.5	Nikki: We are looking into that as well, and I believe we will have answers very soon.
+4.6	(Optional, talk to Pi-27)
+4.7	Pi-27: Strange...
+4.8	Pi-27: At first, I thought it was a masterpiece by Shroomcasoso, but thinking about it now, it might be... a map?!
+
+=== STEP 5: Dialogue > Investigate clues related to Aventura > Read the dropped newspaper
+5.0	(Investigate the newspaper)
+5.1	Momo: Classic professor. He reads the newspaper every day even though he's retired.
+5.2	  Golden City Reemerges: Heritage Protection Plan Begins
+5.3	Breaking News: The legendary "Golden City," spoken of by countless adventurers, has recently been confirmed to be a real ancient city—Heaven's Reach. Following the dissolution of the secret organization known as "Mothis," this thousand-year-old lost city has been completely released from lockdown. Adventurer Wilhelm is currently leading a team in conducting preliminary investigations and preservation efforts, while also working to nominate the site as a "Terra Alliance Ancient Civilization Site." Starting today, Heaven's Reach will officially open to the public, and the legendary wonders of this lost civilization will once again appear before the world.
+5.4	Shroomsera Sacrifices: Shocking Truth Revealed!
+5.5	Exclusive Report: According to an anonymous insider, a race known as the "Shroomseras" has long existed in Heaven's Reach and shares a common origin with the Shroomlings of Spira. For a long period of time, this race was secretly used as an "energy source" for sacrifices, serving a series of forbidden activities. The Terra Alliance Council is now closely monitoring the relocation, protection, and rights of the surviving Shroomseras.
+5.6	Disclaimer: This information comes from an informant who has chosen to remain anonymous. The claims have not yet been verified. Readers are advised to make their own judgment.
+5.7	  (Some scrawled old handwriting)
+5.8	Offer ■■■ up to The Dark, only then can ■■ be accepted, ■■ won't need to plan ■■ alone anymore!
+5.9	Momo: "Offer up to The Dark?" N-No way, could they be planning some kind of evil ritual?
+5.10	Nikki: If my hunch is right, it looks like he wants to gain The Dark's approval and recognition by sacrificing something.
+5.11	  (A new, scrawled note in the margin of the newspaper)
+5.12	That 27 is smart and alert, and that Saintess of the Shroomlings is clearly no ordinary figure either. I must distract the two of them first, or the plan won't move forward smoothly! Azrael, victory is in sight!
+5.13	Nikki: Azrael?
+5.14	Momo: Sounds like a name!
+
+=== STEP 6: Dialogue > Investigate clues related to Aventura > Read the dropped paper
+6.0	(Investigate the dropped paper)
+6.1	Momo: What is this?
+6.2	  (Read An Invitation)
+6.3	  Dear Professor Aventura,
+6.4	My name is Shroomkrates, from Spira. I've often heard friends from Shell Island speak of you. They say you have a gift for bringing slumbering history back to life through your stories.
+6.5	We're currently preparing for the Shroom-Friend Summer Camp, and I'd like to invite you to join us as a guest leader. We hope you'll share the stories of this continent with the children in Elderwood Forest. They've never seen the world beyond the forest, yet they're as curious about everything as tree roots searching for water.>br?>br?We look forward to welcoming you.
+6.6	  Shroomkrates
+6.7	Nikki: It's the invitation the Shroomling King sent to the wrong place. The reason for the tension between Shroomkrates and the Shroomling King.
+6.8	Momo: I remember now. But didn't the Shroomling King say this letter was accidentally sent to another clan in the Terra Alliance? Why would it be here?
+6.9	Nikki: Hmm... I'm sure the Shroomling King wouldn't lie, so someone must've brought it here from that "wrong place."
+6.10	Momo: Nikki, looks like there's writing on the back of the invitation too!
+6.11	  (Some difficult-to-read old handwriting)
+6.12	■■ camp? Personnel ■■. Isn't this exactly the perfect opportunity to conceal ■■ purpose...? ■■■■■■? This identity ■■■ is very suitable!
+6.13	(Some difficult-to-read newer handwriting)
+6.14	Finally ■■■■, I never expected ■■■■ to resist so fiercely! Fortunately, I've got the ■■■■.
+6.15	The originally planned location ■■ is not very convenient. Instead, the camp on the east side of the Coliseum would be better. It doesn't normally have ■■■, making it perfect for ■■ unfortunate ■■.
+6.16	■■This identity is simply too convenient. ■■ respects him greatly. Taking ■■■ away will be effortless!
+6.17	Use some forbidden ■■ to offer them as sacrifices to ■■, ■■■■, will remember this great ■■!
+6.18	Nikki: Ah! Good thing you're so low to the ground, Momo! Now, let me see...
+6.19	Nikki: The handwriting is too scribbly. I can only make out this much.
+6.20	Momo: It looks like someone's plotting something!
+6.21	Nikki: Great summary, Momo. "A respected and convenient identity"—the more I think about it, the more it sounds like... the professor?
+6.22	Momo: I'm confused... Isn't Aventura the only professor here? Is he a bad guy?
+6.23	Momo: No, no, why would a bad guy give us Diamonds?
+6.24	Nikki: The Professor Aventura we met on Shell Island was definitely the real Professor Aventura. So when did...
+6.25	Nikki: Now that we've investigated the clues, we should check out the camp mentioned on the back of the invitation on the east side of the Coliseum.
+
+=== STEP 7: Dialogue > Check the strange shoes
+7.0	(Investigate the heels of the Seemingly Ordinary Leather Shoes)
+7.1	Nikki: Oh? The heels have something attached to them...
+7.2	Momo: Professor Aventura actually cares about his height? The heels of his shoes are so high!
+7.3	Nikki: I don't think these shoes belong to Professor Aventura.
+7.4	Nikki: He often goes places where few people go. Wearing shoes like that would make it hard to get around.
+7.5	Momo: Oh right, climbing rocks at his age while wearing such high shoes, he'd need to be a superhuman!
+7.6	Momo: I get it now. These shoes must belong to the shady person behind the scenes! We need to expose them, Nikki!
+
+=== STEP 8: Dialogue > Talk to Pi-27 about the clues
+8.0	Nikki: Pi-27, I have a bold theory regarding this "Professor Aventura."
+8.1	[Choice] Start deduction
+8.2	  Nikki: Let's start with that wrongly delivered invitation letter...
+8.3	  (Begin deduction)
+8.4	[Choice] Maybe later
+8.5	  Nikki: Hmm, but I need more time to go over things in my mind. Let's start later.
+8.6	[Choice] It all began with that wrongly delivered invitation. It let someone with ill intent know that Elderwood Forest was going to host Shroom-Friend Summer Camp and invite an outsider, Professor Aventura, as a special counselor. At the same time, the news of Heaven's Reach's opening and the truth about Shroomseras were also reported one after another. By imitating Mothis, the person who mistakenly received that invitation set their sights on the Shroomseras, intending to take them away for similar experiments and sacrifices.
+8.7	So, after the summer camp began, he snuck into the campsite, took Professor Aventura's place, and used Pi-27's sudden disappearance as an excuse to take away the Shroomseras who were worried about her.
+8.8	[Choice] The real Professor Aventura is in danger right now, and the fake professor is just one step away from completing his "evil plan"!
+8.9	The real Professor Aventura is in danger right now, and the fake professor is just one step away from completing his "evil plan"!
+8.10	Pi-27: It all connects! But when exactly was Professor Aventura replaced?
+8.11	Nikki: When you went missing, I questioned Chagaga and Chiagaga, and they mentioned a specific detail. A few nights ago, they heard a faint cry for help near the camp.
+8.12	Nikki: The next day, they counted everyone and found no one missing, so they dismissed it as the sound of the wind rustling the leaves. Thinking back now, that must have been the real Professor Aventura calling for help, and that was when the identity swap took place.
+8.13	Pi-27: So, the Professor Aventura who told me "all efforts are futile, and everything will come to an end" was an impostor?
+8.14	Nikki: Yes. Based on the clues, it is highly likely that this fake Aventura's real name is Azrael.
+8.15	Nikki: Pi-27, you were the one who had the most contact with the fake Professor. Did he exhibit any unusual behavior?
+8.16	Pi-27: Whenever the fake Professor answered questions, his eyes would unconsciously dart toward a painting on a nearby rock. It felt strange at the time.
+8.17	Pi-27: Thinking back, I think that painting on the wall was actually an escape route mapped out by the fake Professor. I'm not that familiar with the forest, though, so I'll need to carefully comb through my memory to be absolutely sure.
+8.18	Nikki: I believe you. Let's hurry to the east camp of the Coliseum mentioned on the back of the invitation. It's highly likely the real Professor Aventura is there!
+
+=== STEP 9: Dialogue > Go to Coliseum East Camp to find Aventura
+9.0	Momo: Nikki, something looks weird about this pile of wooden crates.
+
+=== STEP 10: Dialogue > Use the Gigantification Ability to destroy the wooden crates and rescue Aventura
+10.0	(Optional, talk to Pi-27)
+10.1	Nikki: Time is of the essence, Pi-27. Let's split up to investigate!
+10.2	Pi-27: Got it!
+10.3	(Talk to Aventura)
+10.4	Nikki: Professor Aventura! Are you okay?
+10.5	Aventura: Nikki, Nikki! I'm alright, but the person impersonating me is planning to do something to the Shroomseras! Those kids are way too innocent, they'll definitely get duped!
+10.6	Momo: Ugh! They've already been lured away. Professor, do you have any clues?
+10.7	Aventura: I was blindfolded, but my ears were wide open. He kept muttering things like "experiment" and "energy" under his breath...
+10.8	Nikki: That might be his motive. After Heaven's Reach opened and the truth about the Shroomseras was revealed, someone must have had the idea to imitate Mothis.
+10.9	Nikki: Time is of the essence. Professor, did you notice anything else unusual?
+10.10	Aventura: The man smelled of seawater, and the rope he used to bind me is the kind commonly used for mooring boats. I'd say he has extensive seafaring experience.
+10.11	[Choice] Bold guess
+10.12	Nikki: Extensive seafaring experience... Then it's likely he chose to escape by water!
+10.13	Nikki: There are numerous waterways here. Even though Raltett has locked down the main docks, he still has options. We need to narrow it down further...
+10.14	Aventura: There's one more detail. I got into a fierce struggle with him while I was being kidnapped!
+10.15	Aventura: I actually had the upper hand, but out of nowhere, he pulled out a specialized machete and knocked me out cold with the hilt. Based on my years of outdoor experience, that kind of machete is commonly used to hack through massive vines.
+10.16	Pi-27: Could it be the Giant Vine Forest? That aligns perfectly with the map painting. Combining that with Nikki's guess, the impersonator will make his escape through the river channels of the Giant Vine Forest!
+10.17	Aventura: Pi-27! Thank goodness you're alright! But aren't you supposed to be with the other Shroomseras?
+10.18	Pi-27: It's a long story... Professor, once we rescue everyone else, I'll tell you all about it.
+10.19	Aventura: Good. You must catch him. If he manages to escape using my face, my reputation will be ruined forever.
+10.20	Nikki: Let's go! Having the Shroomseras with him will slow him down and the Giant Vine Forest terrain is tricky. We might still make it!
+10.21	Pi-27: I've taught myself rafting. Nikki, I'll try to cut him off by water and meet up with you later!
+10.22	Momo: Professor, rest well here and wait for our triumphant return!
+
+=== STEP 11: Dialogue > Track the "Fake Aventura"
+11.0	(Optional, talk to Aventura)
+11.1	Nikki: Professor, how are you feeling?
+11.2	Momo: Raltett has already gone to find Lumira. Her potions will surely work wonders.
+11.3	Aventura: I'm fine, completely fine, still going strong! Instead of worrying about me, hurry up and catch that wretched man to save the kids!
+11.4	Aventura: The Giant Vine Forest sounds dangerous just by the name. Nikki, please stay safe!
+11.5	(Cutscene starts by approaching the fake Aventura and the Shroomseras)
+11.6	  (The Shroomseras surround the fake Aventura by the edge of the cliff. As Nikki approaches them, the Shroomseras begin to confront the man verbally.)
+11.7	  Vigo-99: Imposter! This man isn't the real Professor! Conspiracy!
+11.8	  Jon-35: Why are you a fake?
+11.9	  Jon-35: Why are you doing bad things?
+11.10	  Jon-35: Why can't you just give Nikki and Pi-27 some peace of mind?
+11.11	  Jon-08: Brave warriors, follow me!
+11.12	  Jon-08: For the peace of the forest!
+11.13	  Jon-08: In the name of the bonfire, fight the evil!
+11.14	  Jon-08: Charge!
+11.15	  Vigo-61: Taste the Behemoths' favorite!
+11.16	  (Vigo-61 hurls a thornfruit at the fake Aventura, hitting him in the stomach and knocking him off his feet. A baby Behemoth appears, having been lured by the fruit, and jumps on the fake Aventura to catch the fruit. As the man tries to get up again, Momo starts to move towards him.)
+11.17	  Momo: Ah, he's trying to get away!
+11.18	  Pi-27: Momo, don't miss!
+11.19	  (Pi-27 lowers her shroomcap and Momo uses it to launch himself at the fake Aventura, hitting him in the back and knocking him down once more.)
+11.20	  Momo: Watch this!
+11.21	  (Momo lands with a smug expression and Pi-27 applauds him.)
+11.22	  Nikki: I guess this time, I don't need to help?
+11.23	  Momo: What? After taking a full-force strike from my rump, how he can still move?
+11.24	  Nikki: I've got this!
+11.25	  (Nikki jumps up into the air and throws a Sticky Claw at the fake Aventura, smacking him in the face with it.)
+11.26	(Cutscene ends)
+11.27	Nikki: You impersonated Professor Aventura to lead the Shroomseras away. You wanted to "imitate" Mothis, sacrificing them so that...
+11.28	Nikki: So that this could serve as your tribute to make contact with The Dark?
+11.29	Azrael: How... how did you find out about that?
+11.30	Nikki: Just now, straight from your own mouth. But it looks like The Dark didn't answer your prayers. You're truly pathetic.
+11.31	Azrael: Pathetic? Am I more pathetic than these Shroomseras? They live in total bewilderment and die in happiness...
+11.32	Nikki: That's enough out of you. All I know is that from now on, they have a future, and you do not.
+11.33	Azrael: But why didn't the juice I gave them work? I tested it over and over again, that poison should have been more than enough to make them quiet and obedient!
+11.34	Vigo-99: I didn't drink it! I thought there might be a massive conspiracy going on. I also told Vigo-61.
+11.35	Vigo-61: After analyzing the juice, I found its effects could be neutralized by the Wild Daisies growing everywhere, so we kept chewing on them along the way... That little trick Lumira taught us really paid off!
+11.36	Momo: Humph, everyone is very clever. Looks like there's only one big dummy present!
+11.37	Azrael: You... you bunch of brats dare to trick me!
+11.38	Nikki: Since you noticed something was wrong, why did you still follow him out here?
+11.39	Jon-35: Because Shroomkrates said when you encounter a problem, you can't just think about running away!
+11.40	Jon-08: We want to hold our destiny in our own hands! To be "warriors" rather than "villagers waiting to be rescued"!
+11.41	Nikki: You all did an absolutely wonderful job.
+11.42	Azrael: Heh... how touching. You certainly go all out for these Shroomseras who were born destined to become "expendables"! You...
+11.43	Nikki: They are not "expendables" for you to judge, they're my friends. Your arrogance and cold-bloodedness are the fundamental reasons for your failure.
+11.44	Nikki: Pi-27, contact Hilsetti and ask the Stylist's Guild to take custody of this villain and all the evidence.
+11.45	Nikki: After that, please help the Shroomling King report the full details of the incident to the Terra Alliance Council, applying for a territory-wide alert and a joint investigation.
+11.46	Pi-27: Consider it done!
+11.47	Nikki: Save your rambling for the Stylist's Guild's Dark Elimination Division.
+
+=== STEP 12: Dialogue > Return to camp
+12.0	(Optional, talk to the Shroomseras)
+12.1	Jon-08: Nikki, the way you took down that villain just now was absolutely incredible!
+12.2	Momo: What about me?
+12.3	Jon-35: Momo, your moves were incredibly swift and sharp, too!
+12.4	Nikki: Were you scared when you discovered something was wrong?
+12.5	Vigo-61: We were at first, but the moment we remembered you were at the summer camp, we suddenly found our courage.
+12.6	Vigo-99: Ah, my belly is growling!
+12.7	Pi-27: Then everyone should pack up quickly and head back to the camp. Nikki, Momo, see you later!
+12.8	(Return to the summer camp)
+12.9	Momo: Nikki, the Shroomling King and Shroomkrates are here!
+12.10	Momo: They look so full of remorse...
+
+=== STEP 13: Dialogue > Talk to Abutata and Shroomkrates
+13.0	(Talk to Abutata and Shroomkrates)
+13.1	Abutata: When all is said and done, my negligence was the real reason for this. That invitation letter meant for Aventura was delivered to the wrong place, which allowed the culprit to seize an opportunity.
+13.2	Nikki: It may be all because of this letter that he chose to sneak in using a disguise rather than taking a more dangerous approach. Looking back, this actually bought us the time we needed to notice and respond.
+13.3	Shroomkrates: The process was full of twists and turns, but thankfully it brought a good result. It's just that... we feel terribly sorry toward the real Professor, who came all this way with such enthusiasm.
+13.4	[Choice] About Professor Aventura
+13.5	Nikki: How is the Professor doing?
+13.6	Shroomkrates: After drinking Lumira's herbal potion, he feels thirty years younger... He even said that if a bonfire party is held, we must invite him.
+13.7	Abutata: Nikki, we offered him our most sincere apologies and promised him that he can dine at Spira's Grace Dining Hall free for life!
+13.8	Shroomkrates: Professor Aventura said, "Good food is the best map by which to navigate a new land," and gladly accepted our apology and gesture.
+13.9	Nikki: That's wonderful. Oh, and regarding the previously decided suspension of the Snail Caretakers Club events... there's something that needs to be clarified.
+13.10	Nikki: Pi-27's leg injury wasn't actually caused by the snails. She accidentally scratched it while gathering herbs during Lumira's club event.
+13.11	Nikki: Because she was afraid of making everyone worry and didn't want to affect the club events, she didn't explain it clearly on the spot.
+13.12	Momo: Everyone's concern completely overwhelmed her, leaving her in a position where she felt she couldn't speak up.
+13.13	Abutata: What? So... if that's the case... not only did I wrongly blame the snails, but I also made Pi-27 feel guilty?
+13.14	Shroomkrates: It seems the responsibility we rush to shoulder can sometimes end up silencing the truth instead.
+13.15	Abutata: Wait a minute! Hearing it that way, the one that should really be canceled is... Lumira's Wonderful Herbs Club?
+13.16	Shroomkrates: If we cancel a club every time an accident happens, then all clubs would have to be cancelled. Are we teaching these young ones to understand the world, or are we teaching them to turn their backs on it out of fear?
+13.17	Abutata: I get it now. It's not about canceling, it's about doing better! The Snail Caretakers Club will continue, and we will dispatch additional experienced Shroomlings to look after them every step of the way, ensuring the young ones stay safe while having fun!
+13.18	Nikki: Mhm! I believe that whether it's the snails, the Shroomseras, the Shroomlings, or this very forest, they will all become even more lovely because of this cautious yet courageous heart.
+13.19	Aventura: I was real and genuine! I just can't stop worrying about everyone, so I came over to take a look.
+13.20	Momo: Who's unable to stop worrying about whom, exactly?
+13.21	Aventura: I've mostly recovered thanks to Lumira's potion. Don't worry about me, keep chatting!
+13.22	Abutata: Right! So, about the bonfire party... are we still going to hold it?
+13.23	Nikki: Of course! This is the "Forest Night" that Pi-27 meticulously prepared for everyone!
+13.24	Pi-27: I... I just felt... everyone worked so hard by participating in all the club events, so they should really get a deeper feel for this forest... the soft tranquil moonlight, the gentle breeze carrying the scent of fresh green grass...
+13.25	Nikki: As well as the rustle of the leaves when you step on them, and the lovely scent of the soil. All the blissful moments we want to share with everyone.
+13.26	Momo: I can't wait to roll around on this grass, it feels as comfortable as a blanket! The ground in Heaven's Reach wasn't nearly this soft!
+13.27	Pi-27: Nikki is right. All these preparations were made so we could create a unique memory together tonight. We can't let a tiny accident ruin such a wonderful time that rightly belongs to us.
+13.28	Abutata: Then I officially announce that the bonfire party will be held tonight! Make sure you all come.
+13.29	Nikki: The forest stage, set with firelight, moonlight, and our gazes—everything is just about ready!
+13.30	Pi-27: Right, let's turn tonight into a sparkling memory together!
+
+=== STEP 14: Dialogue > Attend the Bonfire Party at night (22:00-02:59)
+14.0	(Optional, talk to Abutata and Shroomkrates)
+14.1	Abutata: When we light a bonfire, is it ultimately to illuminate the dark night, or is it to gather everyone together?
+14.2	Shroomkrates: When the very first spark ignited within the ancient darkness, perhaps it never once thought about "illuminating" anything. It was simply burning itself.
+14.3	Shroomkrates: As for the act of everyone gathering around it to sit together, that was a miracle that happened only afterward.
+14.4	Abutata: Oh! I am truly happy for that burning spark.
+14.5	(Optional, talk to Aventura)
+14.6	Aventura: Elderwood Forest is truly a blessed land, teeming with remarkable souls.
+14.7	Aventura: That villain could mimic my appearance, but he couldn't replicate my brilliant mind.
+14.8	Aventura: It's just a pity everyone judges by looks and not by brains...
+14.9	(Optional, talk to the Shroomseras)
+14.10	Pi-27: You all are so amazing, playing that fake Professor like a fiddle!
+14.11	Vigo-61: It was all thanks to the courage and conviction Jon-08 gave us. Imagining ourselves as warriors really made us feel full of power.
+14.12	Pi-27: I thought... you would look for an opportunity to run back to the camp to seek help.
+14.13	Jon-35: Vigo-99 said that an opportunity like this knocks but once. If we had run away, who knows how long this villain would have gone back into hiding!
+14.14	Jon-08: It was better to take the chance to catch him, leaving no room for evil to grow!
+14.15	Pi-27: You all are no longer the same as you were in my impressions back when we were in Heaven's Reach.
+14.16	Vigo-99: We are still the Shroomseras of Heaven's Reach, yet we are no longer just the Shroomseras of Heaven's Reach.
+14.17	Vigo-61: Mhm, during this period of time, we have rediscovered this world, and we have also rediscovered ourselves.
+14.18	Pi-27: I thought I would be the very first one to embrace change... but looking at it now, everyone's footsteps are well ahead of mine.
+14.19	Jon-08: But you were the one who reached out first, showing us that "change" was possible. Now, it's our turn to reach out to you!
+14.20	Shroomseras: That's right!
+14.21	(Wait for the bonfire party)
+14.22	Nikki: I remember the opening day of the camp, when everyone's eyes were still filled with unease and wariness. But now, all I see is anticipation brighter than starlight, and courage ready to embrace the entire world.
+14.23	Nikki: A few accidents happened over these past few days, but each time, you used courage and unity to turn them into a part of your growth.
+14.24	Nikki: Tonight, we have a companion who used actions to dictate their response. Pi-27, would you be willing to share your story with everyone?
+14.25	Jon-35: Pi-27, having heard it now, I can see you weren't truly happy... Why didn't you tell us sooner?
+14.26	Vigo-61: It was our fault for not noticing your plight sooner, for forgetting that you, too, are a Shroomsera who just left Heaven's Reach, like us.
+14.27	Vigo-99: Thankfully, everyone united to foil the big conspiracy of the "Fake Aventura"!
+14.28	Pi-27: You all are truly wonderful. Even without me, you can set out on your own and properly explore this unknown world.
+14.29	Jon-08: We know you'll always be there supporting us! What I mean is, I hope you don't think of this as burden.
+14.30	Pi-27: I might have thought that way before, but I won't anymore.
+14.31	Pi-27: I'm no longer afraid of being someone's support, because supporting someone doesn't mean carrying all the weight alone. It means that when you need me, I'll be there for you.
+14.32	Shroomseras: That's right!
+14.33	Pi-27: All this time, I've been constantly thinking... what is the path to "happiness"? What counts as being a "good enough" Shroomsera? I felt uneasy and anxious so often, until...
+14.34	Pi-27: Umm... Until Nikki told me that life has no pre-designed blueprint, and happiness has no perfect answer.
+14.35	Pi-27: But, it's just because of this that we are able to exist as our unique selves, to explore, to choose, and to create our own meaning. This is the path I want to walk together with everyone.
+14.36	Pi-27: Please believe that even if our past life is no more, we can still walk toward a beautiful future.
+14.37	Nikki: ...And that future will open her arms up wide to welcome each of us who runs toward her.
+14.38	Momo: Why are my eyeballs getting so wet at such a happy moment like this?
+14.39	Pi-27: Thank you, everyone. Thank you, Nikki.
+14.40	(Cutscene starts)
+14.41	  (Nikki, Momo, and the Shroomseras sit on the grass and gaze up as shooting stars streak across the night sky. Momo yawns and rests against Nikki's side to sleep and Nikki also lays down on her back. Around them, the Shroomseras also move to sleep through the night. When the sunlight shines upon them again, Nikki blinks awake. Momo rolls over and stretches to wake himself up.)
+14.42	  Momo: Nikki, it's time to wake everyone up!
+14.43	  (From the sleeping Shroomseras, pink flowers emerge from their chests and converge upon Nikki. The flowers transform her outfit into Florabound Promise. Nikki's steps cause flowers to bloom around her. She goes around to two Shroomseras and gently taps them awake. Pi-27 is awoken by Nikki, Momo, and the other Shroomseras' giggles. Nikki leads the Shroomseras off into the light of the new day.)
+14.44	  Nikki: A brand new day has begun.
+14.45	  May the flowers in your heart bloom beneath the warm sunshine.

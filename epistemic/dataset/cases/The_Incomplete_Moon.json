@@ -1,0 +1,202 @@
+{
+ "quest": "The Incomplete Moon",
+ "propositions": [
+  {
+   "pid": "nikki_behind_moonflares",
+   "proposition": "Nikki is the culprit behind the Moonflares.",
+   "question": "Is Nikki the culprit behind the Moonflares?",
+   "negated_question": "Is it false that Nikki is the culprit behind the Moonflares?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 1,
+     "first_line": 16,
+     "last_line": 20,
+     "first_text": "Garron: That's right. That shock wave came from here!"
+    },
+    {
+     "eid": "E2",
+     "step": 1,
+     "first_line": 21,
+     "last_line": 26,
+     "first_text": "Shi Gandang: Miss Nikki?"
+    },
+    {
+     "eid": "E3",
+     "step": 2,
+     "first_line": 5,
+     "last_line": 8,
+     "first_text": "Nikki: Shi Gandang? Has the case been resolved? Does it have anything to do with us..."
+    },
+    {
+     "eid": "E4",
+     "step": 6,
+     "first_line": 11,
+     "last_line": 15,
+     "first_text": "(Nikki glances up at the moon and notices that it's undergoing a Moonflare. The Chromatic Guards slow down.)"
+    },
+    {
+     "eid": "E5",
+     "step": 7,
+     "first_line": 14,
+     "last_line": 15,
+     "first_text": "Momo: W-We've also already been cleared of any suspicion!"
+    },
+    {
+     "eid": "E6",
+     "step": 13,
+     "first_line": 2,
+     "last_line": 6,
+     "first_text": "???: Discern its color and grain, then chisel... If I use that method to read the grain's direction in reverse, it should make the moon chip apart faster!"
+    },
+    {
+     "eid": "E7",
+     "step": 14,
+     "first_line": 18,
+     "last_line": 18,
+     "first_text": "Little Jade: He caused the Moonflares... He said Nikki didn't cause them, and that she was a good person, so... doesn't that make him the bad guy? Shouldn't he be stopped?"
+    },
+    {
+     "eid": "E8",
+     "step": 16,
+     "first_line": 8,
+     "last_line": 8,
+     "first_text": "Nikki: Ahem... Speaking of the Chromatic Guards... In Kongming Gorge, we found the true culprit behind the Moonflares... Shi Gandang! We should report him to the guards and have him kept under surveillance..."
+    }
+   ],
+   "checkpoints": [
+    1,
+    6,
+    7,
+    13,
+    16
+   ]
+  },
+  {
+   "pid": "package_sender_is_moon_culprit",
+   "proposition": "The person who sent the mysterious package is the one causing the Moonflares.",
+   "question": "Is the person who sent the mysterious package the one causing the Moonflares?",
+   "negated_question": "Is it false that the person who sent the mysterious package is the one causing the Moonflares?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 1,
+     "first_line": 1,
+     "last_line": 2,
+     "first_text": "Momo: This package is pretty mysterious... someone just dropped it off in the middle of the night, offered a lot of coins for us to deliver it to a super remote place...? What if there's something bad in there?"
+    },
+    {
+     "eid": "E2",
+     "step": 1,
+     "first_line": 7,
+     "last_line": 14,
+     "first_text": "(As Little Jade squirms in discomfort, the package in Nikki's hands shakes.)"
+    },
+    {
+     "eid": "E3",
+     "step": 2,
+     "first_line": 1,
+     "last_line": 3,
+     "first_text": "Momo: Why we were framed, Nikki! Why? None of this makes sense!"
+    },
+    {
+     "eid": "E4",
+     "step": 11,
+     "first_line": 20,
+     "last_line": 23,
+     "first_text": "(Investigate and read My Store of Stratagems)"
+    },
+    {
+     "eid": "E5",
+     "step": 11,
+     "first_line": 31,
+     "last_line": 33,
+     "first_text": "Final Stratagem: Solar Eclipse"
+    },
+    {
+     "eid": "E6",
+     "step": 12,
+     "first_line": 7,
+     "last_line": 9,
+     "first_text": "Momo: Wait... What if he's already carrying out his master plan?! \"Solar Eclipse...\" That must be why there have been so many Moonflares lately!"
+    },
+    {
+     "eid": "E7",
+     "step": 13,
+     "first_line": 2,
+     "last_line": 6,
+     "first_text": "???: Discern its color and grain, then chisel... If I use that method to read the grain's direction in reverse, it should make the moon chip apart faster!"
+    },
+    {
+     "eid": "E8",
+     "step": 13,
+     "first_line": 9,
+     "last_line": 11,
+     "first_text": "Momo: Rawr!!!"
+    },
+    {
+     "eid": "E9",
+     "step": 16,
+     "first_line": 8,
+     "last_line": 8,
+     "first_text": "Nikki: Ahem... Speaking of the Chromatic Guards... In Kongming Gorge, we found the true culprit behind the Moonflares... Shi Gandang! We should report him to the guards and have him kept under surveillance..."
+    }
+   ],
+   "checkpoints": [
+    2,
+    11,
+    12,
+    13,
+    16
+   ]
+  },
+  {
+   "pid": "curse_is_life_itself",
+   "proposition": "The Dark's curse on the Chromafaces is life itself.",
+   "question": "Is The Dark's curse on the Chromafaces life itself?",
+   "negated_question": "Is it false that The Dark's curse on the Chromafaces is life itself?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 10,
+     "first_line": 8,
+     "last_line": 9,
+     "first_text": "Little Jade: \"The stone statues had no thoughts, no feelings... their shattering meant nothing. But one day, they became aware of pain... their sorrowful cries filling the air.\""
+    },
+    {
+     "eid": "E2",
+     "step": 10,
+     "first_line": 20,
+     "last_line": 21,
+     "first_text": "Little Jade: I heard them say... \"Our voices... cause Chromafaces great pain... We share the same origin... We were born of stone statues... Therefore, we are forever bound in agony.\""
+    },
+    {
+     "eid": "E3",
+     "step": 14,
+     "first_line": 7,
+     "last_line": 12,
+     "first_text": "Shi Gandang: But Nikki, don't you think it's strange? Mya always followed the rules. She lived according to the script... So why did she grow a mask, too?"
+    },
+    {
+     "eid": "E4",
+     "step": 15,
+     "first_line": 4,
+     "last_line": 6,
+     "first_text": "Nikki: Do they remember anything about the curse? Maybe they know if it's true... That life itself is the curse?"
+    },
+    {
+     "eid": "E5",
+     "step": 15,
+     "first_line": 11,
+     "last_line": 12,
+     "first_text": "Nikki: I think I understand why \"life is the curse\" now. The Dark gave the statues life, but trapped them within their stone forms..."
+    }
+   ],
+   "checkpoints": [
+    10,
+    14,
+    15
+   ]
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) Hear this lament, the sorrow and the sobs! I call out to the sky and reach for the earth, tears carried by the wind, but only the valley's echoes answer.
+
+=== STEP 1: Dialogue > Talk to Fiona and Vino
+1.0	(Approach Fiona and Vino)
+1.1	Momo: Fiona's here, and Vino too. Let's go talk with them and share what we've found so far!
+1.2	(Talk to Fiona and Vino)
+1.3	Fiona: Nikki and Momo! You're here! I was looking all over for you!
+1.4	Fiona: After Mr. Ennio left, I turned that room upside down but couldn't find you anywhere. Looks like you managed to get out. That's some next-level escape technique. You've got to teach me how to do that!
+1.5	Momo: Probably best you don't learn that kind of trick...
+1.6	Fiona: Hehe... Oh yeah! Right after I came out, I met the owner of Bibcoon's Chuckle Club. I was just about to interview him about the performance.
+1.7	Nikki: Fiona, actually, together with Vino, we already found some clues...
+1.8	Nikki: For some reason we still don't fully understand, Momo and I suddenly fell into Mr. Ennio's suitcase...
+1.9	Fiona: Suitcase? Nikki, did you fall inside "the Box Theater"?
+1.10	Nikki: I think so... There really is an old theater inside the suitcase, with lots of The Lorelei Troupe's belongings.
+1.11	Fiona: The Lorelei Troupe? I've never heard that name before. Isn't "the Box Theater" supposed to belong to the Evermelody Troupe?
+1.12	Nikki: We think The Lorelei Troupe is actually the former name of the Evermelody Troupe. For some reason, they changed it.
+1.13	(Open item submission screen)
+1.14	(Submit incorrect item)
+1.15	  Fiona: Something feels off... Nikki, do you have any other clues?
+1.16	(Exit screen)
+1.17	  Fiona: If we find proof, then we can confirm that The Lorelei Troupe became the Evermelody Troupe...
+1.18	(Submit )
+1.19	Nikki: Fiona, Vino, come look at this. The Evermelody Troupe's performers we saw on stage are exactly the same as the performers in an old Lorelei Troupe photo!
+1.20	Fiona: So that proves it. The Evermelody Troupe is the former Lorelei Troupe.
+1.21	Fiona: But why do you think they changed their name?
+1.22	Nikki: Many years ago, the Lorelei Troupe had a major catastrophe. That could be why they changed their name...
+1.23	(Open item submission screen)
+1.24	(Submit incorrect item)
+1.25	  Fiona: But there doesn't seem to be a direct link between these two clues...
+1.26	(Exit screen)
+1.27	  Fiona: Nikki, if you find anything related to The Lorelei Troupe disaster, please show me!
+1.28	(Submit )
+1.29	Nikki: When we were inside the Box Theater, Momo and I found burnt posters, and the troupe's notes mentioned that they were using fireworks in their show.
+1.30	Fiona: Then... was there a fireworks accident during a performance?
+1.31	Vino: I think so, yes.
+1.32	Fiona: I see! When I was at the Daisy Inn, I wondered why he was so worried about fireworks and flammable stuff...
+1.33	Vino: Then... Could Mr. Ennio have lived through that fire back then?
+1.34	Fiona: Maybe! But it's still uncertain... It's just my hunch!
+1.35	Fiona: Anyway, the fire got out of control and the whole theater went up in flames, and the performers, they...
+1.36	Fiona: But all of this is just speculation. We still don't really know what happened to the members of The Lorelei Troupe.
+1.37	Nikki: Actually, Vino here is connected to the Troupe's principal performer, Renita...
+1.38	(Open item submission screen)
+1.39	(Submit incorrect item)
+1.40	  Fiona: That clue doesn't really explain the relationship between Renita and Vino...
+1.41	(Exit screen)
+1.42	  Fiona: Nikki, if you remember anything else, please tell me!
+1.43	(Submit Testimonies about Renita and Vino's History)
+1.44	Fiona: Renita, the principal performer of the Evermelody Troupe, is actually the sister Vino lost in the fire?
+1.45	Fiona: B-but that doesn't add up... If Renita passed away a long time ago, how could she be here now, perfectly fine?
+1.46	Vino: And that... is exactly what we need to find out...
+1.47	Nikki: We suspect it's related to the strange things we found inside the Box Theater.
+1.48	Fiona: Strange things? Like what?
+1.49	Momo: It was really strange... The people inside acted like they couldn't hear me and Nikki talking. They just kept repeating the same things over and over.
+1.50	Momo: It was like they were stuck in some kind of loop... and with those expressionless faces? Scared the whiskers off me!
+1.51	Vino: From what Nikki and Momo saw in that strange vision, the performers in the Evermelody Troupe are actually puppets.
+1.52	Fiona: Puppets? That sounds kind of familiar...
+1.53	Momo: Familiar? Did you pick up on some news about puppets?
+1.54	Fiona: Oh! I remember! When I first got into this work, I heard about a bizarre case a veteran reporter looked into. It dealt with puppets too!
+1.55	Fiona: Back then, some folks reported strange activity in a long-abandoned house. They said a bunch of people were inside, repeating the same movements every day. Super weird!
+1.56	Fiona: The investigation revealed that those "people" in the house were human by day, but at night, they'd freeze and turn into puppets!
+1.57	Fiona: And they looked exactly like the house's former owner, who had already passed away!
+1.58	Momo: Waaah! Is this another ghost story?!
+1.59	Nikki: I'm here, Momo. Don't worry. Fiona, what happened after that?
+1.60	Fiona: Our senior reporters worked hard and found that someone was using a dangerous forgotten Whimancy to stir up trouble!
+1.61	Fiona: Using that Whimancy, a person can make lifelike puppets that mimic the dead. However, their imitations are very limited.
+1.62	Fiona: But, because the content was so intense, mentions of that Whimancy were censored from the article...
+1.63	Fiona: Lucky for me I found the completed draft before it was scrapped! That's when I decided I wanted to work at a paper where I can tell the truth!
+1.64	Momo: Sounds like you really love digging up the truth!
+1.65	Fiona: Of course I do! I have a feeling Mr. Ennio must've used a power similar to that forgotten Whimancy. That's how the dead can appear again.
+1.66	Nikki: To make the deceased reappear... What kind of price does that come with? I've got a bad feeling about this...
+1.67	Vino: If that is the truth... what exactly is his goal?
+1.68	Fiona: He must be hiding something, some dark secret he doesn't want anyone to know. Why else resort to shady methods?!
+1.69	Vino: If we really want answers, we'll have to ask him directly. Just sitting here guessing won't get us anywhere.
+1.70	Fiona: Exactly! We've already gathered solid evidence. Now we can confront him!
+1.71	Momo: But... if he's using that dark Whimancy, couldn't he turn us into puppets too?
+1.72	Fiona: From what I know, that Whimancy doesn't actually turn people into puppets. It only makes puppets that can mimic real people's actions.
+1.73	Fiona: Although... if he does try to turn us into puppets, then we'll have concrete proof that he's harming people!
+1.74	Fiona: Momo, if that happens, act fast! If he tries anything shady, report him to the Kingdom Guards and have him arrested!
+1.75	Momo: There's no way I'd leave Nikki behind and run away!
+1.76	Nikki: Don't worry, Momo. We'll stay flexible, avoid confrontation, and put our safety first.
+1.77	Momo: Yeah! And I'll protect Nikki too!
+1.78	Vino: Mr. Ennio usually stays at the Daisy Inn and rarely goes out. Let's head there and look.
+
+=== STEP 2: Dialogue > Ask Elea about Ennio
+2.0	Momo: Let's find Miss Elea and ask if Mr. Ennio's around. This time, let's not sneak in...
+2.1	Fiona: Shh, quiet, that's not something to be proud of!
+2.2	(Talk to Elea)
+2.3	Nikki: Miss Elea, sorry to bother you. By any chance is Mr. Ennio here?
+2.4	Elea: Mr. Ennio? Oh, he just went out. Do you need something from him?
+2.5	Nikki: We...
+2.6	Fiona: Oh... Vino has a few questions about the performance! Miss Elea, do you know where Mr. Ennio went?
+2.7	Elea: Questions about the performance? That sounds important! Let me think...
+2.8	Elea: Before leaving, he asked me which direction Breezy Meadow was. So I think he went that way.
+2.9	Nikki: Did you happen to notice if he took a suitcase with him?
+2.10	Elea: Yes, he did! He had that suitcase that he always carries around with him.
+2.11	Fiona: Strange... Why did he take the suitcase to Breezy Meadow? There's nothing there but empty fields...
+2.12	Momo: And that place is huge... how are we supposed to find him there?
+2.13	Vino: Breezy Meadow... wait! I remembered something!
+2.14	Vino: The Lorelei Troupe came to perform in Florawish once before. When they did, the show was held at Breezy Meadow, right near the... Cicia Art Academy Field Base!
+2.15	Nikki: Since this is the only lead we've got, we should head to the Cicia Art Academy Field Base and hope we can catch up with Mr. Ennio there.
+2.16	Vino and Fiona agreed without hesitation, and the group headed toward Breezy Meadow, hoping to catch up with Ennio...
+
+=== STEP 3: Dialogue > Head to the Field Base and talk to Vino
+3.0	(Optional, talk to Elea)
+3.1	Elea: Just now, I heard Mr. Vino say Mr. Ennio might be at the Cicia Art Academy Field Base. Maybe we can find him there...
+3.2	(Approach Vino and Fiona)
+3.3	Fiona: That old man... He walks way too fast! One blink and he's gone! How am I supposed to find him now...?
+3.4	Vino: Nikki, Momo, we've searched all around here but found no trace of Mr. Ennio. Maybe I was wrong...
+3.5	Fiona: Ugh, so frustrating! We're so close to the truth! If he slips away now...
+3.6	Fiona: Huh? Where did this Floof come from?
+3.7	Momo: This Floof looks kind of familiar... Nikki, I think it's Fluffy, Toran's Floof!
+3.8	Nikki: Did Fluffy wander off from Toran again? Don't worry, as long as it remembers the scent of home, it'll find the way back.
+3.9	Nikki: Wait a second... the scent of home...
+3.10	Nikki: Let Fluffy catch the scent on Renita's brooch, maybe it can lead us straight to Mr. Ennio!
+3.11	Fiona: Yes! Nikki, that's a great idea!
+3.12	Momo: Then what are we waiting for? Nikki, show it the brooch!
+3.13	Vino: This Floof doesn't look all that willing right now.
+3.14	Momo: Woof, woof woof, woof! Woof!
+3.15	Fluffy: Woof, woof, woof, woof!
+3.16	Momo: Oh, I see. Fluffy feels a little messy right now and doesn't want to go back and bother its owner like this. It's hoping some kind person will help groom it first.
+3.17	Momo: Once it's clean, it'll gladly help with anything!
+3.18	Fiona: Momo, I had no idea you could speak to Floofs! That's incredible! Let me jot this down...
+3.19	Fiona: Breaking news! A cat that barks like a dog...
+3.20	Momo: What are you even talking about?! Don't spread nonsense!
+3.21	Momo: Alright, alright! Now's not the time for that! Once Fluffy's been groomed, we've got to hurry and find Mr. Ennio!
+3.22	Nikki: Have no fear! Animal-grooming Queen Nikki is here! Fluffy will be squeaky clean in no time!
+
+=== STEP 4: Dialogue > Groom Fluffy once
+4.0	(Optional, talk to Fiona and Vino)
+4.1	Fiona: Nikki, once you're done grooming Fluffy, he can guide us to Ennio! This time, we're getting to the bottom of everything!
+4.2	Vino: That's right! This time, we have to ask him and get a clear answer.
+
+=== STEP 5: Dialogue > Talk to Fluffy to start the search
+5.0	(After grooming Fluffy)
+5.1	Momo: Nice work, Nikki! Fluffy says it feels like a whole new Floof!
+5.2	Momo: Now let's follow it to Mr. Ennio!
+5.3	(Talk to Fluffy, Fiona, and Vino)
+5.4	Vino: Nikki, Fluffy will track Mr. Ennio's scent. If we follow it, we should be able to find Mr. Ennio.
+5.5	[Choice] Leave now
+5.6	  Nikki: Alright! Let's go now!
+5.7	  Fiona: Okay! Nikki, let's follow Fluffy and find Mr. Ennio!
+5.8	[Choice] Not ready yet
+5.9	  Nikki: Wait a sec. I still need some time to prepare.
+5.10	  Vino: Alright, when you're ready, we'll head out right away! I just hope we can still catch up to Mr. Ennio...
+
+=== STEP 6: Dialogue > Follow Fluffy to find Ennio
+6.0	(Optional, dig up and read Chosen Savior of Miraland)
+6.1	    Note: Subtitle option: The Mysterious Pink-Haired Stylist's Journey to Save the World.
+6.2	Narrator: Once upon a time, on a day far from peaceful, the sky was ripped open by the torrents of fate. From above descended a mysterious pink-haired stylist, wrapped in the aura of a destined heroine, with her adorable cat companion at her side. At last, this long-broken land glimpsed the first light of hope...
+6.3	Note: The pink-haired stylist is a girl. As for her cat companion, he is a chubby, upright-walking, talking species.
+6.4	...
+6.5	Stylist: "I am Nikki, the stylist of love and justice! I shall use the power of purification to vanquish you!"
+6.6	Narrator: With her arm raised high, the stylist called out, and a shower of purifying light rained down. In an instant, the army of Esselings across Wishfield was reduced to nothing but dust!
+6.7	...
+6.8	Stylist: "O lamppost that harbors the power of darkness, by the order of the pink-haired stylist who forged a pact with you, I command you—release the seal!"
+6.9	Narrator: At the light touch of her fingertip, sparks crackled and the dark seal shattered on the spot. The light of Florawish was thus reclaimed by her!
+6.10	...
+6.11	(The rest is covered in messy corrections, looking very much like an unfinished draft...)
+6.12	(Optional, dig up and read Report Card Buried in Dirt)
+6.13	  Math: 10 points.
+6.14	Literature: 15 points.
+6.15	Styling Basics: 25 points
+6.16	...
+6.17	Ugh! No matter how I sign it, it just doesn't look right! Forget it... just toss it! Tell them the wind blew it away!
+6.18	(Optional, dig up and read Crumpled Wishflight Paper)
+6.19	  ...
+6.20	Plant one Wishflight Paper, harvest a hundred Wishflight Papers...
+6.21	Then, I'll have an endless supply! May The Wishing One bless my Wishflight Tree to grow strong and tall!
+6.22	(Optional, dig up and read Faded Handwritten Thesis Draft)
+6.23	Working title: Shaped by Song: On the Operatic Voice as a Window into the Inner Life and the Motif of Freedom.
+6.24	I've been circling this piece for nearly two weeks, chasing the right words. But in the quiet moment between rehearsals and interviews, a little spark came. Here's what I scribbled down before it could slip away.
+6.25	...
+6.26	...The duet remains the work's most intoxicating passage—its push-and-pull of voices feels like standing on the edge of two worlds...
+6.27	...The alternation between florid coloratura and spoken recitative mirrors a deeper conflict: the pull of moral tradition versus the bright lure of idealized heroism...
+6.28	...Act Three is anchored by a technically demanding soprano aria, blazing with both raw passion and an aching need for freedom...
+6.29	...Beneath it lies a more private truth, a hidden engine that drives the character toward that final, double-edged liberation—body and soul...
+6.30	...And in this light, love becomes something else entirely: not the end goal, but the visible shape of a greater hunger. A stand-in for the freedom she's reaching for...
+6.31	...
+6.32	(Optional, dig up and read Classic Opera Playlist (Personal Picks))
+6.33	  ...
+6.34	Under the Moonlight in Cicia. Soft, tender... this one's like a postcard from home. It brings you back to that quiet street you grew up on, where you hum to yourself in the warm breeze, and the moonlight—gentle as silk—blankets everyone you pass.
+6.35	Next up, Butterfly. What a performance. What a voice. This is artistry with a capital A—pure, breathtaking craftsmanship from start to finish.
+6.36	Song of Spring. I've been hearing this one since I was a kid. Honestly, I can't even remember what it felt like the first time I heard it. Maybe that's the beauty of it—give it a little time, come back later, and it might just hit you in a brand-new way.
+6.37	And oh—Echo of the Earth. Already grabbed my ticket for next month. Can't wait!
+6.38	They Fell on the Night of Light. A classic, no doubt. Makes me want to pack my bags and head straight for the Empire of Light, soak in the sights, the culture... maybe join one of those academy exchange trips someday. I wonder when?
+6.39	Till We Meet Again. Heard it once before—part of a big touring company's go-to setlist. Wish I could remember the name of the troupe... but maybe that's just another reason to keep listening.
+6.40	(Optional, dig up )
+6.41	(Reach the end of the scent trail)
+6.42	Fiona: There he is!
+6.43	Vino: Mr. Ennio! You...
+6.44	Fiona: He just vanished! ... and left behind his suitcase?
+6.45	Nikki: He must've disappeared into the Box Theater! If we want to get the truth out of him, then we're going to need to follow him inside...
+6.46	Fiona: Alright! Let's go after him!
+6.47	Momo: Hang on a sec. Something feels off. What if we're being led into a trap?
+6.48	Vino: A trap? You don't think he suspects we're onto him do you?
+6.49	Nikki: If he does, he'll only grow more cautious from this point onward. If we don't question him now, we might not ever get another chance.
+6.50	Fiona: Nikki's right! With my experience writing over 3,000 news articles, I sense the truth is just within reach!
+6.51	Fiona: No time to lose, let's get in the suitcase! Whatever Mr. Ennio's hiding, the truth is waiting in the Box Theater!
+
+=== STEP 7: Dialogue > Search for Ennio in the Box Theater
+7.0	(Approach Fiona and Vita)
+7.1	Vino: Sister... Renita!
+7.2	Fiona: They all look so strange... like puppets...
+7.3	Nikki: They were the same way the last time we went into the Box Theater, just endlessly repeating lines from the show, totally ignoring everything we said...
+7.4	Vino: Sister... why...
+7.5	Vino: Mr. Ennio! Why would you do something like this?
+7.6	Fiona: Whatever schemes you're hiding won't stay secret for long! You'd better come clean.
+7.7	Ennio: There's no scheme... All I want is to just carry on with the Troupe's performance.
+7.8	Fiona: How can you still deny it? Why are you using people who've already died for the show? What are you thinking?
+7.9	Ennio: Died? Miss, you're confused. They're alive and well, aren't they?
+7.10	Vino: Look at them... You call that living?
+7.11	Momo: Exactly! They're nothing more than puppets under your control!
+7.12	Ennio: Under my... control? No. We're all in this together. This is our shared symphony...
+7.13	Fiona: Shared symphony? What is he talking about...
+7.14	Momo: Something's off about him. He's not talking like a normal person.
+7.15	Nikki: Is it possible? Was Mr. Ennio once part of The Lorelei Troupe? Wait a minute... is he the young man in that photo?
+7.16	Ennio: It seems that maybe there's been some misunderstanding between us, but you really must know... all I wanted was just to complete the tour together with everyone...
+7.17	Fiona: What are you talking about? All those performers on stage died in the fire twelve years ago!
+7.18	Vino: My sister is gone...
+7.19	Vino: She's not some puppet you can just control! She laughed her own laugh, she cried her own tears, and she dreamed her own dreams! She was my sister...
+7.20	Vino: This is just a hollow shell... how can you call that "alive"?!
+7.21	Ennio: No... No... Listen, listen to their singing! As long as we can hear them, they're still here, they're not gone!
+7.22	Fiona: So this is your "masterpiece"? Using a dangerous Whimancy to craft puppets that mimic the dead... and making them sing for you.
+7.23	Fiona: You're the one who caused all this! You call them "alive," but it's nothing but a boldfaced lie!
+7.24	Ennio: Because of me... It's all because of me...
+7.25	Ennio: Yes, if it weren't for me... None of this would've happened...
+7.26	Ennio: It was me... I... I did a terrible thing!
+7.27	Nikki: Everyone, look out!
+7.28	Ennio: Ahhh!
+
+=== STEP 8: Dialogue > Defeat the Soul of Lament
+8.0	Momo: That Dark Essence is surging out of Mr. Ennio! Nikki, be careful!
+8.1	(When the Soul of Lament forms a barrier around Ennio)
+8.2	Momo: Nikki, the Dark Essence is protecting Mr. Ennio. Purifying Orbs aren't working!
+8.3	(When the Dark Essence Crystals appear)
+8.4	Momo: Nikki, a bunch of Dark Essence Crystals popped up! Let's try purifying those first!
+8.5	(When the barrier around Ennio is broken)
+8.6	Momo: Nikki, the Dark Essence protecting Mr. Ennio is gone. Now's our chance!
+8.7	(Interact with the first golden memory)
+8.8	Renita: The Lorelei Troupe... I like this name!
+8.9	Melissa: It implies mysterious and beautiful singing... a really fitting name!
+8.10	Young Ennio: That's it! The Lorelei Troupe is... officially established!
+8.11	(After viewing the first golden memory)
+8.12	Momo: Nikki, look! These figures... they're from The Lorelei Troupe's scene in Ennio's memory!
+8.13	(Interact with the second golden memory)
+8.14	Young Ennio: Is everyone here?
+8.15	Gina: Renita, why aren't you wearing the dress from the design?
+8.16	Renita: I plan to save it for a larger stage in the future...
+8.17	Melissa: Today is our first step toward the grand stage! We will become the most dazzling new stars in all of Miraland!
+8.18	Renita: Right, I believe that today's performance will return to us as a brilliant echo one day...
+
+=== STEP 9: Dialogue > Talk to Ennio
+9.0	Momo: Nikki! Are you okay?
+9.1	Nikki: I'm fine. How's everyone else? Anyone hurt?
+9.2	Fiona: I'm okay... What just happened? Where did all that Dark Essence come from?
+9.3	Nikki: When we entered the Box Theater earlier, we noticed Dark Essence radiating from the performers... It looks like the entire troupe has been affected by it.
+9.4	Vino: Why is there Dark Essence inside the Box Theater? Mr. Ennio... what exactly is this thing?
+9.5	Ennio: I'm sorry... I didn't... I didn't make it...
+9.6	Ennio: I'm so sorry... Renita... Melissa...
+9.7	Vino: Mr. Ennio, what exactly have you done?!
+9.8	Fiona: Why are there people here who have already passed away? What is your connection to The Lorelei Troupe? You'd better explain everything!
+9.9	Momo: That's right, come clean or you're gonna get it!
+9.10	Nikki: Mr. Ennio... the Evermelody Troupe performers are the same members of the Lorelei Troupe who died in the fire twelve years ago, aren't they?
+9.11	Nikki: Maybe I shouldn't dig into what really happened back then... but Vino has the right to know the truth about his sister. He deserves an answer...
+9.12	Ennio: The truth... Yes, I lied to myself for so long, that I almost forgot what really happened.
+9.13	Ennio: Show after show after show, I thought we could keep going like this, forever...
+9.14	Ennio: But that nightmare... that nightmare... I thought maybe... I had woken up...
+9.15	(Cutscene starts)
+9.16	  Ennio: It was supposed to be a beautiful symphony... the joyful prelude had just begun, but then it suddenly stopped...
+9.17	  Ennio: Back then, even when all we had were cheap instruments and a cramped stage, every time the curtain rose, we knew we were born for the music and the stage.
+9.18	  Ennio: The strings connected our heartbeats. We were like closely held notes, coming together to form the most beautiful chords...
+9.19	  Ennio: Everyone believed that as long as we kept composing our symphony, one day we would arrive at a magnificent finale.
+9.20	  Ennio: We would tour all across Miraland, becoming the most renowned troupe...
+9.21	  Ennio: But everything was destroyed, ruined by my fireworks show. As the troupe leader, I failed to properly check the fuel, and the low-quality fireworks exploded on the ground...
+9.22	  Ennio: That burning demon, wearing a crown and cloak, devoured the symphony we had poured our hearts into!
+9.23	  Ennio: Only I... Only I survived!
+9.24	  Ennio: Why... why was I the only one who survived? Is this... Is this punishment for my sins?
+9.25	  Ennio: Until one day, I found a way to make things right again...
+9.26	  Ennio: On that day, I realized why I had to keep living... to atone for my sins and to carry on writing our symphony...
+9.27	  Ennio: I couldn't let the symphony end... no matter the cost, it became my sworn duty to bring our music back to life!
+9.28	  Ennio: Even if it meant sacrificing my own life, as long as I could restore the strings that turned to ash, I was willing to pay any price!
+9.29	  Ennio: Then, a miracle happened... that long-silent melody began to flow again...
+9.30	  Ennio: The curtain rose once more... this remaining life of mine exists solely for that moment...
+9.31	(Cutscene ends)
+
+=== STEP 10: Dialogue > Talk to Vino and Fiona
+10.0	Nikki: So... Mr. Ennio, back then, you were the leader of The Lorelei Troupe?
+10.1	Vino: And your aged appearance is the price you paid to create these "puppets"?
+10.2	Ennio: For everyone's sake, it was worth it.
+10.3	Fiona: But what's gone is gone. It'll never come back. These "puppets" that mimic people like machines... How is that "alive?"
+10.4	Vino: Your dream... it was my sister's dream too... but that fire ended everything. Stop kidding yourself...
+10.5	Ennio: Are you truly willing to let your sister's dream end here? The music, the voices... can you really bear to let them fade away forever?
+10.6	Vino: But they're all just your selfish wishes! You brought the dead back to stand on stage again just to make yourself feel less guilty!
+10.7	Vino: My sister is gone... a puppet's songs can never replace her voice!
+10.8	Vino: All of this... you're doing it for yourself... not for my sister, not for anyone else's dreams!
+10.9	Nikki: Mr. Ennio... I understand your pain. But the sorrow buried deep in your heart will only pull you farther away from the outcome you truly long for...
+10.10	Nikki: The Dark Essence filling the theater, it's likely stemming from your deepening despair and sorrow... and from the Whim you used to create these "puppet performers."
+10.11	Nikki: If the shows go on, the Box Theater will only gather more Dark Essence, putting you, and everyone who comes to watch, in even greater danger...
+10.12	Ennio: Danger... You mean... all I bring is disaster?
+10.13	Fiona: You can still prevent disaster! Stop the shows, and everything returns to peace!
+10.14	Ennio: Stop? No... I can't...
+10.15	Vino: Mr. Ennio, let me ask you right now, is this really what you want? Is this what my sister would have wanted?
+10.16	Nikki: Mr. Ennio, you've even paid the price of aging just to keep performing with them. I can tell how deeply you cherish your troupe...
+10.17	Nikki: But... if your life slips away so quickly, who will be left to remember your friends? Who will carry your music into the future?
+10.18	Ennio: ...
+10.19	Vino: Mr. Ennio! You...
+10.20	Ennio: You don't have to say any more. I want to be alone in the theater for a while. Please leave.
+10.21	Ennio: The performance in Florawish will go on as scheduled. Everything else can wait until after the show.
+10.22	Momo: You! Why won't you listen to anything we're saying?!
+10.23	Fiona: You're hopeless! If you keep being stubborn, I'll...
+10.24	Nikki: Fiona... Enough. Maybe we should give him some space. He needs some time to process everything.
+10.25	Fiona: But...
+10.26	Fiona: Fine... But only because Nikki says so...
+10.27	Nikki: Oh, Mr. Ennio, this brooch should be returned to its owner...
+10.28	Nikki: All I want to say is... if you keep clinging to the past, the wounds it caused will never truly heal...
+10.29	Nikki: But in the end, the decision is still yours alone to make. We'll see you again at the performance.
+
+=== STEP 11: Dialogue > Leave the Box Theater
+11.0	(Optional, talk to Ennio)
+11.1	Ennio: ...
+11.2	(Optional, talk to Fiona)
+11.3	Fiona: So that's what happened... The truth is even more complicated than I thought.
+11.4	(Optional, talk to Vino)
+11.5	Vino: Nikki, we won't be able to talk him out of it for now... Just like you said, we should give him some space.
+11.6	(Optional, talk to the puppets)
+11.7	Renita: ...
+11.8	Melissa: ...
+11.9	Jacob: ...
+
+=== STEP 12: Dialogue > Talk to Vino and Fiona
+12.0	(Talk to Vino and Fiona)
+12.1	Momo: Is it really okay to just leave him there like this?
+12.2	Nikki: It's all we can do right now... A fixation that's lasted twelve years won't be unraveled by a few words.
+12.3	Fiona: I didn't expect everything was for an unfinished "dream" from years ago...
+12.4	Fiona: I thought we'd uncover some huge evil conspiracy, but what we found was just a sad soul trapped in the past...
+12.5	Vino: People often get bogged down in their pasts. Sometimes, they hold on to those memories even more desperately than those who cling tightly to the hope of fame or fortune.
+12.6	Fiona: Nikki, Vino... I... I think I need some time to reflect and reconsider how to write this story.
+12.7	Fiona: I was so determined to write a sharp story to reveal Mr. Ennio's scheme! But now... I'm starting to think that might not be the right approach.
+12.8	Nikki: I understand, Fiona. This is more complicated than any of us expected. I think we all need a bit of time to sort out our thoughts...
+12.9	Fiona: Alright. Once I figure it out, you'll be the first to read it! See you later, Nikki, Momo, and Vino!
+12.10	Fiona left.
+12.11	Nikki: Vino... about earlier...
+12.12	Vino: Nikki, I want to thank you for looking into the case.
+12.13	Vino: For a long time after my sister passed away, I tried to avoid everything related to her. But now, I think I can't keep running from it anymore.
+12.14	Vino: I'd like to ask you one last thing. Could you come to Bibcoon's Chuckle Club in the morning? There's something I want to talk to you about...
+12.15	Nikki: Of course, Vino. I'll be there.
+12.16	Vino: Thank you, Nikki. See you then.
+
+=== STEP 13: Dialogue > Go to the Bibcoon's Chuckle Club at dawn (04:00–07:00)
+13.0	Momo: Nikki, Vino asked us to go to Bibcoon's Chuckle Club early in the morning. If you're ready, let's head out!
+13.1	(Talk to Vino)
+13.2	Vino: Nikki, you're here. Since I last saw you, I've been thinking about my sister nonstop... I just couldn't calm down, so I went through her belongings again.
+13.3	Vino: She left home as a teenager... so there isn't much. But I've kept every photo and letter she sent over the years.
+13.4	Nikki: That photo you showed us before, was that one also hers?
+13.5	Vino: Yes. That was the last picture taken before she left home.
+13.6	Momo: She left to chase her dream... and ended up caught in that nightmare.
+13.7	Vino: True as that might be, her time in The Lorelei Troupe was also filled with hope, and brimming with happiness.
+13.8	Vino: She sang with passion and unwavering dedication, deeply touching each listener. But, what Mr. Ennio's done has betrayed the very spirit she once stood for.
+13.9	Vino: The songs sung by puppets are soulless, they'll never replace her voice...
+13.10	Nikki: Mr. Ennio wanted to bring back the voices of his old friends through these puppets, but those songs... they lack passion and love.
+13.11	Vino: Exactly! That music is nothing like what my sister dreamed of.
+13.12	Vino: So... I've been thinking, is there any way to help Mr. Ennio let go of his obsession, and stop this absurd performance?
+13.13	Momo: Let go of his obsession?
+13.14	Nikki: Yes. I hope so too.
+13.15	Nikki: He's stuck in the past. He believes he's carrying on his friends' dreams. But in reality, he's trapping both himself and them in an endless nightmare...
+13.16	Momo: But how do we help him let go? He won't even listen to us!
+13.17	Vino: I haven't figured that part out yet. That's why I wanted to ask for your thoughts.
+13.18	Nikki: Mr. Ennio is extremely fixated. Words alone probably won't change his mind... But maybe, just maybe, we can reach him through music!
+13.19	Nikki: It might help him realize that instead of clinging to songs from the past... he could start a new symphony for the future!
+13.20	Vino: I see... When Mr. Ennio originally founded The Lorelei Troupe, he must have truly loved music with all his heart, wanting to convey emotions and hope.
+13.21	Vino: He's been trapped in his obsession with the past for so long, he might have forgotten the pure passion he once had for music... Using music itself to reach him might just work!
+13.22	Nikki: Exactly! But... which song do you think we should sing to really touch Mr. Ennio's heart?
+13.23	Momo: I remember Vino once wrote a song for Renita! That song must be deeply moving, it could definitely reach Ennio!
+13.24	Vino: You mean, that song...
+13.25	Nikki: That song... It's tied to such a sad memory... I wonder, would you be willing to bring it to the stage now?
+13.26	Vino: I think so. It conveys my sister's deepest longing for her dreams. Maybe it can stir Mr. Ennio's heart and help him see what he's become.
+13.27	Vino: If that song can move Mr. Ennio, then I'd be happy to perform it.
+13.28	Nikki: Great!
+13.29	Momo: But I have another question. If we're going to perform this song, who will sing it?
+13.30	Vino: All the "performers" in the Troupe are controlled by Mr. Ennio now, so it'll be hard to change their performances...
+13.31	Momo: Vino, can you sing?
+13.32	Vino: Me? That song was written for a soprano. I'm afraid I can't sing it...
+13.33	Nikki: Hmm, I wonder... is there anyone in Florawish who can sing it?
+13.34	Momo: Hehe... I have someone in mind!
+13.35	Momo: How about letting Nikki give it a try?
+13.36	Nikki: What? Me? But I have no experience singing on stage...
+13.37	Momo: There's a first time for everyone! Nikki's singing isn't about fancy skills, it's all heart and passion!
+13.38	Nikki: Uh... Is that a compliment?
+13.39	Momo: Anyway, there's no better choice now! I vote for Nikki!
+13.40	Vino: Nikki... if you're willing to try, I'd be honored to have you perform it.
+13.41	Nikki: I... I'll give it a try! But I'm not a very good singer...
+13.42	Momo: Don't worry, Nikki! I believe you'll bring out the true emotions of the song and touch everyone's hearts!
+13.43	Nikki: Momo, you flatter me too much... I've got wrapped up in your praise and somehow I agreed without thinking...
+13.44	Vino: Then I'll adapt the song a bit and prepare the backing track and lighting...
+13.45	Vino: Oh, and before the show starts, we still have a few invitations left to deliver. Let's take care of that first...
+13.46	Nikki: Vino, let Momo and me handle delivering the invitations! I'd like to talk to people about how to sing in a way that truly moves them.
+13.47	Vino: Thank you so much, Nikki. There are still invitations for Mayor Grace, Clemente, and some townspeople that haven't been delivered. I'll leave that to you.
+13.48	(Obtain Evermelody Troupe Show Invitation x3)
+
+=== STEP 14: Dialogue > Invite the residents of Florawish to watch the performance
+14.0	(Optional, talk to Vino)
+14.1	Vino: Nikki, there are still invitations for Grace, Clemente, and some townspeople that need to be sent out. Could you handle that?
+
+=== STEP 15: Dialogue > Invite the residents of Florawish to watch the performance > Invite Grace
+15.0	(Talk to Grace)
+15.1	Grace: Hmm... this photo looks pretty good too...
+15.2	Nikki: Hi, Mayor Grace! On behalf of Bibcoon's Chuckle Club, I'm inviting you to the Evermelody Troupe's performance. We'd love to have you join us!
+15.3	Grace: Ah, Nikki and Momo, thanks for the invitation. I'll definitely be there.
+15.4	Grace: By the way, I'm selecting a photo for the Music Season announcement. Could you help me decide which one looks best?
+15.5	Momo: No problem! No problem! Trust Photographer Momo on this one!
+15.6	Momo: Nikki, let's see which photo looks best!
+15.7	[Choice] A street musician playing instruments
+15.8	  Nikki: I like this one! The musician playing on the street, sharing beautiful music with everyone... very fitting for music season!
+15.9	[Choice] Kids clapping and singing
+15.10	  Nikki: I really like the one with the kids! They're singing their favorite songs together. They're all part of music season!
+15.11	[Choice] Townspeople enjoying the music
+15.12	  Nikki: How about this photo? The people quietly enjoying the music all have expressions of being deeply moved by it...
+15.13	  Nikki: Just by looking at this photo, you can really feel how touching the music must be!
+15.14	Grace: Yes, that's a truly beautiful photo. We'll go with this one!
+15.15	Momo: It seems like music is everywhere in Florawish these days!
+15.16	Grace: Yes, we hope this music season, everyone feels the magic of music more than ever.
+15.17	Grace: Music isn't only for professional musicians, it belongs to everyone. Anyone can enjoy it, and anyone can create it.
+15.18	Nikki: I see... Even if you're not skilled with instruments, it's okay, as long as you enjoy music!
+15.19	Grace: Exactly. Just look at street performers. They may not have technical perfection, but with genuine emotion and passion, they can deeply move their audience.
+15.20	Nikki: I understand now... Thanks a lot, Mayor Grace!
+15.21	Grace: Huh? Thank me? What for?
+15.22	Nikki: I'm thanking you for sharing your thoughts about music with us! Looking forward to seeing you at the show!
+15.23	Grace: Of course, I'll be there on time.
+15.24	(Optional, talk to Grace again)
+15.25	Grace: The Evermelody Troupe was specially invited by Vino and me. It wasn't easy to get them here.
+15.26	Grace: I really hope their show brings laughter to the townsfolk. Then all our hard work will have been worth it.
+
+=== STEP 16: Dialogue > Invite the residents of Florawish to watch the performance > Invite Clemente
+16.0	(Talk to Clemente)
+16.1	Clemente: The Wishing One's tale... wishes... and Faewish Sprites
+16.2	Momo: Even Clemente is singing now!
+16.3	Clemente: Oh, it's you, Nikki and Momo! This is a song I wrote. It's about the story of the Faewish Sprites.
+16.4	Clemente: I wanted to take this chance to try a new way of storytelling. Who knows, maybe telling stories through songs will be even more popular!
+16.5	Nikki: Telling stories through songs... That sounds really unique!
+16.6	Clemente: Right? A sad melody can tell a sorrowful tale, and a joyful one can bring a happy story to life.
+16.7	Clemente: And when you add the right lyrics, it's so much more interesting than just telling it in words!
+16.8	Momo: Oh no! We got to chatting and almost forgot the most important thing! Nikki, let's give Mr. Clemente the invitation!
+16.9	Nikki: Oh yeah! Clemente, I'm here on behalf of Bibcoon's Chuckle Club. We'd love to invite you to watch a performance by the Evermelody Troupe!
+16.10	Clemente: Of course! I'll definitely be there! I've been looking forward to that show for a long time!
+16.11	Nikki: That's great! See you at the show, Clemente!
+16.12	(Optional, talk to Clemente again)
+16.13	Clemente: I wonder what kind of story the Evermelody Troupe will tell...
+
+=== STEP 17: Dialogue > Invite the residents of Florawish to watch the performance > Invite the music lovers in town
+17.0	(Talk to Valentina and Marco)
+17.1	Valentina: After all this time practicing my dance moves, I can finally show them off! You play, and I'll dance!
+17.2	Marco: Great! Looks like all my days of practicing won't go to waste either. But I still feel like something's missing to make it perfect...
+17.3	Nikki: How about adding some fragrance? As we dance to the music, the scent will waft through the air. So elegant!
+17.4	Valentina: Good idea! I'll go pick out the perfect one. Hey, Nikki, are you going for a walk too?
+17.5	Nikki: I'm here to deliver an invitation on behalf of Bibcoon's Chuckle Club.
+17.6	Valentina: That's great! I usually check the mailbox first thing every morning. I didn't expect you'd be the one to bring it!
+17.7	Marco: Thank you, Nikki. She's been hoping to see the Evermelody Troupe's show, "the Box Theater," for ages. Now her dream's come true.
+17.8	Valentina: Let's hurry and buy that fragrance. I want to put my best foot forward to watch the show.
+17.9	Marco: Alright. Let's get a scarf to tie on the instrument too. We can spray some fragrance on it. As for the pattern... let's pick something that matches your dress.
+17.10	Valentina: Sounds lovely! Okay, let's head out then. See you at the Club, Nikki.
+17.11	Nikki: Okay. See you then!
+
+=== STEP 18: Dialogue > Go to the Bibcoon's Chuckle Club at night (22:00–03:00)
+18.0	Momo: Mission accomplished! All the invitations have been delivered, and everyone looks so happy.
+18.1	Momo: Nikki, it's time to get ready for tonight's show at the Club!
+
+=== STEP 19: Dialogue > Talk to Vino and Fiona
+19.0	(Optional, talk to Valentina and Marco)
+19.1	Valentina: Finally, I get to witness the Box Theater performance with my own eyes! I'm still a bit nervous.
+19.2	Marco: I've been looking forward to this for so long. I just know it's going to be amazing!
+19.3	(Optional, listen to the spectators)
+19.4	Eager Spectator: I swapped shifts with my coworker for the price of a Ray and Wing's feast just to see this show. I hope the famous Evermelody Troupe is worth it!
+19.5	Visitor from Afar: Turst me, buddy, it's worth it. I've seen four of their performances already. Everyone was amazing! If I had more Blings in my pouch, I'd follow them across the whole continent!
+19.6	Surprised Spectator: You guys are hardcore...
+19.7	(Optional, talk to Elea, Clemente, and Grace)
+19.8	Elea: There are so many people here tonight... I really hope everything goes well!
+19.9	Grace: It will. Elea, you've worked so hard these past few days too.
+19.10	Clemente: A magical performance that tells a story through music... I really can't wait...
+19.11	(Talk to Vino and Fiona)
+19.12	Fiona: Nikki! You're finally here!
+19.13	Fiona: I heard you're putting on a special show tonight and you'll be performing!
+19.14	Nikki: How does everyone know already? We were hoping to surprise everyone...
+19.15	Fiona: Hehe. Don't worry about it. It's just me, you know? I have excellent sources!
+19.16	Fiona: I already packed my best gear so I can take tons of photos of you on stage. You'll be on the front page and become a huge star in the Heartcraft Kingdom!
+19.17	Momo: Wow! Nikki, we're gonna be famous!
+19.18	Nikki: Oh, please, really, that's not necessary! I don't have any plans to break into showbiz!
+19.19	Fiona: Hahaha! Don't be so modest! I'm telling you, the day you decide to become a big star, you have to give me your first exclusive interview!
+19.20	Fiona: But for now... let's interview you as a "witness of the puppet troupe!"
+19.21	Momo: Oh! Are you writing a piece about the Evermelody Troupe already?
+19.22	Fiona: Of course! Though, for now, all I've managed is getting my writing paper ready... But, I've decided this report is gonna be different from all my others!
+19.23	Fiona: For this one... I'm going to write it as a novel!
+19.24	Momo: A novel? Not a news article?
+19.25	Fiona: After leaving the Box Theater, I thought about it for a long time. At first, I wanted to write a hard hitting exposé on everything that happened.
+19.26	Fiona: But, then I realized... In this story, what matters more than the conspiracies and secrets, are the tangled emotions and dreams left unfulfilled...
+19.27	Fiona: So, I think writing it as a novel will have a deeper impact! And as for how close to the truth it is... Well, I'll let the readers decide for themselves!
+19.28	Momo: So that's the plan you came up with?! But doesn't that contradict your goal of seeking the truth...?
+19.29	Fiona: To be honest, I struggled with that for a long time... After all, I spent so much time tracking this troupe!
+19.30	Fiona: But in the end, I thought, if we want to persuade Mr. Ennio to let go of the past, I should lead by example!
+19.31	Fiona: If I turn this into a flashy attention-grabbing story, I'd be a hundred times worse than Mr. Ennio ever was...
+19.32	Vino: Thank you, Fiona. I'll help you with your novel however I can.
+19.33	Vino: The show's about to start. You two should head inside the Box Theater now, otherwise you'll miss the opening scene!
+19.34	Fiona: Got it! My pen and my notebook are ready! I'm going to jot down every line for my novel!
+19.35	Momo: You're very dedicated to your work.
+19.36	Fiona: Nikki, let's hurry inside! I can't wait to see your amazing performance!
+19.37	Nikki: Okay! I'll do my best!
+19.38	Are you ready, Nikki?
+19.39	Yeah! Let's go together.
+19.40	(Cutscene starts)
+19.41	  (The spotlight shines on Nikki dressed in the Golden Buds outfit as she sits on a bench and begins to sing. A flyer floats down towards her.)
+19.42	  Nikki: I want to tell you,
+19.43	  Nikki: Of a singer lost in silence,
+19.44	  Nikki: Who found souls in a kindred glow.
+19.45	  (After grabbing the flyer, she runs off. Nikki emerges from behind red curtains in the Echoed Dreams outfit. In the audience, Vino leans forward.)
+19.46	  Nikki: A melody, gentle and true,
+19.47	  Nikki: Spreads across the skies of blue;
+19.48	  Nikki: A song from hearts that beat in tune,
+19.49	  (Nikki twirls in a backstage setting and approaches Momo, who wears Momo's Cloak: Dance Invite while standing in front of of a vanity mirror. She taps his nose before fanning out Lost Warmth and admiring her reflection.)
+19.50	  Nikki: Shines bright as fireworks beneath the moon.
+19.51	  (Fireworks explode in the night sky as burning scraps of flyers rain down. Back in the audience, the burning scraps fall around an enraptured Ennio.)
+19.52	  Melissa: Promises fade into gray,
+19.53	  (To Nikki's surprise, Gina and Jacob step onto the stage and join the song. Jacob picks up a lamp from burning crates.)
+19.54	  Gina: The song drifts away,
+19.55	  Jacob: Frozen now for all of time.
+19.56	  (Melissa reaches out to her reflection in a body-length mirror.)
+19.57	  Gina & Melissa: If music could brightly shine—
+19.58	  (Ennio and Vino lean forward as the song swells. Nikki, Gina, Melissa, and Jacob now sing together on stage. They turn to gesture towards Renita in the gazebo set piece.)
+19.59	  Nikki & Gina & Melissa & Jacob: To the place where we all sing,
+19.60	  Nikki: Then our hearts will meet again.
+19.61	  (Nikki steps forward to pull Renita to the front of the stage. Renita joins the song and dances together with Nikki.)
+19.62	  Nikki: Let our sorrows fade away,
+19.63	  Renita: Let freedom's song guide our way,
+19.64	  Nikki & Renita: And ride the wind that lifts us.
+19.65	  Nikki & Renita: If our voices in music should soar,
+19.66	  (The song touches Vino and Ennio, along with the rest of the audience.)
+19.67	  Nikki: Then our souls shall meet once more.
+19.68	  Nikki & Renita: Yes, our souls shall meet once more.
+19.69	  (The audience erupts into applause as the singers bow.)
+19.70	(Cutscene ends)
+
+=== STEP 20: Dialogue > Talk to Vino
+20.0	(Optional, talk to Fiona)
+20.1	Fiona: Nikki, tonight's performance was amazing! Are you sure you don't want to be interviewed as a music superstar? I could write a special feature just for you!
+20.2	(Talk to Vino)
+20.3	Vino: Nikki! Were my sister and the others really on stage singing with you just now? I'm not dreaming, right?
+20.4	Nikki: It surprised me too... The puppets were just supposed to repeat the same performances, but they actually came on stage and sang!
+20.5	Momo: Also, only you two know the lyrics to this song! How did they learn to sing it so quickly?
+20.6	Nikki: When I was singing with Renita, it felt like I formed some kind of connection with her. Maybe the music created a resonance between us.
+20.7	Nikki: But that connection was so short-lived. It was gone as soon as the song ended.
+20.8	Vino: I see... Even so, getting to see my sister perform again after all these years means so much to me. Thank you, Nikki!
+20.9	Vino: I never imagined that, live on stage, the song would be so different ...
+20.10	Vino: When your voice blended with hers, I almost felt like she had really come back to life...
+20.11	Nikki: In that moment when our eyes met, I felt her sorrow, then a quiet sense of release, as if she had finally let go...
+20.12	Vino: Letting go... Right, maybe we all need to let go. Let go of old regrets, of dreams left undone, and of the people who've left us...
+20.13	Vino: Maybe everyone in the Troupe was moved by this song because, deep down, it echoed the wishes they held in their hearts...
+20.14	Nikki: To let the curtain fall on the past, and open to a new chapter...
+20.15	Vino: That's right! From now on, I'm going to keep trying my best too. I'll pick back up where I left off on my music and dreams to bring laughter and warmth to others, just like my sister!
+20.16	Momo: That's awesome! We're super excited to hear your new work!
+20.17	Nikki: That said... I wonder if tonight's performance touched Mr. Ennio's heart.
+20.18	Vino: After the show, Mr. Ennio went back to the Daisy Inn. I didn't get the chance to ask him what he thought...
+20.19	Vino: But I heard that he stood there for a long time, staring at everyone on stage, eyes brimming with tears.
+20.20	Nikki: What I've been feeling is that, on the one hand, everyone's promises and dreams were what kept Mr. Ennio going all this time. On the other, and what he truly struggled to let go of... were the members of the Troupe.
+20.21	Vino: My sister once wrote in a letter that the Lorelei Troupe felt more like a big loving household. The way they were together was just like a real family.
+20.22	Momo: A real family... No wonder Mr. Ennio was so sad, so heartbroken. If Nikki left me... No! I can't even bear to think about it!
+20.23	Vino: And I've also heard that Mr. Ennio is actually an orphan...
+20.24	Momo: An orphan?!
+20.25	Nikki: So that's it... A lonely soul always longs for warmth. A rootless life treasures a place to belong more than anything.
+20.26	Nikki: Because he never really had it, he held that precious bond so tightly; but having once had it, losing it was unbearably painful...
+20.27	Nikki: To Mr. Ennio, everyone in the Troupe was far more than just companions; they were an irreplaceable part of his life, and also... his real family.
+20.28	Vino: Family... family... just like my sister and me, right?
+20.29	Momo: What did you say?
+20.30	Vino: It's nothing. Let's not talk about this now. It's late, and you've all worked so hard today... How about we wait until morning, and then go find Mr. Ennio and ask what he plans to do next?
+20.31	Nikki: Alright, we'll all meet up at the Daisy Inn then.
+
+=== STEP 21: Dialogue > Go to the Daisy Inn
+21.0	(Optional, talk to Vino)
+21.1	Vino: Nikki, when it's morning, let's go find Mr. Ennio at the Daisy Inn. You did so well today.
+
+=== STEP 22: Dialogue > Go to the second floor of the inn to look for Ennio
+22.0	(Approach the Daisy Inn)
+22.1	Nikki: Huh? Looks like the security is all gone...
+22.2	Momo: You're right... Nikki, do you think Mr. Ennio already left? Quick, let's check the second floor!
+22.3	(Enter Ennio's room)
+22.4	Momo: The room's so empty! And everything's gone? But the suitcase is still here.
+22.5	Momo: Whoa! Why's there a puppet in here?!
+22.6	Nikki: This puppet... kinda looks like Mr. Ennio.
+22.7	Momo: Wahh, this is so creepy... Mr. Ennio, he... he wouldn't have...
+22.8	Vino: "To all who witnessed the final performance."
+22.9	Momo: Is he talking about us? Quick, see what the letter says!
+22.10	Nikki: To all who witnessed the final performance: By the time you read this letter...
+22.11	Ennio: By the time you read this letter, the curtains of the Box Theater will already have fallen for the final time.
+22.12	Ennio: These past few years, I brought the Box Theater all across the land. The audience's applause and the puppets' flawless singing were like a dream. I was tempted to stay lost in that sweet dream forever.
+22.13	Ennio: But that whole time... the demon's whispers never really left me. Even far from that dark mist, he was still in my heart.
+22.14	Ennio: Nikki is right. If you keep clinging to the illusions of your past, the wounds it left on you will never heal.
+22.15	Ennio: When you donned that gown and sang that song, I suddenly saw the entire symphony that had been burnt to ashes so long ago, resurrected through you...
+22.16	Ennio: Now I understand... The "eternity" I was so obsessed with, died long ago. Those repeating notes, that unchanging chorus... They were never what we truly longed for.
+22.17	Ennio: True music should grow in every corner of the world, within each and every person's heart.
+22.18	Ennio: Only when experienced in harmony with the flow of living beings, can music be truly enjoyed and remembered by people. To trap a melody and lock it away for all "eternity" is to strangle it to a slow death.
+22.19	Ennio: It was my own selfishness that destroyed everything.
+22.20	Ennio: Vino, that beautiful song that you wrote, please keep letting it be sung.
+22.21	Ennio: As for this suitcase, let it remain in the past... along with all the other old things.
+22.22	Ennio: Everything... has come to its end. The dreams of the past are over now. Farewell.
+22.23	Nikki: After the final performance... Mr. Ennio...
+22.24	Momo: He said "farewell," so... where will he go now?
+22.25	Nikki: He didn't want to say. Maybe we'll never know...
+22.26	Nikki: Maybe... he'll search for a new melody, full of life. Or maybe, he just wants this "eternity," to come to an end.
+22.27	Vino: All we can say for certain, is that the Box Theater's show... ends here.
+22.28	(Obtain Ennio's Farewell Letter)

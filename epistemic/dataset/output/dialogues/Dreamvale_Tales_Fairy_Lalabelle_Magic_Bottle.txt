@@ -1,0 +1,242 @@
+
+=== STEP 0: Dialogue > Talk to Barnaby to learn about his troubles
+0.0	(Talk to Barnaby)
+0.1	Barnaby: Where could the wizard's minion be hiding?
+0.2	Nikki: Barnaby, why are you just standing here? Shouldn't you be playing with Fannallei and the others?
+0.3	Barnaby: Ah! Perfect timing, Miss Nikki! There may be hope for Stoneville after all!
+0.4	Nikki: Hope? Did something happen?
+0.5	Barnaby: I—I just happened to come across this very strange book. Take a look for yourself, Miss Nikki!
+0.6	Momo: Dreamvale Tales: Fairy Lalabelle & Magic Bottle. What's this?
+0.7	Barnaby: It's a really scary book—one that could bring danger to the whole village! Look!
+0.8	(Read)
+0.9	  The most evil wizard in the world secretly sneaked into Stoneville! He hid in secluded corners, planning to turn everyone and all the animals into his minions! He can only be stopped by finding the Holy Magic Bottle! Fairy Lalabelle hid the Magic Bottle on a highland surrounded by shimmering silver serpents, but the evil wizard still managed to steal it...
+0.10	The evil wizard handed the Magic Bottle to one of his minions, and ordered them to hide it. Fairy Lalabelle must quickly find the hidden Magic Bottle, or else all of Stoneville, and even Wishfield, will be destroyed by him!
+0.11	The evil wizard arrived at a winding path between flower rooms and railings, which is where he chose his first minion.
+0.12	...
+0.13	Nikki: It looks like your average story book. Nothing seems out of the ordinary.
+0.14	Momo: Yeah, it looks pretty normal to me.
+0.15	Barnaby: That's what I thought as well! But then I found this photo stuck within the pages...
+0.16	Nikki: Isn't that the Lakeheart Stonetree at the village entrance?
+0.17	Barnaby: Exactly! Miss Nikki, look—isn't this the "highland surrounded by a shimmering silver serpent" mentioned in the book? The whole Stonetree is a highland surrounded by a "silver serpent!"
+0.18	Momo: Hold on. So you're saying the "highland surrounded by a shimmering silver serpent" is the Lakeheart Stonetree?
+0.19	Nikki: The way the lake water sparkles, winding round and round... It really does look like a "shimmering silver serpent."
+0.20	Momo: Even so... I think your imagination is getting the best of you. Anyway, what's this about?
+0.21	Barnaby: Well, I started worrying that the story in the book was somehow linked to Stoneville.
+0.22	Barnaby: So I went to check the Stonetree, and I actually found an empty treasure chest there!
+0.23	Barnaby: I'm thinking, since Lulukko was able to cross over into the real world, maybe the evil wizard from this book did as well!
+0.24	Momo: That's what you're worried about? Honestly, Nikki and I probably left that chest there. I don't think it has anything to do with the book.
+0.25	Nikki: But the chest didn't disappear after being opened. That's kind of strange, isn't it?
+0.26	Momo: Don't tell me you're starting to believe him, Nikki.
+0.27	Barnaby: Miss Nikki, the wish I made before caused so much trouble for everyone. That's why I can't stop worrying. What if something else goes wrong?
+0.28	Nikki: Hmm... Barnaby has a point. If this evil wizard really has crossed over to the real world, then that could mean trouble. We need to investigate.
+0.29	Momo: If you say so, Nikki, then I'm all for it! But where do we even begin?
+0.30	Nikki: According to the book, the wizard gave a Magic Bottle to one of his minions, and they're hiding in the village. If that's the case, we should go look for some clues.
+0.31	Barnaby: Okay! Let me take a look. It says here, "The evil wizard arrived at a winding path between flower rooms and railings, which is where he chose his first minion."
+0.32	Barnaby: Miss Nikki, let's go investigate the path near the village entrance! There might be something there!
+
+=== STEP 1: Dialogue > Ask Barnaby
+1.0	(Quest description) Barnaby found a strange book and fears its story has already come to life in Stoneville... Hurry and join him on his magical adventure!
+1.1	(Talk to Barnaby)
+1.2	Momo: Looks pretty normal here. There's no sign of any evil wizard.
+1.3	Barnaby: The book clearly said this is where the wizard chose his first minion. Why are there no clues here?
+1.4	Nikki: If this is where the wizard chose his minion, then we should be able to find them here.
+1.5	Momo: But this place is huge! How are we supposed to find them? We can't search every inch of this place!
+1.6	Barnaby: We don't have to. I actually took a picture of this place earlier—maybe there's a clue hidden in it.
+1.7	Barnaby: The book says the first minion is a "girl in a blue dress who keeps spinning." Miss Nikki, let's see if we can find her in the photo!
+1.8	[Choice] Let me take a look
+1.9	  Nikki: Let's see where this "girl in a blue dress who keeps spinning" is hiding!
+1.10	  (Start Photo Investigation)
+1.11	[Choice] I'll take a look later
+1.12	  Nikki: Momo and I have something to take care of. We'll look for the "girl in a blue dress who keeps spinning" in the photo later.
+1.13	  Barnaby: Please hurry back, Miss Nikki! I've got a bad feeling about this—like the wizard might already be somewhere in the village.
+1.14	  (Ends conversation)
+1.15	(Before finding Spinning Girl in Blue)
+1.16	Barnaby: The "girl in a blue dress who keeps spinning" should be somewhere in this photo.
+1.17	(Optional - Exit Photo Investigation)
+1.18	  Barnaby: The "Spinning Girl in Blue" is in this photo. Miss Nikki, let's keep looking!
+1.19	  Barnaby: *sob* This is bad... If the village gets destroyed...
+1.20	  (Ends conversation)
+1.21	(Optional - Select wrong)
+1.22	  Barnaby: That doesn't really look like her. Maybe we should keep looking, Miss Nikki.
+1.23	  Barnaby: Where is the "girl in a blue dress who keeps spinning?" Come on, brain—think!
+1.24	(Optional - Select the glass dome)
+1.25	  Barnaby: A blue dress, spinning... I don't think that's it. Let's keep looking.
+1.26	(After finding Spinning Girl in Blue)
+1.27	Barnaby: So the windmill was the "girl in a blue dress who keeps spinning" all along!
+1.28	(Exit Photo Investigation)
+1.29	Momo: That's a windmill, not the "girl in a blue dress!"
+1.30	Nikki: There are strips of blue cloth hanging from the windmill, and it's spinning nonstop. It's not a girl, but it does somewhat fit the description in the book.
+1.31	Nikki: Out of everything in the photo, it's the only thing that even remotely matches the description. It has to be connected to the first minion somehow.
+1.32	Barnaby: Miss Nikki, I'm sure of it—this windmill is the "girl in a blue dress who keeps spinning" from the story!
+1.33	Momo: Huh? But it's just a windmill...
+1.34	Barnaby: The book says the wizard and his minion are hiding in the village. What if this minion disguised themselves as a windmill?
+1.35	Momo: That actually makes sense!
+1.36	Barnaby: Let's go investigate the windmill! The Magic Bottle might be there!
+1.37	Barnaby dashed off toward the windmill in a hurry.
+
+=== STEP 2: Dialogue > Pick up the book
+2.0	(After the conversation)
+2.1	Momo: Nikki, something fell out of Barnaby's pocket as he ran off.
+2.2	Nikki: It looks like a book. Let's pick it up and give it back to him at the windmill.
+2.3	(Collect the book)
+2.4	(Read Dreamvale Tales: Fairy Lalabelle & Magic Bottle (Part 1))
+2.5	  The most evil wizard in the world secretly sneaked into Stoneville! He hid in secluded corners, planning to turn everyone and all the animals into his minions! He can only be stopped by finding the Holy Magic Bottle! Fairy Lalabelle hid the Magic Bottle on a highland surrounded by shimmering silver serpents, but the evil wizard still managed to steal it...
+2.6	The evil wizard handed the Magic Bottle to one of his minions, and ordered them to hide it. Fairy Lalabelle must quickly find the hidden Magic Bottle, or else all of Stoneville, and even Wishfield, will be destroyed by him!
+2.7	The evil wizard arrived at a winding path between flower rooms and railings, which is where he chose his first minion.
+2.8	The first minion was a little girl who couldn't stop dancing. She had originally wished for a beautiful dance dress, but the evil wizard twisted her wish and gave her a cursed blue dress instead. While wearing the blue dress, she couldn't stop dancing, and was never able to rest... She cried green tears every day, bitterly staring at the wizard's second minion...
+2.9	The evil wizard's second minion was a purple baa-baa beast from a purple lake. It charged around wildly, constantly bleating "bahhh!" Its wool was thick and fluffy, and concealed the most terrifying abyss within!
+2.10	Fairy Lalabelle's home was protected by the Rainbow Waterfall, and only she could use the Holy Magic Bottle to repel the evil wizard!
+2.11	...
+2.12	Momo: This book! It's the same one Barnaby was talking about, Dreamvale Tales: Fairy Lalabelle & Magic Bottle!
+2.13	Momo: Nikki, look! Right here it says the wizard has two minions. The one we're looking for now is the first one, the "girl in a blue dress who keeps spinning."
+2.14	Momo: The second minion is a "baa-baa beast from a purple lake." Why does this sound so familiar?
+2.15	Nikki: Momo, I just realized something. This book is incomplete. There are lots of sections missing.
+2.16	Momo: You're right! Even though it's called Dreamvale Tales, there are lots of pages missing. That's so strange!
+2.17	Momo: Could a half-written fairytale like this really come to life?
+2.18	Nikki: We're not going to be able to find any more clues. Let's meet up with Barnaby and give him his book back.
+2.19	(Obtain Dreamvale Tales: Fairy Lalabelle & Magic Bottle (Part 1))
+
+=== STEP 3: Dialogue > Meet with Barnaby
+3.0	(Talk to Barnaby and lose Dreamvale Tales: Fairy Lalabelle & Magic Bottle (Part 1) x1)
+3.1	Barnaby: Nothing here either...
+3.2	Nikki: Barnaby, you were in such a hurry earlier that you dropped your book.
+3.3	Nikki returned the book to Barnaby.
+3.4	Barnaby: Thanks, Miss Nikki. I've searched this place several times already. I couldn't find anything that resembles a Magic Bottle.
+3.5	Barnaby: The "girl in a blue dress who keeps spinning" is supposed to be here, though. Could it be that she doesn't have the Magic Bottle?
+3.6	Nikki: Wait—a second minion was mentioned in the book! If the bottle isn't here, then perhaps it's with that one!
+3.7	Barnaby: You're right! I remember now—the second minion is a "baa-baa beast from a purple lake!"
+3.8	Momo: Why does that sound so familiar?
+3.9	Nikki: It sounds like a Florasheep from the Lavenfringe Fields!
+3.10	Momo: That must be it! The "purple sea" must be the Lavenfringe Fields, and the "baa-baa beast" is a Florasheep!
+3.11	Barnaby: You're amazing, Miss Nikki! You figured it out so fast!
+3.12	Barnaby: So the wizard's second minion is a Florasheep. But how could a sheep hide a Magic Bottle?
+3.13	Nikki: I recall the book saying something to the effect of, "their wool can conceal the Abyss." Maybe the Magic Bottle is hidden in the Florasheep's wool.
+3.14	Momo: Sounds like it's time for Nikki, the Grooming Queen, to take the stage!
+3.15	Barnaby: But the Lavenfringe Fields are huge... and there are so many Florasheep. How will we know which one has the Magic Bottle?
+3.16	Momo: Why don't we groom every Florasheep there? That shouldn't be a problem for you.
+3.17	Nikki: Well... I could do that... it's just going to take some time...
+3.18	Barnaby: Hold on, hold on. I think the book mentioned another clue.
+3.19	Barnaby: Look, Miss Nikki, it says the girl in the blue dress has "eyes that cry tears of green, gazing angrily at the wizard's second minion."
+3.20	Barnaby: If we can find the "eyes that cry tears of green," we can figure out where the second minion is!
+3.21	Nikki: You mean we should search the windmill for "eyes that cry tears of green?"
+3.22	Barnaby: Exactly! Since this windmill is the first minion, the "eyes that cry tears of green" must be on it.
+3.23	Momo: But windmills don't have eyes!
+3.24	Nikki: I think what we're really looking for is something on the windmill that resembles "eyes that cry tears of green," not actual eyes.
+3.25	Barnaby: We should split up and search. We can find what we're looking for faster that way!
+3.26	Nikki: I'll go with Momo to check out the upper level of the windmill, we'll leave the lower level to you, Barnaby!
+
+=== STEP 4: Dialogue > Go to upper level of the windmill and search for "eyes that cry tears of green"
+4.0	(After the conversation)
+4.1	Momo: There are so many shelves from the Dye Workshop here... Maybe we can use them to jump up to the upper level of the windmill!
+4.2	(Optional - Talk to Barnaby)
+4.3	Barnaby: The windows look like the eyes of the windmill... But they are not "shedding tears."
+4.4	Barnaby: Are there any "crying" windows...
+4.5	(Discover)
+4.6	Nikki: Momo, look at that window, all covered in vines. Doesn't it almost resemble "eyes that cry tears of green?"
+4.7	Momo: The window is the "eye," and the green vines are the "tears." You're right, the resemblance is spot on.
+4.8	Momo: Then the direction the "eyes" are looking must be the direction the window is facing!
+4.9	Nikki: Which means the second minion, the Florasheep, must be in the Lavenfringe Field right across from this window!
+4.10	Nikki: I wonder where Barnaby went off to look for clues. Should we tell him what we found before we investigate?
+4.11	Momo: He looked pretty anxious. How about we hurry and find the Magic Bottle, then surprise him with it?
+4.12	Nikki: Sounds good. Let's go groom those Florasheep!
+
+=== STEP 5: Dialogue > Use animal-grooming ability and take the magic bottle from the "wizard's minion"
+5.0	(Groom the Florasheep to obtain Magic Bottle x1)
+5.1	Momo: There's a bottle hidden in this Florasheep's wool! But it just looks like an ordinary drink bottle. It doesn't seem magical at all.
+5.2	Nikki: It definitely doesn't look like a Magic Bottle. Let's go back to the windmill and tell Barnaby what we found.
+
+=== STEP 6: Dialogue > Give the Magic Bottle to Barnaby
+6.0	(Talk to Barnaby)
+6.1	Barnaby: Miss Nikki! Did you find any clues? I still haven't spotted the "eyes that cry tears of green."
+6.2	Nikki: We found the "eyes" and followed their gaze, all the way to a bottle in a Florasheep's wool. But it didn't seem like a Magic Bottle.
+6.3	Nikki gave Barnaby the bottle they found in the Florasheep's wool.
+6.4	Barnaby: Hmm, we need to figure out how to activate the magic inside.
+6.5	Momo: But it just looks like a regular old bottle to me!
+6.6	Nikki: Momo's right. Even I, the great "Fairy Nikki," can't sense any magic coming from the bottle.
+6.7	Momo: Haha, you really like the name "Fairy Nikki," don't you!
+6.8	Barnaby: Speaking of fairies, the book said only Fairy Lalabelle can use the Magic Bottle. We'll need to find her first!
+6.9	Nikki: Fairy Lalabelle! Do you think she crossed over into the real world, too?
+6.10	Barnaby: If the wizard crossed over into the real world, then maybe she did too!
+6.11	Nikki: Does the book say anything about where to find her? Does it mention what she looks like or where she would most likely go?
+6.12	Barnaby: It says she lives in a place "surrounded by rainbow waterfalls." But I don't think anywhere like that exists in the village.
+6.13	Momo: Not just the village—I've never heard of a "rainbow waterfall" anywhere in Wishfield!
+6.14	Barnaby: Then what should we do?
+6.15	Nikki: We figured out that the "girl in a blue dress" was actually a windmill, and the "tears of green" were the vines on the window. So maybe the "rainbow waterfall" is actually...
+6.16	Barnaby: I see! The "rainbow waterfall" must be another metaphor! It has to refer to a real place somewhere in the village!
+6.17	Nikki: Exactly. So all we need to do is find a place that looks like it's surrounded by something that resembles rainbow waterfalls.
+6.18	Barnaby: Let's split up and search the village. Keep your eyes open for anything that resembles being "surrounded by rainbow waterfalls."
+6.19	Barnaby and Nikki split up to search for the "Rainbow Waterfall."
+6.20	(Optional - Talk to Barnaby as he's walking away)
+6.21	Barnaby: Miss Nikki, I just thought of something—there are so many "rainbow" fabrics in the Dye Workshop! Could that be the "Rainbow Waterfall?"
+
+=== STEP 7: Dialogue > Find a place "surrounded by rainbow waterfalls"
+7.0	(Approach ???)
+7.1	???: As the only one who knows how to use magic, I'll look for the wizard's first minion.
+7.2	Barnaby: You mean the "girl in a blue dress who keeps spinning?" We already found her!
+7.3	Barnaby: However, the Magic Bottle wasn't with her.
+7.4	???: You actually found the wizard's first minion? H-How did you do that?
+7.5	Barnaby: Actually, it was Nikki who figured it out. We also found this bottle on the second minion, a Florasheep!
+7.6	???: This... *cough*... This is beyond even what I could've imagined.
+7.7	???: Yes, this is the genuine Magic Bottle.
+7.8	Momo: But it just looks like a regular old bottle!
+7.9	???: It's... it's because only a real fairy can unlock the power sealed inside the Magic Bottle!
+7.10	Momo: But Nikki's a fairy too. Why can't she use it?
+7.11	???: There are other fairies? Greetings, fairy sister! What is your name?
+7.12	Nikki: I'm Fairy Nikki! This is my brave companion, Momo. Also...
+7.13	Barnaby: I am Prince Barnaby! We need your help to save Stoneville!
+7.14	???: I see... but you've arrived too late. Though Fairy Lalabelle has the power to unlock the Magic Bottle, she has lost her courage and no longer wishes to use her magic.
+7.15	Barnaby: Wh-What?! Why?!
+7.16	???: Because Fairy Lalabelle has no companions, and not a single soul has faith in her! Her heart aches—she's so sad, so lonely...
+7.17	Barnaby: I... I have faith in Fairy Lalabelle!
+7.18	Barnaby: I'll find her—no matter what it takes—and ask her to help save Stoneville! If what she needs is a companion, then I'll be that companion!
+7.19	Nikki: I can be one for her as well.
+7.20	Momo: If Nikki can do it, then so can I!
+7.21	???: R-Really?
+7.22	???: Ahem... Fairy Lalabelle is somewhat touched by your words. Just a tiny bit!
+7.23	???: However, Fairy Lalabelle has a question for you, to ensure you're truly willing to be her companion!
+7.24	Nikki: Of course. Please, ask.
+7.25	???: Actually, Fairy Lalabelle hasn't figured out how to defeat the evil wizard yet. Realistically, she should drive him away... but that's too dull!
+7.26	Barnaby: Too dull? Is there an exciting way to defeat a wizard then?
+7.27	???: Well, it needs to be both effective and entertaining! So, what do you think? Do you guys have any ideas?
+7.28	Barnaby: This is a tough one. Nikki, do you have any thoughts?
+7.29	[Choice] Turn the wizard into a friend
+7.30	  Nikki: Maybe... Fairy Lalabelle could use her magic to befriend the wizard.
+7.31	  Barnaby: Huh?! Be friends with that evil wizard?
+7.32	  Nikki: The wizard is always turning people and animals into his minions. Perhaps it's because he's lonely and just wants some companionship.
+7.33	  Nikki: Fairy Lalabelle could use her magic to teach the wizard that true friendship is about mutual understanding, not forcing others to serve him.
+7.34	  Momo: Exactly! The most beautiful friendships are those built on mutual understanding and respect!
+7.35	  Nikki: Exactly. If the wizard can truly understand that, maybe he'll stop his evil ways.
+7.36	[Choice] Turn the wiard into a Florasheep
+7.37	  Nikki: If the wizard enjoys changing people into animals so much, why not have Fairy Lalabelle change him into a Florasheep?
+7.38	  Nikki: Then all he'd be able to do every day is eat grass, cause harmless mischief, and bask in the sun.
+7.39	  Nikki: Who knows? He might enjoy it so much that he forgets all about destroying Wishfield!
+7.40	Lelani: I never thought of that before...
+7.41	Nikki: Fairy Lalabelle, take up your Magic Bottle—it's time to reclaim your courage and save everyone!
+7.42	Lelani: Perfect! Now I know exactly how the story should end!
+7.43	Barnaby: Huh? How?
+7.44	Lelani: Dreamvale Tales: Fairy Lalabelle & Magic Bottle! I've been stuck trying to come up with a good ending, but your ideas are amazing!
+7.45	Lelani: I have to include all of you in the story—Fairy Lalabelle's courageous friends: clever Miss Nikki, Momo the chubby envoy, and you, Prince Barnaby!
+7.46	Nikki: What about you? To be honest, we still don't even know your name.
+7.47	Lelani: I'm Lelani! But you can call me "Lalabelle."
+7.48	Barnaby: Wait, wait a second! You're Fairy Lalabelle? But you mentioned something about "writing the ending." What does that mean?
+7.49	Nikki: I think I know. Dreamvale Tales: Fairy Lalabelle & Magic Bottle is actually a story you wrote, isn't it?
+7.50	Momo: Ah, that explains why there were so many missing sections. It's not finished yet!
+7.51	Lelani: That's right! I was out in the village looking for inspiration when I lost my notebook. Thank goodness you found it! Now I can finally finish my story!
+7.52	Lelani scribbled excitedly in her notebook.
+7.53	Lelani: There, now it's finished! The ending is much more entertaining this way!
+7.54	Barnaby: I'm still a bit confused. If the story in the book isn't real, then what's the deal with all the "minions" in the village? What about the Magic Bottle?
+7.55	Lelani: That's because I incorporated many real-world elements from the village into the story! For instance, the "Magic Bottle" is actually just a drink bottle of mine that fell into a Florasheep's wool when it bumped into me.
+7.56	Lelani: I used many of the everyday things around us in my story, turning them into minions of the wicked wizard. And then, I, Fairy Lalabelle, stepped forth and saved everyone!
+7.57	Momo: So the "girl in a blue dress who keeps spinning" was actually the windmill?!
+7.58	Lelani: I can't believe you figured that out! My friends, and even my parents, have a hard time understanding what I write about, which is why I stopped sharing my stories with them.
+7.59	Lelani: I even considered giving up on writing.
+7.60	Barnaby: Don't give up! I... I think your writing is amazing! I want to share your stories with Fannallei and Finn. They'll love them!
+7.61	Lelani: Really? Really? It feels good having someone appreciate my ideas. Now I want to write even more stories! I feel like I could write ten more chapters... no, a hundred more chapters!
+7.62	Barnaby: Still, in the end, I can't believe the evil wizard wasn't real. I'm really sorry for all the trouble, Nikki.
+7.63	Nikki: Don't be! At least everyone is safe and sound. On top of that, we all got to be part of such an amazing story together.
+7.64	Lelani: By the way, Miss Nikki, I want to give you this book! Thanks to you and all the inspiration you provided, I was able to finish it so quickly.
+7.65	Nikki: Give it to me? But this is such a precious work, Lelani. Are you sure you want to part with it?
+7.66	Lelani: Of course! Consider it a thank-you gift for you, Momo, and Barnaby for reading my story. Besides, I'll definitely write even more exciting stories in the future!
+7.67	Nikki: Then we'll keep an eye out for them! When your next book is ready, be sure to let us know.
+7.68	Lelani: Deal! I already know the title: The Magical Adventures of Fairy Lalabelle & Her Brave Friends...
+7.69	(Obtain Dreamvale Tales: Fairy Lalabelle & Magic Bottle (Part 2) x1)

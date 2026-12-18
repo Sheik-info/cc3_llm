@@ -1,0 +1,83 @@
+{
+ "quest": "Dreamvale Tales: Fairy Lalabelle & Magic Bottle",
+ "propositions": [
+  {
+   "pid": "wizard_in_real_world",
+   "proposition": "The evil wizard from the book has crossed into the real world and is in Stoneville.",
+   "question": "Has the evil wizard from the book crossed into the real world and is he in Stoneville?",
+   "negated_question": "Is it false that the evil wizard from the book has crossed into the real world and is in Stoneville?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 0,
+     "first_line": 7,
+     "last_line": 7,
+     "first_text": "Barnaby: It's a really scary book—one that could bring danger to the whole village! Look!"
+    },
+    {
+     "eid": "E2",
+     "step": 0,
+     "first_line": 20,
+     "last_line": 30,
+     "first_text": "Momo: Even so... I think your imagination is getting the best of you. Anyway, what's this about?"
+    },
+    {
+     "eid": "E3",
+     "step": 1,
+     "first_line": 13,
+     "last_line": 13,
+     "first_text": "  Barnaby: Please hurry back, Miss Nikki! I've got a bad feeling about this—like the wizard might already be somewhere in the village."
+    },
+    {
+     "eid": "E4",
+     "step": 1,
+     "first_line": 34,
+     "last_line": 35,
+     "first_text": "Barnaby: The book says the wizard and his minion are hiding in the village. What if this minion disguised themselves as a windmill?"
+    },
+    {
+     "eid": "E5",
+     "step": 2,
+     "first_line": 15,
+     "last_line": 17,
+     "first_text": "Nikki: Momo, I just realized something. This book is incomplete. There are lots of sections missing."
+    },
+    {
+     "eid": "E6",
+     "step": 6,
+     "first_line": 9,
+     "last_line": 10,
+     "first_text": "Nikki: Fairy Lalabelle! Do you think she crossed over into the real world, too?"
+    },
+    {
+     "eid": "E7",
+     "step": 7,
+     "first_line": 48,
+     "last_line": 51,
+     "first_text": "Barnaby: Wait, wait a second! You're Fairy Lalabelle? But you mentioned something about \"writing the ending.\" What does that mean?"
+    },
+    {
+     "eid": "E8",
+     "step": 7,
+     "first_line": 54,
+     "last_line": 56,
+     "first_text": "Barnaby: I'm still a bit confused. If the story in the book isn't real, then what's the deal with all the \"minions\" in the village? What about the Magic Bottle?"
+    },
+    {
+     "eid": "E9",
+     "step": 7,
+     "first_line": 62,
+     "last_line": 62,
+     "first_text": "Barnaby: Still, in the end, I can't believe the evil wizard wasn't real. I'm really sorry for all the trouble, Nikki."
+    }
+   ],
+   "checkpoints": [
+    0,
+    1,
+    2,
+    6,
+    7
+   ]
+  }
+ ]
+}

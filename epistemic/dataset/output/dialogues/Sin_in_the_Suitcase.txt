@@ -1,0 +1,549 @@
+
+=== STEP 0: Dialogue > Head to the location where reagent raw materials are prepared to look for Julie
+0.0	(Quest description) It turns out the fabrics in the suitcase were all part of Madame Julie's ingenious plan! The looming shadows trace back to the centuries-old Threadstar case. Only by capturing the suitcase thief can you uncover the key clue.
+0.1	(Talk to Julie)
+0.2	Golden Tango Julie: The Silvergale's blessing always prevails! I knew we could count on our village friends, they've collected so many berries!
+0.3	Raggy: That sound... Is that Gordon's cousin coming?
+0.4	Raggy: Hey, why the outfit change? I gotta say, that straw coat actually suits you. You kinda remind me of that famous lady, uh...
+0.5	Raggy: Oh, right! Like the legendary Madame Julie!
+0.6	Nikki: Raggy, take another look, isn't that Madame Julie herself?
+0.7	Golden Tango Julie: Ohhh, I'm sorry, little Raggy. I had to disguise myself as Gordon's cousin and stay put if I wanted to hide from Threadstar's hunt.
+0.8	Golden Tango Julie: I even kept this from the Volunteer Corps! These problems all started in Cicia, and I didn't want to drag every citizen in the Abandoned District into it.
+0.9	Raggy: Wow, you hid it so well! I didn't notice a thing... Wait, did you say "hunt"? And what is Threadstar?... And how dare they go after Madame Julie?!
+0.10	Golden Tango Julie: Ohhh, if I couldn't pull off that role, how could I ever claim I was an actress before?
+0.11	Golden Tango Julie: The story of the hunt is a long one. Threadstar's been around for hundreds of years. If it hadn't been for Yarny, I wouldn't have suspected they were still active.
+0.12	Nikki: Yarny? The same one you mentioned in your journal? The reason you wanted to visit in Cicia?
+0.13	Golden Tango Julie: The very same. He would send letters now and then, showing me the new detergents he'd learned about over the past few years. But a few months ago, the letters suddenly stopped.
+0.14	Nikki: What does Threadstar have to do with... Wait, could Threadstar have taken Yarny?!
+0.15	Golden Tango Julie: Yarny had never encountered such ruthless villains before... being a lone Piecey, no family or connections, he was an easy target.
+0.16	Golden Tango Julie: I ran into Liora at the place Yarny was renting. She was investigating, too.
+0.17	Nikki: So that's how you two reunited. But why didn't Liora reach out to Madame Julie as soon as she was reborn?
+0.18	Golden Tango Julie: Because little Liora only came into being a few years ago.
+0.19	Golden Tango Julie: Threadstar's costumes are all woven with some kind of forbidden power. For centuries, Cersei's wishes have fought tirelessly against the Dark Essence. She reawakened just a few short years ago.
+0.20	Nikki: No wonder. Liora's been focused on the kidnapping since her awakening, and only found out then that Threadstar's back.
+0.21	Golden Tango Julie: Yes, no Piecey understands Threadstar's cruelty better than her. My little Cersei... she never said a word, all to protect me. If not for this reunion, I would have no idea what she went through.
+0.22	Golden Tango Julie: Thankfully, I finally received the letter she left for me all those centuries ago...
+0.23	Golden Tango Julie: She played the part of the little sorceress in "As Rain Falls, As Flowers Bloom." They originally wanted me to play the lead, but I knew in my heart that it was Cersei who was truly meant for the role.
+0.24	  (Read Dear Julie,)
+0.25	  That little sorceress who always said, "I'll set out when the flowers bloom" finally decided to take the last seed and charge straight into the storm.
+0.26	She no longer waits, just like me now.
+0.27	That's why I have to write this letter. I just want to say that if one day you hear strange advice or see stages and costumes that seem "made just for you," please remember this above all: never get close to the rented "Dark."
+0.28	Some plays shouldn't be performed again, and some characters must exit the stage.
+0.29	But I'm not ready to tell you everything yet. When I can calmly recount the whole story, when the storm has truly passed, when she can finally dance that "dance meant for sunny days," I will come back to tell you.
+0.30	For now, I have to go. And when I return, I want to see you shining under the sun.
+0.31	—Forever yours, Cersei
+0.32	Golden Tango Julie: She was thrilled when she got the role. From the first act to the final curtain call, she scrutinized every word over and over!
+0.33	Golden Tango Julie: "The storm teaches us to obey, but flowers give us the courage. Dearest sister, remember, sunny days are always waiting."
+0.34	Golden Tango Julie: She went over that line seventeen times.
+0.35	Nikki: Maybe when she wrote that letter, she remembered that very line... So she set off, carrying flowers and courage. Like the little sorceress breaking through the storm, Cersei faced the evil Threadstar head-on!
+0.36	Golden Tango Julie: Yes, she was such a silly girl... trembling with worry before going onstage, but when that spotlight found her, she was full of strength.
+0.37	Momo: It sounds like Liora never gave up investigating Threadstar. Nikki, we've gotta work hard too! We can't let those villains win again!
+0.38	Nikki: Right! The tragedies Threadstar caused must never happen before our eyes again!
+0.39	Raggy: We Forgottens aren't going to stand by either! Madame Julie will be safe here with us, while we sharpen our blades and prepare to tear those rotten threads apart!
+0.40	Golden Tango Julie: Those berries you collected will also be super useful! The juice they produce is known as "Stitchy Splash," and it is a key ingredient for the tracking reagent for the suitcase.
+0.41	Nikki: What can Momo and I do to help?
+0.42	Golden Tango Julie: The berries are almost ready. Let's pick the best ones we can find and juice them together! The wild party to declare war on the storm, sets off!
+0.43	(Talk to Raggy, optional)
+0.44	Raggy: Don't worry, Nikki. If any Pieceys dare cause trouble for Madame Julie, we Forgotten will make them regret it!
+0.45	(Talk to the three Pieceys, optional)
+0.46	Depressed Piecey: I really should've said yes when she invited me to the Ripple Estate Soiree!
+0.47	Depressed Piecey: I heard Nikki will join too. I really want to dance with them! No, no, I've got so many holes... never mind.
+0.48	Gentle Piecey: Madame Julie says everyone actually welcomes us! How about we sneak a peek?
+0.49	Bold Piecey: Mr. Gordon is working on new tech. Maybe soon he'll stitch a stylish big floral cloth for me!
+0.50	(Talk to the two Pieceys, optional)
+0.51	Curious Piecey: Heard about that Piecey next to Nikki? That's Madame Julie!
+0.52	Cautious Piecey: Shh, keep Madame Julie's hiding place a secret, okay?
+
+=== STEP 1: Dialogue > Make the reagent together with Julie
+1.0	(Talk to Julie)
+1.1	Golden Tango Julie: Oh wow, Nikki's got great taste! Now that we've got the berries, it's time to press the juice!
+1.2	Golden Tango Julie: Listen, my darling. Only by dancing as a duo with passionate burning souls can we help these shy berries fully loose and join our wild party against the storm!
+1.3	Golden Tango Julie: Nikki, are you ready?
+1.4	[Choice] I'm ready
+1.5	  Nikki: I'm ready! Let's start right now!
+1.6	  (Start Juice Pressing Competition)
+1.7	[Choice] Maybe later
+1.8	  Nikki: Madame Julie, I want to feel the rhythm of the dance steps first...
+1.9	  Golden Tango Julie: Of course, practice offstage is a must. I'll be here waiting for you, sweetheart!
+1.10	(Talk to Julie after leaving the dialogue above, optional)
+1.11	Golden Tango Julie: Oh-ho-ho! Long time no see! And Raggy has turned into such a reliable little Piecey!
+1.12	Golden Tango Julie: The berries they picked are right over there. It's time to start the Juice Pressing party!
+1.13	(After pressing the juice)
+1.14	Golden Tango Julie: Oh my goodness, I feel like I'm getting younger with each and every step! Nikki, dancing with you is even more wonderful than that final curtain call back in Cicia!
+1.15	Golden Tango Julie: Look, we successfully pressed some of the "Stitchy Splash" juice. This should be enough to fuel Gordon's craziness.
+1.16	Momo: Job well done!
+1.17	Golden Tango Julie: Once we've unraveled Threadstar's rotten threads, I'll throw a Ripple Estate Soiree so grand, and the Forgottens will definitely be included!!
+1.18	Raggy: I... I really want to go, but I haven't really gotten to know everyone, and I'm all torn and tattered... If I join the Ripple Estate Soiree, won't I embarrass Madame Julie?
+1.19	Golden Tango Julie: Dear, there are no strangers at the party, only friends you haven't gotten to know! Besides, what's a little wear and tear? I once showed up to an awards ceremony wearing a dress with a big rip.
+1.20	Golden Tango Julie: The whole point of this party is to bring the entire village together! Even that old, stubborn Gordon told me the idea was fantastic.
+1.21	Nikki: Madame Julie is right, you should come. Everyone wants to get to know you. I'll get plenty of dance moves ready! We're all looking forward to dancing with you!
+1.22	Nikki: Momo and I will bring the "Stitchy Splash" juice to Gordon, so he can finish the tracking reagent and catch those Threadstar threads sooner!
+1.23	Nikki: Let's do it, for the best Ripple Estate Soiree ever!
+1.24	Momo: Let's go, let's go, let's go! You can't run away this time, Threadstar!
+1.25	(Obtain "Stitchy Splash" Juice)
+
+=== STEP 2: Dialogue > Deliver the reagent to Gordon
+2.0	(Talk to Julie and Raggy, optional)
+2.1	Golden Tango Julie: I'm sure these "Stitchy Splash" juice will be enough to fuel the madness of Gordon! Once we expose those Threadstar guys, we should call the whole village together for a grand celebration.
+2.2	Raggy: I can't believe Madame Julie even invited us Forgotten to the Ripple Estate Soiree... D-do I still have time to practice my boogie dance?
+2.3	(Talk to Gordon)
+2.4	Quirky Gordon: Ha! Just a bit more craziness, a bit more inspiration, and a bit more...
+2.5	Nikki: I think you may need just a bit more of the "Stitchy Splash" juice, Gordon.
+2.6	Gordon's eyes lit up as he grabbed the liquid, muttering a string of complex terms under his breath while mixing the reagent.
+2.7	Quirky Gordon: I did it... finally! This reagent is a tiny miracle that will make every Piecey's heart skip a beat!
+2.8	Nikki: Gordon, you did such a great job!
+2.9	Quirky Gordon: All thanks to Julie, who handed me a whole box of Blings, plus the Floragale Cloths she'd kept for years! Without them, my progress wouldn't have been nearly this fast.
+2.10	Quirky Gordon: The deal is finally settled!
+2.11	Momo: Deal? What deal?
+2.12	[Choice] Join the Ripple Estate Soiree?
+2.13	  Nikki: Gordon, did you agree to help just to attend the Ripple Estate Soiree?
+2.14	  Quirky Gordon: No, no, no, of course not! If that was the case I would have sent Julie to find other Pieceys immediately! The treasures in my lab are more attractive and mysterious than all of the Ripple Estate.
+2.15	[Choice] Integrate the Forgotten into the Abandoned District
+2.16	  Nikki: So you agreed to help Julie just to help the Forgottens slowly settle into the Abandoned District?
+2.17	  Momo: You must care about them after all!
+2.18	  Quirky Gordon: Well... you see, that's all Julie's idea! Really, it's got nothing to do with me!
+2.19	Quirky Gordon: Anyway, both deals made Madame Julie really happy! I ended up turning half of those Floragale Cloths into the perfect scraps inside that suitcase!
+2.20	Quirky Gordon: Even a top stylist like you was completely fooled by me! All it took was some fresh berries, plenty of spring water, a touch of Whim, and just the right amount of crazy!
+2.21	Momo: You're pretty pleased you tricked us, aren't you?
+2.22	Quirky Gordon: Uh, well...maybe I should apologize to you again?
+2.23	Nikki: Ahem, what about the second deal?
+2.24	Quirky Gordon: This reagent right here. I call it... "More Floragale Cloth". Here, take it.
+2.25	Quirky Gordon: I didn't have a lot of time, otherwise I would have tested more options, like adding Flight Fruits, maybe making the suitcase fly back itself! Or even get it to sing!
+2.26	Nikki: Gordon, this is great as it is! Momo and I can't wait to try this crazy and brilliant invention!
+2.27	Quirky Gordon: Perfect! You just have to spray it on suspicious ground, and let the wind guide you. It can detect the lingering scent of the "One Wash Fresh" detergent perfectly, every time!
+2.28	Momo: But I thought "One Wash Fresh" was a very common detergent? Will this really help us find the suitcase?
+2.29	Quirky Gordon: No one cherishes their suitcase as much as Julie does, and no one washes with "One Wash Fresh" three times a day like she does. That means...
+2.30	Quirky Gordon: The entire Ripple Estate, no, the whole Abandoned District, could not have a clearer target than that!
+2.31	Momo: Alright, then... should we give it a try?
+2.32	Quirky Gordon: You can question my character, sure, but you have to trust my scientific knowledge! Liora tested the product when I was half finished making it, and the scent trail lead her straight to Golden Fields!
+2.33	Quirky Gordon: Now that it's finished, "More Floragale Cloth" works even better than that.
+2.34	Momo: Gordon, you've said the reagent's name a bunch of times. Are you trying to hint at something?
+2.35	Nikki: Thank you, Gordon! I can't wait to use your great invention to catch those Threadstar crooks who stole the suitcase!
+2.36	(Obtain "If Only I Had More Floragale Cloth" Reagent
+2.37	(Talk to Gordon, optional)
+2.38	Quirky Gordon: Take this "More Floragale Cloth" reagent to Liora in Golden Fields. My experiment will definitely reveal the lingering fragrance of "One Wash Fresh."
+
+=== STEP 3: Dialogue > Use the reagent at the designated location
+3.0	(Approach Liora)
+3.1	Liora: According to Gordon's instructions... here's where we can use the reagent. Miss Nikki, let's give it a try.
+3.2	(Talk to Liora, optional)
+3.3	Liora: Nikki, I first found traces of "One Wash Fresh" here. Let's try the finished reagent now!
+
+=== STEP 4: Dialogue > Follow the scent trail to locate the missing suitcase
+4.0	(After using the reagant)
+4.1	The reagent "More Floragale Cloth" spread out, and the scent trail of "One Wash Fresh" gradually appeared in the air...
+4.2	Momo: The scent trail really appeared! Amazing!
+4.3	Liora: Gordon's inventions never fail to impress. Following the scent trail, we should be able to find Madame Julie's suitcase!
+
+=== STEP 5: Dialogue > Rush toward the direction of the cries for help
+5.0	???: Help! Help!
+5.1	Nikki: Someone's calling for help! Momo, we have to hurry!
+5.2	(Approach the marked location)
+5.3	Scarface Benny: Help! Help! Oh, why does this always happen to me?!
+5.4	Nikki: Stop! Don't hurt him!
+5.5	Nikki: Now then, why did you attack Benny? Who are you?
+5.6	Nikki: If you don't answer, we'll have to treat you as a suspect and detain you!
+5.7	???: Chase... chase them! I... kidnapping...
+5.8	Liora: Kidnapping? What do you know?
+5.9	???: Ah, come on!
+5.10	Scarface Benny: Watch out!
+5.11	Momo: Ugh! Still couldn't catch her!
+5.12	Nikki: It's okay. We have plenty of clues. We just need to keep investigating... Come on, we should go check on Liora.
+
+=== STEP 6: Dialogue > Inquire about Liora and Benny's situation
+6.0	(Talk to Liora and Benny)
+6.1	Nikki: Liora, are you okay?
+6.2	Liora: I'm fine, really. But... maybe the Piecey who just called for help needs you more.
+6.3	Nikki: Benny, are you alright?
+6.4	Scarface Benny: Just like you saw. Cleaned my fabric and now it's filthy again, I smell like fresh mud all over... Tsk, this place has smelled the same for hundreds of years.
+6.5	Scarface Benny: But thank you for saving me.
+6.6	Nikki: Can you tell me what just happened? Why is that patchy Piecey chasing you again?
+6.7	Scarface Benny: Because I always ruin her schemes! Like my career isn't miserable enough already... I can't find anything else, but somehow I always run into her!
+6.8	Scarface Benny: Even just looking at her crazy, irregular patches makes me shudder...it's as if all my threads are twisting into knots.
+6.9	Momo: But fabric getting damaged is normal, right? Everyone gets hurt. You even have some stitches on yourself...
+6.10	Scarface Benny: That's why I always make sure to cover the tub with bubbles before I get in so I can't see myself. Happy now?
+6.11	Nikki: Alright, Benny. Back to the case... you told us you caught that patchy Piecey plotting something?
+6.12	Scarface Benny: Exactly! I saw her sneaking around behind that haystack. But before I could get a good look at what she was doing exactly, she rushed straight at me!
+6.13	Momo: Nikki, the scent trail on the suitcase, it's pointing in that direction!
+6.14	Nikki: Hmm... The last time that patchy Piecey appeared was just before the suitcase was stolen. Now she's here again with the scent trail at Golden Fields... definitely suspicious.
+6.15	Nikki: But then again, there's another Piecey who's always around there too. Benny, might I ask, why did you come to Golden Fields?
+6.16	Scarface Benny: You suspect... me?
+6.17	Nikki: Just a routine question.
+6.18	Scarface Benny: Work. I came to look for potential stars here, and... to see the endless sea of wheat.
+6.19	Scarface Benny: But now, I'm in no mood for that anymore. I just want to leave the Abandoned District as soon as possible. Cicia is noisy, but at least it's safe. May I go now?
+6.20	Nikki: No problem. Thank you for your time, Benny. Hope your luck improves!
+6.21	Benny packed up his detergent and left, looking very annoyed.
+6.22	Liora: Ah, that feels familiar...
+6.23	Nikki: Liora, what do you think? You've been quiet this whole time...
+6.24	Liora: I'm fine, Nikki. It's just strange... seeing a familiar Piecey again after centuries brings back some feelings.
+6.25	Nikki: A familiar Piecey... You know Benny?!
+6.26	Liora: Of course, but he doesn't recognize me now. Actually...Ha, I was part of the reason he moved to Golden Fields all those years ago.
+6.27	Liora: Never mind that. It's all in the past. For now, let's track down the missing suitcase.
+
+=== STEP 7: Dialogue > Follow the scent trail to continue the investigation
+7.0	Liora: Looks like the scent trail is leading the way. Let's follow it!
+
+=== STEP 8: Dialogue > Investigate the scene
+8.0	(Approach the suitcase)
+8.1	Liora: That's... Madame Julie's suitcase!
+8.2	Nikki: It looks like the thief got away... Liora, let's check around and stay alert!
+
+=== STEP 9: Dialogue > Investigate the scene > Investigate nearby clues
+9.0	(Investigate the ledger)
+9.1	Liora: This looks like Threadstar's ledger...
+9.2	Nikki: It really was them who stole the suitcase! Let's look around and see if there's anything unusual here...
+9.3	Nikki: The latest entry says the trades have gone underground... Looks like Threadstar isn't wiped out yet after all!
+9.4	  (Read Ledger (Confidential))
+9.5	  (Recent record, neat and legible handwriting)
+9.6	Note: All transactions have been moved underground, with strict control over "procurement" and transaction frequency to avoid drawing attention.
+9.7	...
+9.8	Expenditure: Consumed Piecey Fabric x1 (Source: Simon, originally a common Cicia adult male style)
+9.9	Income: Standard costume
+9.10	Renter: XXX (Redacted, Regular customer)
+9.11	...
+9.12	Nikki: Although their public forces were struck down by the Kingdom Guards, their remnants are still operating in secret, kidnapping more Pieceys.
+9.13	Momo: They're really persistent. Wait! Nikki, this name rings a bell. Simon, Simon... I feel like I've heard that name before...
+9.14	[Choice] Coolyn!
+9.15	  Nikki: Didn't Coolyn mention that name?
+9.16	  Momo: No, that Piecey barely talks, never heard her mention any names.
+9.17	  Nikki: Right, then it must be...
+9.18	  (Return to dialogue selection)
+9.19	[Choice] Tommy!
+9.20	  (Correct answer)
+9.21	[Choice] Mr. Leon!
+9.22	  Nikki: Didn't Mr. Leon mention that name?
+9.23	  Momo: Not that I know of. All he ever talks about is art, nothing really down-to-earth, you know?
+9.24	  Nikki: Right, then it must be...
+9.25	  (Return to dialogue selection)
+9.26	[Choice] Benny!
+9.27	  Nikki: Didn't Benny mention that name?
+9.28	  Momo: I don't think so. That guy is way too busy dealing with his own bad luck to pay attention to anything else.
+9.29	  Nikki: Right, then it must be...
+9.30	  (Return to dialogue selection)
+9.31	Nikki: Ah, it was Tommy! The senior columnist he mentioned, his name is Mr. Simon.
+9.32	Momo: He said Mr. Simon was targeted by strange people and then, he disappeared. Whoa, Threadstar kidnapped him! Tommy would be so heartbroken...
+9.33	Liora: Whether it's for profit or some other reason, they're willing to hurt so many...
+9.34	Nikki: Unforgivable! Whether kidnapping Pieceys to make performance costumes or harming those who know the truth to cover up their schemes, their cruelty and evil is... absolutely, absolutely unforgivable!
+9.35	Nikki: Let's keep looking through this. We have to pick up their trail!
+9.36	Nikki: Mr. Leon rented Threadstar's costumes so many times! I suppose he had no idea those costumes were made from the fabric of other Pieceys...
+9.37	  (Read Ledger (Confidential))
+9.38	  ...
+9.39	(Earlier record, handwriting scrawled and hard to read)
+9.40	Expenditure: Consumed Piecey Fabric ×2 (Source: Sammy and X Maura; originally a common Cici... style)
+9.41	Income: Specially tailored costume [Nameless Pursuer]
+9.42	Renter: Mr. Leon (53 Rentals, Valued Client)
+9.43	...
+9.44	Expenditure: Consumed Piecey Fabric ×1 (Source: Lia; originally a common Cicia girls' style)
+9.45	Income: Standard tailored costume [Desert's Dead End]
+9.46	Renter: Cersei (15 Rentals, Regular Client)
+9.47	Note in red ink: Forced recall of this costume failed. Suspected to have been hidden away. The renter's actions require close monitoring
+9.48	...
+9.49	Momo: Judging by how obsessed he is with art, I bet he didn't even understand what was going on when Threadstar went under.
+9.50	Liora: True... if I remember correctly, Mr. Leon was always a loyal Threadstar customer. He never looked into the power behind the costumes; he just wanted to use them to draw the audience's attention.
+9.51	Nikki: But just like we saw earlier, these evil costumes not only consume the life of the Pieceys but also harm the wearers. I wonder what actually happened to the human that imbued Mr. Leon's fabric with wishes...
+9.52	Nikki: There are other renters too... Huh? Cersei! Liora, it seems like the record here shows the costume you were born from!
+9.53	Liora: By the Silvergale, it really is! Lia... Lia! Could this be...
+9.54	Nikki: Are you okay, Liora? Does this bring anything to mind?
+9.55	Liora: Miss Nikki, I don't know if you noticed, but there's a very obvious patch on me.
+9.56	Nikki: Hmm, this purple piece of fabric, right? It...
+9.57	Nikki: Wait! Liora, could this piece of fabric be...
+9.58	Liora: Yes, since I woke up in the safe, I could clearly feel it belonged to another Piecey. It's not part of me; it carries emotions and memories that aren't mine. It belongs to... Lia...
+9.59	Liora: Only today did I learn her name. But from the moment I woke up, I kept having these dreams.
+9.60	Liora: Dreams of a little girl's laugh, a mother's comfort, a sudden separation, and... lullabies she sang to herself.
+9.61	Liora: Small flower, braids in rows... The dreaming child, with secrets glows... Wind blows soft on the ridge... Sending our sorrows off the bridge...
+9.62	Nikki: Those are Lia's memories!
+9.63	Liora: Yes, the memories come in bits. I can't see them clearly. I often mix them up with my own past. I dream of going home, but sometimes the little flowers turn into wheat stalks, and the river of Prosperville flows under the bridge...
+9.64	Nikki: Maybe it's because Lia's greatest wish was to go home... She was just a carefree little girl but was cruelly kidnapped, taken away from her mother.
+9.65	Nikki: In the darkness and turmoil, she could only hum the lullaby her mother once sang, quietly comforting herself, hoping her mother would find her at any moment, sweep her up and bring her home...
+9.66	Liora: Maybe it's because of Lia's memories that I've been following this kidnapping case since I woke up, and I've come back to Prosperville once again.
+9.67	Liora: Sorry, Miss Nikki. I think... I want to spend some time in the wheat field nearby.
+9.68	(If Nikki hasn't finished investigating the area)
+9.69	  Nikki: Alright, Liora. We'll find you once we've finished investigating around here!
+9.70	(If Nikki has finished investigating the area)
+9.71	  Nikki: Hopefully, the scent of the wheat will bring you some comfort.
+9.72	(Obtain Threadstar's Ledger)
+9.73	(Investigate the fabric scraps)
+9.74	Nikki: This fabric must be from Gordon's experiments, right?
+9.75	Momo: They even left a piece behind. Seems like the thief really was in a rush.
+9.76	Nikki: Which means we must be getting close! If we can figure out their next move, we'll catch them for sure!
+9.77	(Obtain Experimental Fabric Dropped Near the Suitcase)
+9.78	(Investigate the grain trays)
+9.79	Nikki: Why are there grain trays here? I don't think wheat stalks usually get processed here.
+9.80	Momo: Hmm...Could it be for feeding the birds? Some of my bird friends love this kind of grain, especially spread out and dried. Believe it or not, it's actually pretty tasty to them!
+9.81	Nikki: I see! But do other Pieceys leave the grain here for the birds?
+9.82	Nikki: Hmm...Probably not. If other Pieceys came by a lot to feed those birds, our culprit probably would have been discovered by now. I can't imagine they'd wanna hide Madame Julie's suitcase in a risky place like this, especially with so many Pieceys around.
+9.83	Nikki: So maybe it's the thief feeding the birds?
+9.84	Momo: Could be... but it sounds so strange, poisoning the detergent, stealing the suitcase, maybe trying to harm Madame Julie, but they're gentle enough to feed the birds?
+9.85	Momo: What exactly are they thinking?
+9.86	Nikki: I don't know... Whether human or Piecey, I suppose someone's thoughts can get pretty complicated...
+9.87	Nikki: Anyway, these grains are evidence. Let's take just a little bit back with us. Leave the rest for the birds. If they come back for a snack, they'll find something tasty!
+9.88	(Obtain Some Grains that Birds Like to Eat)
+9.89	(Investigate and read Torn Note)
+9.90	  The last failure... the storm will always come...
+9.91	...And in the end... The code-named "Golden Vision"... once completed, a perfect harvest awaits...
+9.92	Nikki: "The last failure..." Could it mean their failed attempt to assassinate Madame Julie?
+9.93	Momo: Could be! Looks like they aren't giving up.
+9.94	Nikki: "Golden Vision," maybe that's why they snuck into the Ripple Estate Soiree this time. To take Madame Julie's fabric, and what else...
+9.95	(Obtain Note About the "Golden Vision")
+
+=== STEP 10: Dialogue > Investigate the scene > Check the situation of the suitcase
+10.0	(Investigate the dirt stains)
+10.1	Nikki: Looks like the suitcase was hidden somewhere secret. It's completely covered in dirt...
+10.2	(Investigate the inside of the suitcase)
+10.3	Nikki: The scraps of cloth are gone! They only left the suitcase. Did they find out we were tracking it?
+10.4	(Investigate the tear)
+10.5	Nikki: There's a tear here. Is it a scuff mark? Maybe it was dragged on the ground or rubbed against something rough...
+10.6	Nikki: Whether they tried to hide the suitcase or run away with all the scraps, the thief was clearly in a hurry. The suitcase is covered in dirt and has a scuff mark.
+10.7	Nikki: Madame Julie is going to feel awful when she hears about all this.
+10.8	Momo: Nikki, how did the thief know we were tracking the suitcase? They just abandoned it and ran off with the scraps.
+10.9	Momo: Could it be... that patchy Piecey?
+10.10	Momo: She did mysteriously dash off the moment we spotted her. Maybe she came here afterward to get the fabric!
+10.11	Nikki: That's possible. But, maybe the thief heard the noise from our scuffle and decided to run away from the scene!
+10.12	Nikki: Either way, the thief risked it all to take the scraps, which means their true target has to be Madame Julie's fabric.
+10.13	Nikki: What exactly is Threadstar up to...
+10.14	(Obtain Opened Julie's Suitcase)
+
+=== STEP 11: Dialogue > Go to the nearby wheat field to search for Liora
+11.0	Nikki: There probably aren't any more clues here... but we still don't know where the thief ran off to.
+11.1	Momo: Nikki, Liora is still in the wheat field nearby. Let's go find her.
+11.2	(Approach Liora)
+11.3	Liora: The heavy wheat bows low with grace, counting grains as winds embrace. Oh wind, oh wind, please look and see, the shining stage, tall towers free...
+11.4	Nikki: Liora, are you feeling better?
+11.5	Liora: Thank you for asking, Nikki. I'm okay. I just... remembered some things from the past.
+11.6	Nikki: Some things from Prosperville? I heard you humming, "The heavy wheat bows low..."
+11.7	Liora: Yes. Back then, I was a cheerful village girl. I made up this little rhyme myself.
+11.8	Liora: I used it in "As Rain Falls, As Flowers Bloom," changing the wheat to flowers and grains to seeds.
+11.9	Nikki: Cersei must have loved running through the waving fields in Prosperville, sitting on haystacks, singing, sleeping with the scent of wheat!
+11.10	Liora: Sadly, Miss Nikki, back then, I hadn't yet lost those golden stalks, so I didn't understand how precious they were.
+11.11	Liora: I was just tired of my unchanging hometown, dreaming of the big city people talked about. So I stood here often...
+11.12	Liora: Wearing the outfit I designed, I pretended to be a scarecrow. I called to the wind and birds, hoping to catch news from afar... like the little sorceress, craving sunny days but too afraid to face them.
+11.13	Liora: A stage wider than any room at home and spotlights even brighter than the sun, I wanted to see what they truly looked like.
+11.14	Liora: By fate's design, as I wore that very outfit, Benny chose me.
+11.15	Momo: Wait, so it was Benny who discovered you! Maybe he isn't unlucky after all!
+11.16	Nikki: No wonder Benny would turn to Golden Fields this time to scout the next star. He must've recalled Cersei's success back then.
+11.17	Liora: Success... maybe. Back then, Benny was so ambitious, determined to shape the perfect star. He said he'd be my agent, helping me become a great actress and see the bustling world beyond with my own eyes.
+11.18	Liora: So, I left and never returned.
+11.19	Nikki: There's nothing wrong with yearning for a distant, glamorous life... I believe that Cersei never meant to leave forever. She just wanted to see another world and explore more possibilities.
+11.20	Momo: Yeah! It was that wicked Threadstar's fault you never came back!
+11.21	Liora: Yes... I don't regret setting out on my journey, but I do regret never knowing which direction to take.
+11.22	Liora: Actually, I got tired of entertainment fast. Loud but hollow applauses, suffocating parties, so boring compared to an afternoon lying in the wheat fields.
+11.23	Liora: But "becoming a star" is quite a worthy dream, don't you think so? If I didn't chase that passion, then what else would I pursue? So, I never stopped.
+11.24	Nikki: I understand that. It's like being blown along by the wind, unsure if it's really the direction you want, but by the time you realize it, it's already too late to stop.
+11.25	Liora: Exactly... I uncovered Threadstar's plot and was drawn to this new, unexpected force. Then, I searched for the truth. I died, was reborn, and I began to dream...
+11.26	Liora: Dreams of wheat fields, dreams of spotlights, and Lia's dreams... I searched for my own dream through countless others.
+11.27	Liora: Lia wanted to go home, but what about me?
+11.28	(Cutscene starts)
+11.29	  (Liora looks up at an Ambird flying by.)
+11.30	  Liora: Small birds chirp away, with stalks of wheat they sway... Oh birds, help me find...
+11.31	  (Liora raises her hand to leaves blowing in the wind. Nikki's outfit changes into Grains of Yesterday.)
+11.32	  Liora: Find the sunrise where I began, find the last of the crossroads...
+11.33	  (An Ambird flutters into Nikki's hands., then more fly around her.)
+11.34	(Cutscene ends)
+11.35	Nikki: Miss Liora, finding your direction is difficult, and I can't give you an answer right now...
+11.36	Nikki: I believe that the only way to lay down your burdens and hopefully find your direction is to end all of the tragedy that Threadstar creates.
+11.37	Liora: Just like a wild bird, you're only able to fly when you feel the light.
+11.38	Nikki: Yes, just like...
+11.39	Nikki: Ah, a bird!
+11.40	Nikki: Miss Liora, since that Threadstar thief once fed the birds, then the birds might know where they ran off to!
+11.41	Liora: Maybe the birds do know the way!
+11.42	Liora: Miss Nikki, no matter where I end up, I never want Lia's tragedy to happen to anyone ever again.
+11.43	Liora: This outfit has the ability to call the birds. Let's give it a try. After all, we must find that thief!
+
+=== STEP 12: Dialogue > In the wheat field, use the outfit ability to dress up as a scarecrow and attract birds (0/3)
+12.0	Liora: My inspiration came from the wheat fields, and it's only within these fields that this outfit is able to access its full power.
+12.1	(Talk to Liora, optional)
+12.2	Liora: Nikki, try using this outfit in the wheat fields. Perhaps the birds will know where the thief went.
+12.3	(Use the ability in the first marked location)
+12.4	Momo: Birds fly, winds reply, bring the answer to Momo nearby!
+12.5	Momo: The birds said the Piecey who fed them was very gentle, but always seemed worried, and kept saying that if they couldn't leave, they would hide in the most unexpected place...
+12.6	(Use the ability in second marked location)
+12.7	Momo: Birds fly, winds reply, bring the answer to Momo nearby!
+12.8	Momo: Wait a sec, this Beretsant said it saw that Piecey dash away! It chased them halfway across the ridge but still couldn't hold them back.
+12.9	Momo: That Piecey comforted the Beretsant, saying they would hide where many Pieceys gather, and they promise to return with the tastiest grains for it.
+12.10	(Use the ability in the third marked location)
+12.11	Momo: Birds fly, winds reply, bring the answer to Momo nearby!
+12.12	Momo: Wow, the Piecey talked with the birds about how to hide from predators. They said masking their scent is most important, like hiding in the wheat fields, blending with the fragrance!
+
+=== STEP 13: Dialogue > Talk with Liora to obtain new clues
+13.0	(Talk to Liora)
+13.1	Nikki: So, the birds saw that thief! They hid in a secret spot where many Pieceys meet, and they most likely hide within fragrant depths to mask their scent.
+13.2	Nikki: And it said it would hide in the "most unexpected place."
+13.3	Liora: I see... Miss Nikki, where do you think that place is?
+13.4	[Choice] Market of Mirth
+13.5	  Nikki: The Market of Mirth is the busiest place, could the thief have blended into the crowd there?
+13.6	  Momo: But there isn't any fragrance over there, and it doesn't seem like an unexpected place to hide...
+13.7	  Nikki: Good point. Give me a moment...
+13.8	  (Return to selection)
+13.9	[Choice] Windrider Mill
+13.10	  Nikki: Could it be Windrider Mill? There's a bathing area there, so it should have plenty of different detergent scents. Also, a lot of Pieceys have lived there for a long time.
+13.11	  Momo: Oh! That makes sense! But Windrider Mill is so bright and open, where would there be a hidden spot? I have a feeling that it might be somewhere else...
+13.12	  Nikki: Good point. Give me a moment...
+13.13	  (Return to selection)
+13.14	[Choice] Ripple Estate
+13.15	Nikki: Ah, it's Ripple Estate! They're about to host the Ripple Estate Soiree, so it'll be really busy and filled with new detergent scents that could mask their own scent traces.
+13.16	Nikki: Where do Pieceys gather with lots of hidden spots...it must be...
+13.17	Nikki & Liora: The Ripple Wine Cellar!
+13.18	Nikki: Exactly! The most dangerous place might actually be the safest. The thief must think the Ripple Wine Cellar is the spot we'd least expect.
+13.19	Momo: Wow! Impressive, Detective Nikki! Such a clever thief! Without the birds' help, even if we searched everywhere, we'd probably end up at the Estate last and never think to check there!
+13.20	Liora: Thank goodness for good timing... I'll head back to the Ripple Wine Cellar to confirm their whereabouts now.
+13.21	Momo: But the Ripple Wine Cellar is so complex. If only a few of us are going, are we actually gonna be able to catch them? Nikki, should we ask Jenny for help?
+13.22	Nikki: Momo's right! But Jenny and the others need to focus on keeping order at the Ripple Estate and preventing everyone from panicking...
+13.23	Liora: Maybe we can ask Raggy and their leader for help. Right now, they're the only ones who know the truth about Julie faking her death, maybe they will lend us a hand.
+13.24	Nikki: Great! They are both very skilled. If we work together, I'm positive we can corner the thief.
+13.25	Nikki: Liora, let's meet at the Ripple Wine Cellar!
+13.26	(Talk to Liora, optional)
+13.27	Liora: The thief fled into the Ripple Wine Cellar... This must be the final showdown.
+13.28	Liora: Nikki, I'll go ask Raggy and Ace to help surround them. Let's meet at the entrance of the Ripple Wine Cellar.
+
+=== STEP 14: Dialogue > Return to Ripple Estate and regroup with everyone
+14.0	(Talk to Liora, Raggy, and Leader)
+14.1	Liora: The moment is finally here...
+14.2	Raggy: Don't worry, Liora! Gordon just reinforced my buttons for me, so I'm feeling super strong. With one punch, I'll make that thief's seams burst wide open!
+14.3	Nikki: How is everyone doing? Have all the staff inside of the Ripple Wine Cellar been evacuated to safety?
+14.4	Liora: Yes, it's already been cleared out. They said they saw a Piecey escape through the side door of the Ripple Wine Cellar. The layout of that production track is very complex, so we must be extra careful.
+14.5	Nikki: No time to waste. Leave the pursuit of the Threadstar remnants to me!
+14.6	Liora: Nikki, I'm coming with you! You shouldn't face Threadstar's evil alone.
+14.7	Raggy: I'm in too!
+14.8	Leader: Hmph, then I'll stay here and guard. If that brat tries to make a break for it, they'll get a faceful of fist!
+14.9	(Talk to Liora, Raggy, and Leader again, optional)
+14.10	Liora: No one should face the darkness of Threadstar alone. Nikki, I'm coming with you!
+14.11	Raggy: And me! The Misfits always stand shoulder to shoulder!
+14.12	Leader: Don't worry about going inside. While you're in there, I'll keep watch outside. No Threadstar blade will escape me!
+
+=== STEP 15: Dialogue > Enter the side door of Ripple Wine Cellar to catch the thief
+15.0	(After getting off the trolley)
+15.1	Liora: So it's been you all along! Coolyn, this time you won't get away!
+15.2	(After crossing the flooding room)
+15.3	Raggy: Taste my fist!
+15.4	(Cutscene starts after reaching the depths of Ripple Estate)
+15.5	  (Nikki runs into the room after Coolyn. She, Momo, Liora, and Raggy corner Coolyn.)
+15.6	(Cutscene ends)
+15.7	Nikki: Coolyn, you've got nowhere left to run.
+15.8	Raggy: Tell us where the fabric is, or do you want to taste my fist again?
+15.9	Nightshade Coolyn: Ha!
+15.10	Liora: Finally... we've got you! Your Threadstar goons have been so cruel to the Pieceys... now, it's time for you to pay.
+15.11	Nikki: Spill it! How did you poison everyone? And how did you steal the suitcase?
+15.12	Nikki: The entire time the suitcase had been stolen, you were with Tommy and Pomey!
+15.13	Momo: Right! Spill it! How'd you pull it off?!
+15.14	Leader: Nikki, we've been tricked! Those rascals actually dared to come after us, and they even injured Julie!
+15.15	Nikki & Liora: What?!
+15.16	Nightshade Coolyn: Julie is still alive? No way...
+15.17	Nikki: But the suitcase thief is here... so who's going to attack Madame Julie? Ah!
+15.18	Nikki: You've got accomplices, don't you?! You're not the only Threadstar remnants hiding throughout the Ripple Estate!
+15.19	Nightshade Coolyn: Heh.
+15.20	Nikki: Please don't panic! Madame Julie's only injured. Let's get back to the village!
+15.21	Momo: As for you and your accomplice... Hsss hsss! neither of you are getting away!
+
+=== STEP 16: Dialogue > Check on Julie's condition
+16.0	(Quest description) The suitcase thief has been caught in Ripple Wine Cellar, but Julie is under attack in Prosperville. Timelines converge, actions branch... More than one Threadstar remnant still lurks in the Abandoned District!
+16.1	(Approach Julie and Gordon)
+16.2	Quirky Gordon: Stitching, stitching, endless stitching... Ugh... if only I'd already perfected the immortal fabric...
+16.3	Golden Tango Julie: Immortal fabric? What a crazy idea... I like it... but I don't think I'll be needing it. This little wound won't leave a single stitch mark...
+16.4	Liora: Julie!
+16.5	Nikki: Madame Julie, are you alright?
+16.6	Golden Tango Julie: Do not worry, my dear. If you ask where I was hurting the most, I would have to say not being able to use the strongest detergent for a while was truly heartbreaking!
+16.7	Liora: You always make it sound so easy... What exactly happened? Who did this?
+16.8	Golden Tango Julie: I'd have to say, I was pretty lucky! If it weren't for my friend over there...
+16.9	Nikki: Her again! Madame Julie, are you saying that she attacked you?
+16.10	Golden Tango Julie: She saved my life, dear.
+16.11	Quirky Gordon: Earlier, a swarm of Esselings suddenly appeared in the village... Julie said they were after her.
+16.12	Quirky Gordon: She told our leader to protect the others, then drove the Esselings away.
+16.13	Quirky Gordon: Then... there was some sudden commotion that shook the windows open. I quickly floated over and saw Julie injured, with this Piecey lying beside her.
+16.14	Golden Tango Julie: Even I couldn't see exactly what happened. Luckily, she was fast and agile. She suddenly darted out from nowhere and pushed me out of the way.
+16.15	Golden Tango Julie: Thank you very much... my dear friend.
+16.16	Nikki: She actually saved Madame Julie... We never even got the chance to speak with her properly. Who is she really, and what is she trying to do?
+16.17	Nikki: Gordon, is she badly hurt? Can you fix her?
+16.18	Quirky Gordon: Of course! Thanks to Julie's Floragale Cloth! But...
+16.19	???: Mmm...
+16.20	Momo: Nikki, I think she wants to say something...
+16.21	???: Ch... chase them!
+16.22	Nikki: Hello?... What do you mean? Who are you chasing?
+16.23	Nikki: Don't worry, take your time. You're safe here...
+16.24	???: Li... ya...
+16.25	Nikki: Lia?!
+16.26	Nikki: Liora, could it be that she suddenly leapt at you because she sensed Lia's presence?
+16.27	Nikki: But... how would she even know Lia? Could it be...
+16.28	Liora: Small flower, braids in rows...
+16.29	???: The dreaming child, with secrets glows...
+16.30	Liora: Wind blows soft on the ridge... Sending our sorrows off the bridge...
+16.31	???: Lia...
+16.32	Nikki: She seems calmer now! I'll try playing this lullaby on the violin. Hopefully, she can rest peacefully in the music and dream without any pain.
+
+=== STEP 17: Dialogue > Talk with Gordon
+17.0	Momo: She is so much calmer! That's wonderful! Nikki, she's sleeping soundly! Gordon can start examining and repairing her now.
+17.1	(Talk to Gordon)
+17.2	Quirky Gordon: This is just unbelievable... Even I never thought something like this could happen...
+17.3	Nikki: What is it? Did you discover something?
+17.4	Quirky Gordon: This patchy Piecey... This is utterly mad. I'm still checking, but... yes, every single piece of fabric on her body comes from the body of a different Piecey.
+17.5	Momo: That's just like the Threadstar costumes!
+17.6	Nikki: Liora has a patch from Lia, so she has Lia's memories. With all of those patches, this Piecey...
+17.7	Liora: She must always be dreaming noisy, chaotic dreams, pulled in all directions by countless voices... Sometimes she might suddenly forget who she is, or why she even came here.
+17.8	Nikki: No wonder she sometimes seems like a completely different Piecey! The reason she often talks to herself and struggles to connect with others is that her mind is confused and lost...
+17.9	Nikki: But... why would she do this? Or was she made this way by someone else?
+17.10	Golden Tango Julie: This is so bizarre... I'm afraid we won't figure it out until she wakes up!
+17.11	Quirky Gordon: And the attack... only she might have seen the attacker.
+17.12	Nikki: Speaking of the attack, that pocket watch she's wearing seems broken. It's stuck at 11:18. Could that be the time of the attack?
+17.13	Quirky Gordon: That watch stopped long ago. I took it apart while checking. It's full of dust, and the gears are all stuck together.
+17.14	Nikki: Then why would she still wear it?
+17.15	Quirky Gordon: Why, indeed... I'll try removing all her patches so there'll be fewer voices inside her. Then you can talk to her original self without all the noise... Heehee, this will be such an exciting experiment!
+17.16	(Obtain Quirky Gordon's Description of the Patchy Piecey)
+17.17	(Talk to Julie, optional)
+17.18	Golden Tango Julie: Thanks to this mysterious friend, my dance for the Ripple Estate Soiree won't go unseen. Once they wake up, I'll have to thank them!
+17.19	(Talk to Liora, optional)
+17.20	Liora: Small flower, braids in rows... The dreaming child, with secrets glows... Wind blows soft on the ridge... Sending our sorrows off the bridge...
+17.21	Liora: Nikki, I have a feeling this mysterious friend will be very, very important to Lia...
+17.22	(Talk to Gordon, optional)
+17.23	Quirky Gordon: Once I strip off all their patches, then you can question them again. Until then, it's time for my mad experiments... Hehehe!
+
+=== STEP 18: Dialogue > Return to the clue board at the Barrel Home and organize the current situation
+18.0	(Approach the clue board)
+18.1	Momo: When we found out Madame Julie faked her death and finally caught the suitcase thief, I thought we'd have this case all wrapped up!
+18.2	Momo: I didn't expect another Piecey would try to assassinate Madame Julie... Luckily, that mysterious patchy Piecey was there, or things could have gone really wrong.
+18.3	Nikki: Yeah... even though we still don't know who she really is or why she's doing all this, we definitely owe her our thanks.
+18.4	Momo: To be honest, with everything going on, I'm feeling pretty confused right now... Detective Nikki, do you have any new ideas?
+18.5	Nikki: So far, we've solved the missing journal case and uncovered the truth behind the scraps of cloth in the suitcase— Madame Julie and Liora worked together to fake her death. But so many cases remain unsolved...
+18.6	[Choice] Poisoned Dawn's First Light
+18.7	  Nikki: We never managed to catch who poisoned the Dawn's First Light detergent, but now the evidence might be pointing to Coolyn being the culprit!
+18.8	  Momo: She's the owner of the detergent bar, right? Hasn't she been researching the detergent industry at the Ripple Estate? She probably figured out the secret formula for "Super Duper Pomed" a while ago with all that digging!
+18.9	  Nikki: And since she knows more about detergents than most Pieceys, this poisoning method wouldn't be hard for her.
+18.10	  Nikki: And there's more...
+18.11	  (Return to topic selection)
+18.12	[Choice] Missing Suitcase
+18.13	  Nikki: We tracked the suitcase and ended up at Coolyn, but she didn't actually steal the suitcase. The real thief is probably an accomplice of hers who's still hiding in the shadows.
+18.14	  Momo: Look at her, with that top hat and bow tie, I thought she was just a cold but decent Piecey... turns out she's a major troublemaker!
+18.15	  Nikki: Luckily, with Gordon's reagent and help from Liora and Raggy, we managed to trap her. Otherwise, she would've run off with the suitcase into the Abandoned District.
+18.16	  Nikki: Why is she so desperate to move the fabric inside? What's her goal?
+18.17	  Nikki: And there's more...
+18.18	  (Return to topic selection)
+18.19	[Choice] Threadstar's Golden Vision
+18.20	  Nikki: If it weren't for Madame Julie and Liora stepping in, we would have never known that all of this connects back to the Threadstar from hundreds of years ago...
+18.21	  Momo: Using Pieceys to... it's too cruel, I can barely say it out loud. Such a heartless company!
+18.22	  Nikki: Even though the Kingdom Guards' Operation Starstrike was a huge success, Threadstar somehow rose again. Not only cruel but also cunning!
+18.23	  Nikki: They're preparing the "Golden Vision." Maybe it's connected to Madame Julie's assassination?
+18.24	  Nikki: And there's more...
+18.25	  (Return to topic selection)
+18.26	(After discussing all of the topics)
+18.27	Nikki: At least we caught Coolyn, found out she's part of Threadstar's remnants, and know she definitely has an accomplice! They're the ones who attacked Madame Julie.
+18.28	Nikki: She needed help to pull off the suitcase theft... Her alibi back then was just a trick. We underestimated her.
+18.29	Momo: Ugh! One Piecey did the poisoning, the other one stole the suitcase, and they worked together so smoothly. They almost fooled us!
+18.30	Momo: Detective Nikki, who do you think stole the suitcase?
+18.31	Nikki: Based on our findings... Tommy was held up by Coolyn and Benny was unconscious, neither had time to steal it.
+18.32	  (Read Nikki's Detective Notes: Case of the Poisoned Dawn's First Light and the Missing Suitcase (Revised Edition))
+18.33	  Case of the Poisoned "Dawn's First Light": Suspected to be committed by an external Piecey.
+18.34	Case of the Missing Suitcase: Timeline analysis excludes suspects.
+18.35	List of Suspects (arranged in order of acquaintance):
+18.36	(1) Tommy: Distracted by Coolyn. Interrogated by Detective Nikki. Had no opportunity to steal.
+18.37	(2) Liora: (Revised) Poisoned near the crime scene, had no time to steal, and had no motive.
+18.38	(3) Mr. Leon: (revised) Poisoned near the crime scene, had no time to steal.
+18.39	(4) Coolyn: Together with Tommy after the poisoning, and later accompanied by Pomey. Had no opportunity to steal. (There's an accomplice!)
+18.40	(5) Benny: Unconscious in the Fermentation Zone. Had no opportunity to steal.
+18.41	(6) Mysterious Patchy Piecey: Uncertain.
+18.42	Nikki: Liora is Madame Julie's friend; she wouldn't steal it, and Mr. Leon had hallucinations near the scene and had multiple eyewitnesses confirm his innocence, so no suspects there either.
+18.43	Momo: But Coolyn didn't have any time either. That only leaves the patchy Piecey, right? But she was the one who saved Madame Julie!
+18.44	Nikki: I'm a bit confused now... We must have missed some key information.
+18.45	Nikki: It seems like the patchy Piecey's identity and motive might be the key to all this! Let's hope the truth comes out when she finally wakes up...
+18.46	(Obtain Nikki's Detective Notes: Case of the Poisoned Dawn's First Light and the Missing Suitcase (Revised Edition))
+18.47	What mysterious past does the patchy Piecey hold?
+18.48	How to interrogate the suspect Piecey to trace the path to the truth?
+18.49	The secret of Golden Vision is ripening,
+18.50	the final fruit is coming into focus...

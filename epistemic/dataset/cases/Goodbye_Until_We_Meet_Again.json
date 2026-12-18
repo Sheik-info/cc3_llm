@@ -1,0 +1,96 @@
+{
+ "quest": "Goodbye, Until We Meet Again",
+ "propositions": [
+  {
+   "pid": "beloved_is_about_thirty",
+   "proposition": "The man Mirina is waiting for is about thirty years old.",
+   "question": "Is the man Mirina is waiting for about thirty years old?",
+   "negated_question": "Is it false that the man Mirina is waiting for is about thirty years old?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 3,
+     "first_line": 19,
+     "last_line": 21,
+     "first_text": "Mirina: Thank you, Nikki! He's about thirty years old, and he often wears a hat that I mended for him by hand."
+    },
+    {
+     "eid": "E2",
+     "step": 3,
+     "first_line": 8,
+     "last_line": 10,
+     "first_text": "Mirina: Years ago, he came to the Boneyard to gather inspiration. When I found him, he was so exhausted he could barely speak. He collapsed outside my home... and I saved him."
+    },
+    {
+     "eid": "E3",
+     "step": 5,
+     "first_line": 24,
+     "last_line": 43,
+     "first_text": "(Talk to the elderly man in a hat)"
+    },
+    {
+     "eid": "E4",
+     "step": 6,
+     "first_line": 13,
+     "last_line": 17,
+     "first_text": "Gritti: Just a habit, don't mind me! You said this soul has been waiting in the Boneyard for a very long time."
+    },
+    {
+     "eid": "E5",
+     "step": 7,
+     "first_line": 1,
+     "last_line": 3,
+     "first_text": "Nikki: Mirina... we found Mr. Cillian."
+    }
+   ],
+   "checkpoints": [
+    3,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "pid": "beloved_is_in_boneyard_now",
+   "proposition": "The man Mirina is waiting for is currently in the Boneyard.",
+   "question": "Is the man Mirina is waiting for currently in the Boneyard?",
+   "negated_question": "Is it false that the man Mirina is waiting for is currently in the Boneyard?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 3,
+     "first_line": 14,
+     "last_line": 15,
+     "first_text": "Mirina: I heard from passersby that some travelers from afar have come to the Boneyard, and one of them could be him."
+    },
+    {
+     "eid": "E2",
+     "step": 3,
+     "first_line": 19,
+     "last_line": 20,
+     "first_text": "Mirina: Thank you, Nikki! He's about thirty years old, and he often wears a hat that I mended for him by hand."
+    },
+    {
+     "eid": "E3",
+     "step": 5,
+     "first_line": 29,
+     "last_line": 43,
+     "first_text": "Cillian: Yes. It was many, many years ago. My name is Cillian. I originally came here with an expedition team from the Heartcraft Kingdom to gather inspiration, but I fell ill and ended up staying for quite a while."
+    },
+    {
+     "eid": "E4",
+     "step": 7,
+     "first_line": 1,
+     "last_line": 4,
+     "first_text": "Nikki: Mirina... we found Mr. Cillian."
+    }
+   ],
+   "checkpoints": [
+    2,
+    3,
+    5,
+    7
+   ]
+  }
+ ]
+}

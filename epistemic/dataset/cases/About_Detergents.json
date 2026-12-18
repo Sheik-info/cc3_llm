@@ -1,0 +1,284 @@
+{
+ "quest": "About Detergents",
+ "propositions": [
+  {
+   "pid": "liora_at_barrel_home",
+   "proposition": "When the Dawn's First Light hallucinations began, Liora was at the Barrel Home, far from the suitcase storage area.",
+   "question": "When the Dawn's First Light hallucinations began, was Liora at the Barrel Home, far from the suitcase storage area?",
+   "negated_question": "Is it false that when the Dawn's First Light hallucinations began, Liora was at the Barrel Home, far from the suitcase storage area?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 12,
+     "first_line": 13,
+     "last_line": 17,
+     "first_text": "Quirky Gordon: Wait... I do remember passing the Barrel Home and seeing a Piecey that I didn't know arranging the venue...I'm certain they were orange."
+    },
+    {
+     "eid": "E2",
+     "step": 12,
+     "first_line": 43,
+     "last_line": 45,
+     "first_text": "Bell Bottom Belford: But I gotta say... not every Piecey gets the chance to see hallucinations as fashionable as mine!"
+    },
+    {
+     "eid": "E3",
+     "step": 13,
+     "first_line": 31,
+     "last_line": 31,
+     "first_text": "  Nikki: Exactly! Also, according to Gordon's testimony, Liora was poisoned on the other side of the Ripple Estate, so she's off the suspect list for now."
+    },
+    {
+     "eid": "E4",
+     "step": 13,
+     "first_line": 42,
+     "last_line": 42,
+     "first_text": "(2) Liora: Poisoned at another location. Had no opportunity to steal."
+    },
+    {
+     "eid": "E5",
+     "step": 15,
+     "first_line": 4,
+     "last_line": 11,
+     "first_text": "Center Stage Leon: What?! Who dares desecrate my art! Attempted murder upon the artistic spirit! Was it that lady guarding the suitcase, or the clumsy little rascal hauling all those bottles and jars?"
+    },
+    {
+     "eid": "E6",
+     "step": 15,
+     "first_line": 14,
+     "last_line": 14,
+     "first_text": "Momo: Nikki, when we talked to Gordon earlier, didn't he tell us that he saw Liora near the Barrell Home? So, who's lying here?"
+    },
+    {
+     "eid": "E7",
+     "step": 15,
+     "first_line": 22,
+     "last_line": 26,
+     "first_text": "Nikki: It's Gordon who's lying!"
+    },
+    {
+     "eid": "E8",
+     "step": 21,
+     "first_line": 9,
+     "last_line": 12,
+     "first_text": "Nikki: Why did you give false testimony for Liora? Tell me, what's your connection to her, and to the missing suitcase?!"
+    },
+    {
+     "eid": "E9",
+     "step": 21,
+     "first_line": 20,
+     "last_line": 28,
+     "first_text": "(Present Mr. Leon's Testimony About \"Dawn's First Light\" to Gordon's claim he saw Liora at Barrel Home)"
+    },
+    {
+     "eid": "E10",
+     "step": 21,
+     "first_line": 75,
+     "last_line": 75,
+     "first_text": "Liora: My apologies, Miss Nikki. We didn't want to drag everyone into this plan, so we hid this from you. Gordon's false testimony was meant to divert your investigation away from me."
+    }
+   ],
+   "checkpoints": [
+    12,
+    15,
+    21
+   ]
+  },
+  {
+   "pid": "julie_dead",
+   "proposition": "Madame Julie is dead.",
+   "question": "Is Madame Julie dead?",
+   "negated_question": "Is it false that Madame Julie is dead?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 12,
+     "first_line": 6,
+     "last_line": 8,
+     "first_text": "Quirky Gordon: Those scraps were nearly full to the brim with Whim, great materials for experimentation! My work may be paused, but my new ideas keep piling up every day..."
+    },
+    {
+     "eid": "E2",
+     "step": 12,
+     "first_line": 46,
+     "last_line": 46,
+     "first_text": "Nikki: There's nothing here that connects to the missing suitcase... So, have you seen any Pieceys around this area lately, acting suspicious or mentioning Madame Julie's suitcase?"
+    },
+    {
+     "eid": "E3",
+     "step": 14,
+     "first_line": 17,
+     "last_line": 19,
+     "first_text": "Center Stage Leon: Hold on! If I'm honest, that wasn't the truth. After washing myself using the detergent, I went to the suitcase storage area."
+    },
+    {
+     "eid": "E4",
+     "step": 21,
+     "first_line": 40,
+     "last_line": 42,
+     "first_text": "Nikki: Stop denying it! Why are you hiding your connection with Liora? Why risk giving her a fake alibi? Why are you disrupting our investigation?!"
+    },
+    {
+     "eid": "E5",
+     "step": 21,
+     "first_line": 63,
+     "last_line": 64,
+     "first_text": "Nikki: Oh, Madame Julie met you in Cicia, that's the good news she wrote about! But, what about the bad news..."
+    },
+    {
+     "eid": "E6",
+     "step": 21,
+     "first_line": 65,
+     "last_line": 71,
+     "first_text": "Liora: Luckily, we were together this time, so the two of us set a trap."
+    }
+   ],
+   "checkpoints": [
+    12,
+    14,
+    21
+   ]
+  },
+  {
+   "pid": "leon_stole_suitcase",
+   "proposition": "Mr. Leon stole Madame Julie's suitcase.",
+   "question": "Did Mr. Leon steal Madame Julie's suitcase?",
+   "negated_question": "Is it false that Mr. Leon stole Madame Julie's suitcase?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 12,
+     "first_line": 29,
+     "last_line": 34,
+     "first_text": "Momo: That makes sense! Which can only mean that Squeaky probably saw the thief at some point! Quick, what else did you see? The more detail, the better!"
+    },
+    {
+     "eid": "E2",
+     "step": 12,
+     "first_line": 47,
+     "last_line": 49,
+     "first_text": "Bell Bottom Belford: You're asking the right Piecey! I've been delivering loads and loads of detergent recently, and I pass by here all the time."
+    },
+    {
+     "eid": "E3",
+     "step": 13,
+     "first_line": 40,
+     "last_line": 47,
+     "first_text": "List of Suspects (arranged in order of acquaintance):"
+    },
+    {
+     "eid": "E4",
+     "step": 13,
+     "first_line": 48,
+     "last_line": 51,
+     "first_text": "Rippling Reverie Jenny: Well then, because Miss Nikki... I mean Detective Nikki, thinks the patchy Piecey is less suspicious, I'll represent Ripple Estate and invite Mr. Leon for a talk."
+    },
+    {
+     "eid": "E5",
+     "step": 14,
+     "first_line": 12,
+     "last_line": 14,
+     "first_text": "Center Stage Leon: Th-That... has nothing to do with the case, does it? I was alone the whole time. I... saw nothing!"
+    },
+    {
+     "eid": "E6",
+     "step": 14,
+     "first_line": 17,
+     "last_line": 20,
+     "first_text": "Center Stage Leon: Hold on! If I'm honest, that wasn't the truth. After washing myself using the detergent, I went to the suitcase storage area."
+    },
+    {
+     "eid": "E7",
+     "step": 15,
+     "first_line": 1,
+     "last_line": 3,
+     "first_text": "Center Stage Leon: \"You'd rather embrace a perfect lie, than accept the raw truth I bring!\" Well? What is it? Do you not feel your hearts being moved by my words?"
+    },
+    {
+     "eid": "E8",
+     "step": 15,
+     "first_line": 16,
+     "last_line": 19,
+     "first_text": "[Choice] Mr. Leon is lying"
+    },
+    {
+     "eid": "E9",
+     "step": 21,
+     "first_line": 78,
+     "last_line": 79,
+     "first_text": "Nikki: Ah! The one who stole the suitcase is very likely a remnant of Threadstar!"
+    }
+   ],
+   "checkpoints": [
+    12,
+    13,
+    14,
+    15,
+    21
+   ]
+  },
+  {
+   "pid": "poisoner_from_cicia",
+   "proposition": "The Dawn's First Light detergent was poisoned by an outsider from Cicia.",
+   "question": "Was the Dawn's First Light detergent poisoned by an outsider from Cicia?",
+   "negated_question": "Is it false that the Dawn's First Light detergent was poisoned by an outsider from Cicia?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 3,
+     "first_line": 20,
+     "last_line": 23,
+     "first_text": "Shower Cap Alan: Yep. I just checked the inventory, and several bottles of \"Super Duper Pomed\" were emptied out, and the amount missing matches the dose used."
+    },
+    {
+     "eid": "E2",
+     "step": 3,
+     "first_line": 32,
+     "last_line": 37,
+     "first_text": "Nikki: It's the crates! Alan, do we have work log records for the crates being put back in place?"
+    },
+    {
+     "eid": "E3",
+     "step": 4,
+     "first_line": 1,
+     "last_line": 1,
+     "first_text": "Shower Cap Alan: Outsiders are such a nuisance! They scattered our precious Silvergale wreaths everywhere, and even poisoned our detergents..."
+    },
+    {
+     "eid": "E4",
+     "step": 11,
+     "first_line": 12,
+     "last_line": 14,
+     "first_text": "Nikki: Such a meticulous shift schedule... totally Granny Rags and Jenny's style. All the important checks and confirmations are supervised by the two of them, so it's unlikely anything went wrong."
+    },
+    {
+     "eid": "E5",
+     "step": 13,
+     "first_line": 8,
+     "last_line": 14,
+     "first_text": "[Choice] Poisoned Dawn's First Light"
+    },
+    {
+     "eid": "E6",
+     "step": 13,
+     "first_line": 37,
+     "last_line": 39,
+     "first_text": "  (Read Nikki's Detective Notes: Case of the Poisoned Dawn's First Light and the Missing Suitcase)"
+    },
+    {
+     "eid": "E7",
+     "step": 21,
+     "first_line": 78,
+     "last_line": 79,
+     "first_text": "Nikki: Ah! The one who stole the suitcase is very likely a remnant of Threadstar!"
+    }
+   ],
+   "checkpoints": [
+    3,
+    4,
+    13,
+    21
+   ]
+  }
+ ]
+}

@@ -1,0 +1,549 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) With Ms. Jin's help, wear the mask and reach Jiuhua Pavilion. Unveil the truth and put a stop to Shi Gandang's plan before it's too late!
+
+=== STEP 1: Dialogue > Go to Baiqiao Hall
+1.0	(Approach the marked location)
+1.1	Jin Zhuyu: I thought I'd have to hire a makeup artist to get you two sorted out, but turns out you've got quite the knack. Saved me a nice pile of Wanxiang Coins.
+1.2	Nikki: Ms. Jin, Tan Youyou... we're here!
+1.3	Momo: It's only been a few days. How did you grow a mask, too?!
+1.4	Tan Youyou: Oh, it's not just me! You two have to "grow" one, too!
+1.5	Nikki: That's...
+1.6	Tan Youyou: A little trick for hiding your face and breathing quieter.
+1.7	Momo: Oh, a disguise! So that's how we'll sneak into the Jiuhua Pavilion?
+1.8	Jin Zhuyu: Exactly. Secure your masks, then board the float headed for the Jiuhua Pavilion. I've already arranged things with the manager, Icy. You'll have to hop on quick when the time comes.
+1.9	Jin Zhuyu: Everyone on that float is a dying Chromaface. Remember to keep your mouth shut tight. Don't let anything slip. Not even a word! You'll only get this one chance.
+1.10	Nikki: Thank you, Ms. Jin. We'll be extra careful!
+1.11	Little Jade: I... I'll be as quiet as a pebble. You won't hear a peep out of me!
+1.12	Nikki: If there's only one opportunity for this... then, it's possible Shi Gandang could be on the float, as well?
+1.13	Jin Zhuyu: Hmm, it's unlikely. I've had people looking all over for him. There hasn't been any sign of him... Not in Kongming Gorge or Cai Ye. He's probably already found another way to the Jiuhua Pavilion.
+1.14	Jin Zhuyu: He's been with the Jiuhua Bureau for so long, he must know that place inside out. It's going to be rather difficult to find him...
+1.15	Tan Youyou: No matter. There aren't many places he can go. He can't hide forever.
+1.16	Tan Youyou: The problem is that we really don't know our way around the Jiuhua Pavilion, and I don't think Little Jade remembers much either... Do you have any ideas for us, Nikki?
+1.17	[Choice] Cast a wide net
+1.18	  Nikki: How about this... Once we're there, we'll make some friends. Maybe someone will know where Shi Gandang's hiding!
+1.19	  Tan Youyou: No, no, that won't work. Shi Gandang has plenty of friends. If you start asking around, he's gonna know that something is up.
+1.20	  Jin Zhuyu: Besides, I have a feeling that he's hiding somewhere and won't show himself. Before he does anything big, he always goes into hiding.
+1.21	  Nikki: Hmm... I'll think about it some more!
+1.22	[Choice] Ask familiar people
+1.23	Nikki: I have an idea... Why don't we start by finding your friend, Li Dong?
+1.24	Nikki: He's been at the Jiuhua Pavilion for ages. He must know it inside and out, and he's got experience with the Chromatic Guards.
+1.25	Nikki: More importantly, he probably knows a lot of things we want to know, right?
+1.26	Tan Youyou: Excellent. When the time comes, we'll split up and look for Li Dong. That way, we'll have our bases covered.
+1.27	Momo: That's the Nikki I know! Hmph, once we find Li Dong, that troublemaker Shi Gandang won't stand a chance!
+1.28	Jin Zhuyu: He's honest and stubborn to the bone, but in the end, he's just like us. He's just another poor soul driven mad by centuries of the curse. I can only hope he doesn't do something unforgivable...
+1.29	Little Jade: Don't worry, Ms. Jin! Nikki's the best, and we've got Tan Youyou too! Together, there's no stopping us!
+1.30	Tan Youyou: Hmm, it's getting late. We'd better go catch the float to the Jiuhua Pavilion.
+1.31	Tan Youyou: I'll save my speech for the victory banquet! Of course, if you're willing to pay overtime, I'll work even harder, haha!
+
+=== STEP 2: Dialogue > Talk to Icy after putting on the mask "Glowing Sky"
+2.0	(Optional, talk to Tan Youyou)
+2.1	Tan Youyou: Come on, it's time we headed to the Jiuhua Pavilion.
+2.2	Tan Youyou: Don't worry. Once we wear the masks I made, they won't recognize who we are.
+2.3	(Optional, talk to Jin Zhuyu)
+2.4	Jin Zhuyu: Before I met you all, I watched my regulars and neighbors grow masks, one by one, and get taken away by the floats.
+2.5	Jin Zhuyu: I used to think that when my time came, I'd clear out my shop, spend all my savings, and go out in a blaze of joy. I never...
+2.6	Nikki: Don't say that, Ms. Jin. Things are different now because we're here! Once we find Li Dong, stop Shi Gandang, and break the curse, your old customers, neighbors, and you will all be fine again!
+2.7	Little Jade: That's right! Your shop will be lively just like before!
+2.8	(Optional, talk to Icy without wearing Glowing Sky)
+2.9	Icy: You can't just walk into the Jiuhua Pavilion whenever you want. Come find me once you've grown your masks, alright?
+2.10	Icy: Let the float sway along slowly... no rush, no rush.
+2.11	(Talk to Icy while wearing Glowing Sky)
+2.12	Icy: Ah! You must be the friends Ms. Jin mentioned. You've just grown your masks, yes? Don't worry! Think of this as a vacation, a break from work. Relax and have fun, alright?
+2.13	[Choice] About the Jiuhua Pavilion
+2.14	  Nikki: I've heard the Jiuhua Pavilion has lots of fun spots. Do you have any recommendations, Icy?
+2.15	  Icy: Oh, there's something for everyone there.
+2.16	  Icy: Those who love the company of others can come together to sing and dance, overflowing with laughter, tears, and words left unspoken.
+2.17	  Icy: You can also meet up with old friends for tea, play a few rounds of Mahjong, or try your luck with a treasure chest. You can spend these last days however you like.
+2.18	  Nikki: But... what if someone just wants to be alone?
+2.19	  Icy: Ah... We all need time to ourselves every so often. Try the northeast corner of the Jiuhua Pavilion.
+2.20	  Icy: There, you'll find the Wanxiang Records of friends who've turned completely to stone. If you have something on your mind, there's something you wish to leave behind, that's the place to do it.
+2.21	[Choice] About everyone's feelings
+2.22	  Nikki: This float is so beautiful. I'm just wondering how everyone on board is feeling...
+2.23	  Icy: It's only natural to feel a lot when you board the floats. After all, we all know this isn't any normal "vacation."
+2.24	  Icy: But I think, since we've finally been given a break after lifetimes of busyness, however we choose to spend this "holiday," will be worthwhile.
+2.25	  Icy: So don't worry about how others choose to rest, just treat it as a free gift. Whether you play to your heart's content or rest in peace, as long as it feels worthwhile to you, then it is worthwhile.
+2.26	  Icy: After all, we all know the fate that awaits us at the end of all this. If we can live these last few days with integrity, we'll have less regret and more peace in our hearts when the time comes, no?
+2.27	[Choice] About Lady Chroma
+2.28	  Nikki: Do you think we'll see Chroma when we reach the Jiuhua Pavilion?
+2.29	  Icy: Ah, that's rather unlikely. We used to hear Her comforting voice from time to time, but lately, it's only at grand occasions like the Banquet of Bliss that anyone has the good fortune of receiving Chroma's guidance.
+2.30	  Icy: That voice... It carries an exhaustion that words can't describe. Even so, She still refuses to rest. And look! Another round of Character Token drawings is about to begin!
+2.31	  Icy: *sigh*... If only we could do something to share Her burden...
+2.32	[Choice] Want to ride the float
+2.33	Icy: Haha, that spark in your eyes! It's rare to see such spirit on my float. Looks like you'll make the most of this "holiday."
+2.34	Icy: Come on, hop aboard. The float is about to depart. Off to the Jiuhua Pavilion we go!
+2.35	(Cutscene starts)
+2.36	  (The float soars through the sky, carrying Icy, Nikki, Momo, and Tan Youyou. Momo looks at the sights below in awe.)
+2.37	  Icy: Hold on tight, we're almost there!
+2.38	  (Nikki and Tan Youyou share a look as the float pulls into a docking area. They disembark.)
+2.39	  Tan Youyou: Like we planned, I'll try my luck wherever the most Chromafaces are.
+2.40	  Nikki: Right, and we'll do our best to look for Li Dong around here, so we can uncover the Jiuhua Pavilion's...
+2.41	  Nikki: Biggest secrets.
+2.42	(Cutscene ends)
+
+=== STEP 3: Dialogue > Put on the "Glowing Sky" mask and investigate the western shore for clues
+3.0	Momo: Why don't we start our investigation along the western shore? Wait... I didn't expect to see so many Chromafaces without masks here...
+3.1	Nikki: Some seem to be caretakers, others are just here to lighten the mood...
+3.2	Nikki: I don't think we'll have to be in disguise the whole time. We'll just wear our masks when we're gathering information. Otherwise, we should be fine to walk around freely.
+
+=== STEP 4: Dialogue > Put on the "Glowing Sky" mask and investigate the western shore for clues > Ask Aero
+4.0	(Optional, talk to Aero without wearing Glowing Sky)
+4.1	Aero: Ah, don't mind me... I'm not crying. The wind's just a bit strong today...
+4.2	Aero: I wonder when my friends will wake up from their stony sleep... I should make another pot of soup for them.
+4.3	(Talk to Aero while wearing Glowing Sky)
+4.4	Aero: More and more friends are arriving... Sorry, little ones. I wanted to give each of you a ladle of hot soup to warm your stomachs, but it's all gone now...
+4.5	Aero: Ah, and the ingredients are running low. I'll have to ask Ms. Jin for more next time.
+4.6	Nikki: Hey, this isn't that kind of soup where you drink one sip and forget all your memories, is it?
+4.7	Aero: Haha, you give me too much credit. This is dumpling soup, my granddaughter's favorite. She always used to say, "When hot soup fills your belly, your worries just float away." Haha, how I miss her.
+4.8	Little Jade: Ahh... I can't drink the soup, but hearing you talk about your granddaughter makes me feel warm inside, too.
+4.9	Aero: What a sweetheart you are! I see you're new to the island. I know you might feel a bit out of place, but if you ever feel gloomy, you can always shout into the wind here, or...
+4.10	Nikki: Thank you, Mr. Aero! We're all in good spirits, actually. We were just planning to meet up with some old friends.
+4.11	Nikki: Like Li Dong...
+4.12	Aero: Li Dong? Don't tell me you're that "Tan Youyou" he's always talking about!
+4.13	[Choice] I'm Tan Youyou
+4.14	  Nikki: Ah, yes! Mr. Aero, you must know him well!
+4.15	  Aero: Of course! He always talked about how he accidentally lost an important book of yours back when he arrested you, and how he owed you a whole bookshelf to make up for it!
+4.16	[Choice] I'm Nikki Cat!
+4.17	  Nikki: I'm Nikki... Nikki Momo! Li Dong only ever talks about Tan Youyou. He's completely forgotten about me!
+4.18	  Little Jade: And me! Little Jade!
+4.19	  Aero: Oh, he... he did mention you, Miss Nikki, Momo... and Little Jade plenty of times too! Ha, he sure has a lot of friends.
+4.20	Aero: But, Nikki... try to stay positive. Four days ago, Li Dong began to turn to stone. He came here for a bowl of hot soup, but I haven't seen him since. I'm afraid he's...
+4.21	Nikki: Huh... Did he say where he was planning to go or what he was going to do?
+4.22	Aero: He did mention that he had something very important and wanted to give it to Allie for safekeeping. He said that once he finished that, he could turn to stone without regret...
+4.23	Aero: That Chromaface, though? He doesn't have the best reputation. I hope Li Dong didn't get tricked.
+4.24	Nikki: Allie? Where can we find him?
+4.25	Aero: That guy's pretty slippery. He never stays in one place and sure loves those Wanxiang Coins! He was at Caiyue Hall yesterday, but I haven't seen him today...
+4.26	Nikki: Ah... I see.
+4.27	Aero: Don't worry. No matter how vast the Jiuhua Pavilion is, there will come a time when you've walked every path, and you'll have met all the friends you're bound to meet.
+4.28	Aero: If you turn to stone halfway through, don't panic. We've all been there. And if you have a nightmare, come sip my warm soup to calm yourself.
+4.29	Nikki: Thank you, Mr. Aero. We'll try our luck somewhere else. No matter what happens, we'll make the most of this time!
+4.30	(Optional, talk to Aero again)
+4.31	Aero: "Life and death are bound by fate; why let the heart be weighed?" Hah... When I said those pretty words to the children, even I almost believed them.
+4.32	Aero: But it was all self-deception.
+4.33	Aero: From now on, I'll add more spices to the soup. If everything will be lost anyway, then I may as well taste all the flavors while I can. Then, I won't forget what tears taste like.
+
+=== STEP 5: Dialogue > Put on the "Glowing Sky" mask and investigate the western shore for clues > Ask Ms. Su
+5.0	(Optional, talk to Ms. Su without wearing Glowing Sky)
+5.1	Ms. Su: Ah, you know, Miss... You remind me of my daughter. Tell me, do you think statues can dream?
+5.2	Ms. Su: If I turn to stone... Would I still see my daughter in my dreams?
+5.3	(Talk to Ms. Su while wearing Glowing Sky)
+5.4	Ms. Su: A mother can never let her child stand all alone. When I turn to stone, I'll still stand beside my little one. I won't say anything... Just being there will be enough.
+5.5	Nikki: Wait... your child...
+5.6	Ms. Su: Ah, please, do excuse me... I didn't mean to make things so depressing. It's just that, the livelier things get, the more I wish I could call my little girl home...
+5.7	Ms. Su: But when I think about how she's completely turned to stone, and that even if I hold her close, she'll never call me "Mother" again... Well, I start to feel hollow... Like someone has stolen my heart away.
+5.8	Nikki: If Mya, Ms. Jin, and Nightbloom all turned out like this, I think I'd be heartbroken too...
+5.9	Nikki: But the Wanxiang Power has nearly converged! Chroma will surely lift the curse on everyone now. When that time comes, everyone will return... You and your daughter will reunite!
+5.10	Ms. Su: Thank you, sweetheart. But I've heard rumors that Chroma has fallen ill. I wonder if she's feeling better now...
+5.11	Little Jade: What?!
+5.12	Nikki: No wonder everyone says Chroma only appears during the Banquet of Bliss. I didn't think...
+5.13	Ms. Su: Yes, even one as mighty as Chroma can't stop our extinction. She's protected us for so many years, but now She deserves to rest. She shouldn't be in so much pain...
+5.14	Ms. Su: Ahh... Listen to me, going on and on about the saddest of things. Dear, would you like to play "Statues" with me? Once you're used to that, maybe it'll be easier to accept being a stone.
+5.15	Ms. Su: Actually, wait here for a bit. Yancha Terrace has a limited release of this special tea, Chroma Brew. It's only available an hour before the Banquet of Bliss, so it's very hard to get!
+5.16	Nikki: Today... I'm afraid we don't have time. We're actually looking for someone. Have you seen Li Dong anywhere?
+5.17	Ms. Su: Li Dong? He...
+5.18	Nikki: It's okay, whatever the answer is, I can take it. Please, tell me!
+5.19	Ms. Su: After my little girl completely turned to stone, they took her away to be placed somewhere safe. I sometimes go there to see her and to hold her like before.
+5.20	Ms. Su: I think I saw your friend there yesterday.
+5.21	Nikki: What?! Has Li Dong completely turned to stone, too?
+5.22	Little Jade & Momo: How could that be...?
+5.23	Ms. Su: I'm probably the closest Chromaface to being turned to stone in the Jiuhua Pavilion. I know it all too well...
+5.24	Ms. Su: I might be mistaken, but judging by his condition four days ago... I fear you may be too late.
+5.25	Ms. Su: My condolences. But, child, maybe you should ask around some more. It's better to hold on to a sliver of hope than to fall into despair.
+5.26	Nikki: Thank you... Truly, thank you for telling us. We'll go ask around...
+5.27	(Optional, talk to Ms. Su again)
+5.28	Ms. Su: I won today's "Statues" game again... Another stick of tanghulu for my little girl.
+5.29	Ms. Su: I'd saved all of them for her, but it's been so long now. The sugar can't last forever. Eventually, it'll all melt away...
+
+=== STEP 6: Dialogue > Put on the "Glowing Sky" mask and investigate the western shore for clues > Ask Ruan Awan
+6.0	(Optional, talk to Ruan Awan without wearing Glowing Sky)
+6.1	Ruan Awan: Hah! So I lost, big deal! No one's had worse luck than me!
+6.2	Ruan Awan: Before I came to the Jiuhua Pavilion, the Jiuhua Bureau was practically my second home. I even knew how many pickled veggies they'd add to my prison meals!
+6.3	Ruan Awan: Don't even get me started! Tell me if you think this is fair...
+6.4	Ruan Awan: I was hired to cry at a funeral and got arrested for "making everyone laugh." They said I turned the ceremony into a celebration! How unfair is that?!
+6.5	(Talk to Ruan Awan while wearing Glowing Sky)
+6.6	Ruan Awan: Come on! I don't have a coin to my name. I even had to pawn off the wardrobe that Jin gave me! Pfft, what are you twitching for? Afraid to lose? Ha! You must be new around here, huh?
+6.7	Ruan Awan: Ooh... Look at the bright-eyed new girl! Come here, dear. Play a few rounds with Granny Ruan! I promise you'll have a blast!
+6.8	Nikki: I'm actually looking for someone, Granny Ruan. But once I'm free, I'll definitely come play with you!
+6.9	Ruan Awan: Heh-heh-heh! You're looking for someone, hmm? Go on, ask away! I never forget a face that's passed me by, I swear!
+6.10	Nikki: His name's Li Dong. Do you...?
+6.11	Ruan Awan: Oh him! My nemesis! Back when he carried that Chromatic Guard Character Token, he used to arrest me all the time! I went in and out of the Jiuhua Bureau so often it felt like home!
+6.12	Nikki: What a coincidence... Do you know where he is now, Granny Ruan?
+6.13	Ruan Awan: He hung around here for a while, but one day, out of nowhere, he slammed the table and said he'd made up his mind about something...
+6.14	Ruan Awan: I figured he needed to hide away after losing to me again and again! Needed space to hone his skills... But he never came back. Didn't even show up to the big inspection seven days ago.
+6.15	Nikki: The big inspection...? Did something happen here?
+6.16	Ruan Awan: I heard they found something that went missing during the Banquet of Bliss. Even the attendants who left early were all dragged back for questioning. The whole scene was so... *whistles*!
+6.17	Ruan Awan: Maybe some Chromaface got obsessed with Chroma and decided to steal one of her treasures? Hahaha, just kidding!
+6.18	Momo: Hah... Haha, right! Who would steal something, then write a letter about it...
+6.19	Ruan Awan: Huh?
+6.20	Nikki: ...And still manage to not get caught. Hmph! Sounds like quite a skilled thief, wouldn't you say?
+6.21	Nikki: Granny Ruan, we'll go ask around about Li Dong's whereabouts. See you later!
+6.22	(Optional, talk to Ruan Awan again)
+6.23	Ruan Awan: That friend of yours... Who knows where he's run off to? If you find him, tell him Granny Ruan says he owes her a game of cards!
+6.24	Ruan Awan: Losing's losing. There's nothing to be ashamed of.
+
+=== STEP 7: Dialogue > Meet with Tan Youyou by the entrance to the Hall of Fellowship
+7.0	Momo: Nikki, we've gathered enough leads. Let's go ask Tan Youyou if there's been any progress.
+
+=== STEP 8: Dialogue > Meet with Tan Youyou
+8.0	(Talk to Tan Youyou)
+8.1	Tan Youyou: What's he thinking, meeting with that kind of person in private...?
+8.2	Tan Youyou: Ah, Nikki! How's it going on your end?
+8.3	Nikki hesitated for a moment, then shared everything she discovered.
+8.4	Tan Youyou: I knew it! He can't take care of himself at all. His petrification's already pretty bad, but he still won't rest...
+8.5	Tan Youyou: The moment he arrived, he ran all over the Jiuhua Pavilion. As if stealing Chroma's jade wasn't enough... Hah, now he's even learned how to procure relics.
+8.6	Tan Youyou: Honestly, why couldn't he just wait for us a bit longer...?
+8.7	Nikki: There's a belief in the Wanxiang Realm... They say that once someone turns into stone, their consciousness gets trapped inside. They're unable to cry, unable to laugh, and that's how they pass the next few millennia. How terrifying that must be!
+8.8	Nikki: Always fearful, always anxious... I think Li Dong must've had moments like that, too.
+8.9	Nikki: He must've thought about so many things. But in the end, he still chose to give it his all, just one last time, because...
+8.10	Momo: He trusts you as a friend, just like I trust Nikki!
+8.11	Little Jade: Time moves very slowly inside stone, but I'm sure he's not afraid. He knows you'll come to save him, because you're friends!
+8.12	Tan Youyou: Ahem... It's not just me. Li Dong owes all three of you, too. Otherwise, I can't guarantee we'll be able to settle the score with him when he gets out.
+8.13	Nikki: Haha, I think Li Dong is going to be thrilled to see you again!
+8.14	Nikki: He did so much work to get that relic... It must lead to something important.
+8.15	Tan Youyou: It's probably tied to Chroma and the truth behind the curse. Since Shi Gandang hasn't found any clues, we need to uncover Chroma's secrets before the Banquet of Bliss!
+8.16	Nikki: According to Mr. Aero, Li Dong has entrusted it to someone named Allie... The problem is, it seems like Allie tends to move around a lot. Where could he be?
+8.17	Tan Youyou: That's funny! I just picked up a bit of gossip while I was gathering intel...
+8.18	Tan Youyou: I heard that some Chromafaces have seen Allie around the small building east of the Wangyou Tower recently, and that's where he met Li Dong for their deal.
+8.19	Tan Youyou: Apparently, he's a real greedy one. If we stake out the area, we should be able to find him.
+
+=== STEP 9: Dialogue > Find Allie to the east of Wangyou Tower
+9.0	Nikki: Somewhere discreet but convenient for a trade... Could it be somewhere near the small building east of the Wangyou Tower?
+9.1	Tan Youyou: If it were me, I'd pick that spot behind the building. Let's try our luck there!
+9.2	(Come into view of Allie)
+9.3	Momo: Is that him, Nikki? He's been sneaking around for a while. Looks pretty suspicious to me!
+9.4	(Approach Allie)
+9.5	Allie: Oh, new customers! What can I do for you? Rare moon shards? Or perhaps the "Complete Snapshots of Chroma" collection?
+9.6	Allie: Not to brag, but I have every rare and exotic item you can name within a hundred miles! If you've got the coins, I've got the goods!
+9.7	Nikki: I thought you were in the relic custody business. I had no idea you had such a... variety of products!
+9.8	Allie: Wow! I didn't expect a young lady like you to know me that well. So, how can I help? Are you looking for "bright" or "dark" goods today?
+9.9	Tan Youyou: We're here for the item that fool Li Dong entrusted to you.
+9.10	Allie: Oh? Li Dong? Allow me to check my records... Hmm, yes, here it is. If you don't mind confirming this contract for me...
+9.11	(Read)
+9.12	  Entrusted Item: Wooden box (contents enclosed)
+9.13	Designated Recipient: Tan Youyou
+9.14	Storage Fee: 90,000 Wanxiang Coins, payable in full (3 million Wanxiang Coins charged on credit, secured against all clothing in the wardrobe)
+9.15	Entrusting Party (Signature): Li Dong
+9.16	Custodian (Signature): Allie
+9.17	Tan Youyou: Thank you for keeping it intact. I just need to sign here, right?
+9.18	Allie: Hold on!
+9.19	Allie: You youngsters are always in such a rush! There's a second page to that contract, you know.
+9.20	(Read)
+9.21	  (The second page is newer and the ink is lighter, clearly not from the same original agreement.)
+9.22	Supplementary Terms:
+9.23	Storage Duration: 1 day
+9.24	Overdue: If not picked up on time, it will be considered automatically renewed, with subsequent renewal fees charged at 10,000 Wanxiang Coins per day.
+9.25	Pickup Fees: Item preservation fee (estimated 3% of value), mental distress compensation, currency inflation surcharge... all to be paid in full at once.
+9.26	Total: 120,000 Wanxiang Coins.
+9.27	Allie: Since you're new customers, I'll give you a discount... Let's say... 100,000 Wanxiang Coins? Hehehe.
+9.28	Tan Youyou: That's funny... The ink on the second page is still wet. What do you take us for? A bunch of fools without any street smarts? Admit it! You're a shameless crook!
+9.29	Allie: Hey, I don't like your attitude! "Shameless?!" If you're short on cash, just say so...
+9.30	Allie: Heh, I'm not completely heartless. That little creature of yours looks pretty lively. Why not leave it here as collateral?
+9.31	Little Jade: Ah! Don't you dare!
+9.32	Nikki: Try it and see what happens!
+9.33	Allie: Fine, fine! There's no need to get violent. Ha... Two broke customers in one night. Just my luck!
+9.34	Momo: We've got money, okay? We just need some time... to earn it...
+9.35	Allie: You better hurry! I've got rules for payments: "Money that doesn't last... doesn't stay." Do you understand? Once midnight passes, Wanxiang Coins lose their value, in my book, that makes them worthless!
+9.36	Tan Youyou: Don't push your luck!
+9.37	Allie: Hey, watch your mouth! Do you want Li Dong's stuff or not?
+9.38	Tan Youyou: You!
+9.39	Nikki: He's right... He still has it. Time's running out, so let's split up and earn 100,000 Wanxiang Coins. It won't take long!
+9.40	Momo: Alright, fine! Whatever!
+9.41	Nikki: Allie, we accept your terms. But only on the condition that nothing happens to the item while we're away.
+9.42	Nikki: I don't want to hear that you've gone and sold it to someone else, alright?
+9.43	Nikki: I know merchants have a way of getting information to each other. You can ask Ms. Jin from Baiqiao Hall if you want. Then you'll know just how easily I take care of Esselings.
+9.44	Allie: Of course! I always say that honesty is the best policy! I should warn you... If you take too long, there might be an extra storage fee, heh-heh...
+9.45	Nikki: Huh?
+9.46	Allie: Heh, just think of it as a little bonus for you two. I won't charge extra this time. Alright now. Chop chop! It's time for you to get to work!
+
+=== STEP 10: Dialogue > Find a way to earn enough Wanxiang Coins to redeem Li Dong's stuff
+10.0	Tan Youyou: ...This is really nuts! Looks like I'll need to hurry up and earn some Wanxiang Coins!
+10.1	(Optional, talk to Tan Youyou)
+10.2	Tan Youyou: I've actually got a clever way to make money fast... I'll cover most of the 80,000. What do you say?
+10.3	Tan Youyou: Once we've saved up enough Wanxiang Coins, we can go pay Allie a visit. We'll make him return everything he took from Li Dong—exactly as it was!
+10.4	(Optional, talk to Allie)
+10.5	Allie: I didn't expect them to pay such a high price... Li Dong... that fool spent everything he had just to commission this. Maybe it really is extraordinary!
+10.6	Allie: Wait... Did I undercharge them?!
+10.7	Allie: No, forget it. That little girl looked like trouble. Better to just let it go... Ah, dear lady and good sir! You're still here... I didn't say anything! Not a word!
+
+=== STEP 11: Dialogue > Talk to Allie to redeem Li Dong's belongings
+11.0	Momo: Nikki, I think we've definitely earned enough. Let's go find Allie and finish this, once and for all!
+11.1	(Approach Allie and Tan Youyou)
+11.2	Nikki: Here, this should be enough, right?
+11.3	Allie: More than enough! Hehe, here you are! Just what you wanted. Pleasure doing business with you!
+11.4	Momo: Hmph!
+11.5	Tan Youyou: Heh.
+11.6	Allie: Huh?
+11.7	Allie: Ah! Ah! Ahhhhhhhh! Please, not my face!
+11.8	Allie was beaten up by Nikki and Momo until he begged for mercy, limping away with his face covered in cat paw marks.
+11.9	Nikki: This is a Character Token... but we can't read Shadow Script. What should we do?
+11.10	Little Jade: That's Chroma's Character Token!
+11.11	Nikki & Momo: What?!
+11.12	Little Jade: See! It says right here... Chroma will be playing the role of the Geomancer...
+11.13	Tan Youyou: The Geomancer? Wait... could it be the same Geomancer who guarded the border of Linlang? The one who protected the people and fought The Dark until the very end?
+11.14	Little Jade: Her mission was to break the curse by using all the Wanxiang Power She could find within each facet of human life!
+11.15	Nikki: So, that means... Chroma has walked this world under the guise of "the Geomancer." She's maintained order among the spirits through the token, while still having to face the same destiny herself?
+11.16	Nikki: She trapped herself in her "script," protecting everyone while having to endure the curse...
+11.17	Momo: Wow... That sounds like a really awful way to live. If it weren't for the curse...
+11.18	Nikki: Ah, that Dark Essence!
+11.19	Little Jade: Ugh... it hurts... I want... the hand that carved the jade stone... to pat my head again...
+11.20	Little Jade: Please... teach me again... please, save everyone...
+11.21	Nikki: Where does it hurt, Little Jade? Do you need to rest for a while?
+11.22	Little Jade: I... I'm fine... I was trying to sense Chroma's Character Token and... *sob* I could feel Her sorrow...
+11.23	Little Jade: Her whole body hurts... She was bitten by those dark purple things, and she's covered in wounds...
+11.24	Tan Youyou: That sounds like Dark Essence! The rumors about the Jiuhua Pavilion were true after all. Chroma really is in danger!
+11.25	Nikki: No wonder... We may have stopped Shi Gandang from smashing the moon, but the moon has still been flaring nonstop. Maybe Chroma really is the cause of all this...
+11.26	???: Nikki?!
+11.27	Tan Youyou: Who's there?
+11.28	Mya: Nikki... why are you here?
+11.29	Nikki and Tan Youyou took turns explaining Shi Gandang's plan to her.
+11.30	Mya: What? He wants to destroy Chroma just because some random book said to? That's... that's absurd, not to mention really dangerous!
+11.31	Nikki: Exactly. That's why we're trying to stop him. Shi Gandang knows this place really well, and it looks like he's been hiding his tracks. It won't be easy to find him...
+11.32	Mya: Maybe I can lure him out of hiding... He's come to the Jiuhua Pavilion, maybe he'll want to make sure I'm safe!
+11.33	Mya: I know a place, the aqua pavilion. Sometimes, those of us whose petrification has grown worse are temporarily kept there. If he's familiar with the Jiuhua Pavilion, I'm sure he'll look for me there.
+11.34	Nikki: Then let's go now!
+11.35	(Obtain Lady Chroma's Character Token)
+
+=== STEP 12: Dialogue > Wait at the aqua pavilion with Mya
+12.0	Mya: When my brother and I were struggling to survive, we were often so hungry we felt dizzy. He would always point at the moon to cheer me up. "Mya, look! The moon's one big rice cake, and someone's already taken a bite!"
+12.1	Mya: Later, I swore to the moon that I'd never let Shi Gandang go hungry again. Maybe... we'd just been together for too long. Maybe that's why he did something so bad.
+12.2	(Approach the marked location)
+12.3	Nikki: I understand, Mya. No one can just watch the person they love so deeply fade away without feeling anything at all...
+12.4	Nikki: This place is beautiful...
+12.5	Mya: Yeah. We've always hoped the moon would become full again, always wished that the Wanxiang Power could lift our curse. But it's been so long since we last...
+12.6	Mya: ... Quietly looked up at it.
+12.7	Nikki: Mya! Mya?!
+12.8	Mya: Don't worry, Nikki... that day will come.
+12.9	Mya: What a shame. The Wanxiang Power falls short every time, no matter how many times we try. The moon still isn't whole... And it feels like it might never be again.
+12.10	Little Jade: No! I watch the moon every day. It is slowly getting fuller, just very slowly...
+12.11	Mya: You said... the Wanxiang Power comes from life. Then why hasn't the moon become whole yet?
+12.12	Mya: It's possible... This perfection we seek was never meant for us. If my brother was right, that we were born of the curse, then maybe...
+12.13	Mya: Maybe we can never truly be alive. We can't feel the thousand emotions the people of Linlang do, can't live through the countless stories of the human world, can't create the true Wanxiang...
+12.14	Little Jade: That's not true! I've met so many Chromafaces, and they all live so earnestly. They laugh, they cry, they care, they hesitate...
+12.15	Little Jade: If that doesn't count as life... then I'm not sure what does!
+12.16	Nikki: Little Jade is right. Being born from the curse isn't the end of the world. Every life needs time to grow. A bird has to hatch if it wants to spread its wings... A butterfly must emerge from its cocoon to fly! A flower...
+12.17	Little Jade: Ah! A flower grows from a seed. Once upon a time, a bird dropped a tiny seed, and after some rain, the little seed sprouted into a tiny green shoot.
+12.18	Little Jade: I waited and waited, and then one day, it suddenly bloomed! The flower was huge, even shinier than Ms. Jin's treasures!
+12.19	Nikki: You're just like that flower, Mya. A consciousness born from a seed, or from stone, needs time. Time to explore, to find its path, and to take shape. Maybe that is the true meaning of Wanxiang.
+12.20	Mya: But even so... why haven't we been able to break the curse? Where's the answer we've been seeking?
+12.21	Little Jade: Exactly... Why did Nightbloom lose her light after giving up her dreams of being a lantern maker to join the Jiuhua Bureau? Why did those who were dedicated to their scripts, who worked so hard, see the Wanxiang Power grow weaker?
+12.22	Nikki: Everyone seems to live vibrant lives, yet they're still so full of regret and longing. Is this really the "Wanxiang" that springs from life, the power that's needed to break the curse?
+12.23	Nikki: Maybe we're still missing one final step. All life begins with imitation, but...
+12.24	Tan Youyou: Someone's here!
+12.25	Nikki: After them!
+
+=== STEP 13: Dialogue > Catch up to Shi Gandang
+13.0	(Optional, talk to Mya)
+13.1	Mya: Nikki... Please, stop my brother...
+
+=== STEP 14: Dialogue > Find out Shi Gandang's whereabouts through the traces on the ground
+14.0	Momo: Nikki, look! Something's on the ground over there! Could it be something Shi Gandang dropped?
+
+=== STEP 15: Dialogue > Find out Shi Gandang's whereabouts through the traces on the ground > Examine the object in the grass
+15.0	(Investigate the fabric scraps in the grass and read Shi Gandang's Picture Book)
+15.1	  After days and nights of practice, I can now perform all these movements flawlessly!
+15.2	Come on, Shi Gandang!
+15.3	Includes Shi Gandang's exclusive dance instructions: spins, arm swings, splits... and every stage position carefully noted, clearly a lot of effort was put in.
+15.4	Momo: Shi Gandang... huh? Is he dancing?
+15.5	Nikki: That dance doesn't look difficult. So why is he practicing so intensely? Wait, this fabric on the ground...
+15.6	Tan Youyou: This material is thinner than ordinary fabric and was specially made for Wanxiang Realm dancers.
+15.7	Tan Youyou: They only make a few bolts each season, and they're in high demand. Why would Shi Gandang have this?
+15.8	Momo: Maybe we haven't found him yet because he's disguised himself as one of the dancers!
+
+=== STEP 16: Dialogue > Find out Shi Gandang's whereabouts through the traces on the ground > Examine the traces on the ground
+16.0	(Investigate the footprints on the ground)
+16.1	Momo: Nikki, check out these footprints!
+16.2	Nikki: Alright... Let's follow them, Momo!
+
+=== STEP 17: Dialogue > Examine the strange bottle on the ground
+17.0	(Investigate the bottle on the ground)
+17.1	Tan Youyou: This potion bottle's almost empty... Huh? That's...
+17.2	(Read Instructions for the Faceshifter)
+17.3	  1. Product Effect: This product grants temporary transformation and maintains the behavior of the transformed form throughout the duration. Suitable for a variety of situations!
+17.4	2. Usage Tip: Just a tap, and you'll see!
+17.5	3. Common Side Effects: Sneezing.
+17.6	4. Rare Side Effects (likely fabricated by dishonest users—please be discerning): Hiccups, stuttering, limping, deep sleep, auditory hallucinations, forcibly bringing Esselings home...
+17.7	5. Rental Record: Li Dong... Shi Gandang.
+17.8	Momo: These side effects look pretty bad... Wait, the rental record has Shi Gandang's name...
+17.9	Nikki: Temporary transformation... Looks like he plans to use the Faceshifter to disguise himself and sneak into the Banquet of Bliss.
+17.10	Little Jade: The Banquet of Bliss is about to begin...
+17.11	Nikki: He's been planning this for a while. He's not gonna miss this chance!
+17.12	Momo: But if he uses the Faceshifter, how are we supposed to find him?
+17.13	Tan Youyou: The Banquet of Bliss follows a simple procedure. When it begins, the Chromafaces, who are nearly fully stone, hand over the Character Tokens to Chroma, who will make a brief appearance at the banquet.
+17.14	Tan Youyou: Aside from them, there are only two other character types that can approach Her: attendants or dancers.
+17.15	[Choice] Disguise as a Chromaface
+17.16	  Nikki: Could it be that he plans to disguise himself as a nearly petrified Chromaface and strike when Chroma collects the tokens?
+17.17	  Tan Youyou: That would be the ideal moment to get close, but the Faceshifter replicates the target's physical state. He wouldn't be able to move for a really long time.
+17.18	  Tan Youyou: That guy's too clever. There's no way he'd choose a form that leaves him powerless.
+17.19	  Nikki: Which means...
+17.20	[Choice] Disguise as an attendant
+17.21	  Nikki: Maybe he's disguised as an attendant so he can strike during the toast...
+17.22	  Tan Youyou: No, Chroma never allows anyone to serve Her.
+17.23	  Momo: And if I remember right, Granny Ruan said attendants leave before the banquet even starts, so it would be hard to approach Chroma that way.
+17.24	  Nikki: Which means...
+17.25	[Choice] Disguise as a dancer
+17.26	Nikki: He has to be disguised as a dancer! The dance performances last until the very end of the Banquet of Bliss, so Shi Gandang will have plenty of time to stay close and wait for the right moment to strike.
+17.27	Tan Youyou: So, the fabric we found wasn't from his previous disguise. It's for his next one.
+17.28	Tan Youyou: That's it! The path we're on leads directly to the dancers' resting and rehearsal place... Yuexin Tower.
+17.29	Nikki: Shi Gandang probably snuck right into the dance troupe!
+17.30	Nikki: We can't just barge in and say we're going to arrest someone. That will just cause chaos. We need to find another way to sneak in.
+17.31	Tan Youyou: Don't worry. Leave it to me. I've got plenty of experience leading ceremonies...
+17.32	Momo: Wait! You may be good at tricks, but have you ever danced before? You better not get thrown out the moment you walk in!
+17.33	Tan Youyou: Hey! I may not be a classically trained dancer, but I don't need to be. I'm a natural! Come on, Nikki! Help me out over here!
+17.34	Nikki: Ahem... Shi Gandang knows this place really well. If he sees that we're onto him, he might have an escape route ready to go. We might not be able to cover everything...
+17.35	Nikki: So that means the difficult job of scouting the banquet hall for the Banquet of Bliss needs to be done by our own highly capable, super reliable Tan Youyou!
+17.36	Tan Youyou: Now that's what I like to hear! All right then, I'll get the backup plan ready and come back to support you.
+17.37	Nikki: Good. Then I'll sneak into the dance troupe and find Shi Gandang in disguise!
+
+=== STEP 18: Dialogue > Blend in with the dancers during rehearsal
+18.0	(Approach the Tygo)
+18.1	Tygo: Everyone's either got wobbly legs or stiff backs. And then there are those who are always late with excuses... It's endless. It's like I can feel my old bones grinding to dust while we're rehearsing! If the Banquet of Bliss is ruined because of me...
+18.2	Nikki: Hello, I'm Nikki from the Baiqiao Hall "Help to Happy Squad." Oh, *cough*... I meant... I meant to say the "Happy to Help Squad." I'm an employee, Nikki.
+18.3	Nikki: I just finished helping Aero serve soup to the newly arrived Chromafaces. I happened to hear all about your troubles on my way back to Cai Ye... Surely this must be fate!
+18.4	Nikki: So, do you need a little help?
+18.5	Tygo: Whoa, quite the confidence you've got there. Every day, a hundred eager youngsters line up hoping to join my dance troupe, but how many of them can truly capture the spirit of "Devoted to the Moon"?
+18.6	Tygo: Nikki, do you have that kind of confidence?
+18.7	Nikki: Of course! Let me show you!
+18.8	Tygo: Are you ready to perform the essence of "Devoted to the Moon" perfectly?
+18.9	[Choice] I'm ready
+18.10	  (Begin Styling Challenge)
+18.11	[Choice] Wait... I'm not ready yet
+18.12	  Nikki: Sure, but let me pick a suitable outfit first!
+18.13	  Tygo: Hurry up! The banquet's about to start.
+18.14	(After passing the Styling Challenge)
+18.15	Tygo: Hah! Our dance troupe just hit the jackpot! Nikki, you're ten times better than those lazy little rascals!
+18.16	Tygo: With you leading the troupe, we'll definitely impress Chroma today!
+18.17	Nikki: No problem! I just want to get familiar with everyone before the performance and work on our teamwork. Do you know where they usually practice?
+18.18	Tygo: See for yourself! Those good-for-nothings are hiding over in the pavilion, just taking a break...
+18.19	Tygo: But the other kids are working really hard! They probably haven't had a sip of water all day... Maybe I should go and check on them!
+18.20	Nikki: Okay, I'll chat with them for a bit. Maybe I can get some of the slackers to start practicing, too!
+
+=== STEP 19: Dialogue > Find the two sneezing dancers
+19.0	(Optional, talk to Tygo)
+19.1	Tygo: Nikki, my dear, it's a good thing to mingle with everyone and build some rapport.
+19.2	Tygo: Just don't wear yourself out—and don't slack off either. We'll be taking the stage soon, so we need to keep that sweet spot between being too tense and too relaxed.
+
+=== STEP 20: Dialogue > Ask the two sneezing dancers separately
+20.0	Momo: Nikki, those two dancers over there... They're sneezing!
+20.1	Nikki: Sneezing is a common side effect of the Faceshifter... Let's go check on them.
+20.2	Momo: Hey, remember to wear your masks! Little Jade and I will hide behind you. Shi Gandang won't recognize us!
+
+=== STEP 21: Dialogue > Ask the two sneezing dancers separately > Ask Cloudwell
+21.0	(Optional, talk to Cloudwell without wearing Glowing Sky)
+21.1	Cloudwell: Uh... uh... achoo! Human, you didn't see anything just now, right? Absolutely nothing at all!
+21.2	Cloudwell: Ah, my beauty can't be marred by a little sneeze!
+21.3	Momo: Just like we thought, they're not cooperating! Nikki, maybe we should try the masks...
+21.4	(Talk to Cloudwell while wearing Glowing Sky)
+21.5	Cloudwell: Achoo! If it weren't for this blasted cold, I'd be up there performing as the lead dancer!
+21.6	Nikki: Are you okay? Do you need some rest?
+21.7	Cloudwell: No, I'm fine. Achoo! I'll give my best dance performance for Chroma!
+21.8	[Choice] About the dance
+21.9	  Nikki: The best dance... What position do you dance in?
+21.10	  Cloudwell: You're new here, huh? You don't know my talent... achoo! Of course I'm ready! I'm the lead dancer! I'm in the best spot on stage!
+21.11	  Cloudwell: Upstage right! That's the prime spot facing the most Chromafaces. Every turn will make the Chromafaces swo... achoo! Swoon.
+21.12	  Momo: Why is this Chromaface sneezing so much...?
+21.13	  Nikki: Don't worry, Momo. I'll ask more questions.
+21.14	[Choice] About what he just did
+21.15	Nikki: You've been sneezing quite a lot... How did you get so sick?
+21.16	Cloudwell: Hahaha! I was practicing in the courtyard with everyone. I was so focused, I forgot to bundle up and... achoo! It's fine! I'm fine! Everything's fine!
+21.17	Cloudwell: My success is thanks to the "diligence of a genius." Ah, those four words!
+21.18	[Choice] About practice time
+21.19	  Nikki: So, when did a dancer as incredible as you start practicing?
+21.20	  Cloudwell: Uh... I got up early... achoo! Then, I practiced alone at the banquet hall for the Banquet of Bliss to make sure nothing went wrong.
+21.21	  Nikki: Banquet hall... Ahem... Go on...
+21.22	  Cloudwell: Later, when everyone woke up, we... went somewhere else to relax for a little while... But we returned to the courtyard and practiced like we usually do!
+21.23	  Cloudwell: If I'd known... achoo! I would've practiced in the room with them...
+21.24	  Nikki: Maybe we should check with their practice partner to confirm their story?
+21.25	  Momo: But Nikki! If he's really Shi Gandang, he could become someone totally different if we turn our backs for even a second! Then what will we do?
+21.26	  Nikki: You're right. Let me think... Was there anything suspicious about what he just said?
+21.27	[Choice] About practice location
+21.28	Nikki: Oh? Were you the ones practicing in the courtyard just now?
+21.29	Cloudwell: Y... Yes! You're new, so maybe you're not used to everyone working so hard, hahaha... achoo!
+21.30	Nikki: But Tygo said that the dancers were rehearsing inside, from morning to night...
+21.31	Nikki: Why lie just now? Care to tell us what you're up to?
+21.32	Cloudwell: What? Nothing! I just... I was worried you'd steal my beauty secret, achoo! And take my spot as the future lead dancer!
+21.33	Nikki: I already am the lead dancer! But if you tell me honestly what you did, I'd be more than happy to tell you how I became the lead.
+21.34	Cloudwell: Well...
+21.35	Nikki: So, want to come clean?
+21.36	Cloudwell: You're such a good person! The thing is, I was planning to try the Chroma Brew at Yancha Terrace... achoo!
+21.37	Cloudwell: You know how hard it is to get that tea... limited time, limited quantity. Only 500 cups are sold one hour before the Banquet of Bliss. I waited in line for ages to get one!
+21.38	Cloudwell: I was basking in the moonlight... achoo! I was there for thirty minutes before I came back to practice.
+21.39	[Choice] Question the tea timing
+21.40	  Nikki: Chroma Brew... Oh, I remember now! Ms. Su gave me the tea list. I saw Chroma Brew on there.
+21.41	  Nikki: But you're saying it took you half an hour for one cup of tea? You knew the banquet could start at any minute, but you took your sweet time sipping your drink? Sounds suspicious to me!
+21.42	  Cloudwell: Hahaha, I can see why you're the lead dancer. I wasn't drinking my tea for half an hour. I waited in line for half an hour... achoo!
+21.43	  Cloudwell: More Chromafaces come to the Jiuhua Pavilion now, and the line is getting longer... achoo! I underestimated the wait!
+21.44	  Momo: He lied again! Thank goodness you saw right through him, Nikki!
+21.45	  Nikki: Better safe than sorry. I'll ask a few more questions... And try to catch him off guard!
+21.46	[Choice] Question whether he drank the tea
+21.47	Nikki: Oh, really? You love being on stage more than anything else, but you still chose to rush and grab tea before the Banquet of Bliss, missing your only chance to practice with everyone...
+21.48	Nikki: How can we know you're really telling the truth?
+21.49	Cloudwell: By Chroma... achoo! Here, this stamp that Ms. Su gave me proves it!
+21.50	Cloudwell: See? The exclusive time stamp for Chroma Brew! Buy ten, get one free. I'm up to five!
+21.51	Nikki: Oh, I remember now... Mya mentioned this to me. She hasn't been feeling very well, so she's been waiting to drink that tea to make her feel a little better.
+21.52	Cloudwell: A true friend of the lead dancer, and a tea lover too! If she misses out this time, I can get her one next time.
+21.53	Cloudwell: Hehe! Alright! Your turn, Miss Lead Dancer. Tell me all about your secret to success!
+21.54	Nikki: Huh... Wow! So you really do love to dance! The secret is simple: be sure to give it your all, and believe in yourself!
+21.55	Nikki: Next time you line up for tea, make sure to wear an extra layer. It's cold out there! I'll let you be... Break a leg!
+
+=== STEP 22: Dialogue > Ask the two sneezing dancers separately > Ask Maple
+22.0	(Optional, talk to Maple without wearing Glowing Sky)
+22.1	Maple: Achoo! Wait a second... A human?! Why did Tygo let you in here?
+22.2	Maple: If you're here for an autograph or a photo, you'll have to wait until after the performance.
+22.3	Momo: Just like we thought, they're not cooperating! Nikki, maybe we should try the masks...
+22.4	(Talk to Maple while wearing Glowing Sky)
+22.5	Maple: Hmph, pfft!
+22.6	Nikki: Need some help? You don't look too well...
+22.7	Maple: I don't need your... achoo!
+22.8	Nikki: As the new lead dancer, I have to check on every member before the performance. Where did you go just now? How did you get so sick?
+22.9	Maple: No comment... achoo!
+22.10	[Choice] Calm her down
+22.11	  Nikki: The banquet's about to start... Tygo cares a lot about this performance. If there's anything you need help with, or any trouble you're having, don't hesitate to ask me.
+22.12	  Maple: Mind your own business and focus on being the lead dancer, alright? Achoo! Out of my sight!
+22.13	  Momo: She... she just snapped at you!!!
+22.14	  Nikki: It's fine, Momo. If she wants to be rude, I'll just have to force her to talk!
+22.15	[Choice] Be serious and interrogate
+22.16	Nikki: I've met lots of dancers just like you. The kind who think they can coast on by, that a lackluster performance and an average review is good enough for them!
+22.17	Nikki: But in my opinion, raw talent isn't enough. The only way you can really last in a dance troupe is by staying humble and being sincere.
+22.18	Nikki: Don't you agree?
+22.19	Maple: Achoo! You're even more unreasonable than those old Chromatic Guards... achoo! Fine, I'll tell you...
+22.20	Maple: I went to Caiyue Hall to get some soup from Aero's. After that, I watched one of the shows... achoo! It was windy there, and I caught a cold. Happy now?
+22.21	[Choice] Ask why she drank soup
+22.22	  Nikki: Soup? Did you go because you weren't feeling well? I heard Aero often makes soup for those who've just recovered from petrification...
+22.23	  Maple: I drank the soup, so what? Achoo! Are you done questioning me already? If you don't mind, I'm heading back to rest up.
+22.24	  Momo: Dang, she's rude! Do you think she's hiding something, Nikki?
+22.25	  Nikki: Don't worry, Momo. I've dealt with her type before! Give me some time to think about what she said...
+22.26	[Choice] Ask where the soup came from
+22.27	Nikki: If I remember correctly... Mr. Aero ran out of soup long ago, and he hasn't been able to make any more because of all the ingredient shortages. So, where exactly did you get his soup?
+22.28	Maple: I... achoo!
+22.29	Nikki: I don't care if you're a human or a Chromaface. You should always value the truth. If you want to stay in this dance troupe, you have to be honest with me. Only with a sincere heart can you truly feel every beat, and every rise and fall of the dance...
+22.30	Maple: Alright, I get it! I just picked up a bowl of soup at Caiyue Hall, okay? Who cares if it was made by Aero or whoever?
+22.31	Maple: After that, I went to the wharf to enjoy the view... achoo! That's when I heard the floats approaching the Jiuhua Pavilion...
+22.32	Maple: Then I heard the "Thump!" "Thump!" of the two new carriages arriving... achoo! Are you satisfied? Have I explained myself clearly enough to you?
+22.33	[Choice] Ask if she really went to Caiyue Hall
+22.34	  Nikki: I also went to Caiyue Hall. Other than Aero, no other Chromafaces serve soup there. You'd better come clean...
+22.35	  Maple: Fine, fine... achoo! Feel free to check in with Aero after the banquet if you want. I'll be waiting.
+22.36	  Momo: Tsk... I bet she's counting on us not having enough time to ask the others...
+22.37	  Nikki: So sly... but it's fine, Momo. I'll call her bluff!
+22.38	[Choice] Question the details about the wharf
+22.39	Nikki: There's something about your wording that bothers me.
+22.40	Nikki: You said you saw the floats, but then you said you actually heard two "Thumps!"... You didn't sound certain at all!
+22.41	Nikki: It almost sounds as if... you weren't really there!
+22.42	Maple: Nonsense... achoo!
+22.43	Nikki: Alright, alright, I'll let you off the hook this time. The performance is about to start anyway. Let's focus on giving Chroma a beautiful dance.
+22.44	Nikki: And once we're done, I still need to escort Mya to the depths of the Jiuhua Pavilion...
+22.45	Maple: Wait, what did you... Ahem... Who is that?
+22.46	Momo: Shi Gandang, your true colors are showing!
+22.47	Maple: Move out of the way!
+22.48	Tan Youyou: Watch out!
+22.49	Nikki: Stop running!
+
+=== STEP 23: Dialogue > Go to the Banquet of Bliss when ready
+23.0	(Cutscene starts by reaching the marked location)
+23.1	  (A Chromaface runs to join two others on a dock in front of the floating stage. Many Chromafaces have gathered at the Banquet of Bliss. Nikki walks out dressed in Moonlit Immortal with Momo. A dancer catches everyone's attention as she runs along a railing before floating over to the stage to begin the performance. Tan Youyou watches from a nearby roof. The dancers rise into the air and circle around Nikki as the lead dancer. As the performance continues, Dark Essence appears in the water and Tan Youyou spots it.)
+23.2	  ???: Why...can't I stop...?
+23.3	  (Dark Essence begins turning the gathered Chromafaces into stone statues and Momo turns to look at Nikki.)
+23.4	  ???: ...Petrified...
+23.5	  (Little Jade's jade fragment appears before Momo and flies into the water.)
+23.6	  Momo: Little Jade!
+23.7	  (Nikki and Maple shared a glance and Nikki runs forward, diving into the water. She emerges in a realm full of sunlight.)
+23.8	(Cutscene ends)

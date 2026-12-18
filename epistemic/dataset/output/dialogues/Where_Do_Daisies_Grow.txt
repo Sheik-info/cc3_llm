@@ -1,0 +1,304 @@
+
+=== STEP 0: Dialogue > Talk to Nowin
+0.0	(Speech Bubble)
+0.1	Nowin: The requests of the exiles...
+0.2	(Talk to Nowin)
+0.3	Nowin: Working at the Mayor's Residence, I have to plan and organize everything carefully to get all my tasks done efficiently and perfectly.
+0.4	Nowin: In order to finish all the work before the end of the day, the only solution is...
+0.5	Nowin: There must be three of me!
+0.6	[Choice] Agree with the plan
+0.7	  Nikki: This is... a perfect solution! With three Nowins, you can handle three tasks at once, so working for three years is like having nine years of experience!
+0.8	  Nowin: Exactly. Nowin Alpha will handle the documents, Nowin Beta will visit the Exiles Camp, and Nowin Gamma will be on standby for whatever Mayor Grace needs.
+0.9	  Momo: Hey Nikki, if you keep supporting Miss Nowin like this, it might make things worse for her...
+0.10	[Choice] Question the plan
+0.11	  Nikki: A surprising idea, to be sure... Is that really possible?
+0.12	  Nowin: It's the only way. Nowin Alpha stays here to process thirty-five documents, Nowin Beta handles trips to the Exiles Camp, and Nowin Gamma takes care of other tasks...
+0.13	  Momo: I know that Miss Nowin seems calm, but something is really off...
+0.14	Nikki: Miss Nowin, is there anything we can help with? Handling documents might be difficult, but we can visit the Exiles Camp for you!
+0.15	Momo: Nikki can even deal with the tricky Wish Envoy. Visiting the camp should be a piece of cake!
+0.16	Nowin: You're the stylist Nikki that Hiya mentioned. You certainly have an impressive resume. As for the Exiles Camp... well, that's a long story.
+0.17	Nowin: Do you know anything about the Umbraso exiles who are temporarily settled in Breezy Meadow?
+0.18	[Choice] Somewhat familiar
+0.19	  Nikki: I know they came from the neighboring Umbraso... It seems it's because the Empire of Light occupied their homeland.
+0.20	  Nowin: That's right. The border outpost has been closed recently because Umbraso is in turmoil. Some of the exiles came here with their leader, Bettina, while the rest scattered and fled.
+0.21	[Choice] Not really familiar
+0.22	  Nikki: I'm not very familiar with their situation...
+0.23	  Nowin: They come from Umbraso, on the other side of the border outpost. Due to an invasion by the Empire of Light, they were displaced. A group of them, led by Bettina, arrived in Florawish.
+0.24	Nowin: Although the living conditions in the camp are harsh, they have managed to settle down.
+0.25	Nikki: It must have been tough for them...
+0.26	Nowin: *sigh* Mayor Grace was already planning the next steps for their resettlement when a new problem arose—the exiles reported spotting a suspicious person near the camp, possibly a spy from the Empire of Light.
+0.27	Nikki & Momo: What?!
+0.28	Nikki: A spy from the Empire of Light, in Wishfield?
+0.29	Nowin: A suspicion, nothing more. I really hope the situation isn't as bad as they fear...
+0.30	Nowin: The exiles visiting today told me they've recently seen a sneaky person who not only eavesdrops on their conversations but also rummages through their belongings.
+0.31	Nowin: While the border outpost is heavily guarded and staffed, a possible mistake there could have grave consequences.
+0.32	Nikki: I understand, Miss Nowin! Whether it's to ensure safety or reassure the exiles, visiting them ourselves is crucial. Leave it to us!
+0.33	Nowin: Thank you, Nikki... I entrust you with Nowin Beta's duties. Please investigate the suspected spy incident at the Exiles Camp near the border outpost.
+0.34	Nowin: On behalf of everyone in Florawish, I want to thank you for your help. Please stay safe!
+0.35	(Optional - Talk to Nowin again)
+0.36	Nowin: The Exiles Camp is near the border outpost. Please visit the camp and learn about the situation of the exiles.
+0.37	(Optional - Talk to Fedele)
+0.38	Fedele: You've reached the border of Wishfield. No entry beyond this point!
+0.39	Nikki: Hello, I'm a stylist sent by Miss Nowin to investigate the spy rumors around the Exiles Camp. Could you tell me what you know?
+0.40	Fedele: Oh, the investigator is finally here! Everyone got really scared and has been talking about it constantly.
+0.41	Fedele: Did you hear any of the exiles discussing this on your way over?
+0.42	[Choice] Yes
+0.43	  Nikki: Yes, we heard some exiles talking about what this suspicious person looks like.
+0.44	  Fedele: I've heard the same. It's apparently an elderly man wearing a top hat. Do spies really need to dress so fancy these days?
+0.45	  Fedele: Besides, he only comes late at night and doesn't do anything bad. He just brings food for people and books for the kids.
+0.46	  Fedele: Every time he leaves something, he includes a Daisy. Doesn't seem like a spy thing to do...
+0.47	  Fedele: But then again, he's got scars that look like they were made by the Empire of Light's Order of Dawn. He can't be an ordinary person, right?
+0.48	[Choice] No
+0.49	  Nikki: No, not yet. Do you have any leads on this suspicious person?
+0.50	  Fedele: I've been trying to figure out who this guy is. I've heard so many stories, it's all a mess...
+0.51	  Fedele: First, they say he's an elderly man, with white eyebrows, always well-dressed, even wearing a top hat.
+0.52	  Momo: That's quite the outfit!
+0.53	  Fedele: Yeah, but this well-dressed man has scars on his body. The exiles who saw him say the scars are from the Empire of Light's Order of Dawn.
+0.54	  Nikki: A well-dressed man with scars... very strange. Is his fancy look just a disguise?
+0.55	  Fedele: But then again, he's never done anything bad. He just brings food and books and always leaves a Daisy behind.
+0.56	  Fedele: Now the exiles who received his food are confused, and the kids call him the "Daisy Fairy."
+0.57	  Fedele: You see? Everyone's stories don't add up. What a mess!
+0.58	Fedele: If I could figure it out, I'd have gone to the Mayor's Residence to help Miss Nowin. But for now, I'd better focus on my guard duty and keep everyone safe.
+0.59	Fedele: Good luck with your investigation!
+0.60	Nikki: Thank you for the information. It's very helpful for our investigation!
+0.61	Fedele: Glad to help! I hope you find out who he is soon. If he's really a spy, I'll make sure to kick him out of Wishfield personally.
+
+=== STEP 1: Dialogue > Investigate the "spy" in the Exiles Camp
+1.0	(Quest description) A suspicious person has been lurking near the Exiles Camp recently. Could it be a spy from the Empire of Light?
+1.1	(Approach the group southwest)
+1.2	(Speech Bubble)
+1.3	Meticulous Exile: Ugh, haven't you caught him yet?
+1.4	(Investigate)
+1.5	Meticulous Exile: Do we still not know the identity of the suspicious visitor? Ever since he appeared, everyone's been on edge...
+1.6	Cautious Guard: We still haven't confirmed his identity. If you have any other clues, please let us know.
+1.7	Scared Exile: I saw him from behind, and it gave me chills! His head was long and square, like the tallest boulder on the mountain in Umbraso...
+1.8	Meticulous Exile: Pfft, what are you talking about? He was wearing a top hat!
+1.9	Meticulous Exile: That day, I saw him clearly under the light. He was a well-dressed man, pretty old, with gray eyebrows.
+1.10	Scared Exile: That was very brave of you to take such a close look at him. Weren't you afraid that boulder would suddenly...
+1.11	Meticulous Exile: I told you, it was just a top hat! Out of all the spies the Empire of Light has at their disposal, why an old man...
+1.12	Cautious Guard: A man wearing a top hat, looking old... I see!
+1.13	(Approach the group east)
+1.14	(Speech Bubble)
+1.15	Hesitant Exile: That man has scars...
+1.16	(Investigate)
+1.17	Hesitant Exile: I can't figure it out... When I went out at night to fetch water the other day, I saw that man, but he wasn't doing anything bad.
+1.18	Radical Exile: Didn't you say you saw scars on him?
+1.19	Hesitant Exile: Yes, they looked a bit like marks from the Order of Dawn's weapons...
+1.20	Radical Exile: That explains it! He must be connected to the Empire of Light! He didn't hurt you because he was afraid someone nearby would notice and intervene!
+1.21	Hesitant Exile: The food was cleaned thoroughly, and wrapped in soft velvet with a little white flower on top.
+1.22	Hesitant Exile: If he were a spy from the Empire of Light, would he truly be that kind?
+1.23	Radical Exile: Don't be fooled! He might be plotting something else...
+1.24	Hesitant Exile: Maybe... Divinso said that the little flower is called a Daisy. If we could ever return to Umbraso, I'd like to bring some of these flowers back.
+1.25	Hesitant Exile: I hope they can grow in Umbraso too. Then our home would be covered with blooming flowers, just like here...
+1.26	(Approach the group northeast)
+1.27	(Investigate)
+1.28	Assured Exile: I know who that mysterious visitor is now—
+1.29	Assured Exile: It's the Daisy Fairy!
+1.30	Assured Exile: A few days ago, I told mom I wanted to read some storybooks, and when I woke up today, these two books were outside the tent with a Daisy on top.
+1.31	Assured Exile: The one who brought the books must be the Daisy Fairy!
+1.32	Innocent Exile: Isn't the one who grants wishes here called the "Dish One"? I've never heard of the Daisy Fairy before...
+1.33	Assured Exile: According to the storybook, fairies always leave behind their tokens when they visit you!
+1.34	Assured Exile: The Daisy Fairy must've known that we'd left home and traveled a long, long way. They must've seen our grit and helped make our wishes come true.
+1.35	Innocent Exile: Um... Let's thank the Daisy Fairy then!
+1.36	(After having listened to all three groups)
+1.37	Nikki: Momo, after hearing the exiles' descriptions, I have a feeling that... this visitor might not have any malicious intent.
+1.38	Nikki: He has been caring for the exiles, even bringing them food and books they need...
+1.39	Nikki: And he bears wounds inflicted by the Order of Dawn... sounds more like scars from battling them.
+1.40	Momo: But if he intends to do good, why doesn't he just tell everyone directly?
+1.41	Nikki: No idea... let's find this person first and ask him directly about his reasons.
+1.42	Momo: Old, wearing a top hat, and those small Daisies... could it be that this so-called "spy" is actually...
+1.43	[Choice] A Foodie Bee who loves Daisies
+1.44	  Nikki: It's a Foodie Bee who adores all the plants in Florawish! It must have collected the Daisies it loves and gifted them to everyone...
+1.45	  Momo: There's no way a human isn't behind this! Wake up, Nikki, we're not living in a fairy tale book right now!
+1.46	  Momo: Something must be wrong... we need to think this through again, Nikki.
+1.47	  (Return to selecting one of the 4 options)
+1.48	[Choice] Klay, the owner of the Daisy Inn (Correct Answer)
+1.49	  Nikki: It's Mr. Klay, the owner of the Daisy Inn!
+1.50	  Nikki: An elderly man, wearing a top hat, and leaving Daisies... every detail matches.
+1.51	  Momo: Then let's go to the Daisy Inn and talk to Mr. Klay.
+1.52	[Choice] Kind-hearted Momo
+1.53	  Nikki: It was Momo, secretly doing good deeds without my knowledge!
+1.54	  Momo: ...I would be the last person in Florawish to do this. Besides, I've been by your side all this time!
+1.55	  Momo: Something must be wrong... we need to think this through again, Nikki.
+1.56	  (Return to selecting one of the 4 options)
+1.57	[Choice] A Daisy Fairy
+1.58	  Nikki: Of course, it's the Daisy Fairy!
+1.59	  Momo: If we focus our investigation on the Daisy Fairy, we'll never get to the bottom of this...
+1.60	  Momo: Something must be wrong... we need to think this through again, Nikki.
+1.61	  (Return to selecting one of the 4 options)
+
+=== STEP 2: Dialogue > Go to the Daisy Inn
+2.0	Meli: What should I do? No, Meli, even if the boss becomes a Piecey, you have to take care of the Daisy Inn... Focus...
+2.1	Meli: Oh, hello, welcome! I'm the receptionist, Daisy... Oh no, I'm Meli!
+2.2	Nikki: Hello, Meli! We're here on behalf of Miss Nowin to see Mr. Klay...
+2.3	Meli: Miss Nowin?!
+2.4	Meli: Oh no, this is bad... I knew it...
+2.5	Meli: Please tell me, did Miss Nowin intervene? Did she give reasons like he's a bit too old or his legs aren't as nimble as before? Anything like that will help!
+2.6	Meli: No matter what happens, we absolutely cannot just let him go and join the military... Even if the boss was a mercenary in his younger days, he definitely can't stand against the Order of Dawn now!
+2.7	Momo: Nikki, I only got about half of that, but I have a feeling that Meli is talking about something else entirely...
+2.8	Nikki: I think I understand what she's trying to say—
+2.9	[Choice] Klay wants to enlist
+2.10	  Nikki: It sounds like Mr. Klay intends to enlist and go to the front line... to fight against the Order of Dawn.
+2.11	  Momo: Th-this is too dangerous!
+2.12	  Meli: Yeah, sorry, I got ahead of myself. The boss wants to enlist, go to the front lines, and fight against the Empire of Light...
+2.13	[Choice] Klay has become a Piecey
+2.14	  Nikki: Mr. Klay has become a Piecey!
+2.15	  Momo: What? Absolutely not! That has nothing to do with... any of what we just talked about!
+2.16	  Meli: Sorry, I got ahead of myself. The boss wants to enlist, go to the front lines, and fight against the Empire of Light...
+2.17	Meli: When he was a mercenary, he once clashed with the Order of Dawn during an escort mission... Not only did the mission fail, but he also got a bunch of terrible scars.
+2.18	Meli: The boss has always avoided discussing those details, deeply disgusted with what the Empire of Light did. He's only gotten angrier, especially after learning about the plight of the exiles from Umbraso.
+2.19	Meli: He no longer visits his favorite restaurant, Ray and Wing's. Instead, he only reads newspapers related to the Empire of Light, muttering about how he wishes he could go to the front lines himself.
+2.20	Meli: And lately, he's been going out late at night. A few days ago, he was even rummaging through the attic... O' Wishing One, he wasn't looking for weapons from his time as a mercenary!
+2.21	Meli: If Miss Nowin really approves of the boss enlisting... Will he be able to come back? Won't he sell the Daisy Inn? How long will it be until...
+2.22	Nikki: Don't worry... Miss Meli, Mr. Klay hasn't signed up for the military!
+2.23	Nikki: Miss Nowin asked us to investigate a suspected Empire of Light spy. Recently, a suspicious person has been sneaking around the Exiles Camp.
+2.24	Nikki: After visiting and talking to people, we found that many characteristics of the "spy" matched Mr. Klay, so we came to ask him directly.
+2.25	Meli: A spy? Not a chance! You heard it too, the boss detests the Empire of Light the most!
+2.26	Nikki: Yes, and we've also learned that this "spy" hasn't done anything bad, instead quietly providing supplies to the exiles.
+2.27	Nikki: Combining what Miss Meli just said, I think Mr. Klay might be secretly helping the exiles.
+2.28	Meli: He went to the Exiles Camp? Oh my, why didn't I think of that? Thinking about it now, what he was looking for in the attic was probably the inn's stockpile!
+2.29	Meli: Considering how stubborn the boss is, he probably won't admit to caring about others. Never would have thought that a misunderstanding like this has caused such a significant issue...
+2.30	Meli: Could you please talk to him? I need to stay here at the inn. If it's you two, he might listen.
+2.31	Nikki: No problem, leave it to us!
+2.32	Meli: He usually leaves around 22:00. You should be able to find him at the Exiles Camp. Please, I'm counting on you!
+2.33	(Optional - Talk to Meli again)
+2.34	Meli: I'm relieved to hear Boss has just been visiting the Exiles Camp lately...
+2.35	Meli: Miss Nikki, can you go to the Exiles Camp and let Mr. Klay know about the misunderstanding with the spy? He should be there after 22:00.
+
+=== STEP 3: Dialogue > Head to the Exiles Camp at night (22:00-02:00)
+3.0	(Optional - Go to the Exiles camp at a time other than night)
+3.1	Momo: They say the mysterious person only shows up after 22:00. Let's wait around here for a bit.
+3.2	(Go to the Exiles camp at night)
+3.3	Momo: So it really is Mr. Klay! Nikki, we should try talking to him!
+3.4	(Speech Bubble)
+3.5	Klay: Got the books and food...
+3.6	Klay: What else is needed?
+3.7	Klay: Lodging... Hmm.
+3.8	(Talk to Klay)
+3.9	Nikki: What a surprise, Mr. Klay! I didn't expect to meet you here!
+3.10	Klay: Oh! It's you... gave me a fright there... *cough* I couldn't sleep, so I went for a walk.
+3.11	Momo: Quite the walk, Mr. Klay! From the other side of Florawish to the meadow border... not exactly a casual stroll.
+3.12	Klay: *cough* Well, I used to be a mercenary, trekking long distances all the time. But enough about that, what brings you out here so late?
+3.13	Nikki: Actually, we're here to help Miss Nowin investigate something... They say there's a spy from the Empire of Light around here!
+3.14	Klay: A spy from the Empire of Light?! In Wishfield?
+3.15	Klay: What does this spy look like? If I see him, I'll make sure he gets a taste of my cane!
+3.16	Nikki: They say he often visits the Exiles Camp, especially late at night.
+3.17	Klay: Those sneaky scoundrels, always up to no good!
+3.18	Nikki: And he listens in on people's conversations, leaving things behind in the camp...
+3.19	Klay: Probably gathering intel on the exiles from Umbraso. What else do you know?
+3.20	Nikki: But the things he leaves are just books and food wrapped in cloth, with a Daisy on top.
+3.21	Klay: Hmm?
+3.22	Nikki: They say it's an elderly man wearing a top hat...
+3.23	[Choice] Pretend to suspect Klay
+3.24	  Nikki: Huh, looking at it this way, it seems to fit... Mr. Klay, you wouldn't happen to be this person, would you?
+3.25	  Klay: Me? A spy?
+3.26	[Choice] Say that you trust Klay
+3.27	  Nikki: Well, the description matches you perfectly... But I trust that you would never do such a thing!
+3.28	  Klay: Of course not!
+3.29	Klay: How could I be a spy for the Empire of Light? I absolutely hate those guys!
+3.30	Nikki: Then what are you really doing there, Mr. Klay?
+3.31	Klay: I... I...
+3.32	Klay: ...Forget it, I've got nothing to say!
+3.33	Nikki: We already know, Mr. Klay.
+3.34	Nikki: You've resented the Empire of Light since your mercenary days, and seeing the exiles' suffering breaks your heart... So you just want to help them, right?
+3.35	Nikki: But Miss Meli is worried about you wanting to go to the front lines.
+3.36	Momo: When she first heard we were sent by Miss Nowin, she thought you'd enlisted and was really scared!
+3.37	Nikki: I'm sure there are better ways to help the exiles without putting yourself in danger or sneaking around with supplies. That way, you wouldn't worry the people around you!
+3.38	Klay: Sigh!
+3.39	Klay: It seems I've caused quite a bit of trouble...
+3.40	Klay: Meli's been worried sick about me. And as for the exiles, well... I get why they'd be suspicious of that night-time visitor after your explanation.
+3.41	Nikki: We can help explain things to the exiles! Maybe we can find out what they really need.
+3.42	Klay: Alright, young lady. Please ask the folks at the Exiles Camp what they need. I want to know how I can help them.
+3.43	(Optional - Talk to Klay again)
+3.44	Klay: Young lady, could you please ask the people at the Exiles Camp how exactly I can help them?
+
+=== STEP 4: Dialogue > Ask the exiles what they need
+4.0	(Talk to Lyna)
+4.1	Nikki: Lyna, I've found out who has been visiting the camp! He is not a spy from the Empire of Light, but a kind-hearted man who cares deeply about all of you.
+4.2	Nikki: The gentleman really wants to help everyone, but he feels awkward asking directly what you need... So, he has asked me to inquire on his behalf.
+4.3	Lyna: That's great... Everyone can rest assured now.
+4.4	Lyna: Actually, just being able to stay here without constant fear is enough to make me happy! That is all I need.
+4.5	Lyna: If that kind gentleman is willing to help, could he please assist Lino?
+4.6	Lyna: He's my younger brother. He fell ill on the way here and hasn't recovered since... The best we can do for him is a tent, but sometimes he struggles to breathe...
+4.7	Lyna: If he could rest better, in a warmer environment... maybe he could recover faster!
+4.8	Nikki: You want Lino to have a better environment for recovery... I see! Don't worry, I'll convey your thoughts to him.
+4.9	(Optional - Talk to Lyna again)
+4.10	Lyna: *sob* ...The Quick-Wish Bottles are a scam... What am I going to do about Lino's illness?
+4.11	Lyna: Miss Bettina promised she'd drive those knights out of Umbraso and take us home... Mother and Father will also return home...
+4.12	Lyna: I made a wish... I wished for all of this to end soon... I want to go back home with Lino and have Mother's sweet soup again...
+4.13	(Talk to Divinso)
+4.14	Nikki: Sir, I'm Nikki, a stylist. I've been commissioned by Miss Nowin to investigate the spy incident.
+4.15	Nikki: The identity of the "spy" has been clarified... He is not a spy from the Empire of Light, but a kind-hearted gentleman who cares deeply about the exiles from Umbraso.
+4.16	Divinso: I see now... I will go tell everyone.
+4.17	Nikki: Yeah! He felt like he was disturbing everyone and felt a bit embarrassed. He wanted me to find out what the exiles currently need the most.
+4.18	Nikki: Since you've been stationed here, you should have a better understanding of their plight.
+4.19	Divinso: Well, if you ask me... Accommodation for the elderly is quite a problem.
+4.20	Divinso: You see, these people for now have only small, temporary tents... The younger ones manage to get by, but the elderly find it a bit hard to cope.
+4.21	Divinso: Seeing them reminds me of my own parents... It really breaks my heart.
+4.22	Nikki: The elderly need better living conditions... I see!
+
+=== STEP 5: Dialogue > Inform Klay about the situation
+5.0	(Talk to Klay)
+5.1	Nikki: Mr. Klay, we're back.
+5.2	Nikki informed Klay about the difficulties and needs of the exiles.
+5.3	Nikki: So... Rather than revenge, the exiles' greatest wish is to walk toward a better future.
+5.4	Klay: "Walk toward a better future."
+5.5	Nikki: ...Mr. Klay?
+5.6	Klay: Ah... Someone said something similar to me a long time ago.
+5.7	Nikki: Is it about your time as a mercenary?
+5.8	Klay: Yes, my last mission was to escort a family out of the Empire of Light.
+5.9	Klay: At first, they were in high spirits, discussing finding a peaceful place to settle down in the future...
+5.10	Klay: But I didn't expect that the Order of Dawn would chase after us! Under their pursuit and interception, the mission failed.
+5.11	Klay: I was so close... so close to safely escorting that family away... If it weren't for those despicable monsters...
+5.12	Nikki: Were your scars... from that time?
+5.13	Klay: Yes. I've never been able to let it go.
+5.14	Klay: Helping the exiles might just be a way to soothe my regrets from those many years ago.
+5.15	Klay: Hearing what you said makes me think... I was too immersed in my hatred towards the Empire of Light and neglected what they truly needed.
+5.16	Nikki: But I think, whether it's just that family or all the exiles, they are truly fortunate to have your help, Mr. Klay.
+5.17	Nikki: As for everyone's real needs, it's not too late to get hands-on now! We can think of other ways to solve their current difficulties.
+5.18	Klay: Other ways... Ha, I have some ideas in mind.
+5.19	Momo: It seems you have come up with a brilliant idea!
+5.20	Klay: How about letting the elderly and children stay at the Daisy Inn?
+5.21	Klay: There will be a few guests checking out soon. I'll clean those rooms, add a few more beds, and let the elderly and children move in.
+5.22	Klay: It might be a bit cramped, but it will sure beat tents. I can also provide them with special Daisy Inn meals—takeout from Ray and Wing's restaurant!
+5.23	Nikki: Great idea! This way, the elderly can get better rest, and sick children can recover more comfortably. How can we help?
+5.24	Klay: We need quite a lot of new bedding. Miss, could you please help me gather two Daisiesand one Woolfruit?
+5.25	Klay: With them, I guarantee the rooms will be cozy and homelike!
+
+=== STEP 6: Dialogue > Gather the materials
+6.0	(Optional - Talk to Meli without having the neccessary materials)
+6.1	Meli: Ah, it's Nikki! Thanks to you, this misunderstanding has finally been resolved...
+6.2	Meli: Once you gather two Daisies and one Woolfruit, I can clean up the rooms and welcome everyone to move in!
+
+=== STEP 7: Dialogue > Give the materials to Meli
+7.0	(Talk to Meli)
+7.1	Meli: Ah, it's Miss Nikki!
+7.2	Nikki: Miss Meli, I've brought back all the materials!
+7.3	Klay: Thank you, miss. The guest rooms will be ready soon.
+7.4	Lyna: Mr. Klay! Oh, Nikki is here too.
+7.5	Nikki: Lyna? How come you guys are here so early? I just gave Miss Meli the materials for preparing the guest rooms...
+7.6	Lyna: We are here to apologize to Mr. Klay, and say thank you.
+7.7	Lyna: We're sorry for misunderstanding you, and we are all very grateful for what you did for us. These few days, we made a gift together, and hope you will accept it.
+7.8	Lyna: This wreath, woven from Daisies, represents our sincerest gratitude and blessings.
+7.9	Everyone hung up the Daisy wreath together...
+7.10	Meli: It's so beautiful...
+7.11	Meli: We'll definitely treasure it, right, Mr. Klay?
+7.12	Klay: ...Ah, sorry. Looking at it brings back memories of the Daisy Inn from many years ago...
+7.13	Nikki: Does the Daisy Inn have a long history?
+7.14	Klay: Haha... It's much older than you think. It stood here even during the reconstruction period.
+7.15	Klay: In the beginning, it was a temporary shelter for people affected by natural disasters. Back then, there were no sturdy walls or solid roofs, just a few thin tents...
+7.16	Klay: With no beds, people gathered Daisies to make bedding; with no fireplaces, they huddled together for warmth.
+7.17	Klay: At that time, besides each other, the only thing accompanying them was the patches of Daisies growing outside the inn.
+7.18	Klay: This soft yet resilient plant would stubbornly sprout new shoots, even in days of great upheaval.
+7.19	Klay: The innkeeper at that time hoped that the people here could endure the tough days just as tenaciously, and thus named the place the Daisy Inn.
+7.20	Nikki: I didn't know the name "Daisy Inn" has such a storied origin...
+7.21	Klay: Just as he wished, people supported each other and endured those stormy nights.
+7.22	Klay: The Daisies accompanied everyone until they gathered enough strength to leave one by one, building new homes on this land and starting new lives.
+7.23	Klay: Later, it became the Daisy Inn you're familiar with—
+7.24	Klay: Whether they were stylists traveling far and wide, foreigners from across the kingdoms, or... mercenaries arriving from distant borders, everyone could find a moment of warmth and peace here.
+7.25	Klay: After many twists and turns and a long passage of time, the Daisy Inn has finally returned to its original purpose—
+7.26	Klay: To help those who have suffered hardships and to become their support.
+7.27	Meli: Although the inn has become old, Daisies still grow here...
+7.28	Nikki: Despite all hardships we are faced with, a new life is always possible... I think this is not only an encouragement for those who have experienced disasters but also a blessing for the exiles.
+7.29	Lyna: Like the Daisies... I see.
+7.30	Lyna: No matter where we go, we should grow and bloom as resiliently as the Daisies...

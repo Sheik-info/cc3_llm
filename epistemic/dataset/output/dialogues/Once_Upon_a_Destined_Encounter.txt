@@ -1,0 +1,798 @@
+
+=== STEP 0: Dialogue > Head to Stoneville
+0.0	(Quest description) Playful Hearts Day is here, and the skies above Stoneville echo with cheerful laughter, coming together like a vibrant summer symphony. What stories will unfold as the children run wild and free? Follow the sound of their joy and check it out!
+
+=== STEP 1: Dialogue > Head to the big Beretsant toy
+1.0	(Approach the bridge)
+1.1	Momo: Wow, Nikki, look! A huge, round, imposing Beretsant Toy! It's even taller than the Stonetree!
+1.2	Nikki: There're also a lot of children gathered around. It's so crowded... Let's go take a look!
+1.3	(Approach the Beretsant toy)
+1.4	Momo: Nikki, from here... the Beretsant Toy looks even bigger! I'm not even as tall as its toes!
+1.5	Nikki: It looks like a special playground facility... and it fits with Stoneville's style!
+1.6	Momo: I wanna play! Let me jump up and see if this giant Beretsant clucks!
+1.7	???: Cuckoo, cuckoo, cuckoo!
+1.8	Momo: Huh? I haven't even gone up yet! It's clucking already?
+1.9	Nikki: So strange... It sounds like a Beretsant but also like someone's toes being stepped on... while having two Seed Pearls squeezed in their throat!
+1.10	Momo: Could it be... that this giant Beretsant has some hidden device that makes it cluck when you press it?
+1.11	Nikki: Very likely, let's go have a look!
+
+=== STEP 2: Dialogue > Talk to Calab
+2.0	(Talk to Calab)
+2.1	Calab: Cuckoo, cuckoo! Come on out, cuckoo!
+2.2	Momo: Oh... It's not the Beretsant Toy. Some old man is making the sound.
+2.3	Calab: Oh! Little girl, have you seen a few filthy-looking Beretsants around? They keep darting all over the place.
+2.4	Nikki: We haven't seen any... only that giant one that's as big as the Stonetree.
+2.5	Calab: Oh right, that. Some of my neighbors said that the reason the animals had suddenly gotten restless might have to do with that huge toy!
+2.6	Calab: Everyone was happily preparing lots of new toys and games for Playful Hearts Day, hoping that the children could have fun and enjoy themselves.
+2.7	Calab: But since that appeared, the animals in the village started running around like crazy. Not only did many of them get lost, but if they hit the children, it would be no joke!
+2.8	Calab: Yesterday, even I got bowled over by a Beretsant with a bowknot! It nearly broke my back! Little thing was all pink... I wonder which kid dyed it that color!
+2.9	Nikki: A pink Beretsant with a bowknot... not ringing any bells.
+2.10	Calab: It was really fast! I looked everywhere yesterday! I wanted to focus on Playful Hearts Day today, but now even my own Beretsants ran off! I've gotta get them back soon.
+2.11	Nikki: So weird. All the Beretsants I've come across while grooming have all been pretty tame. So... why are these ones suddenly running wild?
+2.12	Calab: I don't really know either. But if you ask me, I think they're just unhappy from being so dirty...
+2.13	Nikki: Well if that's the case, I can help! These overexcited animals won't ruin Playful Hearts Day!
+2.14	Momo: Yeah! Grooming little animals is Nikki's specialty!
+2.15	Calab: Now that you mention it, you two do seem kind of familiar...
+2.16	Calab: I know! You must be the legendary "Grooming Queen" Nikki! The kids say wherever you go, not a speck of dirt is left behind!
+2.17	Nikki: Huh? Me? Well, that may be a bit... exaggerated.
+2.18	Calab: Oh, come on! There's nothing to be embarrassed about! If they can all be nicely groomed, maybe they'll calm down and come back on their own! I'm counting on you, Nikki!
+2.19	Momo: Don't worry, those little Beretsants will be no match for Nikki!
+2.20	Calab: Then I'll entrust this task to Nikki, the Grooming Queen! Those Beretsants should be at the flower bushes up ahead. I'll leave the grooming up to you.
+2.21	(Optional - Talk to Calab again)
+2.22	Calab: Those Beretsants should be at the flower bushes up ahead. I'll leave the grooming to you. I'll check around here to see if I can find more Beretsants!
+2.23	Calab: Cuckoo, cuckoo! Come out, cuckoo!
+
+=== STEP 3: Dialogue > Try grooming the Beretsant
+3.0	(After grooming all 3 Beretsants)
+3.1	Nikki: Be good, Beretsants. Come with me to find your master.
+
+=== STEP 4: Dialogue > Talk to Calab
+4.0	(Approach Calab)
+4.1	Calab: Feather Quill, Red Ink, Old Semi-Auto Weaver Mark II... There they are!
+4.2	Momo: These Beretsants' names are very uh... well-suited to Stoneville.
+4.3	Nikki: Maybe it's just Mr. Calab's style.
+4.4	Calab: You really are the Grooming Queen! Thanks to you, my Beretsants made it back home safe and sound!
+4.5	Calab: I can't let you go away empty-handed, so I got some Floral Fleece as a thank-you gift. Hope you like it.
+4.6	???: Ah! Get away from me! Go away, go awaaaaaayy!!!
+4.7	Calab: Ahhhhh!
+4.8	Nikki: Mr. Calab! Are you alright?!
+4.9	Calab: It's that one! The pink Beretsant with a bowknot—the one that knocked me over!
+4.10	Nikki: Wait... was that Beretsant talking?!
+4.11	Momo: I heard it too! It sounded like it was saying, "Get away from me..."
+4.12	Calab: We can't let it knock into the kids! I've gotta go and...
+4.13	Calab: Owh, my back! Owwwwh...
+4.14	Nikki: Mr. Calab! You should get some rest. Leave capturing that Beretsant to me and Momo.
+4.15	(Obtain Floral Fleece x3)
+4.16	(Optional - Talk to Calab)
+4.17	Calab: It's that one! The pink Beretsant with a bowknot, the one that knocked me over! Catch it!
+4.18	Calab: Owh, my back! Owwwwh...
+
+=== STEP 5: Dialogue > Talk to the strange Beretsant
+5.0	(Approach the nearby dock)
+5.1	???: Help me! Help me!
+5.2	Nikki: That Beretsant really is talking! Momo, let's go check it out.
+5.3	(Approach the strange Beretsant)
+5.4	???: O Great Fairy! Such a beautiful countryside, yet not a single Fairy in sight! A coop? What even is a coop? Why are they trying to lock me in there?!
+5.5	???: Help me... Somebody, please save me! *cough*... Oh my throat...
+5.6	Nikki: Fairy...? What kind of Fairy do you mean?
+5.7	???: Oh! Fairies are beings of great kindness, generosity, enthusiasm, and resilience!
+5.8	???: Wait! You... you can hear me?!
+5.9	Nikki: Apart from you, I don't think there's anything else around here that can talk.
+5.10	Momo: Unless these rocks have suddenly learned to talk!
+5.11	???: Ahhh! Then you must be a fairy! O bless me Great Fairy! I'm saved!
+5.12	???: Oh, dear Fairy, I can sense your powerful magic, like the Dreamspring in springtime, it flows all throughout... your clothes?!
+5.13	Nikki: Magic?
+5.14	???: How can magic flow through clothes...? Dear Fairy, where is your Fairy Wand?
+5.15	Nikki: Fairy Wand?
+5.16	???: Don't tell me the Slumber Sheep stole your Fairy Wand too!
+5.17	Nikki: Slumber Sheep? What's that?
+5.18	???: Oh... this is bad! Without your Fairy Wand, you can't cast magic. And without magic, you can't defeat the Slumber Sheep!
+5.19	Nikki: Cast...? Defeat...? What are you talking about?!
+5.20	Momo: Stop! Just stop! Let's take this one step at a time. Start with the most important things first!
+5.21	???: Ohhh... Dear Fairy, your messenger is very serious. I've never seen a cat walking on two legs before. What kind of magic potion did you feed him?
+5.22	Momo: Hmph! Think I can't hear you? You big-bellied, bird-brained Beretsant! There're no cats here—only Nikki's greatest companion, Momo!
+5.23	???: Here...? Here... Hmm... I see! The Fairies here must have their own unique customs and rules!
+5.24	Nikki: I still don't understand... So, you can talk, you can cast magic, and your Fairy Wand was stolen by a sheep? Are you... a Beretsant Fairy?
+5.25	???: That's right, my dearest Fairy!
+5.26	???: Fairy Rule No. 25: When in a foreign land, do as the locals do.
+5.27	???: My dear Fairy, can you please show me the magic that flows through your clothes?
+5.28	???: O Great Fairy above, in order to resolve this crisis, please grant my request!
+5.29	Momo: Show you the magic that flows through your clothes... Could that mean a styling challenge?
+5.30	???: So it's called a styling challenge here. In that case, my dear Fairy, please use your most perfect styling to show me The Fairy's Secret!
+
+=== STEP 6: Dialogue > Pass the strange Beretsant's Styling Challenge
+6.0	(Talk to the strange Beretsant)
+6.1	???: As a Fairy Representative here, My fellow Fairy, please use your most perfect styling to show me The Fairy's Secret!
+6.2	[Choice] I'm ready
+6.3	  Nikki: Let me show you "The Fairy's Secret."
+6.4	  (Styling Challenge starts)
+6.5	[Choice] I need more time
+6.6	  Nikki: I need to think about "The Fairy's Secret" a little more.
+6.7	  (Conversation ends)
+6.8	(Optional - Nikki loses)
+6.9	  ???: Dear miss fairy, maybe you should drink a magic potion to wake up a bit.
+6.10	(Nikki wins with a Perfect score)
+6.11	???: O Great Fairy, you are definitely going to take the number one spot on the "Legendary Fairy" list!
+6.12	(After winning the challenge)
+6.13	???: O Great Fairy! What an elegant pose! Such powerful magic! No doubt about it... you must be the legendary Fairy who creates miracles!
+6.14	???: Greetings, Fairy Nikki. I'm the Fairy Apprentice Lulukko from the Rainbow Valley in Dreamvale!
+6.15	Momo: Dreamvale? Never heard of it...
+6.16	Lulukko: It's not rare for Fairies to be summoned to strange places by heartfelt prayers. We may simply be from so far apart... that we've never met.
+6.17	Lulukko: But since we're both here... that must mean Fairy Nikki has heard my call for help!
+6.18	Nikki: Ahem... Fairy Lulukko, can you tell me what kind of help you need?
+6.19	Lulukko: It all started last night. I was practicing magic in the valley when a boy named Barnaby suddenly summoned me here with a sincere wish.
+6.20	Lulukko: He was even more shocked than I was! He kept talking about Wish Bottles and blahblahblah. I didn't understand any of it.
+6.21	Lulukko: But thankfully, his wish was "to live a happy life like a little prince." That, at least, I completely understood!
+6.22	Lulukko: Fairy Rule No. 1: A Fairy must always fulfill beautiful dreams. So, with that in mind, I cast my magic and granted Barnaby's wish.
+6.23	Nikki: But then something went really wrong, right?
+6.24	Lulukko: Wow! You're amazing! You're right! The moment I waved my Fairy Wand, a Slumber Sheep appeared right before my eyes!
+6.25	Lulukko: It tried to snatch Barnaby! I tried to help but with one "baa," it blocked my spell! My magic was already unstable and after that "baa," I fully lost control...
+6.26	Lulukko: And then... I ended up like this, and it made off with Barnaby!
+6.27	Nikki: Mr. Calab mentioned that the animals recently started being restless. I wonder if that's related to your magic...
+6.28	Momo: Oh, and that giant Beretsant! Think about it. How could such a huge Beretsant toy just be built from scratch overnight?
+6.29	Lulukko: Yes, but as a Fairy, how can I not fix my own mistakes? I must defeat the Slumber Sheep and restore everything back to the way it was!
+6.30	Nikki: What about this "Slumber Sheep" you keep mentioning? It sounds... just like a regular sheep.
+6.31	Lulukko: It's no ordinary sheep! Slumber Sheep can cast the Slumber Spell, putting people in a slumber they never wake from. And when it gets angry, it can turn creatures into stone!
+6.32	Lulukko: It can only be defeated with very powerful magic! But it took my Fairy Wand, and now I barely have any magic left. I can't cast any spells...
+6.33	Nikki: ...Can I use magic?
+6.34	Nikki: You keep talking about fairies and magic. Now I want to experience how amazing this magic is for myself.
+6.35	Lulukko: O Great Fairy, how did I not think of this?! Fairy Nikki's magic is just like the Dreamspring—it never runs dry!
+6.36	Lulukko: If we can find my Fairy Wand, Fairy Nikki can use it to cast a banishing spell to defeat the Slumber Sheep and rescue Barnaby!
+6.37	Nikki: Then that way, we can help the villagers with their restless animal problems.
+6.38	Lulukko: That is so reassuring, just like lying on the belly of a Bababoo bear—so warm.
+6.39	Lulukko: I already sense a familiar magical force... on a hill, battling another power! It must be my Fairy Wand and the Slumber Sheep!
+6.40	Momo: Then what are we waiting for? Let's go check it out!
+6.41	(Optional - Talk to Lulukko again)
+6.42	Lulukko: There's a familiar magical force... on a hill, battling another power! It must be my Fairy Wand and the Slumber Sheep!
+6.43	Lulukko: Time to go, Fairy Nikki!
+
+=== STEP 7: Dialogue > Head to the hill to search for the wand
+7.0	(Quest description) The pink Beretsant, Lulukko, claims to be a Fairy Apprentice from Dreamvale. Despite her strange, hard-to-decipher messages, it's crucial to help her find the lost wand and defeat the Slumber Sheep—for the peace of Stoneville and the sake of the boy named Barnaby.
+
+=== STEP 8: Dialogue > Eliminate the Esselings
+8.0	(Approach the Esselings)
+8.1	Momo: Where's the Fairy Wand and the Slumber Sheep? All I see are a bunch of Esselings.
+8.2	Nikki: Maybe the Fairy Wand is under that big rock! Let's defeat these Esselings first!
+8.3	(Defeat 2 Sad Sacks, 2 Sssacks, and 1 Tough Octopack)
+
+=== STEP 9: Dialogue > Talk to the strange stone
+9.0	(Approach the stone)
+9.1	???: Fairy! Oh, Fairy!
+9.2	???: Here! Over here! Look this way!
+9.3	Momo: Huh? Is Lulukko's Fairy Wand a talking rock?
+9.4	Lulukko: Pappetto!
+9.5	Pappetto: Are my ears ringing? Why can I hear Lulukko's voice...?
+9.6	Lulukko: You fool! It is me!
+9.7	Pappetto: Hey, friend! You look... good. Like a little chicken covered in pink pollen.
+9.8	Lulukko: You don't look much better yourself!
+9.9	Pappetto: Wait, why are you here? Don't tell me the Slumber Sheep turned you into this!
+9.10	Lulukko explained everything to Pappetto...
+9.11	Pappetto: O Great Fairy, look at what the Slumber Sheep has done! It's crazy enough to be in "100,000 Fairy Mysteries!"
+9.12	Pappetto: Thank you for your help Miss Fairy! You're like the Dreamspring in springtime—bringing life to everything!
+9.13	Pappetto: I may not look my best right now, but if we can break the Slumber Sheep's curse, I can turn back into a beautiful Lumiwing!
+9.14	Nikki: We need to find the Slumber Sheep quickly! Who knows how many people it's harmed?
+9.15	Nikki: Pappetto, did you see where the Slumber Sheep went? And what about Lulukko's Fairy Wand?
+9.16	Pappetto: You've come to the right bird! Standing before you is the best treasure-seeker in all of Dreamvale—Pappetto, the Lumiwing!
+9.17	Pappetto: Pappetto and Lulukko are like the sun and a sunflower, the moon and a moonstone—a perfect team that can never be separated!
+9.18	Pappetto: Lost treasures or hidden exits—stick with Pappetto, and luck will always be on your side!
+9.19	Pappetto: After all, Lulukko is more warmhearted than a volcano in summer. Whether it's a sprite no bigger than a toenail or a three-headed wolf, she never turns down a plea for help.
+9.20	Lulukko: Hey! No need to bring that up now...
+9.21	Pappetto: It was our 527th adventure! A crying merman begged us to go to the Prickly Hollow to retrieve a treasure stolen by monsters.
+9.22	Pappetto: Lulukko instantly agreed, but two days later she nearly got rolled into a fairy ball by a Prickle Bloom! If I hadn't got her out, she'd still be stuck in that monster's lair!
+9.23	Lulukko: Pappetto! Tell them the important part!
+9.24	Pappetto: Oh, my dear friend, don't be so hasty! Where were we? Right, the Slumber Sheep and the Fairy Wand!
+9.25	Pappetto: I only caught a glimpse of where it went, but trust me, with a little bit of time, I can pinpoint its exact location.
+9.26	Pappetto: It also dropped something shiny. By the Great Fairy, if my eyes didn't deceive me, it was definitely the Fairy Wand!
+9.27	Lulukko: Oh... O Great Fairy, please let the Fairy Wand be alright. Fairy Nikki, let's go get it back!
+
+=== STEP 10: Dialogue > Continue searching for traces of the wand
+10.0	(Approach the small group of rocks)
+10.1	Pappetto: The Fairy Wand was dropped right here. There's no way I'm wrong!
+10.2	Nikki: It should be under these stones. Let's move them and look!
+
+=== STEP 11: Dialogue > Move the stone covering the buried wand
+11.0	(Remove the stone)
+11.1	Nikki moved the stone, revealing the broken wand beneath...
+11.2	Nikki: Lulukko, your Fairy Wand doesn't look so good...
+11.3	Momo: It looks like a kid's fishing rod that got ran over.
+11.4	Lulukko: Noooo! My Fairy Wand!!!
+11.5	Pappetto: This is a tragedy, my friend.
+11.6	Lulukko: O Great Fairy, it's all over! How can we banish the Slumber Sheep, save Barnaby, and help all the animals now?!
+11.7	Lulukko: Nothing can be fixed... How can I call myself a Fairy after this...?
+11.8	Nikki: Don't panic, Lulukko! A torn dress can be rewoven with silk thread. There must also be a way to restore a broken Fairy Wand.
+11.9	Nikki: Maybe the Fairy Wand can be replaced with something, or... restored somehow?
+11.10	Pappetto: Restored somehow... I've got it, Lulukko! Remember when we helped Fairy Nanair deliver Fairy Wands to the new Fairy Apprentices?
+11.11	Pappetto: One of them put too much magic into her Fairy Wand. It couldn't withstand the power and it shattered.
+11.12	Pappetto: Fairy Nanair used "Heartfelt Essence" to repair the Fairy Wand's core, and she used a Faewhisper Fruit to fix its shaft!
+11.13	Lulukko: But last time, we couldn't gather enough Heartfelt Essence, so Fairy Nanair had to step in herself. Where can we find some now...?
+11.14	Momo: Heartfelt Essence? What's that?
+11.15	Pappetto: It's the feelings others share, like blessings, affection, and thanks. Basically, any warm and kind intention can give strength to a fairy.
+11.16	Nikki: In that case, each of us could say something to bless, appreciate, or thank Lulukko.
+11.17	Pappetto: That won't work. We've tried it many times. Heartfelt Essence only comes from others after you bring them happiness.
+11.18	Pappetto: For example, Fairy Nanair helped the Rotato tribe migrate and in return, she received their heartfelt gratitude. That's how she repaired her Fairy Wand.
+11.19	Nikki: I've got it! Playful Hearts Day is happening in Stoneville right now. Mr. Calab said they hope every child has a happy and enjoyable time during the festival.
+11.20	Nikki: There may be kids there who need help. If we lend a hand, then we might earn their heartfelt gratitude.
+11.21	Lulukko: O Great Fairy, from the Rainbow Valley to Stoneville, Fairy Nikki is the most brilliant Fairy I've ever met!
+11.22	Lulukko: I'll go see if any children need help! I may be just a Fairy Apprentice, but I won't rely on others for everything... I need to do my part!
+11.23	Pappetto: Then I'll leave the hunt for Heartfelt Essence to you, Lulukko. That just leaves finding some Faewhisper Fruits to fix the Fairy Wand's shaft.
+11.24	Momo: Faewhisper Fruit? Is it something found here in Miraland?
+11.25	Pappetto: Well... They come from Faewhisper Trees, golden-leaved crooked-neck trees that thrive alongside flowers and grass. They only produce a single fruit every hundred years. They're incredibly rare and precious!
+11.26	Pappetto: I can sense one... There must be a Faewhisper Tree nearby!
+11.27	Pappetto: Faewhisper Trees respect Fairies highly. If Fairy Nikki asks them, they're sure to give up their precious fruits.
+11.28	Nikki: Then Momo and I will go find a Faewhisper Fruit! I've never spoken to such a magical tree before, but I'll do my best!
+11.29	Pappetto: Lulukko will collect Heartfelt Essence, and Fairy Nikki will search for a Faewhisper Fruit. That means finding the Slumber Sheep... is up to me!
+11.30	Nikki: We're counting on you—the best treasure-seeking Lumiwing in all of Dreamvale! You've got this!
+11.31	Pappetto: Leave it to me! Oh, right, Lulukko, since being turned into stone, I've been feeling my magic slowly fading...
+11.32	Pappetto: If this carries on and we run out of magic before defeating the Slumber Sheep, we might never be able to change back.
+11.33	Pappetto: Don't push yourself too hard! If you use up all your magic, it could spell disaster!
+11.34	Lulukko: Don't worry. After saving Barnaby, I still have to keep training to become a proper Fairy—I won't let my magic run dry!
+11.35	Pappetto: Then let's hurry and split up! We'll meet up later at the Beretsant toy!
+11.36	(Obtain A Damaged Blessing Wand x1)
+11.37	(Optional - Talk to Lulukko again)
+11.38	Lulukko: Fairy Nikki, I'll head to where the children gather to look for clues about Heartfelt Essence. I'll leave the Faewhisper Fruit to you!
+11.39	Lulukko: O Great Fairy... may those kids not be like that loud old man who only wanted to catch me!
+11.40	(Optional - Talk to Pappetto again)
+11.41	Pappetto: Faewhisper Trees are golden-leaved crooked-neck trees that thrive alongside flowers and grass.
+11.42	Pappetto: Faewhisper Trees respect Fairies highly. If Fairy Nikki asks them, they're sure to give up their precious Faewhisper Fruit!
+
+=== STEP 12: Dialogue > Find a nearby Faewhisper Tree and collect Faewhisper Fruit
+12.0	(Quest description) Faewhisper Fruit and children's Heartfelt Essence are needed to repair the broken wand. First, look for Faewhisper Trees and find a way to gather their fruit. Then, meet up with Lulukko to search for clues about the Heartfelt Essence.
+
+=== STEP 13: Dialogue > Talk to Faewhisper Tree
+13.0	(Talk to the Faewhisper Tree)
+13.1	Faewhisper Tree: Without those little saplings chirping, this unfamiliar place is so... still and peaceful.
+13.2	Faewhisper Tree: It's just a pity that the old trees here are so silent. Isn't there a single intelligent tree like me around?
+13.3	Faewhisper Tree: Huh? A strange little messenger and a little Fairy I don't recognize? Come to bask in the sun here too?
+13.4	Nikki: Excuse me, are you a Faewhisper Tree? We're...
+13.5	Nikki told the Faewhisper Tree everything that had happened so far...
+13.6	Nikki: So, could we please have one of your Faewhisper Fruits? I know they're very precious to you, but...
+13.7	Faewhisper Tree: Wait a minute—the Fairy Apprentice and Lumiwing were turned into a pebble and a chicken? Does that mean that I've also been turned into something else?
+13.8	Faewhisper Tree: Well? Do I look like some sort of streetlamp? A flowerpot? Or maybe a droopy-headed Droopgrass?
+13.9	Momo: Looks like Pappetto wasn't entirely right. The Faewhisper Tree treasures its appearance more than its Fruits.
+13.10	Faewhisper Tree: Looking like a tree... is the most important part of being a tree!
+13.11	Nikki: Mr. Tree, we've never actually seen a Faewhisper Tree before, so we don't know if you've changed or not.
+13.12	Faewhisper Tree: What utter despair... I feel like I'm about to wither away.
+13.13	Nikki: Wait... what if I take a photo of you? That way, you can see what you look like now!
+13.14	(Optional - Talk to Faewhisper Tree again)
+13.15	Faewhisper Tree: That "photo" you talked about... can it really show me what I look like?
+13.16	Faewhisper Tree: I'll stay right here and won't move. Go ahead and take it.
+
+=== STEP 14: Dialogue > Show the photo to the Faewhisper Tree
+14.0	(Talk to the Faewhisper Tree)
+14.1	Faewhisper Tree: That "photo" you talked about... is it ready? Come on! Let me see it!
+14.2	(Opens the Photo Album)
+14.3	Faewhisper Tree: Show me the the old tree!
+14.4	(Optional - Exit the Photo Album)
+14.5	  Faewhisper Tree: Where am I? Did I turn into air?!
+14.6	  (Conversation ends)
+14.7	(Optional - Try submitting the wrong photo)
+14.8	  You didn't select the old tree's photo.
+14.9	(Submit the correct photo)
+14.10	Faewhisper Tree: Ah, thank the Great Fairy, I look pretty good! Much better than those ugly, scraggly trees all around me.
+14.11	Nikki: That's right, you look... like a tree!
+14.12	Faewhisper Tree: Thank you. Little Fairy, you're as sweet as a sweetberry. That's the most wonderful compliment I've ever received.
+14.13	Momo: You creatures from Dreamvale are so easily satisfied.
+14.14	Faewhisper Tree: Let me see... that fresh Faewhisper Fruit... It ripened about fifty years ago or so... So I think it should be... right around... here!
+14.15	Faewhisper Tree: Here you are, little fairy. Take it. I hope it helps you.
+14.16	Nikki: Thank you for the Faewhisper Fruit! Now we can go repair that Fairy Wand!
+14.17	Nikki: Momo, let's go meet up with Lulukko and the others.
+14.18	(Obtain Faewhisper Fruit x1)
+14.19	(Optional - Talk to Faewhisper Tree again)
+14.20	Faewhisper Tree: Even though I may look a bit different now, I'm still a handsome old tree!
+14.21	Faewhisper Tree: Kind little fairy, thank you for taking this photo of me. If you ever need help again, just come find me!
+
+=== STEP 15: Dialogue > Give the Faewhisper Fruit to Lulukko
+15.0	(Approach the small Stonetree Lulukko is on)
+15.1	Lulukko: Nikki! I'm over here!
+15.2	(Talk to Lulukko and lose Faewhisper Fruit x1)
+15.3	Nikki: Lulukko, I got a Faewhisper Fruit!
+15.4	Lulukko: Wow! Now we can fix the Fairy Wand's shaft. All that's left is gathering Heartfelt Essence.
+15.5	Nikki: Speaking of which, did you find anything in the village, Lulukko?
+15.6	Lulukko: I sure did! I just scouted around the whole village. Kids were running around everywhere...
+15.7	Lulukko: But when they saw me, they chased me and tried to put me in a coop! I ran as fast as I could and ended up on a small hill near that giant Beretsant...
+15.8	Lulukko: But there were a few kids there who looked really troubled, unlike the others who were running around and playing.
+15.9	Lulukko: They kept saying things like "We can't find it," and "We can't finish it." I'd say they're in desperate need of a Fairy's help!
+15.10	Nikki: That sounds promising! Feels like we're really close to fixing the Fairy Wand!
+15.11	Momo: Will this really work, though? What if we help them and they don't feel thankful or bless us?
+15.12	Lulukko: Hmm... Based on my extensive experience, kids are usually very quick to express heartfelt blessings and gratitude!
+15.13	Lulukko: Once people grow up, their problems become more complex. They also become more reluctant to open their hearts, so it's harder for them to show gratitude!
+15.14	Nikki: That's true... When I was little, I even felt grateful when someone helped me unwrap a piece of candy.
+15.15	Nikki: But as I got older, my troubles felt all tangled up like vines, and sometimes I don't even know where to start unraveling them. It's much harder to ask for help now.
+15.16	Momo: Why does the vibe always become sad when we talk about adults?
+15.17	Lulukko: Maybe because... growing up is really hard.
+15.18	Momo: Alright, enough with the sad talk! It's a celebration, and the kids are in good spirits. Let's get some Heartfelt Essence!
+15.19	Nikki: Yeah! Let's go talk to those kids and find out how we can help them!
+15.20	(Optional - Talk to Lulukko)
+15.21	Lulukko: Fairy Nikki, when we meet those kids who need help, could I trouble you to protect me?
+15.22	Lulukko: I really don't want to get caught and tossed into the coop... Wahh...
+
+=== STEP 16: Dialogue > Head to the top of the giant Beretsant and ask the children about their troubles
+16.0	(Speech Bubble)
+16.1	Alina: Have some doodling fun!
+16.2	(Approach Alina, Fannallei, and Finn)
+16.3	Fannallei: Bouncy Bunnies look best! Beretsants are animals, and so are Bouncy Bunnies, so it makes sense to paint Bouncy Bunnies on it!
+16.4	Finn: No way! This Beretsant doesn't move at all, so we should paint the little prince's statue! And honestly, the little prince looks way better than a Bouncy Bunny!
+16.5	Fannallei: But—
+16.6	Alina: There's no point arguing about it now! Our dyes are missing, so it's not like we can paint anyway.
+16.7	Nikki: What do you need the dye for? Maybe I can help.
+16.8	Finn: Wow! Our savior has arrived! Hello miss, are you our Playful Hearts Day Fairy?
+16.9	Alina: Calm down, Finn.
+16.10	Finn: Urgh... I got overexcited. Sorry... It's just that if we don't paint the Beretsant toy, it'll have to spend the whole Playful Hearts Day all plain looking!
+16.11	Alina: We had some dyes ready, but when we woke up, they were all gone...
+16.12	Finn: It's like someone just made them disappear by magic!
+16.13	Fannallei: We wanted to paint the toy today so it could be shown to everyone during the Playful Hearts Day festival.
+16.14	Finn: Wahhh... But now, everything's ruined...
+16.15	Nikki: How about we help you find the dyes? Then we can all paint the toy together. That way, it might get done even faster and look better!
+16.16	Lulukko: Yeah! Yeah! I saw other Beretsants earlier and I picked up a few tricks. I can help too!
+16.17	Fannallei: Miss Nikki, is your Beretsant sick? Why does it keep making noises? Is it here to help us paint too?
+16.18	Nikki: Ahm... she's just excited! She's really good at painting though. You'll see soon enough!
+16.19	Finn: Wow... Playful Hearts Day is so magical! If I make a wish right now, will the Playful Hearts Day Fairy appear and make it come true?
+16.20	Fannallei: Finn, you've been reading too many fairy tales!
+16.21	Alina: But... lots of places in the village need the Special Playful Hearts Day Dye. I don't know if there's any left...
+16.22	Finn: This morning, I saw Liam carrying a whole bunch of dyes! But he said he couldn't just give them to me because they were for something important.
+16.23	Fannallei: Liam is probably preparing his usual "Relaxing Playful Hearts Day Quiz" again.
+16.24	Finn: Can anyone actually answer all his questions? Last time, I didn't get a single one right...
+16.25	Nikki: I've played lots of quizzes before, so I can help you!
+16.26	Fannallei: Really? With Miss Nikki's help, we'll definitely get all the answers right and win the dye!
+16.27	Lulukko: Fairy Nikki, I'll wait here for you! If I go outside, someone might try to throw me into the coop again... *Sniff*
+16.28	Alina: Your Beretsant looks very happy! We're counting on you, Miss Nikki! Liam should be over by the Stoneville Market.
+16.29	(Optional - Talk to the children and Lulukko)
+16.30	Lulukko: Everything's ready. Now we're just waiting on Fairy Nikki to bring back the dye! It's so nice having her around!
+16.31	Alina: Oh, I've been wondering—why has that pink Beretsant been clucking non-stop?
+16.32	Finn: No idea. It's feathers are so pretty though... I want to pet it...
+16.33	Fannallei: So fluffy and pink... I really want to pet it too!
+16.34	Alina: Me too...
+16.35	Lulukko: Cuckoo-ha! N-no more touching! If you keep pulling my feathers, I'll end up a bald Lumiwing like Pappetto!
+16.36	Lulukko: O Great Fairy above, please bless Fairy Nikki to get the dye from Liam without a hitch... and hurry back to save me...
+
+=== STEP 17: Dialogue > Talk to Liam, and get the dye needed for the paint
+17.0	(Talk to Liam - The first time)
+17.1	Liam: You don't wanna miss it! The Special Playful Hearts Day Quiz is in full swing! Answer two questions correctly to win a prize!
+17.2	Nikki: Hi there, Liam! Do you have any of that Special Playful Hearts Day Dye left?
+17.3	Liam: Yep, I've got plenty! If you guess correctly two times in my Charades quiz, you'll win a bucket of Special Playful Hearts Day Dye! Do you wanna go?
+17.4	Nikki: Yeah! Let's do it!
+17.5	Liam: Alright! The rules are simple. I'll mimic an animal, and all you have to do is guess which one it is. Sounds fun right? All set?
+17.6	(Talk to Liam - After the first time)
+17.7	Liam: If you can guess correctly twice in my "Charades" quiz, you'll win a bucket of Special Playful Hearts Day Dye! How about it? Wanna try your luck?
+17.8	[Choice] I want to join now
+17.9	[Choice] I need more time
+17.10	  Nikki: I need to prepare first.
+17.11	  Liam: No rush. No rush. Come back when you're ready.
+17.12	  (Conversation ends)
+17.13	Nikki: I'm ready. Let's do this!
+17.14	Liam: Alright, for the first one, watch my arms—Flap, flap!
+17.15	[Choice] A Floof!
+17.16	  Nikki: What an energetic animal—it must be a Floof!
+17.17	  Momo: Floofs don't flap around like that, do they?
+17.18	  Liam: You got the first one wrong. Maybe think again?
+17.19	  [Choice] Try again
+17.20	    Nikki: Show me just one more time please!
+17.21	    Liam: Alright, pay close attention!
+17.22	    (Return to option select)
+17.23	  [Choice] I need more time
+17.24	    Nikki: I'm not quite ready yet. I need more time.
+17.25	    Liam: Alright. See you later!
+17.26	    (Conversation ends)
+17.27	[Choice] A Beretsant!
+17.28	[Choice] A Bowler!
+17.29	  Nikki: Are its ears flapping quickly like a Bowler?
+17.30	  Liam: Bowlers are calm. They only wag their tails.
+17.31	  Liam: You got the first one wrong. Maybe think again?
+17.32	  [Choice] Try again
+17.33	    Nikki: Show me just one more time please!
+17.34	    Liam: Alright, pay close attention!
+17.35	    (Return to option select)
+17.36	  [Choice] I need more time
+17.37	    Nikki: I'm not quite ready yet. I need more time.
+17.38	    Liam: Alright. See you later!
+17.39	    (Conversation ends)
+17.40	Nikki: That flapping looks just like Lulukko... It's a Beretsant!
+17.41	Liam: Great observation! That's correct!
+17.42	Liam: Now, look at this—I'm hopping! Hop!
+17.43	[Choice] Florasheep?
+17.44	  Nikki: Liam has his hands on his head... Is it a Florasheep with big horns?
+17.45	  Momo: Florasheep are so rotund. It's hard to imagine them jumping!
+17.46	  Liam: You got the second one wrong. Maybe try again?
+17.47	  [Choice] Try again
+17.48	    Nikki: Alright then. Show me one more time!
+17.49	    Liam: OK, watch carefully!
+17.50	    (Return to option select)
+17.51	  [Choice] I need more time
+17.52	    Nikki: I'm not quite ready yet. I need more time.
+17.53	    Liam: Alright. See you later!
+17.54	    (Conversation ends)
+17.55	[Choice] Suspenders Weasel?
+17.56	  Nikki: An animal that hops around a lot... A Suspenders Weasel?
+17.57	  Momo: He's got his hands on his head, so he's clearly pretending to have big horns or ears. But Suspenders Weasels don't have big ears!
+17.58	  Liam: You got the second one wrong. Maybe try again?
+17.59	  [Choice] Try again
+17.60	    Nikki: Alright then. Show me one more time!
+17.61	    Liam: OK, watch carefully!
+17.62	    (Return to option select)
+17.63	  [Choice] I need more time
+17.64	    Nikki: I'm not quite ready yet. I need more time.
+17.65	    Liam: Alright. See you later!
+17.66	    (Conversation ends)
+17.67	[Choice] Blushbunny?
+17.68	Nikki: I got it! A big-eared creature that hops around—it's a Blushbunny!
+17.69	Liam: That's right! You know a lot about animals!
+17.70	Liam: Congrats! You guessed correctly both times in my "Charades" quiz!
+17.71	Liam: Here's your prize, Special Playful Hearts Day Dye. Enjoy the day!
+17.72	(Obtain Special Playful Hearts Day Dye x1)
+17.73	(Optional - Talk to Liam again after completing the quiz)
+17.74	Liam: Let's play Charades! Get all the answers right, and you'll win a bucket of Playful Hearts Day limited-edition dyes!
+
+=== STEP 18: Dialogue > Bring the dye to the children
+18.0	(Talk to the children)
+18.1	Lulukko: Ahhh! Fairy Nikki, you're finally back! The Great Fairy truly blessed me. Those kids were about to pet me into a shiny mirror!
+18.2	Finn: Nikki, you came back so fast! Does that mean you've found the dye?
+18.3	Nikki: That's right! I've got it. So now the Beretsant toy doesn't have to stay plain for much longer!
+18.4	Finn: Amazing! Miss Nikki, you saved the Beretsant toy!
+18.5	Fannallei: Miss Nikki, I want to paint a Bouncy Bunny! You know, the kind with long ears and super cute!
+18.6	Finn: Miss Nikki, I think the little prince looks even better! The one with a shiny crown!
+18.7	Alina: Fannallei. Finn. How about we let Miss Nikki decide? She's the one who got us the dye after all.
+18.8	Fannallei: That's a great idea! Miss Nikki will definitely choose the best pattern!
+18.9	Finn: Fine! Whatever! I won't lose anyway! Hmph! Nikki, which one do you think looks better?
+18.10	[Choice] Pain a Bouncy Bunny
+18.11	  Nikki: I think... a Bouncy Bunny would look super cute!
+18.12	  Fannallei: Yes! A hopping Bouncy Bunny would be absolutely adorable!
+18.13	[Choice] Paint the little prince
+18.14	  Nikki: I do think... the little prince would look really fancy!
+18.15	  Finn: Yay! The little prince is fancy and the coolest!
+18.16	Everyone worked together to complete the paintings on the Beretsant. Lulukko even jumped up high, using her claws dipped in dye to add the final touches...
+18.17	Finn: It's done!
+18.18	Alina: It looks amazing... Miss Nikki, you're incredible!
+18.19	Fannallei: Miss Nikki really is an incredible stylist! It looks so good! Even Nikki's Beretsant paints better than any other Beretsant I've ever seen!
+18.20	Finn: Thank you, Miss Nikki, Momo, and even Miss Nikki's Beretsant!
+18.21	Nikki: It was truly a team effort. Everyone did a great job!
+18.22	Lulukko: Helping people really is the best feeling!
+18.23	Alina: Nikki, let's take a photo with the Beretsant toy. Then we can capture this special Playful Hearts Day memory!
+18.24	Momo: Ta-dala! Let me handle this! Time to show off my photography skills!
+18.25	(Lost Special Playful Hearts Day Dye x1)
+
+=== STEP 19: Dialogue > Repair the wand
+19.0	(Cutscene starts after taking the photo)
+19.1	  Lulukko: Oh! I can feel the flow of magic. Looks like we've gathered enough Heartfelt Essence!
+19.2	  Momo: Nikki, check if the Fairy Wand is fixed!
+19.3	  Nikki: That's wonderful, Lulukko!
+19.4	  Lulukko: Great job, Fairy Nikki, now we can...
+19.5	(Cutscene ends)
+19.6	Finn: My book! But, why are all the pages blank?
+19.7	Fannallei: Is this Nikki's magic? Amazing!
+19.8	Nikki: Just now... the Fairy Wand seemed to resonate with Finn's book.
+19.9	Lulukko: O Great Fairy! That means the book that child is holding must be an incredibly powerful magic book!
+19.10	Nikki: Magic book?
+19.11	Lulukko: That's right! These floating objects are all influenced by that book!
+19.12	Lulukko: We can't let this cause more trouble... Fairy Nikki, please help stop the spell! I'll check everywhere else for any more dangers!
+19.13	Momo: She flapped her wings and flew off...
+19.14	Fannallei: Nikki, your Beretsant just ran off!
+19.15	Finn: Nikki... were you just talking to that Beretsant? What kind of magic is this?
+19.16	Nikki: Finn, that book you're holding... is that a magic book?
+19.17	Finn: This? It's my favorite fairy tale book, Dreamvale Tales! But it does have stories about magic and Fairies...
+19.18	Momo: Magic... Fairies... isn't that exactly what Lulukko was telling us about?
+19.19	Nikki: All the pages turned blank. Let's take a look and figure out a way to restore it. Maybe we'll find some answers in there.
+19.20	Momo: First, let's pick up these floating pages! Lulukko mentioned stopping the spell... that probably means restoring everything back to normal.
+19.21	(A Damaged Blessing Wand x1 is replaced by An Intact Blessing Wand x1)
+19.22	(Optional - Talk to the children again)
+19.23	Finn: I saved up my allowance forever to get this deluxe edition of Dreamvale Tales...
+19.24	Fannallei: Um... I can lend you my Dreamvale Tales if you'd like. It's kind of old and not as fancy as your new one, though...
+19.25	Alina: Don't worry, Nikki will definitely find the missing pages!
+
+=== STEP 20: Dialogue > Retrieve all the pages of "Dreamvale Tales"
+20.0	(Quest description) A magical reaction occurs between the wand and the book "Dreamvale Tales," causing the pages to stir with magic and float in the air. How is Lulukko connected to this book? Only by restoring the book to its original form can the mystery be unraveled.
+20.1	(Collect the page from the 1st cart)
+20.2	Momo: Let me see... What kind of strange story is this fairy tale about?
+20.3	(Read A Smooth Page)
+20.4	  When he asked the newly met red-haired little fairy why she longed to become a fairy, she would recount, for the eighty-ninth time, a story that was etched into her heart... It happened on a night when two moons rose in the sky. Withered devil vines suddenly came alive, twisting and writhing as they wrapped tightly around Lulukko, as if they were trying to bind her with them forever. Even the moonlight seemed on the verge of being devoured. But suddenly, a warm and powerful light surged forth. A senior fairy, who just happened to be passing by, used a gentle magical spell to rescue Lulukko from her terrifying experience.
+20.5	That senior fairy, who never even gave Lulukko her name, planted a seed called "dream" in Lulukko's heart. One day, Lulukko hoped she could become just like that fairy, using magic to protect the weak, and bringing happiness to all living things.
+20.6	Momo: Lulukko? Could it be the same Lulukko we know?
+20.7	Nikki: Lulukko, Fairies, magic... everything lines up.
+20.8	Nikki: Let's check the other pages. They may have more clues.
+20.9	(Obtain A Smooth Page x1)
+20.10	(Collect the page from the 2nd cart)
+20.11	Momo: This page... it's about a Fairy Exam!
+20.12	(Read A Creased Page (Part 1))
+20.13	  The path to dreams isn't as smooth and radiant as a rainbow bridge. Like many girls who dreamed of becoming fairies, Lulukko's application to the Fairy Academy was rejected. The Fairy Academy's selection criteria were extremely strict, and meant that only children with exceptional talent and abundant magic were deemed worthy of stepping into its hall of dreams. This was also to protect ordinary children, because without sufficient magic reserves, casting spells could easily harm the caster.
+20.14	As one of countless ordinary children, Lulukko's magical abilities were, at best, about five hundred fairy-lengths away from being considered "decent." However, this didn't dissuade her. Day after day, she traveled between the library and the training ground. While Fairy Apprentices could master a spell in three days, Lulukko was willing to spend ten days, twenty days, or even longer for the sparks of magic to finally flicker at her fingertips.
+20.15	However, magic learned by studying books alone always felt a little different from the lessons taught by veteran fairies. Whenever Lulukko chanted a spell as described in the books, something unexpected always seemed to happen...
+20.16	Nikki: It says that... Lulukko failed the Fairy Academy's exam...
+20.17	Nikki: Lulukko called herself a "Fairy Apprentice," but from what the book says, that might not be the whole truth... Let's see what's written on the last page!
+20.18	(Obtain A Creased Page (Part 1) x1)
+20.19	(Collect the page from the 3rd cart)
+20.20	Nikki: This story... it's about a sleeping prince...
+20.21	(Read A Creased Page (Part 2))
+20.22	  Many, many years ago, an evil Slumber Sheep suddenly appeared in the ancient Kingdom. Its shadow shrouded the entire Royal Capital, and the Crystal Castle was about to become its ultimate feast. However, in order to prevent the Slumber Sheep from continuing its rampage, the Kingdom's Little Prince lured it into the Crystal Castle. Using all his strength, he sealed both the Crystal Castle and the Slumber Sheep away forever. Tricked and furious, the Slumber Sheep laid a curse before being sealed away, trapping the Little Prince in eternal sleep, and forcing him to endure endless loneliness within the Crystal Castle.
+20.23	However, the curse was not without a counter-curse, and there was a forgotten second half of this tale. In the distant future, a legendary fairy would arrive at the gates of the Crystal Castle. With powerful magic, she would vanquish the resurrected Slumber Sheep and lead the Little Prince out of his lonely prison, returning him to the world of light...
+20.24	Nikki: A young prince trapped by a Slumber Sheep, a Fairy trying to rescue him... It all feels strangely similar to our current situation.
+20.25	Momo: Lulukko, Slumber Sheep, the little prince, Dreamvale Tales... Urgh, I just don't get it!
+20.26	(Obtain A Creased Page (Part 2) x1)
+
+=== STEP 21: Dialogue > Return the pages to the children
+21.0	(Approach the children and lose A Smooth Page x1, A Creased Page (Part 1) x1, and A Creased Page (Part 2) x1)
+21.1	Fannallei: Amazing! The flying pages have returned to normal! Nikki, you really are a Fairy, aren't you?
+21.2	Alina: Fairies are just made up fairy tale characters. Nikki is a stylist, not a Fairy.
+21.3	Finn: If Nikki was a Fairy like Lulukko, she could help me with my homework.
+21.4	Alina: Finn, you have to do your own homework!
+21.5	Nikki: Wait, the Lulukko you mentioned... is she the main character of Dreamvale Tales?
+21.6	Fannallei: That's right! The most warm-hearted Fairy in all of Dreamvale—Lulukko!
+21.7	Finn: She's not a real Fairy yet... but she works really hard, and I'm sure she'll become one someday!
+21.8	Fannallei: Her friend Pappetto is also really cute! He's super smart and has beautiful feathers!
+21.9	Fannallei: Ahem... Oh my goodness Your Highness, I never expected to see you here. The Slumber Sheep's castle is just up ahead. Are you heading there?
+21.10	Finn: Ahem... I am, sir. Only by banishing the Slumber Sheep can I finally return to... return to...
+21.11	Fannallei: Finn, how could you forget such a critical scene?
+21.12	Finn: I'm not Barnaby, okay? I haven't memorized every single line!
+21.13	Momo: Barnaby? You mean the little boy who summoned Lulukko?
+21.14	Fannallei: Momo, you know Barnaby too? He hasn't been playing with us lately...
+21.15	Finn: Barnaby is Dreamvale Tales's biggest fan. The scene with the Slumber Sheep and the little prince is his absolute favorite!
+21.16	Finn: It's a shame he's not here today. He'd love to talk to Miss Nikki all about Dreamvale Tales.
+21.17	Fannallei: I'm only telling you this, Miss Nikki—Barnaby doesn't really talk about himself very much, but I can tell he really loves the story of the little prince!
+21.18	Fannallei: Maybe it's because he feels just like the little prince, trapped in a "castle" and all.
+21.19	Momo: A castle? Barnaby lives in a castle?
+21.20	Fannallei: Not exactly... It's because Barnaby's parents are always so busy, so he feels really lonely—just like how the little prince was trapped in the castle for so many years.
+21.21	Fannallei: If you ever meet Barnaby, Miss Nikki, you should talk to him about the little prince's story. He'd love that!
+21.22	Finn: That's right! And also, if you happen to see him, Miss Nikki, be sure to tell him to come hang out with us!
+21.23	Nikki: I promise!
+21.24	Alina: Fannallei and Finn, do you still want to ride the Thuddy Squash Spin?
+21.25	Finn: Yes, yes! We're going now! Bye Miss Nikki, Bye Momo!
+21.26	Momo: Lulukko, Pappetto, the Slumber Sheep... are they all characters from the fairy tale?
+21.27	Nikki: It's really strange... But judging from Lulukko's reaction, she might not even realize she's a character from a fairy tale.
+21.28	Momo: Should we tell her? She seems to think the fairy tale book is "magic."
+21.29	Nikki: First let's find Lulukko. When we see her, we'll ask her what's going on.
+
+=== STEP 22: Dialogue > Talk to Lulukko
+22.0	(Approach Lulukko)
+22.1	Lulukko: Phew... No other traces of magic.
+22.2	Lulukko: Fairy Nikki! I just checked and there's no trace of any other magic besides us!
+22.3	Nikki: Lulukko, I have some questions for you.
+22.4	Lulukko: Sure thing. No matter what you ask, I'll give you the most honest answer.
+22.5	Nikki: You told us that you're from Dreamvale, right? But according to what we discovered, Dreamvale... only exists in a fairy tale...
+22.6	Lulukko: A fairy tale?
+22.7	Nikki told Lulukko the story from Dreamvale Tales...
+22.8	Lulukko: O Great Fairy! Fairy Nikki, you're incredible! You even mastered the "All-Knowing Spell!"
+22.9	Momo: All-Knowing Spell?
+22.10	Lulukko: You've seen through my veil... My pathetic lies can't hold up anymore... I'm sorry, Fairy Nikki! Please let me explain everything!
+22.11	Lulukko: I'm not actually a "Fairy Apprentice." I was born without much magical talent, so the Fairy Academy rejected me.
+22.12	Lulukko: But, I've been training hard and using magic to help others! If I try hard enough, maybe one day I'll become a true Fairy.
+22.13	Nikki: This training you're doing, how is it going?
+22.14	Lulukko: I... On the last beginner's magic test... I scored a 60!
+22.15	Momo: That sounds pretty good, but out of what?
+22.16	Lulukko: Five... five hundred...
+22.17	Lulukko: But I've been trying! I've used magic to help rebuild the villagers' houses, change the kids' shoe colors, and even rescue a little Bouncy Bunny from a crevice!
+22.18	Lulukko: I know the Fairy Association doesn't want us practicing magic ourselves, but... I've never used magic to do bad things!
+22.19	Nikki: I believe you. I just don't quite understand—how did you get from the fairy tale book to here?
+22.20	Lulukko: I only remember being summoned by Barnaby's wish... Are fairy tale books magical? I'm sorry, my knowledge is a bit limited...
+22.21	Momo: I've got a question too! If Lulukko can already use magic, why does she insist on being a Fairy?
+22.22	Lulukko: Compared to real Fairies, I'm just a novice. They're powerful, kind, and the very embodiment of miracles to everyone.
+22.23	Lulukko: When a fairy appears, she wipes away teardrops flickering in the candlelight, soothes the deep longings under the moonlight, and softens the late night's furrowed brows.
+22.24	Lulukko: I wanna be like them—mastering more powerful magic, fulfilling my dreams, chasing away evil, and making the world a better place...
+22.25	Lulukko: I didn't mean to cause trouble, and I don't know why this is happening... but, I'll take responsibility. With your help, I'm sure this crisis will get resolved!
+22.26	Nikki: Of course. The most urgent thing now is to find the Slumber Sheep! We'll talk about the rest later!
+22.27	Lulukko: Thank you for your understanding, Fairy Nikki! Let's head to the riverbank up ahead and find a nice open spot to summon Pappetto!
+22.28	(Optional - Talk to Lulukko again)
+22.29	Lulukko: Fairy Nikki! Let's head to the riverbank up ahead and find a nice open spot to summon Pappetto!
+
+=== STEP 23: Dialogue > Head to the riverbank and find a nice open spot to summon Pappetto
+23.0	(Quest description) Lulukko is a character from the fairy tale book "Dreamvale Tales," though she remains unaware of it! While many mysteries surround her, the greatest of all is the looming threat of the Slumber Sheep. Hurry and summon Pappetto to learn where the Slumber Sheep might be hiding!
+23.1	(Approach the riverbank)
+23.2	Lulukko: Yeah, yeah! It's nice and open here! We won't have to worry about Pappetto falling and hitting a tree when he appears!
+23.3	Lulukko: It's a special spell I use to summon Pappetto! Just wave the Fairy Wand, picture Pappetto's face, and chant, "Pappetto, Pappetto, Time to go! Time to show!"
+23.4	A flash of light shines, and Pappetto appeared in front of everyone...
+23.5	Pappetto: What a powerful summoning spell! Usually, Lulukko has to spend hours getting me down from the magic vortex.
+23.6	Nikki: Pappetto, we fixed the Fairy Wand. Find any clues about the Slumber Sheep?
+23.7	Pappetto: Of course! Even though I turned to stone, a Lumiwing's instincts never fade!
+23.8	Pappetto: The Slumber Sheep has hidden itself inside an aerial maze. It's tucked deep inside the maze's heart.
+23.9	Pappetto: But since only one of us has wings, we'll need to find another way up there.
+23.10	Momo: Right now, I don't really think I can learn how to fly.
+23.11	Nikki: Maybe we don't need to. What about some sort of vehicle? Are there any magical flying vehicles in Dreamvale?
+23.12	Lulukko: Magical flying vehicles? Let me think...
+23.13	Lulukko: Ah! What about... what's that round thing over there?
+23.14	Nikki: That's one of Stoneville's amusement features. I saw a few kids sitting inside, spinning around earlier. I think Fannallei called it the Thuddy Squash Spin.
+23.15	Lulukko: That's it! If we use Morphing Spell to turn Pappetto into a Thuddy Squash Carriage, he can carry us and fly straight to the Slumber Sheep's lair.
+23.16	Pappetto: Like the time we flew over Big Squash Valley? You turned me into a big Shell Bug with rabbit teeth and a dog's head!
+23.17	Nikki: Can we trust this plan?
+23.18	Lulukko: Only a Senior Fairy can master this magic. If I try it, it'll probably go wrong. But if it's you, Fairy Nikki, you'll definitely succeed.
+23.19	Pappetto: It's a good plan. But the Slumber Sheep's curse is too powerful. The transformation won't last long. You'll need to get in fast.
+23.20	Momo: Yeah! Got it! I can't wait to ride the Stone Lumiwing Thuddy Squash Carriage!
+23.21	Lulukko: Fairy Nikki, it's time to cast the Morphing Spell. Once Pappetto turns into a carriage, we'll set off together and defeat the Slumber Sheep!
+23.22	Nikki: Okay!
+23.23	Nikki: Actually... I kind of forgot the Morphing Spell. Maybe... you could remind me?
+23.24	Lulukko: Ah... Oh... Hm! It will be an honor to help you, Fairy Nikki!
+23.25	Lulukko: Think of the object and the transformation, then chant, "Pappetto, Pappetto, from feather to carriage you go!" With strong belief and plenty of magic, it'll work for sure!
+23.26	Lulukko: Alright, Fairy Nikki! Show us your most splendid Morphing Spell!\
+23.27	(Cutscene starts)
+23.28	  Lulukko: Wow, great job, Fairy Nikki! You transformed Pappetto to a cart in a snap!
+23.29	  Nikki: Come on, Lulukko! Together, we'll defeat the Slumber Sheep!
+23.30	  Lulukko: Hm! We're coming for you Slumber Sheep! Look out!
+23.31	(Cutscene ends)
+
+=== STEP 24: Dialogue > Head to the maze
+24.0	(Enter the maze)
+24.1	Pappetto: Okay okay. Hopefully the magic lasts long enough to get us there.
+24.2	Pappetto: Anyway, next time... can you try to not turn my feathers into a carriage again?
+24.3	Pappetto: O Great Fairy above, as a Lumiwing at my age, I really should take more care to look after my feathers.
+24.4	Lulukko: Huh? But the Morphing Spell is supposed to transform you entirely into... Ahh!
+24.5	Nikki: What's wrong? Did the Morphing Spell go wrong?
+24.6	Lulukko: I think I... mixed up the Morphing Spell and the Plume Spell...
+24.7	Lulukko: Sorry, Pappetto! Sorry, Fairy Nikki... I'll read the Elementary Magic Compendium a hundred more times. I won't mess things up again!
+24.8	Pappetto: Oh, thank the Great Fairy. At least it was just my feathers that transformed. If we'd mixed up something like stupefying magic, that would've been...
+24.9	Pappetto: I feel really tired now. Fairy Nikki, I won't go inside and slow you down. I'll just wait for you here.
+24.10	Nikki: Okay, but make sure you stay safe!
+24.11	Pappetto: As a Lumiwing, I'm excellent at going with the flow. I'll just wait here for you to defeat the Slumber Sheep and transform me back!
+24.12	Nikki: Don't worry, Pappetto, we'll handle the Slumber Sheep quickly!
+24.13	Momo: That's right. Take it from me, Fairy Nikki is very skilled!
+24.14	Pappetto: I believe in you! The Slumber Sheep's aura is deep within the maze. Please be extra careful.
+24.15	(Optional - Exit the maze or quit the game; talk to Pappetto)
+24.16	Pappetto: Fairy Nikki, are you ready to ride Pappetto's Thuddy Squash Carriage straight into Slumber Sheep's maze?
+24.17	[Choice] Head to Slumber Sheep's maze
+24.18	  Nikki: Together, we'll defeat the Slumber Sheep! Let's go!
+24.19	[Choice] Maybe later
+24.20	  Nikki: I've got something else to take care of. See you later!
+24.21	  (Conversation ends)
+
+=== STEP 25: Dialogue > Find all the petrified animals and exit the maze
+25.0	(After the conversation)
+25.1	Lulukko: Nikki, the Slumber Sheep should be deep in the maze. Let's proceed with caution.
+25.2	(Optional - Talk to Lulukko again before entering the maze)
+25.3	Lulukko: Nikki, the Slumber Sheep should be deep in the maze. Let's proceed with caution.
+25.4	(Optional - Talk to Pappetto again before entering the maze)
+25.5	Pappetto: The Slumber Sheep's aura is deep within the maze. Please be extra careful.
+25.6	Pappetto: I'll stay out here and keep watch for anything unusual. I'll leave the Slumber Sheep to you!
+25.7	(After landing on the 2nd platform)
+25.8	Lulukko: Fairy Nikki, that stone ahead seems to have the Slumber Sheep's magical aura lingering on it... Let's check it out.
+25.9	(Approach the 1st petrified animal)
+25.10	Lulukko: Oh, poor little thing, it's been petrified by the Slumber Sheep's magic, just like Pappetto. I can sense a lot more similar auras around here...
+25.11	Nikki: These must be the lost animals Mr. Calab mentioned. Come on, let's rescue all of them at once!
+25.12	(Optional - Walk away from the 1st petrified animal without taking it)
+25.13	Momo: Nikki, let's go check out that stone that has the Slumber Sheep's aura!
+25.14	Nikki stood in front of the strange stone...
+25.15	(Approach the 2nd petrified animal)
+25.16	Lulukko: That magical aura... More petrified animals over there too!
+25.17	(After collecting the 2nd petrified animal)
+25.18	Lulukko: Alright, now there shouldn't be any more petrified animals in the maze!
+25.19	Nikki: Hopefully, all the animals will make it safely back to their homes...
+25.20	(Optional - Walk away from the 2nd petrified animal without taking it)
+25.21	Momo: Nikki, there are more petrified animals over there! Let's rescue them!
+25.22	Nikki stood in front of the petrified animals...
+25.23	(Approach the Esselings at the entrance of the castle)
+25.24	Momo: There are Esselings here too!
+25.25	Nikki: Maybe they were drawn here by the evil magic of the Slumber Sheep... We'll need to purify them!
+25.26	(Cutscene starts by climbing the last staircase in the castle)
+25.27	  Lulukko: Look! It's Barnaby!
+25.28	  Lulukko: Ah! It's the Slumber Sheep!
+25.29	  Lulukko: Fairy Nikki, focus all your magic into the Fairy Wand!
+25.30	  Nikki: Watch me!
+25.31	  Lulukko: Nikki!
+25.32	  Lulukko: It's time!
+25.33	  Nikki: Lulukko!
+25.34	(Cutscene ends; obtain )
+
+=== STEP 26: Dialogue > Ask everyone how they're doing
+26.0	(After the cutscene ends)
+26.1	Momo: Is everyone okay? That was so scary...
+26.2	Nikki: I'm fine, but I think Lulukko fainted. Is she okay?
+26.3	Pappetto: It's probably because of the strong magical shock. Luckily, she's not hurt. She just needs some rest.
+26.4	Pappetto: I'll take her to a place with lots of magic... Pretty soon, she'll wake up..
+26.5	Pappetto took Lulukko and left...
+26.6	Barnaby: This is...
+26.7	Nikki: Are you okay, Barnaby? Are you hurt?
+26.8	Barnaby: I... I think I... had a very long dream... What happened?
+26.9	Barnaby: I remember... I made a wish to that special Wish Bottle for Lulukko to appear by my side, and then she really showed up! After that, everything's a blur...
+26.10	Barnaby: I didn't expect my wish to cause so much trouble. I'm so sorry, Miss Nikki.
+26.11	Nikki: It's okay, Barnaby. Oh! Earlier, I met your friends in the village. They told me you love the story of the little prince from Dreamvale Tales, right?
+26.12	Barnaby: Yes, my mom and dad are always working, so I'm often home alone. Even during Playful Hearts Day.
+26.13	Barnaby: I wished for Lulukko to be here with me, just like she went to the castle to save the little prince, and take me away from my own "castle."
+26.14	Nikki: Maybe... you could try escaping your "castle" yourself!
+26.15	Barnaby: Escape my "castle" myself?
+26.16	Nikki: Your friends told me that you don't ever share your troubles, that you tend to keep them to yourself. The truth is, they all care deeply about you and quietly look out for you.
+26.17	Nikki: It's like in fairy tales, where sunflowers chase the sun, and moonstones reflect the moon. Just like Pappetto and Lulukko never part from each other's side.
+26.18	Momo: And just like me and Nikki!
+26.19	Nikki: The prince in the story was cursed by a Slumber Sheep, but your parents aren't scary Slumber Sheep. If you're feeling lonely, try talking to them...
+26.20	Nikki: In reality, your parents are also your Fairies, and they would love to listen to your thoughts. Of course, if you ever need help, Momo and I will happily be your friends.
+26.21	Barnaby: Thank you, Miss Nikki and Momo... I may not understand it all yet, but I'll try.
+26.22	Momo: Nikki, after watching you, I'm starting to understand why Lulukko wanted to be a Fairy so bad.
+26.23	Momo: Urgh, I wonder when Lulukko will wake up. And her Fairy Wand... it's basically a busted-up, kid-sized fishing rod now.
+26.24	Nikki: Speaking of which, we do still have time to collect Faewhisper Fruits and fix the Fairy Wand.
+26.25	Barnaby: I'll help too! Miss Nikki, you've been working so hard because of me. I should help out too!
+26.26	Finn: Barnaby... Barnaby...
+26.27	Barnaby: It's Finn and the others! Miss Nikki, let's go talk to them. Once they know Lulukko's in trouble, they'll all want to help out too!
+26.28	Barnaby: And.. I don't want to leave their side again...
+26.29	(Lose An Intact Blessing Wand x1)
+
+=== STEP 27: Dialogue > Talk to the children
+27.0	(Quest description) With everyone's combined efforts, powerful fairy magic dispelled the Slumber Sheep and rescued Barnaby. Just as they were about to celebrate their victory, Lulukko suddenly fell unconscious...
+27.1	(Approach the children)
+27.2	Finn: Barnaby, where did you run off to the other day? Why didn't you come hang out with us?
+27.3	Fannallei: Yeah, Barnaby, we painted a beautiful pattern on the Beretsant toy today, and Miss Nikki even joined in to help! You missed it!
+27.4	Barnaby: L-Let me explain. I have something really important I need your help with.
+27.5	Alina: Something important? What is it?
+27.6	Barnaby: Lulukko's in trouble. We all need to gather materials to help fix her Fairy Wand!
+27.7	Finn: Is this... one of the stories in Dreamvale Tales? I don't remember that part...
+27.8	Barnaby: It's not a story, it's real!
+27.9	Barnaby: Finn, Lulukko's in danger! You'll help her, right?
+27.10	Finn: O-Of course!
+27.11	Barnaby: And you, Fannallei? You'll help too, right?
+27.12	Fannallei: Of course! I love Lulukko most of all!
+27.13	Alina: Well.. If Lulukko's in danger, then maybe... what can we do to help?
+27.14	Barnaby: Miss Nikki, how do we fix the Fairy Wand? If we all help, we'll fix it in no time.
+27.15	Nikki explained to the kids how to collect Faewhisper Fruit while she worked on repairing the Fairy Wand's core. However, before she could gather enough Heartfelt Essence, the kids return...
+27.16	Finn: Barnaby, you've been gone for so long, and with the way you're talking about Lulukko and the Fairy Wand—have you been reading too many fairy tales?
+27.17	Fannallei: Did Lulukko really appear? And do you think she can turn me into a Scarfmoth (Bug)?
+27.18	Barnaby: I'll explain everything later, but first we need to fix the Fairy Wand!
+27.19	The wand was fixed with the kids' help...
+27.20	Nikki: This should be good to go. Next up is the wand's core.
+27.21	Pappetto: Nikki, Momo! Lulukko's awake!
+27.22	(Obtain A Blessing Wand with Damaged Core x1)
+
+=== STEP 28: Dialogue > Ask Lulukko about the situation
+28.0	(Approach Lulukko)
+28.1	Lulukko: What about the Slumber Sheep? The maze? Barnaby? Is everyone safe?
+28.2	Nikki: Don't worry, Lulukko, we've already banished the Slumber Sheep.
+28.3	Nikki told Lulukko about Barnaby's situation...
+28.4	Lulukko: That's great! And everyone's alright now...
+28.5	Nikki: Lulukko, how do you feel now? You've been unconscious for a while.
+28.6	Lulukko: I'm good. I feel refreshed, and my magic is slowly coming back! I feel amazing!
+28.7	Pappetto: Lulukko, l was going to say... it seems like your magic hasn't really recovered at all.
+28.8	Lulukko: Well... my magic has always been pretty weak, so the difference is pretty small.
+28.9	Pappetto: No, not that. There's really none at all!
+28.10	Pappetto: I can feel my magic slowly returning, so yours should be too!
+28.11	Pappetto: Could there be other curses that haven't been dispelled? Once my magic is fully restored, I'll seek out the remaining monsters!
+28.12	Nikki: Exactly. We're also trying to fix the wand's core. Don't worry, Lulukko, we'll help you restore your magic!
+28.13	Lulukko: Fairy Nikki, Pappetto... You... Don't waste your time.
+28.14	Lulukko: It turns out that accidentally, I used up the last of my magic... I... I don't think I can restore it anymore...
+28.15	Pappetto: Used... all of it?!
+28.16	Nikki: Was it during the battle with the Slumber Sheep? When you touched me... I felt a warm energy. That was it, right?
+28.17	Pappetto: I told you! If you use up all your magic before the Slumber Sheep disappears, you'll stay a Beretsant forever!
+28.18	Momo: Is there still a way to turn her back? There must be a way, right?
+28.19	Lulukko: No need to worry! The only reason I wanted to become a Fairy, was to gain stronger magic to drive away evil and bring happiness!
+28.20	Lulukko: Although I may never become a Fairy again... I don't regret what happened because I helped drive away the Slumber Sheep!
+28.21	Lulukko: I'm really just so happy to have met all of you here and to have experienced this journey together.
+28.22	Momo: Are you... going back to the fairy tale?
+28.23	Pappetto: There's a power... It's drawing us back to Dreamvale.
+28.24	Nikki: But... we haven't finished fixing the Fairy Wand!
+28.25	Lulukko: It's okay, Nikki. The Fairy Wand will get fixed, and I'll be just fine!
+28.26	Lulukko: I'll keep helping everyone with fixing their houses, changing colors, rescuing stuck animals... and so much more! I believe one day our wishes will all come true!
+28.27	Lulukko: Even if I'm just a Beretsant, I'll keep trying! Anyway, now I actually think Beretsants are pretty cute! There aren't any Beretsants in Dreamvale yet—how unique!
+28.28	Lulukko: Goodbye, Fairy Nikki! In the name of the Great Fairy, I wish you all the best!
+28.29	Nikki: Lulukko! Everyone who's heard your story will always believe in you. Thank you!
+28.30	Nikki: You'll become the greatest fairy ever! We'll meet again one day!
+28.31	(Cutscene starts)
+28.32	  Narration: Far away in Dreamvale, there is a girl and her name is Lulukko.
+28.33	  Narration: She wanted to be a Fairy, bringing happiness to others, but her path was fraught with difficulty...
+28.34	  Narration: One day, she arrived in a magical land and met the most powerful Fairy she had ever seen.
+28.35	  Narration: The pink-haired Fairy with her cat messenger called upon her old friends, igniting hope.
+28.36	  Narration: She gathered Heartfelt Essence and repaired the Fairy Wand.
+28.37	  Narration: They raced through the skies, soaring over clouds and endless horizons.
+28.38	  Narration: On they continued. They subdued mischievous monsters and even woke a sleeping prince.
+28.39	  Narration: As they parted, the pink-haired Fairy's powerful and heartfelt blessing infused the Fairy Wand with boundless magic.
+28.40	  Narration: And Lulukko finally became the Fairy she had always dreamed of.
+28.41	  Narration: Her adventure continued, but she would never forget her pink-haired friend who created a miracle...
+28.42	(Cutscene ends)
+28.43	Barnaby: The story in the book... has become Miss Nikki and Lulukko's story.
+28.44	Momo: Wow, Lulukko became such a powerful fairy...
+28.45	Nikki: Lulukko... That's amazing...
+28.46	Finn: Umm... Barnaby...
+28.47	Barnaby: Ah, Finn, actually...
+28.48	Finn: Were you just talking to a Beretsant?!
+28.49	Finn: That Beretsant kept going "cuckoo," and then, "cuckoo, cuckoo," and it even glowed! Then—whoosh—it disappeared!
+28.50	Fannallei: Barnaby, when did you learn the Beretsant language? I want to learn it too!
+28.51	Barnaby: Well...
+28.52	Fannallei: Also, didn't you say Lulukko came to the real world? Why did you call that Beretsant "Lulukko" then?
+28.53	Finn: You're not gonna tell me that Beretsant's name is "Lulukko," are you?
+28.54	Barnaby: Actually...
+28.55	Alina: Oh! I get it!
+28.56	Fannallei & Finn & Barnaby: What is it?
+28.57	Alina: This must be—Miss Nikki and Barnaby's Playful Hearts program! A Dreamvale Tales stage play!
+28.58	Alina: Miss Nikki, your acting was amazing... You were so into it, even with a Beretsant! It was all just so touching...
+28.59	Fannallei: But how did the Beretsant end up in the book... Did Miss Nikki do that?
+28.60	Alina: It's obviously a special effect Miss Nikki prepared! Nikki used her Whim to make the performance even more exciting!
+28.61	Finn: So that's why you disappeared for so long, Barnaby! You were preparing for this! Darn it, I can't be upstaged! Fannallei, let's do a story about the Great Fairy and the princess!
+28.62	Momo: I forgot, they can't understand what Lulukko says...
+28.63	Barnaby: Miss Nikki, this book... please take it.
+28.64	Barnaby: It's a record of your epic adventures with Lulukko. It's one-of-a-kind and you deserve to have it!
+28.65	Barnaby: Also, everyone made it through safely thanks to you, Miss Nikki!
+28.66	Momo: I just realized that Lulukko and Pappetto are just like Nikki and me. They're always there for each other, ready to face any adventure!
+28.67	Nikki: Now Lulukko and Pappetto are continuing their adventure, and Momo and I will continue ours! Barnaby, you need to continue your adventure too!
+28.68	Barnaby: Yeah! I'll keep going!
+28.69	Fannallei: Barnaby! Barnaby! Where did you find a Beretsant that can act? I want one too...
+28.70	Finn: Me too! Me too!
+28.71	(Lose A Blessing Wand with Damaged Core x1 and obtain Dreamvale Tales x1)

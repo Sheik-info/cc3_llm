@@ -1,0 +1,302 @@
+{
+ "quest": "A Millennium in Colors",
+ "propositions": [
+  {
+   "pid": "mural_leads_to_mythic_realm",
+   "proposition": "The mural in the cave is a gateway to a supernatural Mythic Realm.",
+   "question": "Is the mural in the cave a gateway to a supernatural Mythic Realm?",
+   "negated_question": "Is it false that the mural in the cave is a gateway to a supernatural Mythic Realm?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 1,
+     "first_line": 15,
+     "last_line": 23,
+     "first_text": "Guan Wangzhen: I want to restore... A mural that leads to the Mythic Realm."
+    },
+    {
+     "eid": "E2",
+     "step": 5,
+     "first_line": 21,
+     "last_line": 26,
+     "first_text": "Well, then."
+    },
+    {
+     "eid": "E3",
+     "step": 5,
+     "first_line": 47,
+     "last_line": 49,
+     "first_text": "Guan Wangzhen: This... is my handwriting! I... *cough*... I remember now..."
+    },
+    {
+     "eid": "E4",
+     "step": 9,
+     "first_line": 17,
+     "last_line": 21,
+     "first_text": "  Nikki: Ms. Jin, are there any rumors in this city about a mural?"
+    },
+    {
+     "eid": "E5",
+     "step": 12,
+     "first_line": 4,
+     "last_line": 9,
+     "first_text": "Young Woman's Voice: Please, no need for a grand farewell... People come and go, such is the way of life. I'm already extremely fortunate to have found a friend in you and to have witnessed this miracle. My only regret is failing to restore that mural."
+    },
+    {
+     "eid": "E6",
+     "step": 12,
+     "first_line": 17,
+     "last_line": 21,
+     "first_text": "Momo: I-I dunno what to make of it. Lady Shiyin didn't restore the mural at all, didn't even mention any realm, and that \"eternal beauty\" just sounded like her imagination, didn't it?"
+    },
+    {
+     "eid": "E7",
+     "step": 13,
+     "first_line": 19,
+     "last_line": 21,
+     "first_text": "Guan Wangzhen: Huh? Are those... Tools for restoring murals? They look ancient... Where did you find them? They're really well-preserved!"
+    },
+    {
+     "eid": "E8",
+     "step": 13,
+     "first_line": 23,
+     "last_line": 28,
+     "first_text": "[Choice] Bluntly say the realm is fake"
+    },
+    {
+     "eid": "E9",
+     "step": 13,
+     "first_line": 29,
+     "last_line": 35,
+     "first_text": "[Choice] Tactfully say the legend is exaggerated"
+    },
+    {
+     "eid": "E10",
+     "step": 16,
+     "first_line": 8,
+     "last_line": 17,
+     "first_text": "  (Light shines from the restored mural. Nikki, Momo, and Guan Wangzhen gaze upon it in wonder.)"
+    },
+    {
+     "eid": "E11",
+     "step": 16,
+     "first_line": 30,
+     "last_line": 33,
+     "first_text": "Momo: Nikki, do you think Miss Wangzhen finally found eternal beauty?"
+    }
+   ],
+   "checkpoints": [
+    1,
+    9,
+    12,
+    13,
+    16
+   ]
+  },
+  {
+   "pid": "shiyin_restored_mural",
+   "proposition": "Lady Shiyin restored the mural in the cave.",
+   "question": "Did Lady Shiyin restore the mural in the cave?",
+   "negated_question": "Is it false that Lady Shiyin restored the mural in the cave?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 1,
+     "first_line": 16,
+     "last_line": 21,
+     "first_text": "Guan Wangzhen: Centuries ago... Linlang was home to an artistic master who restored murals. Legend has it that when she was young, she came here and found... *cough* A mural that led to the Mythic Realm!"
+    },
+    {
+     "eid": "E2",
+     "step": 5,
+     "first_line": 17,
+     "last_line": 26,
+     "first_text": "Since I'm here, I'll make the best of it. Today, I discovered a mural in a nearby cave—good heavens..."
+    },
+    {
+     "eid": "E3",
+     "step": 5,
+     "first_line": 35,
+     "last_line": 40,
+     "first_text": "  What a huge undertaking... I must have lost my mind to take this on. Well, now that I've started, I can't just let it go unfinished."
+    },
+    {
+     "eid": "E4",
+     "step": 5,
+     "first_line": 48,
+     "last_line": 49,
+     "first_text": "Guan Wangzhen: In search of the Mythic Realm, I... I dragged this frail body out to sea again and again, nearly losing my life to the storms... I thought I was dreaming at first when I saw this cave..."
+    },
+    {
+     "eid": "E5",
+     "step": 10,
+     "first_line": 22,
+     "last_line": 24,
+     "first_text": "Nikki: No, no... Actually, we're here on someone else's behalf. We aren't very familiar with Lady Shiyin ourselves, but we heard that she became a master mural artist after returning to the Linlang Empire, and left behind countless masterpieces!"
+    },
+    {
+     "eid": "E6",
+     "step": 12,
+     "first_line": 4,
+     "last_line": 9,
+     "first_text": "Young Woman's Voice: Please, no need for a grand farewell... People come and go, such is the way of life. I'm already extremely fortunate to have found a friend in you and to have witnessed this miracle. My only regret is failing to restore that mural."
+    },
+    {
+     "eid": "E7",
+     "step": 12,
+     "first_line": 17,
+     "last_line": 19,
+     "first_text": "Momo: I-I dunno what to make of it. Lady Shiyin didn't restore the mural at all, didn't even mention any realm, and that \"eternal beauty\" just sounded like her imagination, didn't it?"
+    }
+   ],
+   "checkpoints": [
+    1,
+    5,
+    10,
+    12
+   ]
+  },
+  {
+   "pid": "crown_jewel_left_by_shiyin",
+   "proposition": "The Shifang Pawnshop's crown jewel was left there by Lady Shiyin.",
+   "question": "Was the Shifang Pawnshop's crown jewel left there by Lady Shiyin?",
+   "negated_question": "Is it false that the Shifang Pawnshop's crown jewel was left there by Lady Shiyin?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 5,
+     "first_line": 28,
+     "last_line": 33,
+     "first_text": "(Read Fallen page)"
+    },
+    {
+     "eid": "E2",
+     "step": 9,
+     "first_line": 20,
+     "last_line": 21,
+     "first_text": "  Jin Zhuyu: But the shop you asked about does have a crown jewel that seems to have something to do with the mural. They say it was pawned by the first human mural restorer that found this place."
+    },
+    {
+     "eid": "E3",
+     "step": 9,
+     "first_line": 26,
+     "last_line": 32,
+     "first_text": "  Nikki: This note looks pretty old to me... Do you recognize it, Ms. Jin?"
+    },
+    {
+     "eid": "E4",
+     "step": 10,
+     "first_line": 12,
+     "last_line": 14,
+     "first_text": "Nikki: Ahem! Mr. Goldsmile, we're actually here to reclaim an item that someone pawned here a long time ago. Here, this is the receipt."
+    },
+    {
+     "eid": "E5",
+     "step": 10,
+     "first_line": 20,
+     "last_line": 24,
+     "first_text": "Goldsmile: Dear customer, since you came to reclaim this, it must mean you're a descendant of that human who brought it here, right? Tell me, when your ancestor came back home... Did she ever mention our little shop? Why has no one come back for it over hundreds of years?"
+    },
+    {
+     "eid": "E6",
+     "step": 12,
+     "first_line": 4,
+     "last_line": 4,
+     "first_text": "Young Woman's Voice: Please, no need for a grand farewell... People come and go, such is the way of life. I'm already extremely fortunate to have found a friend in you and to have witnessed this miracle. My only regret is failing to restore that mural."
+    },
+    {
+     "eid": "E7",
+     "step": 13,
+     "first_line": 20,
+     "last_line": 21,
+     "first_text": "Nikki: These were entrusted to a friend by Lady Shiyin. The Shifang Pawnshop's been keeping them all this time, just waiting for someone with the receipt to reclaim them!"
+    }
+   ],
+   "checkpoints": [
+    5,
+    9,
+    10,
+    12,
+    13
+   ]
+  },
+  {
+   "pid": "wangzhen_dead_before_meeting",
+   "proposition": "Guan Wangzhen had already died before Nikki met her.",
+   "question": "Had Guan Wangzhen already died before Nikki met her?",
+   "negated_question": "Is it false that Guan Wangzhen had already died before Nikki met her?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 4,
+     "first_line": 5,
+     "last_line": 10,
+     "first_text": "Guan Wangzhen: Indeed it is. How strange... I clearly remember carefully dusting it a few days ago..."
+    },
+    {
+     "eid": "E2",
+     "step": 5,
+     "first_line": 2,
+     "last_line": 4,
+     "first_text": "(Optional, investigate the footprints on the ground)"
+    },
+    {
+     "eid": "E3",
+     "step": 5,
+     "first_line": 42,
+     "last_line": 50,
+     "first_text": "(Below are some margin notes written in different handwriting, with less wear)"
+    },
+    {
+     "eid": "E4",
+     "step": 6,
+     "first_line": 4,
+     "last_line": 4,
+     "first_text": "Guan Wangzhen: My health's been poor ever since I was little. Doctors said that it'd be a miracle if I lived past twenty. So much of my life was staring at dark, black medicine bottles and glaring at the white walls of the courtyard... I thought my entire life would be like that."
+    },
+    {
+     "eid": "E5",
+     "step": 13,
+     "first_line": 44,
+     "last_line": 44,
+     "first_text": "Guan Wangzhen: Right when I turned twenty, when the doctor said I would die, I stumbled upon this place... Maybe fate was leading me here to finish what Lady Shiyin started."
+    },
+    {
+     "eid": "E6",
+     "step": 15,
+     "first_line": 8,
+     "last_line": 19,
+     "first_text": "(Blow away the pile closest to the cliff wall)"
+    },
+    {
+     "eid": "E7",
+     "step": 15,
+     "first_line": 26,
+     "last_line": 29,
+     "first_text": "Guan Wangzhen: To think... Right before my end, I got to meet people as kind and compassionate as you. If it weren't for your help... I'm afraid I would still be obsessing over that mural."
+    },
+    {
+     "eid": "E8",
+     "step": 16,
+     "first_line": 11,
+     "last_line": 17,
+     "first_text": "  (Before their eyes, the mural begins to move. A figure from the mural floats in front of Nikki before she notices that Guan Wangzhen has disappeared. Fog surrounds her and Momo as they look around for Guan Wangzhen.)"
+    },
+    {
+     "eid": "E9",
+     "step": 16,
+     "first_line": 19,
+     "last_line": 23,
+     "first_text": "Momo: Nikki, what happened to Miss Wangzhen? She just disappeared!"
+    }
+   ],
+   "checkpoints": [
+    5,
+    6,
+    13,
+    15,
+    16
+   ]
+  }
+ ]
+}

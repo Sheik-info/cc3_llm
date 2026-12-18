@@ -1,0 +1,201 @@
+{
+ "quest": "Once Upon a Destined Encounter",
+ "propositions": [
+  {
+   "pid": "lulukko_is_fairy_apprentice",
+   "proposition": "Lulukko is a Fairy Apprentice.",
+   "question": "Is Lulukko a Fairy Apprentice?",
+   "negated_question": "Is it false that Lulukko is a Fairy Apprentice?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 5,
+     "first_line": 24,
+     "last_line": 25,
+     "first_text": "Nikki: I still don't understand... So, you can talk, you can cast magic, and your Fairy Wand was stolen by a sheep? Are you... a Beretsant Fairy?"
+    },
+    {
+     "eid": "E2",
+     "step": 6,
+     "first_line": 14,
+     "last_line": 16,
+     "first_text": "???: Greetings, Fairy Nikki. I'm the Fairy Apprentice Lulukko from the Rainbow Valley in Dreamvale!"
+    },
+    {
+     "eid": "E3",
+     "step": 20,
+     "first_line": 13,
+     "last_line": 17,
+     "first_text": "  The path to dreams isn't as smooth and radiant as a rainbow bridge. Like many girls who dreamed of becoming fairies, Lulukko's application to the Fairy Academy was rejected. The Fairy Academy's selection criteria were extremely strict, and meant that only children with exceptional talent and abundant magic were deemed worthy of stepping into its hall of dreams. This was also to protect ordinary children, because without sufficient magic reserves, casting spells could easily harm the caster."
+    },
+    {
+     "eid": "E4",
+     "step": 21,
+     "first_line": 5,
+     "last_line": 7,
+     "first_text": "Nikki: Wait, the Lulukko you mentioned... is she the main character of Dreamvale Tales?"
+    },
+    {
+     "eid": "E5",
+     "step": 22,
+     "first_line": 10,
+     "last_line": 12,
+     "first_text": "Lulukko: You've seen through my veil... My pathetic lies can't hold up anymore... I'm sorry, Fairy Nikki! Please let me explain everything!"
+    }
+   ],
+   "checkpoints": [
+    6,
+    20,
+    21,
+    22
+   ]
+  },
+  {
+   "pid": "lulukko_from_fairy_tale",
+   "proposition": "Lulukko is a character from the fairy-tale book Dreamvale Tales.",
+   "question": "Is Lulukko a character from the fairy-tale book Dreamvale Tales?",
+   "negated_question": "Is it false that Lulukko is a character from the fairy-tale book Dreamvale Tales?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 6,
+     "first_line": 14,
+     "last_line": 16,
+     "first_text": "???: Greetings, Fairy Nikki. I'm the Fairy Apprentice Lulukko from the Rainbow Valley in Dreamvale!"
+    },
+    {
+     "eid": "E2",
+     "step": 19,
+     "first_line": 8,
+     "last_line": 18,
+     "first_text": "Nikki: Just now... the Fairy Wand seemed to resonate with Finn's book."
+    },
+    {
+     "eid": "E3",
+     "step": 20,
+     "first_line": 4,
+     "last_line": 7,
+     "first_text": "  When he asked the newly met red-haired little fairy why she longed to become a fairy, she would recount, for the eighty-ninth time, a story that was etched into her heart... It happened on a night when two moons rose in the sky. Withered devil vines suddenly came alive, twisting and writhing as they wrapped tightly around Lulukko, as if they were trying to bind her with them forever. Even the moonlight seemed on the verge of being devoured. But suddenly, a warm and powerful light surged forth. A senior fairy, who just happened to be passing by, used a gentle magical spell to rescue Lulukko from her terrifying experience."
+    },
+    {
+     "eid": "E4",
+     "step": 21,
+     "first_line": 5,
+     "last_line": 8,
+     "first_text": "Nikki: Wait, the Lulukko you mentioned... is she the main character of Dreamvale Tales?"
+    },
+    {
+     "eid": "E5",
+     "step": 21,
+     "first_line": 26,
+     "last_line": 28,
+     "first_text": "Momo: Lulukko, Pappetto, the Slumber Sheep... are they all characters from the fairy tale?"
+    },
+    {
+     "eid": "E6",
+     "step": 22,
+     "first_line": 5,
+     "last_line": 10,
+     "first_text": "Nikki: You told us that you're from Dreamvale, right? But according to what we discovered, Dreamvale... only exists in a fairy tale..."
+    },
+    {
+     "eid": "E7",
+     "step": 23,
+     "first_line": 0,
+     "last_line": 0,
+     "first_text": "(Quest description) Lulukko is a character from the fairy tale book \"Dreamvale Tales,\" though she remains unaware of it! While many mysteries surround her, the greatest of all is the looming threat of the Slumber Sheep. Hurry and summon Pappetto to learn where the Slumber Sheep might be hiding!"
+    }
+   ],
+   "checkpoints": [
+    6,
+    19,
+    20,
+    21,
+    23
+   ]
+  },
+  {
+   "pid": "barnaby_summoned_lulukko",
+   "proposition": "Barnaby summoned Lulukko to Stoneville with a wish.",
+   "question": "Did Barnaby summon Lulukko to Stoneville with a wish?",
+   "negated_question": "Is it false that Barnaby summoned Lulukko to Stoneville with a wish?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 6,
+     "first_line": 19,
+     "last_line": 22,
+     "first_text": "Lulukko: It all started last night. I was practicing magic in the valley when a boy named Barnaby suddenly summoned me here with a sincere wish."
+    },
+    {
+     "eid": "E2",
+     "step": 21,
+     "first_line": 13,
+     "last_line": 20,
+     "first_text": "Momo: Barnaby? You mean the little boy who summoned Lulukko?"
+    },
+    {
+     "eid": "E3",
+     "step": 22,
+     "first_line": 19,
+     "last_line": 20,
+     "first_text": "Nikki: I believe you. I just don't quite understand—how did you get from the fairy tale book to here?"
+    },
+    {
+     "eid": "E4",
+     "step": 26,
+     "first_line": 8,
+     "last_line": 13,
+     "first_text": "Barnaby: I... I think I... had a very long dream... What happened?"
+    }
+   ],
+   "checkpoints": [
+    6,
+    21,
+    22,
+    26
+   ]
+  },
+  {
+   "pid": "lulukko_magic_used_up",
+   "proposition": "Lulukko has used up all of her magic.",
+   "question": "Has Lulukko used up all of her magic?",
+   "negated_question": "Is it false that Lulukko has used up all of her magic?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 11,
+     "first_line": 31,
+     "last_line": 34,
+     "first_text": "Pappetto: Leave it to me! Oh, right, Lulukko, since being turned into stone, I've been feeling my magic slowly fading..."
+    },
+    {
+     "eid": "E2",
+     "step": 26,
+     "first_line": 2,
+     "last_line": 4,
+     "first_text": "Nikki: I'm fine, but I think Lulukko fainted. Is she okay?"
+    },
+    {
+     "eid": "E3",
+     "step": 28,
+     "first_line": 5,
+     "last_line": 10,
+     "first_text": "Nikki: Lulukko, how do you feel now? You've been unconscious for a while."
+    },
+    {
+     "eid": "E4",
+     "step": 28,
+     "first_line": 13,
+     "last_line": 17,
+     "first_text": "Lulukko: Fairy Nikki, Pappetto... You... Don't waste your time."
+    }
+   ],
+   "checkpoints": [
+    11,
+    26,
+    28
+   ]
+  }
+ ]
+}

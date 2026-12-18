@@ -1,0 +1,175 @@
+{
+ "quest": "Hopes Amid the Bonfire",
+ "propositions": [
+  {
+   "pid": "real_aventura_said_futile",
+   "proposition": "The real Professor Aventura told Pi-27 that the efforts of all tiny creatures are futile.",
+   "question": "Did the real Professor Aventura tell Pi-27 that the efforts of all tiny creatures are futile?",
+   "negated_question": "Is it false that the real Professor Aventura told Pi-27 that the efforts of all tiny creatures are futile?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 3,
+     "first_line": 3,
+     "last_line": 7,
+     "first_text": "Pi-27: So... The reason I left camp wasn't entirely because of the Snail Caretakers Club or the leg injury from gathering herbs. The real reason was... Professor Aventura."
+    },
+    {
+     "eid": "E2",
+     "step": 3,
+     "first_line": 8,
+     "last_line": 14,
+     "first_text": "Nikki: Uhh... Pi-27, are you sure Professor Aventura said that to you?"
+    },
+    {
+     "eid": "E3",
+     "step": 5,
+     "first_line": 11,
+     "last_line": 14,
+     "first_text": "  (A new, scrawled note in the margin of the newspaper)"
+    },
+    {
+     "eid": "E4",
+     "step": 6,
+     "first_line": 11,
+     "last_line": 24,
+     "first_text": "  (Some difficult-to-read old handwriting)"
+    },
+    {
+     "eid": "E5",
+     "step": 7,
+     "first_line": 0,
+     "last_line": 6,
+     "first_text": "(Investigate the heels of the Seemingly Ordinary Leather Shoes)"
+    },
+    {
+     "eid": "E6",
+     "step": 8,
+     "first_line": 6,
+     "last_line": 14,
+     "first_text": "[Choice] It all began with that wrongly delivered invitation. It let someone with ill intent know that Elderwood Forest was going to host Shroom-Friend Summer Camp and invite an outsider, Professor Aventura, as a special counselor. At the same time, the news of Heaven's Reach's opening and the truth about Shroomseras were also reported one after another. By imitating Mothis, the person who mistakenly received that invitation set their sights on the Shroomseras, intending to take them away for similar experiments and sacrifices."
+    },
+    {
+     "eid": "E7",
+     "step": 10,
+     "first_line": 3,
+     "last_line": 5,
+     "first_text": "(Talk to Aventura)"
+    }
+   ],
+   "checkpoints": [
+    3,
+    6,
+    7,
+    8,
+    10
+   ]
+  },
+  {
+   "pid": "impostor_plans_sacrifice",
+   "proposition": "The impostor intends to sacrifice the Shroomseras as an offering to The Dark.",
+   "question": "Does the impostor intend to sacrifice the Shroomseras as an offering to The Dark?",
+   "negated_question": "Is it false that the impostor intends to sacrifice the Shroomseras as an offering to The Dark?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 5,
+     "first_line": 4,
+     "last_line": 6,
+     "first_text": "Shroomsera Sacrifices: Shocking Truth Revealed!"
+    },
+    {
+     "eid": "E2",
+     "step": 5,
+     "first_line": 7,
+     "last_line": 10,
+     "first_text": "  (Some scrawled old handwriting)"
+    },
+    {
+     "eid": "E3",
+     "step": 6,
+     "first_line": 15,
+     "last_line": 17,
+     "first_text": "The originally planned location ■■ is not very convenient. Instead, the camp on the east side of the Coliseum would be better. It doesn't normally have ■■■, making it perfect for ■■ unfortunate ■■."
+    },
+    {
+     "eid": "E4",
+     "step": 8,
+     "first_line": 6,
+     "last_line": 9,
+     "first_text": "[Choice] It all began with that wrongly delivered invitation. It let someone with ill intent know that Elderwood Forest was going to host Shroom-Friend Summer Camp and invite an outsider, Professor Aventura, as a special counselor. At the same time, the news of Heaven's Reach's opening and the truth about Shroomseras were also reported one after another. By imitating Mothis, the person who mistakenly received that invitation set their sights on the Shroomseras, intending to take them away for similar experiments and sacrifices."
+    },
+    {
+     "eid": "E5",
+     "step": 10,
+     "first_line": 5,
+     "last_line": 8,
+     "first_text": "Aventura: Nikki, Nikki! I'm alright, but the person impersonating me is planning to do something to the Shroomseras! Those kids are way too innocent, they'll definitely get duped!"
+    },
+    {
+     "eid": "E6",
+     "step": 11,
+     "first_line": 27,
+     "last_line": 33,
+     "first_text": "Nikki: You impersonated Professor Aventura to lead the Shroomseras away. You wanted to \"imitate\" Mothis, sacrificing them so that..."
+    }
+   ],
+   "checkpoints": [
+    4,
+    5,
+    6,
+    8,
+    11
+   ]
+  },
+  {
+   "pid": "aventura_held_coliseum_east",
+   "proposition": "The real Professor Aventura is being held at the camp on the east side of the Coliseum.",
+   "question": "Is the real Professor Aventura being held at the camp on the east side of the Coliseum?",
+   "negated_question": "Is it false that the real Professor Aventura is being held at the camp on the east side of the Coliseum?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 6,
+     "first_line": 15,
+     "last_line": 16,
+     "first_text": "The originally planned location ■■ is not very convenient. Instead, the camp on the east side of the Coliseum would be better. It doesn't normally have ■■■, making it perfect for ■■ unfortunate ■■."
+    },
+    {
+     "eid": "E2",
+     "step": 6,
+     "first_line": 25,
+     "last_line": 25,
+     "first_text": "Nikki: Now that we've investigated the clues, we should check out the camp mentioned on the back of the invitation on the east side of the Coliseum."
+    },
+    {
+     "eid": "E3",
+     "step": 8,
+     "first_line": 18,
+     "last_line": 18,
+     "first_text": "Nikki: I believe you. Let's hurry to the east camp of the Coliseum mentioned on the back of the invitation. It's highly likely the real Professor Aventura is there!"
+    },
+    {
+     "eid": "E4",
+     "step": 9,
+     "first_line": 0,
+     "last_line": 0,
+     "first_text": "Momo: Nikki, something looks weird about this pile of wooden crates."
+    },
+    {
+     "eid": "E5",
+     "step": 10,
+     "first_line": 3,
+     "last_line": 5,
+     "first_text": "(Talk to Aventura)"
+    }
+   ],
+   "checkpoints": [
+    5,
+    6,
+    8,
+    10
+   ]
+  }
+ ]
+}

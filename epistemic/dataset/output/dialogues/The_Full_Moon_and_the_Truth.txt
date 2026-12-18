@@ -1,0 +1,107 @@
+
+=== STEP 0: Dialogue > Talk to the Fearless Adventurers during the day (04:00-22:00)
+0.0	(Quest description) The Fearless Adventurers preparing to explore Queen Philomia's Palace Ruins have found a strange note. The riddle on the note seems to point to a "Full Moon"...
+0.1	(Speech Bubble)
+0.2	Ville: The strange riddle on the note...
+0.3	(Talk to the 3 children)
+0.4	Korto: This note... It must have been a ghost! A ghost is using this note to lure us there.
+0.5	Ville: No, no! I, the great hero Ville, saw what happened. The wind blew the note to us!
+0.6	Ribel: Stop worrying about how the note got here; let's focus on the riddle written on it. That's what matters!
+
+=== STEP 1: Dialogue > Ask the Fearless Adventurers about the puzzles during the day (04:00-22:00)
+1.0	(Talk to the 3 children)
+1.1	Nikki: About the riddle you just mentioned...
+1.2	Korto: W-W-Whoa! Ghosts!
+1.3	Ribel: Korto, you scaredy-cat! Take a good look—it's just Miss Nikki and Momo!
+1.4	Korto: Oh, you really scared me! I thought I was seeing ghosts in broad daylight.
+1.5	Nikki: If you thought there might be ghosts here, why did you come?
+1.6	Ville: For an adventure, of course! Uh... was I supposed to say that?
+1.7	Ribel: You already said it, silly! That's right, we're here for an adventure! The Fearless Adventurers are going to explore Queen Philomia's Palace Ruins!
+1.8	Momo: You kids sure are brave.
+1.9	Nikki: A lot of strange things have been happening at Queen Philomia's Palace Ruins lately. For your safety, it's better if you stay away.
+1.10	Ribel: It's okay, Investigator Locke told us that we wouldn't run into any trouble during the day.
+1.11	Ribel: Miss Nikki, were you asking about the riddle on the note? We found the note and it had some strange writing on it.
+1.12	Ville: We've been looking at it all day but can't seem to figure out what it means.
+1.13	Nikki: Can I take a look? Maybe I can help you!
+1.14	Ribel: Of course. Here you go, Miss Nikki.
+1.15	(Worn-out, Creased Note)
+1.16	  Lila hums with her eyes closed, "The moon in the sky is so round and bright." Nia shakes her head and hums back, "The moon is waning, no longer whole."
+1.17	Gogo nods and says, "Lila speaks the truth." Koko points at the moon and asks, "Why is Nia lying?"
+1.18	The wind whispers softly, its ethereal voice singing, "I know, I know—only one has uncovered the truth."
+1.19	Ribel: I recognize every word, but when they're put together, it makes no sense at all.
+1.20	Nikki: Hmm, in the riddle, Lila, Nia, Gogo, and Koko each spoke one sentence, but their words contradicted each other.
+1.21	Momo: Only one of them discovered the truth. So, that means out of the four, only one person was telling the truth!
+1.22	Nikki: So the key to this riddle is figuring out who's telling the truth!
+1.23	Korto: Sounds kind of hard.
+1.24	Ville: Challenges are fun! This riddle is perfect for Ville the Hero!
+1.25	Ribel: That's right, that's right! It's decided! This time, the goal of the Fearless Adventurers is to solve this difficult riddle!
+1.26	Korto: If Lila is telling the truth, then Nia is lying. If Nia is lying, then Lila must be telling the truth. Wait, no, no.
+1.27	Ribel: I can't figure it out either. Miss Nikki, who do you think is telling the truth?
+1.28	[Choice] Lila is telling the truth
+1.29	  Momo: Huh? Is this person telling the truth? Something feels off. Think about it some more!
+1.30	  (Return to option select)
+1.31	[Choice] Nia is telling the truth
+1.32	  Nikki: I think Nia is telling the truth.
+1.33	[Choice] Gogo is telling the truth
+1.34	  Momo: Huh? Is this person telling the truth? Something feels off. Think about it some more!
+1.35	  (Return to option select)
+1.36	[Choice] Koko is telling the truth
+1.37	  Momo: Huh? Is this person telling the truth? Something feels off. Think about it some more!
+1.38	  (Return to option select)
+1.39	[Choice] Let me think about it some more
+1.40	  (Ends conversation)
+1.41	Ribel: Nia is telling the truth? Hmm... I don't get it...
+1.42	Korto: Ah, Miss Nikki is right. The information on the note only makes sense if Nia is the one telling the truth.
+1.43	Korto: Gogo thinks Lila is right, and Koko thinks Nia is lying. That means Lila, Gogo, and Koko all believe the moon is round!
+1.44	Korto: Only Nia says something different—which makes her the one who discovered the truth!
+1.45	Nikki: That's right, Korto. You're so clever!
+1.46	Ville: So, "the moon is waning, no longer whole" is correct, but isn't the moon in the sky currently round?
+1.47	Ribel: Now that you mention it, the moon has been full for days.
+1.48	Momo: Wait, if "waning" is the real state of the moon, then the full moon we're seeing...
+1.49	Ville: Hold on! Look, there's another faint line of text on the back of the note. We missed it earlier.
+1.50	Ribel: It says, "In the evening, take a photo of the gate where the first torch is lit on the way into the ruins, and you will uncover the truth."
+1.51	Nikki: "The truth?" Could it be referring to the truth about the full moon and the waning moon?
+1.52	Ville: It looks like it's time for an adventure in the ruins!
+1.53	Ribel: Fearless Adventurers, it's time to enter the ruins and uncover the truth! Off we—
+1.54	Nikki: Wait! The ruins are too dangerous! Captain Hiya strictly forbids anyone from going there, even during the day!
+1.55	Momo: Also, did you bring a camera? Without a camera, you wouldn't be able to take any photos.
+1.56	Ribel: A camera! I totally forgot we don't have one. *sob* I really want to find out the truth, though.
+1.57	Korto: Me too. I'm scared, but I still want to know the truth.
+1.58	Ville: I wanted to show off my skills in the ruins!
+1.59	Momo: Nikki, maybe we can help them out. We've got a camera!
+1.60	Ribel: Really? If Miss Nikki and Momo help, I know we'll be able to uncover the truth!
+1.61	Nikki: Alright, but only if you promise to stay right here. No running off, and definitely no going inside the ruins!
+1.62	Ville: We have to wait here? Why can't we go together?
+1.63	Nikki: I know you're all curious, but safety comes first, right?
+1.64	Ribel: Yeah... We'll listen to what you say, Miss Nikki!
+1.65	Ribel: *ahem* As team captain, I hereby grant Nikki and Momo honorary membership in the Fearless Adventurers!
+1.66	Ribel: We entrust the both of you with the mission of entering the ruins and taking that photo!
+1.67	Nikki: Leave it to us!
+1.68	Ribel: Be safe, honorary team members! Don't forget to take a picture of the gate where the first torch is lit in the evening!
+1.69	(Optional - Talk to the 3 children again)
+1.70	Ribel: We're counting on you, Miss Nikki! Bring back a picture of the gate where the first torch is lit within the ruins! And don't forget to take it in the evening!
+
+=== STEP 2: Dialogue > Give the photo to the Fearless Adventurers during the day (03:00-22:00)
+2.0	(Talk to the 3 children and enter photo select)
+2.1	Ribel: Show me the Gate Where the First Torch Is Lit!
+2.2	(Optional - Exit the photo select)
+2.3	Ribel: Wait! This doesn't look like the gate where the first torch is lit within the ruins!
+2.4	(Select the correct photo)
+2.5	Ville: Hmm, this place feels so familiar.
+2.6	Ribel: Before so many strange things started happening in the ruins, we did come here and explore.
+2.7	Ribel: It's different now, though. I don't remember all these purple flowers on the ground before.
+2.8	Ville: Let me see. You're right, I've never seen them before either. It's just a few flowers, though. What does that have to do with anything?
+2.9	Korto: Purple flowers at this time of year? Wait, I think I've got it!
+2.10	Korto: I remember reading about a flower called the Illusibloom, and it looked just like this!
+2.11	Korto: The book says that the fragrance of this flower can make people see things, and it's so light that it can float over long distances.
+2.12	Nikki: So, the full moon we're seeing right now might not be real after all?
+2.13	Momo: So, the real moon might still be "waning" or not full, just like the note said!
+2.14	Ville: So, is everyone seeing? Wow, this is the most exciting discovery of the year for our team!
+2.15	Korto: The moon is too far away from us, though, so we can't be sure if it's real or not.
+2.16	Korto: Maybe we should ask the adults in town. They're bound to know the truth!
+2.17	Ribel: Good idea! Even though we haven't fully uncovered the truth yet, this stage of the adventure has been a huge success, all thanks to our honorary members.
+2.18	Ribel: Let's give thanks to the biggest contributors of this adventure. On the count of three... three, two, one!
+2.19	Ribel & Ville & Korto: Thank you, Miss Nikki and Momo!
+2.20	Nikki: No need to thank us! We're part of the Fearless Adventurers, after all!
+2.21	Ribel: I hope next time the Fearless Adventurers can go on a real adventure with Miss Nikki and Momo!
+2.22	Nikki: We look forward to our next adventure!

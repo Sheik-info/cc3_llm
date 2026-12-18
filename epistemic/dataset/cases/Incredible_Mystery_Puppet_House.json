@@ -1,0 +1,112 @@
+{
+ "quest": "Incredible Mystery: Puppet House",
+ "propositions": [
+  {
+   "pid": "cabin_owner_turns_shroomlings_into_puppets",
+   "proposition": "The owner of the cabin deep in the Mothershroom Woods turns Shroomlings into puppets.",
+   "question": "Does the owner of the cabin deep in the Mothershroom Woods turn Shroomlings into puppets?",
+   "negated_question": "Is it false that the owner of the cabin deep in the Mothershroom Woods turns Shroomlings into puppets?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 1,
+     "first_line": 5,
+     "last_line": 13,
+     "first_text": "Sylvia: Nikki, this is different. This time it's real... a truly paranormal event!"
+    },
+    {
+     "eid": "E2",
+     "step": 2,
+     "first_line": 20,
+     "last_line": 26,
+     "first_text": "Pochipapa: We've searched nearly all of the Mothershroom Woods... but we didn't dare approach the cabin deep within."
+    },
+    {
+     "eid": "E3",
+     "step": 3,
+     "first_line": 4,
+     "last_line": 6,
+     "first_text": "(Walk down the pathway with the puppets)"
+    },
+    {
+     "eid": "E4",
+     "step": 6,
+     "first_line": 8,
+     "last_line": 12,
+     "first_text": "\"Puppet Master\": A Shroomling?"
+    },
+    {
+     "eid": "E5",
+     "step": 6,
+     "first_line": 15,
+     "last_line": 28,
+     "first_text": "\"Puppet Master\": \"Puppet Master\" sounds cool, but I'd rather be called a Toy Master."
+    },
+    {
+     "eid": "E6",
+     "step": 10,
+     "first_line": 9,
+     "last_line": 12,
+     "first_text": "Minopapa: Sinister Puppet— I mean, Diavava, did you really make all those puppets and toy spears?"
+    }
+   ],
+   "checkpoints": [
+    1,
+    2,
+    3,
+    6,
+    10
+   ]
+  },
+  {
+   "pid": "moripapa_turned_into_puppet",
+   "proposition": "Moripapa has been turned into a puppet.",
+   "question": "Has Moripapa been turned into a puppet?",
+   "negated_question": "Is it false that Moripapa has been turned into a puppet?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 2,
+     "first_line": 5,
+     "last_line": 6,
+     "first_text": "Minopapa: What do we do?! Moripapa must've been captured by the Evil Puppet Master. Has Moripapa... already been turned... into a puppet?!"
+    },
+    {
+     "eid": "E2",
+     "step": 2,
+     "first_line": 18,
+     "last_line": 21,
+     "first_text": "Pochipapa: We came to the Mothershroom Woods to play. Even though we had the Gravity Shroomdust, we still accidentally made one of our toy spears float..."
+    },
+    {
+     "eid": "E3",
+     "step": 3,
+     "first_line": 5,
+     "last_line": 6,
+     "first_text": "Momo: Nikki... S-so many eyes are watching us!"
+    },
+    {
+     "eid": "E4",
+     "step": 6,
+     "first_line": 11,
+     "last_line": 14,
+     "first_text": "\"Puppet Master\": Alright, don't worry. The Shroomling you're looking for was injured and fainted. They're resting now."
+    },
+    {
+     "eid": "E5",
+     "step": 10,
+     "first_line": 5,
+     "last_line": 7,
+     "first_text": "Moripapa: Pochipapa! Minopapa!"
+    }
+   ],
+   "checkpoints": [
+    1,
+    2,
+    3,
+    6,
+    10
+   ]
+  }
+ ]
+}

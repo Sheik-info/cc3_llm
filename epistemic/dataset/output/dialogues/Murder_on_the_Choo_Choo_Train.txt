@@ -1,0 +1,940 @@
+
+=== STEP 0: Dialogue > Check the message from Dada (optional)
+0.0	(Quest description) The Sovereign of Sexy Julie is about to return to the Abandoned District, and the Ripple Estate Soiree is drawing near. Make your way to the Choo-Choo Station platform at Ripple Estate and join the celebration.
+
+=== STEP 1: Dialogue > Head to the Ripple Estate platform
+1.0	(After reading Dada's message)
+1.1	Nikki: I wonder what the Ripple Estate Soiree will be like. I can't wait!
+1.2	Momo: Oh, Nikki, are you going to co-star with Madame Julie the Sovereign of Sexy herself? She's a total legend! If you're going, be sure to pick out your outfit carefully!
+1.3	(If arriving at the Ripple Estate platform without reading Dada's message)
+1.4	Momo: So many Pieceys! The atmosphere is so electric my fur is practically standing on end!
+1.5	Momo: Nikki, let's ask around and see if anything interesting is going on.
+1.6	(Approach the Pieceys at the station)
+1.7	Clown Shoes Sheldon: Huh?! The one who quit showbiz to fulfill her best friend's final wish? Of all Pieceys, you can't mean that Julie! She doesn't care about any of us!
+1.8	Snapshot Tommy: Hmm... She doesn't care about us?! Really? Could that be because since her friend's passing, there's been no room in her heart for anyone else? Oh wow! Such a display of devotion!
+1.9	Colorblock Lil' Chaos: What?! Are you serious...?
+1.10	Snapshot Tommy: Ah! The brightest shining star of the Abandoned District, it's none other than Miss Nikki herself! And her mysterious partner, Mr. Momo!
+1.11	Snapshot Tommy: Oh my! To think I could see two living legends in one day! After I finish my in-depth report on Julie's retirement, I simply must arrange an exclusive interview with the two of you!
+1.12	Nikki: Ugh... Hello...
+1.13	Snapshot Tommy: Even better, we'll do it right now! What sort of secret weapon did you use to defeat the Caged Greed? What kind of styling did you use when you won the Sovereign's Medal from Jenny?
+1.14	Snapshot Tommy: Wait... You must be here for the Ripple Estate Soiree. Does that mean that Jenny told you... Ah! It must be related to why Julie retired all those years ago, right?
+1.15	Nikki: Well...
+1.16	Snapshot Tommy: Well! Look at me, I get star-struck so easily. I got flustered. I almost forgot to introduce myself.
+1.17	Snapshot Tommy: This is my special Ripple Estate business card, fresh off the press from Sheldon! The order was only 998 Blings! And Miss Nikki, the very first one is for you!
+1.18	  (Read Tommy's Ripple Estate Business Card)
+1.19	  Name: Snapshot Tommy
+1.20	Position: Columnist for the Brazen Beacon
+1.21	Back Side: The weather is splendid! Tommy, the little columnist for the Brazen Beacon, is ready to make a big splash at Ripple Estate—buttons and all!
+1.22	Snapshot Tommy: And I'm… Snapshot Tommy! All the way from Cicia! Star reporter for the Brazen Beacon, columnist for… ahem… the filler page!
+1.23	Momo: From Cicia? Huh, I'd always thought that all Pieceys come from the Abandoned District.
+1.24	Snapshot Tommy: Haha! About that... I've done a bit of research!
+1.25	Nikki: It seems like both sides have a point. I can't believe that Pieceys outside the Abandoned District don't even believe in the Silvergale... Did you write this report, Tommy?
+1.26	  (Read Piecey Gazette
+1.27	  Abandoned District Teeming With Pieceys! Divine Blessing or Carnival of Obsession?
+1.28	Recently, our reporter ventured into the Abandoned District, attempting to unravel a long-debated mystery—why are there many more Pieceys in this region? The answer uncovered has reignited the controversy.
+1.29	...Over ninety percent of Pieceys interviewed insist that their birth came from the "Blessing of the Silvergale." However, the Cicia Piecey Research Team offers a different perspective: with equal parts passion and dream, multiplied by tenfold obsession, miracles can be created without any divine intervention!
+1.30	The team speculates that the overwhelming surge of Pieceys in the Abandoned District may be linked to the War Against The Dark, when the Stonetree Cluster experienced abnormal activity. At that time, many evacuated the area, leaving behind garments imbued with intense obsession. These garments eventually gave rise to the present number of Pieceys...
+1.31	Snapshot Tommy: What? No, I'm not here for research! I was looking into Julie's story and happened to peruse some materials on the Abandoned District.
+1.32	Snapshot Tommy: I came here to dig up some juicy scoop in Julie's hometown and find out the truth behind her retirement!
+1.33	Nikki: Why don't you just... ask her?
+1.34	Snapshot Tommy: You think I'd pester "Queen Julie?" She so tough she'd sass that whole pack of sly old foxes from the Kingdom Daily!
+1.35	Snapshot Tommy: Besides, ahem, that's not how I do my investigations. I prefer the little scraps of truth that no one notices, the ones tossed into the trash, over some official hypocritical statement.
+1.36	Momo: Too bad. I don't think the Abandoned District has a single trash can...
+1.37	Snapshot Tommy: What?! No wonder something felt off. Fortunately, I'm no slouch. I'm already chasing down another lead! It's possible that Julie's retirement has something to do with the death of her best friend, Cersei...
+1.38	Granny Rags: Dear guest, there's an old saying in Ripple Estate: Spilled wine cannot be poured back into the glass. Please do not bring up such old matters again.
+1.39	Snapshot Tommy: I know, I know.
+1.40	Granny Rags: Miss Nikki, Mr. Momo, welcome to Ripple Estate. Miss Jenny wanted to greet you personally, but I'm afraid she was called away by Pomey for a final inventory check. She'll be here later.
+1.41	Nikki: That's alright. We can use the time to explore and learn all about the Ripple Estate Soiree.
+1.42	Snapshot Tommy: Oh hey, that reminds me! I still haven't even asked about the time when Juliette joined Ripple Estate as a mysterious savorist!
+1.43	(Obtain Tommy's Ripple Estate Business Card)
+
+=== STEP 2: Dialogue > Talk to the Pieceys and wait for the Choo-Choo Train
+2.0	(Talk to the Pieceys by the clock)
+2.1	Whispering Piecey: That "Juliette" Tommy mentioned before... she's even more amazing than I'd heard!
+2.2	Whispering Piecey: No talent scouts, no connections, just faith in her own charm and charisma... She went from Prosperville all the way to Cicia and became a trendsetter. She's so glamorous!
+2.3	Sneering Piecey: Are you saying that the charming Madame Julie, in her wonderful straw coat, isn't glamorous?
+2.4	Sneering Piecey: If you ask me, of all Juliette's designs, only the straw coat that created Madame Julie is really worth anything.
+2.5	Sneering Piecey: If Juliette the human and Julie the Piecey had a styling duel, the winner and the one crowned the Sovereign of Sexy would be.. ha! It would definitely still be Madame Julie.
+2.6	(Talk to the Pieceys sitting on the bench)
+2.7	Curious Piecey: The "Dawn's First Light" bottle from two days ago... I can still smell it. It's amazing.
+2.8	Gossipy Piecey: I heard... this is one of the new detergent vintages Ripple Estate is about to launch.
+2.9	Gossipy Piecey: I can't reveal the name yet, but I know what it's made of! It contains a classic aromatic detergent from the Ripple Estate, plus a new secret ingredient—they say it can enhance the effects of other detergents.
+2.10	Curious Piecey: Wow! "Return to the golden age before the disaster," Madame Julie really wasn't kidding!
+2.11	(Talk to the Pieceys by the barrels)
+2.12	Excited Piecey: What a rich, fruity aroma! Such sturdy fabric! I'm sure I'll meet lots of master detergent makers on this trip. It's just a shame that Yarny is missing out.
+2.13	Elegant Piecey: I heard he went to Cicia to refine his detergent-making skills. But now with the Ripple Estate Soiree coming up, I don't see how he could miss such an important event!
+2.14	Excited Piecey: Who knows? I haven't seen him in over half a year. Looks like I'll have to be the one who accepts Julie's specially blended detergent on his behalf! Yes! I'm never washing my hands again!
+2.15	Elegant Piecey: Uh... isn't detergent made for washing things?
+2.16	(Talk to Sheldon and Lil' Chaos)
+2.17	Clown Shoes Sheldon: Oh, please. Give me a break! That Juliette just drapes some straw on herself and makes the front page? Keep reading. Come on, I wanna see what other nonsense this rag can cook up!
+2.18	Colorblock Lil' Chaos: Filler column—Cicia's rising star, Mr. Leon, said today that his collab with Juliette and Cersei on "As Rain Falls, As Flowers Bloom" wasn't his big stage debut.
+2.19	Colorblock Lil' Chaos: He stated that when a habit becomes as silent as a tree, it is more profound than any protagonist's lines. Now that time has borne fruit, the art of the monologue will finally make the world...
+2.20	Clown Shoes Sheldon: Who's this Leon-schmeon guy... and that's all there is about Juliette? *sigh* I bought ten copies from Tommy. What a total waste of thread.
+2.21	(After talking to the Pieceys)
+2.22	Rippling Reverie Jenny: Nikki, Momo, welcome!
+2.23	Rippling Reverie Jenny: Everyone, please calm down! Madame Julie is on the Choo-Choo Train and will be arriving shortly!
+2.24	Excited Piecey: Yay!
+2.25	Anticipated Piecey: Julie, Julie, dance up a miracle! Julie, Julie, ignite for us the ripple!
+2.26	Rippling Reverie Jenny: First, evacuate... Secure the suitcase...
+2.27	Shirtmmelier Chali: I'm sorry. Madame Julie has some business to attend to. She won't be back for a few days. Please wait back at the Estate!
+2.28	Lost Piecey: What happened...
+2.29	Confused Piecey: I'm not sure...
+2.30	Snapshot Tommy: Hey, why are you shooing us away? Lemme see! Come on!
+2.31	Granny Rags: I'm sorry. I can't. Please, leave now.
+2.32	Momo: Nikki, what's going on?
+2.33	Nikki: I don't know... Come on, let's see if Jenny can explain.
+
+=== STEP 3: Dialogue > Talk to Jenny
+3.0	Nikki: Excuse me, Jenny, do you know what happened?
+3.1	Rippling Reverie Jenny: Nikki...
+3.2	Rippling Reverie Jenny: You've helped save both Ripple Estate and the Abandoned District. I can't possibly lie to you.
+3.3	Rippling Reverie Jenny: In this suitcase... are scraps of a Piecey.
+3.4	Momo: Wh-What does that mean?
+3.5	Nikki: Scraps of a Piecey? Jenny, are you telling us that...
+3.6	Rippling Reverie Jenny: ...Yes. The fabrics of the Pieceys, they're gifts from The Wishing One, each containing unique Whim.
+3.7	Rippling Reverie Jenny: The stronger their Whim and the deeper their fabric studies, the more a Piecey Stylist can feel a cloth's energy and distinguish ordinary scraps from... the fabric of their own kind.
+3.8	Rippling Reverie Jenny: Although I don't possess nearly as much Whim as Madame Julie and I don't always know a fabric's origins, I still sense that the cloth in this suitcase... is the body of a Piecey.
+3.9	Nikki & Momo: What?!
+3.10	Momo: Could it be... Madame Julie?!
+3.11	Nikki: But... how?
+3.12	Rippling Reverie Jenny: I don't know. Who would target Madame Julie? And who would have the power to harm Wishfield's Sovereign of Sexy? I'm sorry, my mind's a mess.
+3.13	Rippling Reverie Jenny: But what happened, happened. As the former owner of the Ripple Estate, I have to act... I must calm everyone down, investigate, maintain normalcy... I must...
+3.14	[Choice] Comfort Jenny
+3.15	  Nikki: Hmm... don't worry, Jenny. We're in this together. You're not alone here. We'll figure out a way to handle what comes next...
+3.16	  Momo: Yes! Exactly! Chali and Pomey have already evacuated the other Pieceys. We just need to focus and take this one step at a time. Everything is going to be okay. I know it. Don't worry!
+3.17	[Choice] Offer to help
+3.18	  Nikki: Don't worry, Jenny. We can help too! Although I never had the chance to meet Madame Julie, I know the others in the Abandoned District... I want to do my part!
+3.19	  Momo: Right! Right! I'm not scared, not at all. If you need anything, Nikki and I can help you!
+3.20	Rippling Reverie Jenny: Thank you, Nikki and Momo. Until things are clearer, I'll ask Pomey and Chali to control the narrative and not tell the others about Madame Julie's murder.
+3.21	Rippling Reverie Jenny: Next, we must find the culprit... but with only fabric scraps, where would we even begin?
+3.22	Nikki: I can help! There may be clues on the suitcase or inside the train. Oh, we should also ask the staff on the Choo-Choo Train if they know anything.
+3.23	Momo: Never fear! Master Detective Nikki and her handsome assistant are here! Leave the investigating to us!
+3.24	Nikki: Alright! Jenny, you should take a break. Momo and I will look around first.
+3.25	Rippling Reverie Jenny: I'm sorry... I'll leave it to you...
+
+=== STEP 4: Dialogue > Investigate the train for clues
+4.0	(Talk to Jenny, optional)
+4.1	Rippling Reverie Jenny: Sorry you had to see me lose my composure like that... I'll leave the investigation in your hands for now.
+
+=== STEP 5: Dialogue > Investigate the train for clues > Investigate inside the train
+5.0	(Quest description) The Choo-Choo Train has arrived, and it's carrying an entire suitcase full of Julie's fabric scraps! The shadow of the Scraps in the Suitcase now hangs over the Estate, and only a detective's clear, steady mind can unravel it.
+5.1	(Investigate the fansign)
+5.2	Nikki: The Pieceys of the Abandoned District made this to welcome Madame Julie. She was so beloved here. If they knew what happened to her, everyone would be heartbroken...
+5.3	(Obtain Wooden Welcome Plaque for Julie)
+5.4	(Investigate the journal on the shelf)
+5.5	Nikki: Is this from Madame Julie's journal?
+5.6	Nikki: Jenny said that Madame Julie left without a word, to find a "fragrance worthy of the Ripple Estate Soiree." This journal seems to confirm that.
+5.7	  (Read Julie's Journal)
+5.8	  █/█
+5.9	(Some fragmented detergent recipe notes; hard to read)
+5.10	Ugh, so frustrating! Me, the great Golden Tango Dancer, the most dazzling star in the whole land, the great Piecey Birthday Party host, the most demanding Savorist of Ripple Estate—Julie herself—still hasn't come up with a brand-new formula for Vin des Ripples (Piecey edition)! Looks like...
+5.11	I need some inspiration!
+5.12	Guess I'll just grab Pomey and Chali to slap together a few bottles first!
+5.13	█/█
+5.14	(Some fragmented detergent formula notes, full of scratches and nearly illegible)
+5.15	Hot, fiery, feverish, contagious! Missing, missing... It won't do! It won't do!
+5.16	█/█
+5.17	Hasn't that little one gone quite a few days without writing? Talking about "advanced studies"—don't tell me they've already forgotten about Ripple Estate.
+5.18	To find a fragrance worthy of the Ripple Estate Soiree, I'm afraid we'll have to make a trip to Cicia anyway. Might as well drop by and check on them while we're at it.
+5.19	█/█
+5.20	It's been centuries since I last came, hasn't it? The changes are truly remarkable.
+5.21	This time, I bring some bad news, but also some wonderfully unexpected good news!
+5.22	█/█
+5.23	I never imagined so much would've happened...
+5.24	What I didn't do back then, I still have time for now! Well then... Ah, that hurts a little. That's enough writing for today.
+5.25	█/█
+5.26	Home bound!
+5.27	Momo: Hmm... It seems she was a very spontaneous lady, so I guess it's not surprising she'd suddenly leave. But since she decided to return to the Abandoned District, does that mean she found the formula she was after?
+5.28	Nikki: Maybe! It says here that she got some good news unexpectedly.
+5.29	Nikki: But, something's not right...
+5.30	[Choice] The phrase "a little painful"
+5.31	  Nikki: In the second-to-last entry, Madame Julie said something was "a little painful" and stopped writing. I'm worried she might have gotten injured or maybe even sick...
+5.32	  Nikki: Whatever happened, I have a feeling it's connected to this case of the "Scraps in the Suitcase."
+5.33	[Choice] The missing formula
+5.34	  Nikki: Madame Julie never wrote down the latest formula. I'm not sure if she wrote it down somewhere else, or brought a sample with her...
+5.35	  Nikki: In any case, we haven't found any related evidence. Could the person who attacked Madame Julie have been after that formula?
+5.36	Momo: That would make sense! Nikki, did you find anything else?
+5.37	Nikki: I did...
+5.38	[Choice] The phrase "a little painful"
+5.39	[Choice] The missing formula
+5.40	Momo: Ha! Detective Nikki and her incredible sidekick have done it again! What happened before Madame Julie returned to the Abandoned District... It's all coming together!
+5.41	Momo: But... there aren't even any obvious traces at the scene... Whoa! Nikki, could we be dealing with... one of those professional assassins from the comic books? The really nasty ones?
+5.42	Nikki: Don't worry Momo. Whoever they are, if we work with Jenny and the others, I know we'll catch them!
+5.43	Nikki: Killing a lovely old lady like her in the peaceful Abandoned District... It's terrifying. Who knows what they'll do next!
+5.44	Nikki: We can't just let them get away with this!
+5.45	(Obtain Julie's Notes on the Train)
+5.46	(Talk to Ol' Fannypacky)
+5.47	Leaveitome Ol' Fannypacky: How could this happen?
+5.48	Nikki: Ol' Fannypacky... are you okay?
+5.49	Leaveitome Ol' Fannypacky: Ahem...Oh, I'm fine. This old scrap of fabric's just got to keep it together right now.
+5.50	Leaveitome Ol' Fannypacky: Nikki, are you here to help the investigation? Feel free to ask anything you want. I'll tell you anything I know.
+5.51	Nikki: ...Great! In that case, can I ask what happened before and after you saw Madame Julie today?
+5.52	Leaveitome Ol' Fannypacky: Hmm... Early this morning, I took the special express to Golden Fields and waited for Madame Julie. Between her return and the preparations for the Ripple Estate Soiree, some pretty big things are happening in the Abandoned District. I just had to handle the route myself.
+5.53	Leaveitome Ol' Fannypacky: She was her usual spontaneous self. Her letter to Jenny only mentioned the day she was getting into town, not the time. But I wasn't in a hurry, I was happy to wait.
+5.54	Leaveitome Ol' Fannypacky: When she arrived, she seemed pretty happy. She spent some time admiring the welcome signs everyone made for her, then she chatted with me for a while before she got on the train.
+5.55	Nikki: Was she traveling alone?
+5.56	Leaveitome Ol' Fannypacky: Yes. She didn't tell anyone she was going on this long trip; she went all by herself. She was alone when she got back, too, and that suitcase she was carrying... it was the very same one.
+5.57	Leaveitome Ol' Fannypacky: The train was called "Julie's Special Express," and no other Pieceys were allowed on board. I was driving in the front, and she was the only passenger.
+5.58	Leaveitome Ol' Fannypacky: I even offered to drive in reverse to get to the Ripple Estate in one stop. But Ms. Julie said it had been a long time since she'd been back and wanted to enjoy the scenery, so she told me not to worry about it.
+5.59	Leaveitome Ol' Fannypacky: So I followed the usual route, took a slow tour around the Abandoned District, and then stopped at the Ripple Estate.
+5.60	Nikki: Did you hear any unusual sounds or see anything out of the ordinary along the way?
+5.61	Leaveitome Ol' Fannypacky: No... and the sound of the steam whistle probably would have covered it up. I didn't hear anything. The water was as calm as usual.
+5.62	Nikki: I see... that's all for now. Thank you, Ol' Fannypacky... I'm so sorry this happened.
+5.63	Leaveitome Ol' Fannypacky: Hmm... All right. I'll leave the investigation to you. *sigh*
+5.64	(Talk to Ol' Fannypacky again, optional)
+5.65	Leaveitome Ol' Fannypacky: I've been so excited for Julie's Special Express recently, I haven't even had time to enjoy the new detergents. I can't believe something like this would happen...
+5.66	Leaveitome Ol' Fannypacky: Please, take charge of the investigation... *sigh*.
+
+=== STEP 6: Dialogue > Investigate the train for clues > Check the situation of the suitcase
+6.0	(Investigate the suitcase)
+6.1	(Observe the logo)
+6.2	  Nikki: This must be Madame Julie's exclusive logo.
+6.3	(Observe the lock)
+6.4	  Nikki: The suitcase isn't locked.
+6.5	(Observe the hinge-side of the suitcase)
+6.6	  Nikki: Is this straw?
+6.7	Momo: Straw, straw... Gasp! Hey, Nikki! Remember that celebrity, Juliette? Didn't those Pieceys say Madame Julie was born from her straw coat?
+6.8	Nikki: Right! I heard Madame Julie wears a straw coat now too, and it really suits her.
+6.9	Nikki: The exclusive logo, plus the straw on the back of the suitcase... It seems this really is Madame Julie's suitcase.
+6.10	Nikki: She went all the way to Cicia, yet the surface of the suitcase is still so clean. Even the handle is polished. Madame Julie must have really cherished this...
+6.11	Momo: And now it's being used to carry... Ugh! That killer, they're horrible!
+6.12	Nikki: It's a shame there are no more clues about the killer. This suitcase wasn't locked, so anyone could have opened it, which means... anyone could be the culprit.
+
+=== STEP 7: Dialogue > Report the investigation results to Jenny
+7.0	Nikki: It seems like there are no other clues in the train car... Momo, let's tell Jenny what we've found first!
+7.1	(Talk to Jenny)
+7.2	Rippling Reverie Jenny: "The golden age may end, but the soul of sexy never fades." That's what you always said. But how could the Abandoned District's most charming soul take her final bow like this...
+7.3	Nikki: Jenny, are you feeling better?
+7.4	Rippling Reverie Jenny: Nikki... I'm sorry for my behavior, and for putting this investigation on you.
+7.5	Nikki: I understand! You and Madame Julie were close friends for so long. This must be so hard... but we've finished investigating.
+7.6	Rippling Reverie Jenny: Thank you... that suitcase is so important. I had Pomey take it back to the manor for safekeeping.
+7.7	Rippling Reverie Jenny: But I kept this photo, just in case we missed any evidence... Did you happen to find anything?
+7.8	Nikki: Hmm... The killer was careful and didn't leave any evidence behind, but I have some theories.
+7.9	Nikki: According to Ol' Fannypacky's testimony, Julie boarded an empty train, but was somehow murdered before it stopped. The killer must have come from the water and snuck onboard, then escaped afterwards.
+7.10	Nikki: For some reason, they put... Madame Julie's fabric inside the suitcase and sent it on to the Ripple Estate. And there's one thing I'm really worried about...
+7.11	[Choice] The original contents of the suitcase
+7.12	  Nikki: There's no way Madame Julie would travel so far without taking any luggage with her. But when you opened the suitcase earlier, there was only the fabric inside.
+7.13	  Nikki: What could have happened to everything inside the suitcase?
+7.14	  Rippling Reverie Jenny: That is strange... Madame Julie always valued her quality of life. She even made sure to regularly clean her suitcase with "One Wash Fresh" detergent. I'm sure she'd have packed a lot when she traveled.
+7.15	  Momo: Nikki, are you saying you think the killer stole everything out of Madame Julie's suitcase?
+7.16	  Nikki: Yes! Based on what she wrote in her journal, the suitcase had...
+7.17	  [Choice] Local specialties from Cicia
+7.18	    Nikki: Local specialties from Cicia! She said it had been a while since she'd gone back, and lots had changed. She must have brought back some new things.
+7.19	    Momo: If the killer just wanted a few souvenirs... couldn't they just go buy some themselves?
+7.20	    Nikki: You're right... I don't think that's a strong enough motive for murder. Maybe it was something else...
+7.21	    [Choice] Local specialties from Cicia
+7.22	    [Choice] The formula of Vin des Ripples
+7.23	  [Choice] The formula of Vin des Ripples
+7.24	    Nikki: The Vin des Ripples formula! Madame Julie went to Cicia to find the missing component, and I would assume she found something if she came back.
+7.25	    Momo: But we didn't find anything!
+7.26	    Rippling Reverie Jenny: Speaking of Vin des Ripples, that does remind me of something...
+7.27	    Rippling Reverie Jenny: Yesterday, Chali discovered that one of Madame Julie's journals had gone missing. There wasn't anything really important inside of it, but the thief might have thought it contained records related to Vin des Ripples, so they stole it.
+7.28	    Nikki: That makes sense! So it looks like the stolen journal and the suitcase containing the scraps are probably connected to each other.
+7.29	    Rippling Reverie Jenny: Yes... So, Nikki, I have a difficult request. I'd like to commission you... no, I would like to sincerely request that you help investigate the case of the stolen journal.
+7.30	    Rippling Reverie Jenny: I will assign some reliable members of staff to investigate the surface of the water to retrace some of the killer's steps, but Ripple Estate is short on hands, and I can not let too many Pieceys know that our Julie was murdered...
+7.31	    Nikki: I understand! I may not have known Madame Julie, but I know how important she was to everyone in here. And that awful killer needs to be brought to justice. I'd love to help.
+7.32	    Rippling Reverie Jenny: ...On behalf of all of the Ripple Estate, thank you.
+7.33	    Rippling Reverie Jenny: Chali knows more details about the stolen journal case. She's at the entrance to the Ripple Estate comforting everyone. I suggest you talk to Chali first. May the Silvergale be with you...
+7.34	[Choice] The clean surface of the suitcase
+7.35	  Nikki: The suitcase is really clean. Practically spotless, apart from the straw from Madame Julie's coat.
+7.36	  Momo: But Nikki, the crime happened inside the train car, didn't it? It's pretty clean in there anyway.
+7.37	  Nikki: Hmm, that's a good point. Wait, there's something else...
+7.38	  [Choice] The original contents of the suitcase
+7.39	  [Choice] The clean surface of the suitcase
+7.40	(Obtain A Photo of Julie's Suitcase)
+
+=== STEP 8: Dialogue > Head to Ripple Estate and talk to Chali about the situation
+8.0	(Talk to Jenny, optional)
+8.1	Rippling Reverie Jenny: Today's tragedy may be linked to the Case of the Missing Journal... It was Chali who reported the theft to me. You can find her at the entrance of Ripple Estate. I'm sure she'll know more.
+8.2	Rippling Reverie Jenny: May the Silvergale be with you...
+8.3	(Approach Liora, Chali, and Little Bib)
+8.4	Liora: Small flower, braids in rows... The dreaming child, with secrets glows... Have no fear, we've no fear...
+8.5	Little Bib: *sob*
+8.6	Little Bib: He-he said that... Madame Julie isn't coming back...and the bad guy hides in the shadows...w-with a huge pair of scissors...
+8.7	Shirtmmelier Chali: This is... truly despicable slander! It must be from that blabbermouth of the columnist... I'll warn him. The Ripple Estate Soiree will not tolerate his rumors.
+8.8	Liora: Don't worry. It's okay! Those words are just meant to scare you, pay them no mind...
+8.9	Liora: See for yourself, there isn't anything lurking in the shadows. Even if there is, it's nothing we can't handle.
+8.10	Liora: Let's go take a look together, shall we?
+8.11	Shirtmmelier Chali: I'm terribly sorry, Miss Liora. Thank you for calming the child down. We've just learned that a guest has been spreading some... irresponsible rumors.
+8.12	Liora: It's nothing. The Ripple Estate Soiree is finally back. Many Pieceys have come, nostalgic for the good-ol' days. With so much attention, these things are bound to happen.
+8.13	Liora: This grand scene... it's such a rare sight, even in Cicia! Thank you so much.
+8.14	Liora: Speaking of which, how many guests are here from Cicia?
+8.15	Shirtmmelier Chali: Besides you, three others have arrived at the Estate so far. Something wrong, Miss Liora? Do you need them for something?
+8.16	Liora: It's nothing, I just wanted to check...
+8.17	Liora: ...I'm sorry. I'll stop bothering you. Let's go.
+
+=== STEP 9: Dialogue > Talk to Chali to ask about the details of the missing journal case
+9.0	(Talk to Chali)
+9.1	Nikki: Chali, who was that guest just now...?
+9.2	Shirtmmelier Chali: That's Miss Liora from Cicia. She works for a theater troupe as a backstage crew member. She's actually more than just a guest here.
+9.3	Shirtmmelier Chali: After folks heard about the Ripple Estate Soiree, she took the initiative to contact Jenny. She wanted to work behind-the-scenes for the event.
+9.4	Nikki: In that case, she must be very interested in any news concerning the Ripple Estate Soiree and Julie. She probably knows a bit about the Estate's layout too...
+9.5	Shirtmmelier Chali: What's wrong, Miss Nikki?
+9.6	Nikki: Well, Jenny asked me to investigate the case of Julie's missing journal. She thinks it might be related to Julie's murder.
+9.7	Shirtmmelier Chali: Ah, it sounds like Jenny has already told you... Indeed, at a time like this, I don't know who better to trust than yourself and Mr. Momo.
+9.8	Shirtmmelier Chali: Now that this terrible thing has happened, we're short on hands and don't even know where to start investigating... Thank you for all your help in this difficult time, Miss Nikki.
+9.9	Nikki: I understand. I also can't imagine who would hold a grudge against a Piecey as kind and respectable as Madame Julie... Hopefully, the case of the stolen journal can give us a clue.
+9.10	Shirtmmelier Chali: The journal was stolen... on the very day before Julie's Special Express arrived.
+9.11	Shirtmmelier Chali: Lately, Pomey and I have been taking turns patrolling around the Estate to maintain order. I take the day shift while Pomey takes the night shift.
+9.12	Shirtmmelier Chali: That day, I ended up switching my shift with Pomey's because... well, it's a bit embarrassing to say, but I spent the whole previous night showing a friend around the Estate, and just didn't have the energy to patrol the next day.
+9.13	  (Read Patrol Schedule of Pomey and Chali)
+9.14	  With the Ripple Estate Soiree fast approaching, two loyal long-time employees of Ripple Estate—Chali and Pomey—were responsible for the estate's daily patrols.
+9.15	Chali normally handled the day shift, while Pomey was in charge of the night shift; only the night patrol route passed through Julie's private Savoring Garden.
+9.16	The day before Julie's Special Express was set to arrive, Chali swapped shifts with Pomey for personal reasons. Around 21:00, Chali discovered that Julie's journal, normally kept in the Savoring Garden, had gone missing.
+9.17	Shirtmmelier Chali: The day and night patrol routes are different, with different points of focus. I asked Pomey for advice beforehand and noted down the key things to watch out for on the night shift.
+9.18	Shirtmmelier Chali: But around nine o'clock that night, when I was patrolling around the Savoring Garden, I found to my surprise that one of the most important items—Madame Julie's journal—had gone missing.
+9.19	Shirtmmelier Chali: I made sure to search the area, confirmed it had been taken, and reported it back to Jenny.
+9.20	Nikki: What does the journal look like? We'll help keep an eye out for it when we're looking around!
+9.21	Shirtmmelier Chali: It's a red notebook... Oh, when I was showing my friend around that night, we took a photo near the Savoring Garden!
+9.22	Shirtmmelier Chali: Miss Nikki, look... you see that red journal sitting there with the other things, don't you?
+9.23	(Open photo investigation)
+
+=== STEP 10: Dialogue > Try to find the lost journal from the photo
+10.0	(Enter photo investigation)
+10.1	Shirtmmelier Chali: It's a red notebook... So it should be in the photo, right?
+10.2	(When selecting the wrong spot)
+10.3	Shirtmmelier Chali: There are so many things here, it might be a bit hard to make out... Please take another look, Miss Nikki.
+10.4	Shirtmmelier Chali: It seems our storage isn't organized enough... I'm sorry you had to see this.
+10.5	(If exiting the photo investigation)
+10.6	Shirtmmelier Chali: This photo should serve as evidence... Please look again.
+10.7	(When selecting the correct spot)
+10.8	Shirtmmelier Chali: That's right, this is Madame Julie's journal!
+10.9	Nikki: It seems the journal hadn't been stolen yet when Pomey was on patrol the night before... Chali, do you have any suspects?
+10.10	Shirtmmelier Chali: Her private journal was always kept there. Much like the rest of Madame Julie's personal items, no one would touch it or even give it a second thought, really.
+10.11	Shirtmmelier Chali: I hate to be suspicious of our guests, I really do. But to have all of this happening right now, when Ripple Estate is full of new faces? It just seems a little too convenient to me.
+10.12	Nikki: Yes! If a Piecey from the Abandoned District wanted to commit the crime, they would have had other opportunities and wouldn't have to risk being discovered by a patrolling Piecey. Visitors on the other hand...
+10.13	Nikki: But I know it's not good to jump to conclusions without solid evidence. Chali, I'd like to go see the place in the photo. Is that alright?
+10.14	Shirtmmelier Chali: Of course. The Savoring Garden is just over there, on the Stonetree platform.
+10.15	Shirtmmelier Chali: Please forgive me for not being able to accompany you... I have to calm everyone down and stop too many rumors from spreading. I just can't seem to get away right now.
+10.16	Nikki: I understand, Chali... I will bring you the truth and catch that killer, don't you worry.
+10.17	Momo: And I'll always be great detective Nikki's right-hand!
+10.18	Shirtmmelier Chali: Thank you both so much. Pomey should be patrolling around that area. If you run into any trouble, be sure to go find him.
+
+=== STEP 11: Dialogue > Go near Julie's Savoring Garden to search for Pomey
+11.0	(Talk to Chali, optional)
+11.1	Shirtmmelier Chali: That journal was usually kept in Julie's Savoring Garden. Pomey should be patrolling around there now. If you run into any trouble, go find Pomey.
+11.2	(Approach Pomey and Leon)
+11.3	Center Stage Leon: Be extinguished, all of you, for this era's tragic end. Julie, Juliette! In your eternal slumber... let me write your eulogy!
+11.4	Sugar-Rag Pomey: Ah, Mr. Leon! Stop it, please stop...
+11.5	Center Stage Leon: The whisper of truth has been carried to my ears by Tommy, and you, Julie's followers, why do you hide secrets in your berries?
+11.6	Sugar-Rag Pomey: Huh? That columnist is spouting nonsense to everyone again! He's got a bigger mouth than the Ambird outside my house. Don't you believe a word he says!
+11.7	Momo: What... are you all doing?
+11.8	Center Stage Leon: Alas! Thankfully, friends with proper etiquette have arrived to mourn the fall of a shining star.
+11.9	Center Stage Leon: Since you pursue her glory as well, you must have also seen me burning alongside her on the stage...
+11.10	Center Stage Leon: This vessel cursed by drama is Mr. Center-Stage Leon!
+11.11	Nikki: Leon... Oh! I think I saw that name in the newspaper that Tommy sold Sheldon. He co-starred in a play with Juliette...
+11.12	Center Stage Leon: Aha! So, even Tommy can't forget me? Figures. Even a gossip reporter has no choice but to let my name roll off their tongue.
+11.13	Center Stage Leon: You must be referring to "As Rain Falls, As Flowers Bloom!" In that performance, I portrayed a silent patrolman, but I still commanded the respect of that entire audience—that's why they call me the "King of the Stage," you see!
+11.14	Momo: So you're saying you... didn't have a single line?
+11.15	Center Stage Leon: I intended to catch up with Julie during the Ripple Estate Soiree and persuade her to come with me to stir up Cicia's twilight once more!
+11.16	Center Stage Leon: A pity... what a pity! Julie, how else shall I mourn you!
+11.17	[Choice] Wait for the truth
+11.18	  Nikki: I understand your grief, Mr. Leon, but Tommy was only spreading rumors. Please don't take them seriously!
+11.19	  Momo: Exactly! By listening to Tommy, you might be crying over nothing!
+11.20	[Choice] Offer comfort
+11.21	  Nikki: If it is true, everyone will need a long time to heal from this loss. Mr. Leon, maybe we all just need some time.
+11.22	Center Stage Leon: Ah, another who understands the art of pacing.
+11.23	Center Stage Leon: In that case, I'll stop bothering you. May we see each other again at the next Dawn's First Light!
+11.24	Nikki: Pomey, are you doing alright?
+11.25	Sugar-Rag Pomey: Thank you for helping me get that dramatic Piecey to leave. He flung himself on the suitcase in mourning. I couldn't pull him off... So un-pomed. If Madame Julie were here, she'd have something to say...
+11.26	Nikki: Thanks for helping, Pomey. You've got to keep the peace and stop the news from starting a panic...
+11.27	Nikki: Jenny trusted us to investigate the case of the missing journal. We've got to get to the bottom of this and uncover the truth about Madame Julie's murder!
+11.28	Sugar-Rag Pomey: Um! I believe in you! If Madame Julie were here, she wouldn't want me to be so down either. If you need to know anything, just ask me!
+11.29	Nikki: Okay! Chali already filled us in. Um... Before the two of you switched shifts, did anything strange happen?
+11.30	Sugar-Rag Pomey: I don't think so. I usually patrol the Savoring Garden around twelve o'clock. Every time, I make sure to check Madame Julie's things according to the list. I've never noticed any of her things go missing.
+11.31	Sugar-Rag Pomey: Besides, only a few Pieceys pass through this area during the day. At night, it's just me on the night shift.
+11.32	Sugar-Rag Pomey: A robbery has never taken place here before. I can't believe this is all happening before the Ripple Estate Soiree... *sigh* Never mind that! I'll take you there. You can investigate anything you need to!
+
+=== STEP 12: Dialogue > Investigate the scene of the stolen journal case
+12.0	(Talk to Pomey, optional)
+12.1	Sugar-Rag Pomey: Mr. Leon insisted on clutching the suitcase in mourning. Such important things can't just be handled casually! Luckily, it only got touched once. I immediately moved it to the Estate and assigned a Piecey to guard it.
+12.2	Sugar-Rag Pomey: Madame Julie's journal was originally kept here. Feel free to search for it. If you can uncover any clues, that would be wonderful!
+
+=== STEP 13: Dialogue > Investigate the scene of the stolen journal case > Investigate the scene of the stolen journal case
+13.0	(Approach the scene)
+13.1	Nikki: Huh, is that... the journal?!
+13.2	Momo: What? Nikki, are you saying this is Madame Julie's journal? But didn't Jenny say that Chali confirmed it was lost?
+13.3	(Investigate the jewelry box)
+13.4	Nikki: This is heavy. Is this Madame Julie's jewelry box?
+13.5	Momo: A super diva's jewelry box, just as glamorous and mysterious as a pirate's treasure!
+13.6	(Investigate the sketchbook)
+13.7	Nikki: It's a design sketchbook... It must be full of the Sovereign of Sexy's great ideas.
+
+=== STEP 14: Dialogue > Investigate the scene of the stolen journal case > Check the condition of the journal
+14.0	(Approach the journal)
+14.1	Sugar-Rag Pomey: What are you talking about...W-Wait...Th-This really is Madame Julie's journal. But Chali clearly confirmed this journal was missing that day...
+14.2	Nikki: A journal that was lost accidentally and without a trace, but then suddenly reappeared as if by magic? Pomey, Momo, let's go investigate and see if we can dig up any useful clues about this!
+
+=== STEP 15: Dialogue > Investigate the scene of the stolen journal case > Investigate Julie's journal
+15.0	(Observe the page edges at the bottom of the journal)
+15.1	Nikki: These creases are pretty new. Someone must have gone through it not long ago...
+15.2	(Observe the stains on the spine)
+15.3	Nikki: Did it get stained somehow? Huh, it smells like a special fragrance...
+15.4	Nikki: Pomey, do Pieceys usually read Madame Julie's journal?
+15.5	Sugar-Rag Pomey: No! How could anyone be so rude as to look through her personal belongings?
+15.6	Nikki: In that case, I think these new creases were most likely made by the thief...If they stole the journal to read it, why did they return it?
+15.7	Momo: Then that stain on it must have been left by—Achoo!—by the thief, too! Achoo!
+15.8	Momo: Urgh... it smells good. What is that stuff?
+15.9	Sugar-Rag Pomey: Let me smell it... Oh, isn't this the special blend "Super Scented Pomed"? The two main ingredients are "Super Duper Pomed" and "One Breath Bliss." The scent is designed to last an extremely long time.
+15.10	Momo: Whoa, hold on. What is with these names? Does no one here know how to name a detergent properly?
+15.11	Sugar-Rag Pomey: Ah, coming up with names was actually Madame Julie's strength... but, since she left, we've had to name them ourselves...
+15.12	Nikki: I think "Super Duper Pomed" is a really cool name, if you ask me! Did you come up with that one all by yourself?
+15.13	Sugar-Rag Pomey: Hehe, I did indeed! The "Super Duper Pomed" detergent is a new product developed specifically for the Ripple Estate Soiree. It brings together the power of all the detergent experts in Ripple Estate, so obviously I needed to...
+15.14	Sugar-Rag Pomey: Win the Press-off competition against Chali so I can finally get the naming rights!
+15.15	Momo: So you decide naming rights just as professionally as you decide names...
+15.16	Sugar-Rag Pomey: "Super Duper Pomed" doesn't smell like much of anything on its own, but when you mix it together with other detergents, it has the power to enhance their effects. I can't think of any better name for something so Pomed!
+15.17	Sugar-Rag Pomey: But its effect isn't very stable yet and it can be a bit too powerful. Sometimes, the smell of the "Super Scented Pomed" blend will hang around for days and days...
+15.18	Sugar-Rag Pomey: So all the different formulas for "Super Duper Pomed" are still being adjusted. You can't even buy it yet!
+15.19	Nikki: Wait, if these detergents aren't on the market yet... how did they end up on this journal?
+15.20	[Choice] Suspect an insider
+15.21	  Nikki: Could it be... an inside job by a Piecey from the Ripple Estate?!
+15.22	  Sugar-Rag Pomey: T-There's no way! If a Ripple Estate Piecey was behind this, why would they wait until now to sneak a peek at the journal? Before the Ripple Estate Soiree, we didn't patrol nearly as much. It would have been easier then!
+15.23	  Nikki: That's a good point. It does make more sense to suspect someone from outside... So, is there any other way to get "Super Scented Pomed?"
+15.24	[Choice] Other ways to get it
+15.25	  Nikki: Pomey, is there any other way to get "Super Scented Pomed"?
+15.26	Sugar-Rag Pomey: Hmm... I remember now... it was about three days before the train arrived! With "Dawn's First Light" we let everyone try a batch of "Super Scented Pomed."
+15.27	Nikki: "Dawn's First Light?" Oh, I get it! One bottle of detergent in the morning, right? A bottle at dawn keeps you fresh all day long!
+15.28	Sugar-Rag Pomey: Ooh, that's actually a pretty good slogan! That's right, Dawn's First Light is a tradition of the Ripple Estate Soiree. Starting a week before the official celebration, we let everyone sample the latest detergents every morning.
+15.29	Nikki: So, this thief arrived at Ripple Estate three days before Julie's Special Express... If they stole the journal and put it back, they might have taken other things during those three days too.
+15.30	(If Nikki hasn't investigated the other points already)
+15.31	  Nikki: Pomey, Momo, let's take a look around and see if anything else has traces of "Super Scented Pomed" on it.
+15.32	(If Nikki had investigated the other points already)
+15.33	  Nikki: We've investigated this area. Momo, let's check the other things we found earlier to see if they have the same scent.
+15.34	(Obtain Pomey's Testimony About the "Super Scented Pomed")
+
+=== STEP 16: Dialogue > Analyze the current situation with Pomey
+16.0	Nikki: These should be all the items Madame Julie stored here. If any of them have traces of "Super Scented Pomed," it means the thief didn't just steal the journal—they've been messing with other things too...
+16.1	Momo: These items look exactly like what's drawn on the Duty Schedule! Nikki, let's first go check them together with Pomey.
+16.2	(Talk to Pomey)
+16.3	Everyone checked the other items together and found that Julie's jewelry box and design sketchbook also carried the scent of the "Super Scented Pomed."
+16.4	Momo: So, the thief stole some other things too! Detective Nikki, any theories?
+16.5	Nikki: Yes, I have some ideas! But first, I want to ask: Pomey, if you used "Super Scented Pomed" and then touched Momo, would he have a strong smell, too?
+16.6	Sugar-Rag Pomey: No, no way. If picking it up were that easy, the entire Ripple Estate would smell like this by now.
+16.7	Sugar-Rag Pomey: Really though... I'd have to play Move & Groove with Momo the whole entire night before he'd even get super scented...
+16.8	Nikki: Then my idea must be correct! The thief most likely...
+16.9	[Choice] Searched the scene
+16.10	  Nikki: They came several times to look through everything!
+16.11	  Momo: Huh? But, if it's true they were only looking, the scent wouldn't be that strong, would it?
+16.12	  Nikki: Maybe not. I guess this is more likely...
+16.13	  [Choice] Searched the scene
+16.14	  [Choice] Stole and returned items
+16.15	[Choice] Stole and returned items
+16.16	Nikki: Several times over the course of those three days, they'd steal an item, take it back, examine it, and return it.
+16.17	Nikki: Because they kept the stolen items with them for a while, they all picked up the strong smell of "Super Scented Pomed."
+16.18	Momo: That makes sense... But why would the thief do that?
+16.19	Nikki: Because they didn't want anyone to find out the items were missing! For whatever reason, this thief doesn't want to actually take these things. Rather... they were looking for something inside.
+16.20	Nikki: By stealing, studying, and then returning them, they hoped to get a good look at these items without being discovered by other Pieceys.
+16.21	Nikki: And their scheme worked the first two times. No one noticed her jewelry box or design sketchbook went missing. Yet, the theft of the journal was discovered, possibly because...
+16.22	[Choice] Difference in patrol times
+16.23	[Choice] Difference in patrol personnel
+16.24	  Nikki: Chali's more familiar with Madame Julie's things, so she noticed the missing journal.
+16.25	  Sugar-Rag Pomey: No, only the night patrol route passes through here. That's my usual route. I'd know it way better than Chali would!
+16.26	  Nikki: You're right... Oh, wait, I've got it! It's more likely because...
+16.27	  [Choice] Difference in patrol times
+16.28	  [Choice] Difference in patrol personnel
+16.29	Nikki: There was a difference in patrol times! Pomey usually patrols here around twelve at night. But Chali said she arrived here at nine and found the journal missing.
+16.30	Nikki: At first, the thief likely took advantage of the patrol schedule, stealing the items after midnight and returning them before twelve the following night.
+16.31	Momo: Oh, so every time Pomey patrolled, everything was neat and tidy. He couldn't have noticed anything!
+16.32	Nikki: Right! But the thief wouldn't know that Chali switched to the night shift the day before Julie's Special Express arrived. Chali patrols differently than Pomey, so Chali got here earlier.
+16.33	Nikki: At nine o'clock, the thief hadn't had time to put the journal back, so Chali noticed something was wrong.
+16.34	Sugar-Rag Pomey: Ooh! We were so busy afterward that we never came back here to check. So, it wasn't until you came to investigate that the journal had reappeared!
+16.35	Nikki: That's right! If my reasoning is correct, the thief probably has no idea they've been discovered. They might even come back here to strike again...
+16.36	Momo: You're right! Detective Nikki, let's keep watch here tonight. We have to catch this awful thief red-handed...
+
+=== STEP 17: Dialogue > Keep watch at Julie's private Savoring Garden, waiting for the suspect to appear
+17.0	(Talk to Pomey, optional)
+17.1	Sugar-Rag Pomey: Miss Nikki, your reasoning is simply brilliant! I hope you can catch that thief tonight so they'll never cause us trouble again!
+17.2	Sugar-Rag Pomey: I need to go with Granny Rags and schedule the duty for the suitcase storage. Mr. Leon was trailing me the whole way earlier, so I couldn't work properly. Tonight's task... I'm counting on you!
+17.3	(Talk to Granny Rags, optional)
+17.4	Granny Rags: The first notes of the rare brew aren't to be missed. Before Jenny arrives, you two can freely look around. May you fully anticipate this Ripple Estate Soiree.
+17.5	(Wait for nighttime)
+17.6	Nightshade Coolyn: Julie? Don't know her. I am just here to see if Ripple Estate's new detergent selection is worth stocking, that's all.
+17.7	Liora: Oh... you don't know Julie? Well, that's... ahem. It's gotten so late already, is there anything worth seeing around here?
+17.8	Nightshade Coolyn: Late? Everyone is usually up at this hour in Cicia, aren't they?
+17.9	Momo: Oh, brother... the awkwardness here is palpable!
+17.10	Nikki: Hmm... Do you two sightsee this late at night often?
+17.11	Liora: We just happened to run into each other. She's visiting Cicia too, so I was just saying hello. My name is Liora. I'm part of the backstage crew for a theater troupe in Cicia.
+17.12	Nightshade Coolyn: The name's Coolyn, the owner of the Nightshade Lounge. If you're ever in Cicia... your yellow friend there can come get a couple bottles on the house.
+17.13	Nikki: A pleasure, Liora, Miss Coolyn. As deputy patrol officer, I'd like to ask some routine questions. So, why are you both out here in the middle of the night?
+17.14	Nightshade Coolyn: Checking on the local night-blooming berries. As for her, I'm not sure why she was following me.
+17.15	Nikki: Following you?
+17.16	Liora: Don't get me wrong, I just happened to bump into her!
+17.17	Liora: Being invited to help with the stage setup for the Ripple Estate Soiree was an honor, but this brand-new environment, the nighttime routes, open-field lighting... there are a lot of challenges. I needed to do some prep work.
+17.18	Nightshade Coolyn: And the route you planned for the stage just happened to be the same one I was taking?
+17.19	Liora: Well... now I'm curious. What kind of berries need nighttime inspections? Sounds like an excuse from someone up to no good.
+17.20	Nightshade Coolyn: The Nightshade Lounge is open at night time! The state of my raw ingredients is more important at night than during the day.
+17.21	Momo: Hmm... They're both a bit suspicious. Neither one of them has a solid alibi. What do we do, Nikki?
+17.22	Nikki: Let me think...
+17.23	[Choice] Ask about details they mentioned
+17.24	  Nikki: Ahem. You two. Tell me more about your "night-blooming berries" and your "stage planning"? If you can't give me straight answers, I'll assume you're lying.
+17.25	  Momo: Nikki, even if they are lying, I really don't think they'd make up their jobs out of nowhere! Asking questions like this won't help us figure out which one of them is actually the thief.
+17.26	  Nikki: Ah, good point. I need to find a way to figure out if one of them stole the journal...
+17.27	  [Choice] Ask about details they mentioned
+17.28	  [Choice] Ask about arrival time
+17.29	[Choice] Ask about arrival time
+17.30	Nikki: You two! When did you arrive at the Estate?
+17.31	Liora: Let me see... I heard the Choo-Choo Train arrived with Julie on board two days after I did.
+17.32	Nightshade Coolyn: Yeah, that's about right.
+17.33	Momo: If what they're saying is actually true… then that would mean that neither of them could've used "Super Scented Pomed," therefore there's no possible way they could be the thief we've been looking for!
+17.34	Nikki: Can anyone vouch for your arrival times?
+17.35	Liora: Everyone arriving from Cicia has to take the Choo-Choo Train at Golden Fields. It's possible that one of the Pieceys there would have remembered me!
+17.36	Nightshade Coolyn: ... When I arrived at Golden Fields, a Piecey named Windy struck up a conversation with me.
+17.37	Nikki: Noted. I have no more questions for now. Good night. Get some sleep.
+17.38	Nikki: By the way, there are lots of new decorations in the Ripple Estate. It'd be easy to break something. If you go out at midnight, please ask a staff member to join you.
+17.39	Momo: It looks like we should go and check in with Windy. That way we can be absolutely sure whether they're telling us the truth, or if they might've been hiding something all along! Nikki, let's head to Golden Fields after sunrise.
+
+=== STEP 18: Dialogue > Go to Golden Fields during the day to look for clues
+18.0	(Talk to Windy and Tommy)
+18.1	Snapshot Tommy: Back then, Mr. Simon told me, "Kid, you've got a nose better than a Floof's and a head more stuffed with ideas than a newsroom trash can. It'd be a criminal waste of talent if you don't become a news writer."
+18.2	Snapshot Tommy: From that day on, I resolved to become a Piecey worthy of those words! I'm going to become the most successful news-scooper out there!
+18.3	Wheat Field Windy: A single sentence from Madame Julie opened my eyes! Now, I've poured out the stories I've held in for decades, and I want to try songwriting!
+18.4	Snapshot Tommy: It's a shame that the ones we chose to admire have both met with misfortune...
+18.5	Nikki: Tommy, don't say things like that!
+18.6	Wheat Field Windy: Misfortune? Did something happen to Madame Julie? All I heard them say was that her trip got delayed...
+18.7	Nikki: Ah... no, not Madame Julie! It was Cersei who met with misfortune, which led to Juliette's retirement. That's what Snapshot Tommy has been claiming all along, right?
+18.8	Snapshot Tommy: Hey, what do you mean, "claiming?" I have proof! Let me find it... Here! Here's the newspaper from back then!
+18.9	  (Read Brazen Beacon)
+18.10	  Headline Edition: Juliette Attends Mourning, Tearfully Bids Farewell to Beloved Friend Cersei
+18.11	Last night's torrential rain could not wash away Cicia's grief. Cersei, a rising actress from Prosperville, aged just 27, lost her life in an accident at her home early this morning. Her wardrobe, housing over a thousand garments and pieces of jewelry, was also consumed by an unexplained fire. In life, she played one of the lead roles, the Little Sorceress, in the acclaimed production "As Rain Falls, As Flowers Bloom," capturing the character's delicate vulnerability intertwined with resilience, which catapulted her to fame. Although she had few recent works, her figure dancing among storms and flowers had already left an indelible mark in the hearts of theater enthusiasts.
+18.12	It was her hometown friend and theater star, Juliette, who initially recommended her for the role. Onstage and off, Juliette, playing the Little Sorceress' older sister and narrator, guided the young actress like a caring older sibling. Today, Juliette appeared at the memorial in black attire and dark glasses, delivering a eulogy: "The fullest ears of wheat always bow first." These words have become Cersei's final footnote in Prosperville. Outside the memorial, crowds gathered, grieving. "Her stage will never end." Cersei's fans still cannot accept this heartbreaking reality.
+18.13	Nikki: So it is true... Cersei was also a star from Prosperville. They weren't just from the same place, they were best friends, like twin wheat stalks, together through rain or shine...
+18.14	Nikki: Until one stalk breaks in the storm, lost without a trace. How lonely the other must have been.
+18.15	Wheat Field Windy: Madame Julie always truly admired Cersei... When everyone thought Juliette would be the obvious choice for the leading role in "As Rain Falls, As Flowers Bloom," Juliette just smiled before pushing Cersei to the front of the stage.
+18.16	Wheat Field Windy: Like one stalk of wheat quietly supporting another, helping her stand straight and dazzling.
+18.17	Wheat Field Windy: But who could have predicted a disaster that even the toughest wheat stalks couldn't withstand... Every time Cersei was mentioned, Madame Julie would sigh: of all the drifting wheat seeds, none would ever grow like Cersei.
+18.18	Nikki: Mr. Leon knew the both of them, too!
+18.19	  (Read Column: Mr. Leon Breaks Down! Shocking Secret Three Years Ago!)
+18.20	  Mr. Leon, who previously collaborated with Cersei in "As Rain Falls, As Flowers Bloom" (playing Patrolman A), lost control of his emotions on set upon hearing the tragic news! He said, "Just like the line she once delivered, true sorrow is like every drop of water, falling straight into a hidden wound of one's heart." Even more astonishing, his solo play tour, twenty years in the making, was about to begin, originally with Cersei performing the opening piece!
+18.21	Insiders reveal a shocking detail: the two first met three years ago through "Threadstar!" It is reported that they once rented the brand's legendary costume series, with several top stars rumored to have fought backstage for the chance to wear it! Today, Threadstar has set a new benchmark in costume design: ultra-high-end tailoring, dreamy designs, and the instant ability to make anyone who wears them the center of attention. What are you waiting for? Rent yours now!
+18.22	Snapshot Tommy: Ah, that one. He wasn't ever famous, but he had that flair for the dramatic and loved all sorts of excitement. I never could have imagined that the Piecey born from his suit would be cut from the exact same cloth, so to speak!
+18.23	Momo: "Insider drops major bombshell! Three years ago, the two of them..." Hey, the rest of the page is an ad! I guess I shouldn't expect more from a tabloid filler page...
+18.24	Snapshot Tommy: Th-That's commercialization!
+18.25	Nikki: We can't be sure if this was the reason for Juliette's retirement, but I'm sure the death of her best friend would have been a huge blow...
+18.26	Snapshot Tommy: You also think this might be related to her retirement, don't you! And now all this terrible business with Julie...
+18.27	Nikki: Ahem... Yes! Rumors about Madame Julie are everywhere! *sigh* I understand, Tommy. The Abandoned District has become such a rumor mill!
+18.28	Momo: Whoah there, Nikki! That was a nice save!
+18.29	Nikki: So... why not go somewhere else to learn about her and Cersei's past? Pestering one Piecey over and over won't be as efficient as asking around, right, Windy?
+18.30	Wheat Field Windy: Huh? I don't mind sharing any of the stories I have about them. It's pretty boring in the field all by myself.
+18.31	Wheat Field Windy: But, if you wanna learn more about Cersei and Juliette, it might be worth it to head to the Windrider Mill and ask around there! Many of the Pieceys born from the original residents of Prosperville's clothing live right around there.
+18.32	Snapshot Tommy: Woah, that's a great idea! I can already smell the warm scent of wheat! I would bet five hundred Blings that the truth is hidden over there...
+18.33	Nikki: Whatever's there, just remember, Tommy... even though you're investigating the truth, you still need to be very careful about the things you say and ask.
+18.34	Snapshot Tommy: Ahem, I understand. I'm off to Windrider Mill to put my best button forward! Catch you later!
+18.35	Tommy ran off excitedly with camera in hand.
+18.36	Momo: Phew, I thought he'd never leave! Now, we can finally ask Windy when the other Piecey's got here without any distractions.
+
+=== STEP 19: Dialogue > Inquire Wheat Field Windy
+19.0	(Talk to Windy)
+19.1	Wheat Field Windy: Nikki, Momo, are you here to listen to stories too?
+19.2	Nikki: Windy, Momo and I love your stories, but something has come up at the Ripple Estate Soiree...
+19.3	Momo: That's right. A thief has their eyes on some stuff inside the Estate, and we're helping Jenny with a secret investigation.
+19.4	Wheat Field Windy: Ah! No wonder Jenny said to keep an eye on Pieceys going in and out of there, and to make sure they don't run off... Ah! Ask away. Whatever whispers I've heard lately, I promise to tell you!
+19.5	[Choice] Ask about Liora's arrival time
+19.6	  Nikki: Do you know Liora? She is from Cicia. She has orange hair, red-framed sunglasses, and a red flower on her chest. When did she get here?
+19.7	  Wheat Field Windy: Ah, so Liora's her name. I remember... she arrived here two days before Julie's Special Express, sometime in the morning I believe.
+19.8	  Wheat Field Windy: She was in a hurry at first, but she stopped when she saw all of the wheat. Although she didn't say a word, I know the wind must have said a lot to her!
+19.9	  Wheat Field Windy: We chatted for a moment, and she even gave me a book called Cicia Midnight Stories, saying she often read it while traveling.
+19.10	[Choice] Ask about Coolyn's arrival time
+19.11	  Nikki: Windy, do you know when Coolyn arrived?
+19.12	  Momo: She's a cold, confident Piecey who wears a black tie, black gloves, and a small blue velvet hat on her head.
+19.13	  Wheat Field Windy: I remember! She arrived two days before Julie's Special Express, I think it was in the afternoon.
+19.14	  Wheat Field Windy: She did look cold, but the way she picked up each of the wheat grains was surprisingly gentle. To me, her heart seemed to be so much softer than she looks.
+19.15	Nikki: If she only just arrived... then the culprit must be a different Piecey.
+19.16	Momo: Makes sense. We should ask about when the other Piecey arrived...
+19.17	  (Ask about the other Piecey)
+19.18	Momo: Hmm... Well, if it's not Liora or Coolyn, then maybe we should ask more about when Tommy and Mr. Leon got there!
+19.19	Nikki: Okay! Windy, do you remember when Tommy arrived at Golden Fields? The one you spoke to just now?
+19.20	Wheat Field Windy: Let me think... I can't remember the exact time, but I remember that he definitely arrived earlier than Liora and Coolyn.
+19.21	Wheat Field Windy: As soon as he got here, he started taking pictures, and even asked if I was willing to be interviewed on camera.
+19.22	Momo: Hmm... what about Mr. Leon? He's the Piecey who speaks super dramatically, the one who always wears a green plaid hat and a monocle.
+19.23	Wheat Field Windy: Huh, did I see a Piecey like that? Hmm...
+19.24	Wheat Field Windy: From your description, he sounds like a very special gentleman... like he just "stepped out of a poster." If I could see the outfit he wore again, I might be able to remember.
+19.25	Nikki: No problem, I'll give it a try.
+
+=== STEP 20: Dialogue > Show Windy an outfit that looks like it just "Stepped Out of the Poster"
+20.0	Wheat Field Windy: Every stalk of wheat will try its best to remember Mr. Leon! I just need to see that stylish outfit that looks like it "stepped out of a poster" one more time.
+20.1	[Choice] I'm ready
+20.2	  (Begin Styling Challenge)
+20.3	[Choice] I'm not ready yet
+20.4	  Wheat Field Windy: No rush. I'll wait for the wheat to smell fragrant, and for you to drop by again!
+20.5	(After completing the Styling Challenge)
+20.6	Wheat Field Windy: Oh! It was that gentleman!
+20.7	Wheat Field Windy: He arrived four days before Julie's Special Express! I saw him that night. He looked kinda... urm... not used to our weather? He kept wiping his forehead with his hankie!
+20.8	Wheat Field Windy: Tommy had just arrived too. He was snapping photos in the wheat field. When that gentleman saw him, he sprinted away as fast as he could! I'm sure he didn't wanna be caught on camera all sweaty and dusty.
+20.9	Momo: Four days earlier, huh... that means between Tommy and Leon, either one could be our guy!
+20.10	Nikki: Thanks a bunch, Windy! You've been a huge help! Let's go back to Ripple Estate and have a serious chat with those two.
+20.11	Wheat Field Windy: No problem! When you've figured it out, come back to me! I've got a haystack full of stories waiting for you! Promise!
+20.12	(Obtain Windy's Testimony About the "Arrival Time")
+
+=== STEP 21: Dialogue > Return to Ripple Estate
+21.0	(Talk to Windy, optional)
+21.1	Wheat Field Windy: Best of luck with your investigation! When you're done, please come visit me anytime. I've got a whole haystack of stories waiting for you!
+21.2	(Approach the Pieceys)
+21.3	Momo: Wh-what's happening?! Nikki! Everyone's... everyone's acting totally bonkers!
+
+=== STEP 22: Dialogue > Check on everyone
+22.0	(Approach Jenny, Pomey and the unknown Piecey)
+22.1	???: No, no, no one understands my experiment... Scraps are crazy things. They could be lifesavers or a proof of death!
+22.2	Rippling Reverie Jenny: Will the curtain ever rise again? Will we get to experience that era once more? Madame Julie, enlighten me, how do we start the ball?
+22.3	???: Why do you bring up Julie? Ohhh... Julie would understand. Hmm.. Suitcases full of rags... just like my lab... My lab! Time to experiment!
+22.4	Sugar-Rag Pomey: Oh no! No, no, no! What do we do?!
+22.5	Nikki: Pomey, what on earth happened here? Who's this Forgotten? And Jenny... What does she mean?
+22.6	Sugar-Rag Pomey: Nikki! Oh, thank goodness! I feel much better after seeing you!
+22.7	Sugar-Rag Pomey: May I introduce: Quirky Gordon. He specializes in fabrics. He could take a look at Madame Julie's... scraps. Maybe find a clue or two?
+22.8	Sugar-Rag Pomey: I don't know what happened. They were fine at first, but now... boom! Uttering gibberish. Take a look at them. I think they're hallucinating.
+22.9	Nikki: This seems oddly familiar...
+22.10	[Choice] Mr. Leon had it once
+22.11	  Nikki: Every time we saw Mr. Leon, he would start saying all kinds of weird stuff...
+22.12	  Momo: Maybe he's just being dramatic. Jenny's not the type to ramble like that. This sounds more like... they've been poisoned.
+22.13	  Nikki: You've got a point. Hold on a moment...
+22.14	  [Choice] Mr. Leon had it once
+22.15	  [Choice] Ol' Fannypacky had it once
+22.16	[Choice] Ol' Fannypacky had it once
+22.17	Nikki: Wait... Way back when we fixed the Choo-Choo Train, wasn't Ol' Fannypacky acting like this too?
+22.18	Momo: Right! The Baanergy! He'd just used that weird detergent Nana mixed up. After that, he started hallucinating like crazy.
+22.19	Sugar-Rag Pomey: Oh no... What if something's wrong with Dawn's First Light? I was busy getting ready for the Ripple Estate Soiree this morning, so I skipped it. When I got here, everything was a mess!
+22.20	Sugar-Rag Pomey: Today... Right, Chali was in charge of Dawn's First Light. What happened? Where could she've gone?
+22.21	Nikki: Oh no. What if someone spiked the Dawn's First Light detergent? Breathe... Okay, Pomey, we've got to fix this. I think Nana once made a Piecey refreshing detergent. It cleared Ol' Fannypacky's head right up!
+22.22	Sugar-Rag Pomey: That makes sense! I have all of the ingredients. I'll start on a batch right now. Nikki, can you help me press these? We've got to be fast!
+22.23	Nikki: You got it!
+
+=== STEP 23: Dialogue > Prepare the mind-clearing detergent
+23.0	(Talk to Chali, optional)
+23.1	Shirtmmelier Chali: The eighteenth detergent, the Ripple Estate Soiree's music sheet... Watering the Stoneheart with straw... The strongest scent is ready... but you never came back...
+23.2	Shirtmmelier Chali: I will just soak it in, then... The strongest detergent really has no fragrance. It's not really meant for pleasure...
+23.3	(Talk to Pomey)
+23.4	Sugar-Rag Pomey: Nikki, can you help me press these? We're running out of time!
+23.5	[Choice] I'm ready
+23.6	  (Start Juice Pressing Competition and obtain Piecey-Refreshing Detergent)
+23.7	[Choice] Not ready yet
+23.8	  Nikki: Hang on! I'll come back in a sec to help!
+
+=== STEP 24: Dialogue > Distribute the mind-clearing detergent
+24.0	Momo: Phew... I think that should be enough. Nikki, this detergent can refresh Pieceys! We have to get this to everyone as fast as we possibly can!
+24.1	(Talk to Pomey, optional)
+24.2	Sugar-Rag Pomey: Miss Nikki, let's distribute these refreshing detergents for the Pieceys to everyone!
+24.3	(Talk to Sheldon and Lil' Chaos, optional)
+24.4	Clown Shoes Sheldon: J-Juliette! Why is the audience... laughing at me?! Well? You're just so perfect!
+24.5	Clown Shoes Sheldon: You don't even know who I am, do you? Jul... Ugrh, gross! This tastes awful... as awful as my jokes.
+24.6	Colorblock Lil' Chaos: Gasp. Owwww! Who's nibbling on my wheat field?! Heeheehee... so many! So yellow! Bling! Paint! Yes! More! Gimme more sparkly-sparkly yellow!
+24.7	(Talk to Coolyn and Tommy, optional)
+24.8	Nightshade Coolyn: No! Don't go! Why take the risk? Why float so far away...?
+24.9	Snapshot Tommy: Whoa there! What's this scoop supposed to be? Risky business? Float where exactly? What secrets about myself do I not even know?!
+
+=== STEP 25: Dialogue > Distribute the mind-clearing detergent > Distribute the mind-clearing detergent to Chali
+25.0	(Talk to Chali)
+25.1	Shirtmmelier Chali: The eighteenth detergent, the Ripple Estate Soiree's music sheet... Watering the Stoneheart with straw... The strongest scent is ready... but you never came back...
+25.2	Shirtmmelier Chali: I will just soak it in, then... The strongest detergent really has no fragrance. It's not really meant for pleasure...
+25.3	Nikki: Chali... I brought some mind-clearing detergent. Let's put this on instead, okay? At least it should make you feel better.
+25.4	Nikki and Momo gently dunked Chali into a refreshing, mind-clearing bath of detergent.
+25.5	Shirtmmelier Chali: T-This is my eighteenth detergent... Who's there? Ah! Nikki and Momo?
+25.6	Shirtmmelier Chali: By the Silvergale! *cough* Sorry, I totally lost it... What's wrong with me? What happened?
+25.7	Nikki: It looks like the Dawn's First Light detergent went bad. Lots of Pieceys got poisoned. How are you feeling now?
+25.8	Shirtmmelier Chali: Thanks for asking... Oh gosh, I feel absolutely terrible.
+25.9	Shirtmmelier Chali: I made certain I was especially careful with today's Dawn's First Light. The recipe, the testing, bottling it all up... Every step was perfectly meticulous...
+25.10	Shirtmmelier Chali: Oh! If Madame Julie saw all this...
+25.11	Nikki: Don't blame yourself! Chali! If Madame Julie were here in this moment, she'd say: "Constantly doubting your own ability? That's not how a true savorist behaves."
+25.12	Nikki: There's been so many recent cases... Maybe the poisoning of the detergent vintage was the culprit's doing too!
+25.13	Momo: That makes sense! Chali, think carefully... Has anything suspicious happened lately?
+25.14	Shirtmmelier Chali: *sigh* Hang on a minute... My brain's a mess, right now.
+25.15	Shirtmmelier Chali: The detergent that was tested this morning was mixed last night, so if someone messed with it, it had to be last night. But why would they...?
+25.16	Shirtmmelier Chali: Oh no... With the Ripple Estate in such chaos, the culprit might be going around stealing things right now!
+25.17	Shirtmmelier Chali: I'm going to call Pomey right this second to check the Savoring Garden. We don't know who's behind this yet, but the Ripple Estate will never allow such reckless behavior. No one messes with Madame Julie's stuff.
+25.18	Nikki: Momo, we should go, too!
+
+=== STEP 26: Dialogue > Distribute the mind-clearing detergent > Distribute the mind-clearing detergent to other Pieceys (optional)
+26.0	(Talk to Sheldon and Lil' Chaos)
+26.1	Clown Shoes Sheldon: J-Juliette! Why is the audience... laughing at me?! Well? You're just so perfect!
+26.2	Clown Shoes Sheldon: You don't even know who I am, do you? Jul... Ugrh, gross! This tastes awful... as awful as my jokes.
+26.3	Colorblock Lil' Chaos: Gasp. Owwww! Who's nibbling on my wheat field?! Heeheehee... so many! So yellow! Bling! Paint! Yes! More! Gimme more sparkly-sparkly yellow!
+26.4	Nikki and Momo gently dunked the two Pieceys into a refreshing, mind-clearing bath of detergent.
+26.5	Clown Shoes Sheldon: J-Julie...?
+26.6	Nikki: Looks like it'll take a while for them to bounce back. Momo, let's help the others while they soak.
+26.7	(Talk to Coolyn and Tommy)
+26.8	Nightshade Coolyn: No! Don't go! Why take the risk? Why float so far away...?
+26.9	Snapshot Tommy: Whoa there! What's this scoop supposed to be? Risky business? Float where exactly? What secrets about myself do I not even know?!
+26.10	Momo: Well, well… Inquisitive Tommy out-inquisited by another Piecey? What happened? Come on, spill it!
+26.11	Snapshot Tommy: I was hoping to find someone who knows! Breaking news! Julie is missing! Ripple Estate's gone mad! "Dawn's First Light" is driving Pieceys bonkers! Every hallucination hides a story... and a stranger.
+26.12	Snapshot Tommy: But this stranger's not doing so well... I'd better get them to a doctor before investigating my next big scoop.
+26.13	Nikki: Don't worry. Pomey's already whipped up some detergent that can refresh Pieceys. I'll take it from here!
+26.14	Nikki and Momo gently dunked Coolyn into a refreshing, mind-clearing bath of detergent.
+26.15	Nikki: A good soak and Coolyn should be back to her awesome self in no time. But Tommy... you still seem pretty sharp.
+26.16	Snapshot Tommy: Didn't you two just see me this morning in Golden Fields? Afterwards, I went to Windrider Mill. The scenic route, thank you very much. When I got back, the "Dawn's First Light" event had long since ended!
+26.17	Snapshot Tommy: I got back to the Estate and, bam! This little one grabbed me and wouldn't let me go. Owww, hey, watch the fabric! That's vintage!
+26.18	Nightshade Coolyn: Don't... go...
+26.19	Nikki: Ah, so that's what's going on! Alright then... Tommy, we'll leave you to watch over Coolyn. We've got more sleepy Pieceys to wake up!
+
+=== STEP 27: Dialogue > Return to Julie's private Savoring Garden to inspect again
+27.0	(Talk to Chali at the Ripple Estate, optional)
+27.1	Shirtmmelier Chali: Miss Nikki, I'll go call Pomey. Let's meet up later at the private Savoring Garden.
+27.2	(Talk to Chali and Pomey)
+27.3	Sugar-Rag Pomey: There you are! I'm so glad to see you both. Folks are finally bouncing back. And Chali's up and about again. What a relief.
+27.4	Shirtmmelier Chali: Sorry about earlier... not my finest moment. Hold on... I brought the group photo with me. Let's check it to see if anything's missing.
+27.5	[Choice] I'm ready
+27.6	  Nikki: No problem, I can take a look now!
+27.7	  (Open photo investigation)
+27.8	[Choice] Wait a moment
+27.9	  Nikki: Give me a moment. I just need to prep first.
+27.10	(Begin photo investigation)
+27.11	Shirtmmelier Chali: Just in case, compare the photo with the scene and see if there's anything different.
+27.12	(When selecting the wrong spot)
+27.13	Shirtmmelier Chali: The placement of items here matches the scene, and nothing seems to be missing.
+27.14	Shirtmmelier Chali: Could it really be that no items were lost? Miss Nikki, please check carefully again.
+27.15	(When leaving the photo investigation)
+27.16	Shirtmmelier Chali: This case is very serious... Miss Nikki, I'm counting on you to investigate thoroughly!
+27.17	(When selecting the right spot)
+27.18	Shirtmmelier Chali: This item... it's still in the photo, but it's missing at the scene!
+27.19	Nikki: Hold on a minute... a scarf is missing. Huh? I don't remember seeing it during our last investigation. Did it get stolen?
+27.20	Sugar-Rag Pomey: No way! If something had been off, I definitely would have noticed. Let me double-check...
+27.21	Sugar-Rag Pomey: Hmm... This scarf... I don't think it's even part of Madame Julie's collection.
+27.22	Nikki & Momo: Huh?
+27.23	Shirtmmelier Chali: I'm not seeing it on the list that Pomey gave me... and I'm fairly certain that I didn't see it on the day in question. Pomey, did you see it?
+27.24	Sugar-Rag Pomey: I... I really don't know... I make sure to count Madame Julie's stuff on every patrol, so I'm positive nothing's ever gone missing. But if something brand new just showed up, I wouldn't have caught that...
+27.25	Nikki: The journal disappeared and came back, this scarf popped up before vanishing. Wait, I think I understand, now. The scarf belongs to...
+27.26	[Choice] The thief!
+27.27	[Choice] Chali's friend!
+27.28	  Nikki: Chali, could your friend have left it behind?
+27.29	  Shirtmmelier Chali: Unlikely. This scarf looks like it was made in Cicia, and none of my friends wear anything like that. Besides, if someone lost a scarf, they'd ask me to help find it, and not try to sneak it back.
+27.30	  Nikki: Then that means...
+27.31	  [Choice] The thief!
+27.32	  [Choice] Chali's friend!
+27.33	Nikki: It belongs to the thief!
+27.34	Sugar-Rag Pomey: Whaaat?!
+27.35	Momo: Detective Nikki's onto something! Tell us what you're thinkin'! My ears are twitching with curiosity!
+27.36	Nikki: Alright! From what we know, the thief attended the "Dawn's First Light" event in which "Super Scented Pomed" was distributed. That means they got here at least four days before Julie's Special Express.
+27.37	Nikki: They probably came to steal Madame Julie's belongings. Then, when they got here, they figured out Pomey's patrol pattern and midnight rounds.
+27.38	  (Read Nikki's Detective Notes: Case of the Missing Journal)
+27.39	  Four days ago: The thief arrived and familiarized themselves with the patrol routes.
+27.40	Three days ago:
+27.41	(1) Early morning: After confirming that Pomey had finished patrolling, the thief stole the first item. (No one noticed ￣へ￣)
+27.42	(2) Morning: They attended the "Dawn's First Light" event, picking up the scent of "Super Scented Pomed."
+27.43	Nikki: During the day, the area's too crowded with staff and guests. So that means, there's no chance to dig around unnoticed.
+27.44	Momo: So, they waited for nightfall to strike!
+27.45	Nikki: Right! After Pomey's patrol, maybe around dawn, the thief stole Madame Julie's journal...
+27.46	Nikki: They made sure to return the journal before Pomey's next check. No one even noticed. But, after handling the "Super Scented Pomed," the stolen item picked up that signature scent.
+27.47	  (Read Nikki's Detective Notes: Case of the Missing Journal)
+27.48	  Four days ago: The thief arrived and observed the patrol routines.
+27.49	Three days ago:
+27.50	(1) Dawn: After confirming that Pomey had finished patrolling, the thief stole the first item. (No one noticed ￣へ￣)
+27.51	(2) Morning: The thief attended the "Dawn's First Light" event and picked up the scent of "Super Scented Pomed."
+27.52	(3) Midnight, before Pomey's patrol: The thief returned the first item (now scented). → Pomey noticed nothing unusual!
+27.53	Two days ago:
+27.54	(1) Dawn: After confirming Pomey had finished patrolling, the thief returned to steal the second item. (Multiple offenses [○｀Д´○])
+27.55	(2) Midnight: Before Pomey's patrol, the thief returned the second item (scented). A scarf was left behind! → The extra blind spot went unnoticed by Pomey!
+27.56	Sugar-Rag Pomey: Ah... Of course I make sure to count the items, but I don't usually sniff them! I had no idea it smelled out of the ordinary...
+27.57	Nikki: Even if you had, who would care? Everything was "technically" still there, right? Then, the thief came back, to steal a second item this time, and tried to do the exact same thing again.
+27.58	Nikki: Except this time, the thief really messed up, because they left behind evidence: this scarf.
+27.59	Nikki: Except you take your duties seriously, Pomey, and always check all of Madame Julie's things. But I'm sure extra items can be pretty hard to notice, sometimes. That's how they got away.
+27.60	Nikki: But their luck couldn't last forever. Fortunately for our investigation, Chali managed to snap a photo while showing her friend around that day.
+27.61	Nikki: And thanks to that, Chali ended up on the night patrol, which led to the missing journal being discovered.
+27.62	  (Read Nikki's Detective Notes: Case of the Missing Journal)
+27.63	  Four days ago: The thief arrived and observed the patrol routines.
+27.64	Three days ago:
+27.65	(1) Dawn: After confirming that Pomey had finished patrolling, the thief stole the first item. (No one noticed ￣へ￣)
+27.66	(2) Morning: The thief attended the "Dawn's First Light" event and picked up the scent of "Super Scented Pomed."
+27.67	(3) Midnight, before Pomey's patrol: The thief returned the first item (now scented). → Pomey noticed nothing unusual!
+27.68	Two days ago:
+27.69	(1) Dawn: After confirming Pomey had finished patrolling, the thief returned to steal the second item. (Multiple offenses [○｀Д´○])
+27.70	(2) Midnight: Before Pomey's patrol, the thief returned the second item (scented). A scarf was left behind! → Pomey didn't notice anything unusual in the extra blind spot!
+27.71	(3) Early morning: Chali brought a friend to visit the area. While taking photos, they captured the scarf and the still-present journal.
+27.72	One day ago:
+27.73	(1) Dawn: After confirming Pomey had finished patrolling, the thief returned again to steal Julie's journal and also took the scarf.
+27.74	(2) 9 PM: Chali swapped patrol shifts. The thief hadn't returned the journal yet, so both the scarf and the journal were missing. Chali reported the Case of the Missing Journal, but noticed nothing else unusual.
+27.75	(3) Midnight: Before Pomey's normal patrol, the thief returned Julie's journal (now scented).
+27.76	On the day of the "Case of the Scraps in the Suitcase":
+27.77	Detective Nikki arrived to investigate, found the journal, saw no scarf, and everything else appeared normal.
+27.78	Nikki: Sticking to routine, the clueless thief returned it before midnight and reset the scene. So when we came to investigate, nothing was missing, and there was nothing extra.
+27.79	Momo: Whoa... They almost got away with it! If Chali hadn't switched shifts and noticed the journal was missing, even finding the extra scarf from the photo wouldn't have raised any alarms!
+27.80	Nikki: But, just like any other bad seed, it was bound to sprout trouble again. Actions have consequences after all!
+27.81	Nikki: Based on the time they arrived in the Abandoned District, we can rule out Liora and Coolyn. This scarf also gives us just enough evidence to identify the thief.
+27.82	[Choice] Mr. Leon!
+27.83	  Nikki: Mr. Leon!
+27.84	  Sugar-Rag Pomey: No way! That annoying Piecey.... he'd hung around me all the time! I'm positive he wasn't the one wearing that scarf.
+27.85	  Nikki: Let me think...
+27.86	  [Choice] Mr. Leon!
+27.87	  [Choice] Tommy!
+27.88	[Choice] Tommy!
+27.89	Nikki: It was Tommy. I remember now! When we first met at the train station, he had this exact scarf tied around his camera.
+27.90	Shirtmmelier Chali: Nikki, you're amazing! We would've been totally fooled without you. But... why would Tommy do all this?
+27.91	Nikki: There's only one way to find out. Momo, let's go have a little chat with Tommy!
+27.92	Sugar-Rag Pomey: Oh! I saw him! Over by the platform! From the moment everything went sideways, Coolyn's had him cornered. I'm going in too. Let's catch him!
+27.93	(Obtain A Photo of Chali with Friend)
+
+=== STEP 28: Dialogue > Head to the station platform to look for Tommy
+28.0	(Talk to Pomey, optional)
+28.1	Sugar-Rag Pomey: Tommy is right by the station platform. Detective Nikki, I'll go with you to catch him!
+28.2	Sugar-Rag Pomey: So Tommy is the thief... But why would he do such a thing?
+28.3	(Talk to Coolyn, Tommy, and Pomey)
+28.4	Snapshot Tommy: Hey Coolyn, can you describe what you saw after you used the poisoned detergent? Please, just tell me...
+28.5	Nightshade Coolyn: Be quiet!
+28.6	Nightshade Coolyn: Close your mouth, or I'll sew it shut. You hear me?
+28.7	Sugar-Rag Pomey: Yeah, pipe down! Coolyn's just got her senses back, and her head is still spinning. Ugh! I didn't even get poisoned, but listening to you is making my head spin.
+28.8	Nikki: Pomey!
+28.9	Sugar-Rag Pomey: Oh hey! Nikki, you're still here! And would you look at who's still hanging around... Tommy.
+28.10	Snapshot Tommy: Whoa! What's going on? You all came here for me? Wait... I get it! You must have some pretty juicy info to share, right?
+28.11	Nikki: We do have something, but we should talk about it in private.
+28.12	Nightshade Coolyn: Sounds good. Take him.
+28.13	Nikki: Alright then... Pomey, could you take Coolyn somewhere nearby to rest? We'll handle things with Tommy here.
+28.14	Sugar-Rag Pomey: You got it!
+28.15	Pomey walked away with Coolyn...
+
+=== STEP 29: Dialogue > Interrogate Tommy
+29.0	(Talk to Tommy)
+29.1	Snapshot Tommy: Now then, Nikki, what did you want to ask? Don't worry, if you agree to an exclusive with me, I'll spill all the beans you want. Whatever... You name it!
+29.2	[Choice] Start questioning
+29.3	  (Begin interrogation)
+29.4	[Choice] Wait a moment
+29.5	  Nikki: I need a minute to think...
+29.6	Nikki: Tommy, I suggest you answer this next question very carefully. Did you ever take anything from the Savoring Garden? Say... Madame Julie's journal?
+29.7	Snapshot Tommy: Wh-What? Why would I take anything from her?
+29.8	Snapshot Tommy: The Savoring Garden? I've never even been there!
+29.9	Momo: He's lying! Nikki, we worked so hard to figure out who the thief was. There has to be something that ties him to the crime scene!
+29.10	(Present incorrect evidence)
+29.11	Snapshot Tommy: I don't see how any of this has to do with me...Nikki, I may not write the crime column, but I know a thing or two about the law... Slander is a very serious offense, you know!
+29.12	(Discuss Tommy's questioning statement with Momo)
+29.13	Momo: Oh, please, he's got plenty of reasons. But I guess motive aside, we don't actually have any evidence...
+29.14	(Discuss Tommy's alibi statement with Momo)
+29.15	Momo: Urgh... This fluffbag's tougher than I thought. Nikki, let's hit him with the evidence! Tear those lies to shreds!
+29.16	(Present A Photo of Chali with Friend to Tommy's Savoring Garden statement)
+29.17	Nikki: Look at this photo. That scarf, with the Cicia pattern... That's yours, right?
+29.18	Snapshot Tommy: Wh-What?! Hah! I have no idea what you're talking about...
+29.19	Nikki: Tommy, be honest with us. If you've never been to the Savoring Garden, then why was your scarf found there?
+29.20	Snapshot Tommy: Ahh... Okay, hold on... How do you know it's mine? Look at me! Do you see a single trace of that scarf?
+29.21	Snapshot Tommy: I told you, I've never been to that place before. I don't know who Julie invited last time, what snacks they served, or what pomed-scented detergent they used... *cough* I don't really care!
+29.22	Momo: Still won't come clean, huh? Nikki, we can't let him weasel his way out of this. There's gotta be a hole in his story!
+29.23	(Discuss Tommy's scarf ownership statement with Momo)
+29.24	Momo: Urgh, so annoying! But it's fine, Nikki, we've all seen him wearing that scarf. We just need one solid piece of evidence to make it stick!
+29.25	(Discuss Tommy's ignorance statement with Momo)
+29.26	Momo: He says he doesn't care, but you heard that slip-up. The problem is, we can't prove intent with words alone...
+29.27	(Present incorrect evidence)
+29.28	Snapshot Tommy: Well. This doesn't prove the scarf is mine! Nikki, instead of wasting your time interrogating me, why not join me in interviewing everyone about their hallucinations? Sometimes the truth hides in the little things people overlook!
+29.29	(Present Tommy's Ripple Estate Business Card)
+29.30	Nikki: We saw that you were wearing that very scarf in your latest promo shot, Tommy! Do you have anything to say for yourself now?
+29.31	Snapshot Tommy: Wha... this... urm, this photo... Look, the scarf, I...
+29.32	(After successfully interrogating Tommy)
+29.33	Snapshot Tommy: Oh! That scarf! Ha! I'm just so busy, you see... always a deadline, you know. Forgot all about it! I uh... picked it up off the road! Probably dropped by some lady by accident... Haha…
+29.34	Snapshot Tommy: I thought it was stylish, so I tied it to my camera for my Ripple Estate Soiree credentials. Just a prop! Nothing to fuss over...
+29.35	Nikki: Oh! Is that so? I'm sorry, Tommy. Silly me. In that case, I'll just hold onto it. You know, in case that lady wants it back.
+29.36	Momo: Right! Better to keep it safe... And, urm, maybe we should go ask around Ripple Estate! I mean, someone out there has to recognize it. Maybe we could...
+29.37	Snapshot Tommy: Whoa... Wait! No, Nikki, don't take it...
+29.38	Nikki: Why not, Tommy? If the scarf isn't yours, then why do you want to keep it so badly?
+29.39	Snapshot Tommy: Ugh! Alright, alright!...I'll tell you whose scarf it is! It belongs to Mr. Simon, ok?
+29.40	Nikki: Mr. Simon? Oh! That columnist? The one you mentioned before? The one you said... vanished?
+29.41	Snapshot Tommy: Yes. I ran into Mr. Simon on my way to an interview. He seemed anxious, and said he had to get home fast. We wound up floating together for a while, but suddenly, some things started chasing us...
+29.42	Snapshot Tommy: He told me to run, and said he would distract them. But afterwards... he never came back. I held onto his suitcase, and kept the scarf.
+29.43	Snapshot Tommy: It was meant to be a present for his sister. See, right there? It's got a Celebcrow crest on it.
+29.44	Snapshot Tommy: Apparently, the two of them raised one of them together. A pet Celebcrow named... Cici! Pretty cute name, right?
+29.45	Nikki: If he never came back for it, then Mr. Simon might really be gone... Is Cicia really that dangerous?
+29.46	Snapshot Tommy: Oh that was... what, a century or two ago? Columnists are always digging into secrets, so we're bound to have a few enemies. Comes with the job.
+29.47	Snapshot Tommy: Mr. Simon always said I had the makings of a great columnist. "Curious to a fault," he used to say. And yeah, when I want answers, I'll do anything to get them.
+29.48	Momo: Hmph... including stealing them?
+29.49	Snapshot Tommy: Ahaha... It wasn't stealing! I was just... urm... borrowing them! Yes, investigative borrowing!
+29.50	Nikki & Momo: Hmm...?
+29.51	Snapshot Tommy: Uh, sorry! I mean... I admit I was wrong! I got carried away. I wanted to write the perfect story. I heard the Estate never lends out Julie's things and I let the pressure get the better of me.
+29.52	Nikki: Tommy, it doesn't matter what your motive might have been, stealing is still a crime. And on top of that, you also poisoned the detergent! By doing so you wound up hurting so many Pieceys in the process.
+29.53	Snapshot Tommy: Poison?! No, Nikki... you've got it all wrong! I would never do that! I just wanted the story. I would never go that far!
+29.54	Nikki: Wait... then who poisoned it?
+29.55	Sugar-Rag Pomey: N-Nikki... something's wrong! Madame Julie's suitcase... It's gone! The scraps, too! All stolen!
+29.56	Nikki & Momo: What?!
+29.57	Sugar-Rag Pomey: Go...*pant* go find Jenny! She can explain what happened...
+
+=== STEP 30: Dialogue > Return to Ripple Estate and ask Jenny for updates
+30.0	(Talk to Jenny)
+30.1	Rippling Reverie Jenny: Right before "Dawn's First Light" this morning, Squeaky checked the room, and the suitcase was still there, which means...
+30.2	Nikki: That someone must have stolen it while everyone else was having hallucinations!
+30.3	Rippling Reverie Jenny: Nikki! I heard you were able to catch the journal thief. Any luck with the questioning?
+30.4	Momo: Heehee, once Detective Nikki stepped in, Snapshot Tommy buckled under the pressure and confessed to everything!
+30.5	Nikki briefed Jenny on everything Tommy confessed during the interrogation...
+30.6	Momo: Ahem! As your adorable trusted assistant, let me figure this out... I suspect Tommy didn't find what he was looking for in Madame Julie's journal, so he went after the suitcase next!
+30.7	Nikki: Hmm... But the suitcase was stolen while everyone was hallucinating. At that time, Tommy was pretty much glued to Coolyn, and then we were interrogating him.
+30.8	Rippling Reverie Jenny: That's right! A lot of the others have been telling me the exact same thing. After returning from Golden Fields, he's been stuck with Coolyn... and not by choice.
+30.9	Momo: Urgh! My first deduction, and it's already wrong! Snapshot Tommy has an alibi!
+30.10	Rippling Reverie Jenny: So he didn't poison the detergent. Someone else swiped the suitcase in the chaos...
+30.11	Momo: Then... could the suitcase thief... be the same criminal who killed Madame Julie? What do you think, Detective Nikki?
+30.12	Nikki: It's possible! Maybe they did it to...
+30.13	[Choice] Destroy the evidence
+30.14	  Nikki: Maybe the killer was worried they left some evidence on the suitcase... that linked them to the crime. So they went back and stole the suitcase themselves.
+30.15	  Momo: Wow. Good thing we took those detailed notes earlier!
+30.16	[Choice] Get what was inside
+30.17	  Nikki: Wait... did someone actually want those fabric scraps?
+30.18	  Momo: That's creepy. D-Don't say stuff like that! I've got sensitive ears!
+30.19	Nikki: Jenny, do you have any updates from the investigation along the Choo-Choo Train line?
+30.20	Rippling Reverie Jenny: Unfortunately, we only found some stray stalks drifting with the current. Based on the wheat's general direction, we confirmed the culprit passed through the Ripple Estate.
+30.21	Rippling Reverie Jenny: I also asked a team to analyze this morning's "Dawn's First Light" bottle for any abnormalities. We should have the results soon... Ah...!
+30.22	Nikki: Jenny! Are you okay?
+30.23	Rippling Reverie Jenny: I'm... I'm afraid I haven't fully recovered just yet. I still get dizzy sometimes. I can't always tell dreams from memories. I'm not in my peak form right now. I'm truly sorry...
+30.24	Nikki: Don't be sorry. Please, take care of yourself first!
+30.25	Rippling Reverie Jenny: The others probably also need time to recover from the detergent's effects. You should get some rest too, Nikki.
+30.26	Rippling Reverie Jenny: Oh yes! Before I forget, I set up a clue board this morning. It's near the Barrel Home. Thought it might help you clear your thoughts.
+30.27	Nikki: Thank you. You're right Jenny, a lot has happened recently. I need to organize what we know so far. Momo, let's head over to the clue board and check it out!
+
+=== STEP 31: Dialogue > Go to the clue board at the Barrel Home to organize existing clues
+31.0	(Talk to Jenny, optional)
+31.1	Rippling Reverie Jenny: Miss Nikki, I set up a clue board near the Barrel Home. Thought it might help you clear your thoughts.
+31.2	(Approach the clue board)
+31.3	Momo: Whoa! So this is the clue board Jenny made for us? Nikki, we're like real-deal detectives now!
+31.4	Momo: Ahem! Can we... maybe start our own agency? Oh, but if we did, what would we call it?
+31.5	[Choice] Nikki & Momo's Whimbureau
+31.6	  Nikki: How about "Nikki & Momo's Whimbureau"? No matter the mystery, we'll find out the truth! Guaranteed!
+31.7	[Choice] Sharp Ears and Bowknot!
+31.8	  Nikki: Mysterious names are the best! People should have to think twice before they understand it. Like... "Bowknot" comes from the ribbon I wore when I first arrived in Miraland, and "Sharp Ears..."
+31.9	  Momo: Oh! Oh! That's me! Although... "Bowknot" should totally come first. You're Detective Nikki, and I'm your pointy eared assistant!
+31.10	[Choice] Ohhh, how about... Case Crackers by Nikki and Momo!
+31.11	  Nikki: Ta-da! Introducing... the "Case Crackers by Nikki and Momo!" Whatever the case may be, with just one look, we'll find the truth for you!
+31.12	Momo: Heehee...I like it a lot! It's got a nice ring to it. So, Detective Nikki, what's our first mystery?
+31.13	Nikki: A lot of the crimes happened in the Abandoned District. Let's lay them out now:
+31.14	[Choice] Scraps in the Suitcase
+31.15	  Nikki: First, the case of the "Scraps in the Suitcase." What a nightmare. We've barely got anything to go on!
+31.16	  Momo: The only thing Jenny found was a few floating strands of straw. Whoever did this covered their tracks well!
+31.17	  Nikki: Ever since that suitcase showed up on the Choo-Choo Train, the Estate's been filled with chaos. Do you think everything ties back to that?
+31.18	  Momo: I do, but there's really no point chasing shadows without any more leads though. Maybe we should tackle another mystery for now?
+31.19	  Nikki: Don't forget our other cases...
+31.20	  (Return to choice selection)
+31.21	[Choice] Missing Journal
+31.22	  Nikki: At least we cracked the case of the missing journal, and caught the thief, Snapshot Tommy!!
+31.23	  Momo: Yeah! He may've handed everything back, but come on! Stealing is stealing. He'd better be writing the world's longest apology letter. In ink. With his tears.
+31.24	  Momo: Brilliant, Nikki! That deduction was perfect! Please, tell me the juicy details again!
+31.25	  Nikki: I have officially compiled all my brilliant deductions into one tidy little casefile for us to reference...
+31.26	  Nikki: We cracked the case thanks to the scent of "Super Scented Pomed," which led us straight to a scarf that didn't belong there. And boom! His buttony little feet gave him away.
+31.27	  (Read Nikki's Detective Notes: Case of the Missing Journal)
+31.28	  Four days ago: The thief arrived and observed the patrol routines.
+31.29	Three days ago:
+31.30	(1) Dawn: After confirming that Pomey had finished patrolling, the thief stole the first item. (No one noticed ￣へ￣)
+31.31	(2) Morning: The thief attended the "Dawn's First Light" event and picked up the scent of "Super Scented Pomed."
+31.32	(3) Midnight, before Pomey's patrol: The thief returned the first item (now scented). → Pomey noticed nothing unusual!
+31.33	Two days ago:
+31.34	(1) Dawn: After confirming Pomey had finished patrolling, the thief returned to steal the second item. (Multiple offenses [○｀Д´○])
+31.35	(2) Midnight: Before Pomey's patrol, the thief returned the second item (scented). A scarf was left behind! → Pomey didn't notice anything unusual in the extra blind spot!
+31.36	(3) Early morning: Chali brought a friend to visit the area. While taking photos, they captured the scarf and the still-present journal.
+31.37	One day ago:
+31.38	(1) Dawn: After confirming Pomey had finished patrolling, the thief returned again to steal Julie's journal and also took the scarf.
+31.39	(2) 9 PM: Chali swapped patrol shifts. The thief hadn't returned the journal yet, so both the scarf and the journal were missing. Chali reported the Case of the Missing Journal, but noticed nothing else unusual.
+31.40	(3) Midnight: Before Pomey's normal patrol, the thief returned Julie's journal (now scented).
+31.41	On the day of the "Case of the Scraps in the Suitcase":
+31.42	Detective Nikki arrived to investigate, found the journal, saw no scarf, and everything else appeared normal.
+31.43	  Momo: Heehee, I'm gonna keep that deduction in my archives. Once we're able to open up our agency, I'm gonna frame it and pin it on the wall!
+31.44	  Nikki: Don't forget our other cases...
+31.45	  (Return to choice selection)
+31.46	[Choice] Poisoned Dawn's First Light
+31.47	  Nikki: Someone poisoned the "Dawn's First Light" detergent... Thankfully, no one was seriously hurt, but it still threw the Estate into chaos.
+31.48	  Nikki: If only we knew more about detergent science! We'll have to wait for Jenny's lab professionals before we jump to conclusions.
+31.49	  Nikki: But one thing's crystal clear... The poisoning was definitely just a smokescreen to steal the suitcase!
+31.50	  Momo: Right! One crime to cover another!
+31.51	  Nikki: It's just like lying... Tell one, you'll need 10 more to keep your story straight. It would've been better if they hadn't planted such a bad seed to begin with...
+31.52	  Nikki: Don't forget our other cases...
+31.53	  (Return to choice selection)
+31.54	[Choice] Missing Suitcase
+31.55	  Nikki: And now, our most recent case: the missing suitcase. Why would anyone target Madame Julie's luggage? Is the suitcase thief the same Piecey who decided to murder her?
+31.56	  Nikki: This smells like a bigger conspiracy is at work, Momo. Since we hit a dead end with the fabric scraps, maybe we should work backward from the newer cases.
+31.57	  Nikki: Once the Estate calms down, we'll track down witnesses and maybe even catch the real culprit red-handed!
+31.58	  Momo: Just like we did with Tommy!
+31.59	  Nikki: Don't forget our other cases...
+31.60	  (Return to choice selection)
+31.61	(After discussing all of the cases)
+31.62	Momo: Hah... Still so many questions... and not enough answers.
+31.63	Nikki: Let's be sure to rest up first. After that, Jenny will bring us back the toxin report from the lab, and we can get back on the case.
+31.64	Nikki: We got this. With Detective Nikki and her sidekick Momo, no mystery stands a chance!
+31.65	The journal thief has just been caught, yet new cases keep emerging.
+31.66	The Dawn's First Light was poisoned, the key suitcase missing...
+31.67	What hidden conspiracy lurks within this tangled web?
+31.68	Murder on the Choo-Choo Train
+31.69	Stay tuned!

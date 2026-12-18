@@ -1,0 +1,234 @@
+{
+ "quest": "Sin in the Suitcase",
+ "propositions": [
+  {
+   "pid": "coolyn_stole_suitcase",
+   "proposition": "Coolyn herself stole Madame Julie's suitcase.",
+   "question": "Did Coolyn herself steal Madame Julie's suitcase?",
+   "negated_question": "Is it false that Coolyn herself stole Madame Julie's suitcase?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 9,
+     "first_line": 1,
+     "last_line": 3,
+     "first_text": "Liora: This looks like Threadstar's ledger..."
+    },
+    {
+     "eid": "E2",
+     "step": 13,
+     "first_line": 14,
+     "last_line": 19,
+     "first_text": "[Choice] Ripple Estate"
+    },
+    {
+     "eid": "E3",
+     "step": 14,
+     "first_line": 3,
+     "last_line": 5,
+     "first_text": "Nikki: How is everyone doing? Have all the staff inside of the Ripple Wine Cellar been evacuated to safety?"
+    },
+    {
+     "eid": "E4",
+     "step": 15,
+     "first_line": 1,
+     "last_line": 1,
+     "first_text": "Liora: So it's been you all along! Coolyn, this time you won't get away!"
+    },
+    {
+     "eid": "E5",
+     "step": 15,
+     "first_line": 7,
+     "last_line": 13,
+     "first_text": "Nikki: Coolyn, you've got nowhere left to run."
+    },
+    {
+     "eid": "E6",
+     "step": 15,
+     "first_line": 16,
+     "last_line": 19,
+     "first_text": "Nightshade Coolyn: Julie is still alive? No way..."
+    },
+    {
+     "eid": "E7",
+     "step": 18,
+     "first_line": 12,
+     "last_line": 16,
+     "first_text": "[Choice] Missing Suitcase"
+    },
+    {
+     "eid": "E8",
+     "step": 18,
+     "first_line": 27,
+     "last_line": 29,
+     "first_text": "Nikki: At least we caught Coolyn, found out she's part of Threadstar's remnants, and know she definitely has an accomplice! They're the ones who attacked Madame Julie."
+    },
+    {
+     "eid": "E9",
+     "step": 18,
+     "first_line": 39,
+     "last_line": 39,
+     "first_text": "(4) Coolyn: Together with Tommy after the poisoning, and later accompanied by Pomey. Had no opportunity to steal. (There's an accomplice!)"
+    },
+    {
+     "eid": "E10",
+     "step": 18,
+     "first_line": 43,
+     "last_line": 45,
+     "first_text": "Momo: But Coolyn didn't have any time either. That only leaves the patchy Piecey, right? But she was the one who saved Madame Julie!"
+    }
+   ],
+   "checkpoints": [
+    13,
+    15,
+    18
+   ]
+  },
+  {
+   "pid": "coolyn_poisoned_detergent",
+   "proposition": "Coolyn poisoned the Dawn's First Light detergent.",
+   "question": "Did Coolyn poison the Dawn's First Light detergent?",
+   "negated_question": "Is it false that Coolyn poisoned the Dawn's First Light detergent?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 15,
+     "first_line": 10,
+     "last_line": 13,
+     "first_text": "Liora: Finally... we've got you! Your Threadstar goons have been so cruel to the Pieceys... now, it's time for you to pay."
+    },
+    {
+     "eid": "E2",
+     "step": 18,
+     "first_line": 6,
+     "last_line": 9,
+     "first_text": "[Choice] Poisoned Dawn's First Light"
+    },
+    {
+     "eid": "E3",
+     "step": 18,
+     "first_line": 27,
+     "last_line": 29,
+     "first_text": "Nikki: At least we caught Coolyn, found out she's part of Threadstar's remnants, and know she definitely has an accomplice! They're the ones who attacked Madame Julie."
+    },
+    {
+     "eid": "E4",
+     "step": 18,
+     "first_line": 32,
+     "last_line": 33,
+     "first_text": "  (Read Nikki's Detective Notes: Case of the Poisoned Dawn's First Light and the Missing Suitcase (Revised Edition))"
+    }
+   ],
+   "checkpoints": [
+    13,
+    15,
+    18
+   ]
+  },
+  {
+   "pid": "patchy_stole_suitcase",
+   "proposition": "The patchy Piecey stole Madame Julie's suitcase.",
+   "question": "Did the patchy Piecey steal Madame Julie's suitcase?",
+   "negated_question": "Is it false that the patchy Piecey stole Madame Julie's suitcase?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 5,
+     "first_line": 5,
+     "last_line": 9,
+     "first_text": "Nikki: Now then, why did you attack Benny? Who are you?"
+    },
+    {
+     "eid": "E2",
+     "step": 6,
+     "first_line": 6,
+     "last_line": 14,
+     "first_text": "Nikki: Can you tell me what just happened? Why is that patchy Piecey chasing you again?"
+    },
+    {
+     "eid": "E3",
+     "step": 10,
+     "first_line": 8,
+     "last_line": 12,
+     "first_text": "Momo: Nikki, how did the thief know we were tracking the suitcase? They just abandoned it and ran off with the scraps."
+    },
+    {
+     "eid": "E4",
+     "step": 15,
+     "first_line": 1,
+     "last_line": 1,
+     "first_text": "Liora: So it's been you all along! Coolyn, this time you won't get away!"
+    },
+    {
+     "eid": "E5",
+     "step": 16,
+     "first_line": 7,
+     "last_line": 16,
+     "first_text": "Liora: You always make it sound so easy... What exactly happened? Who did this?"
+    },
+    {
+     "eid": "E6",
+     "step": 18,
+     "first_line": 41,
+     "last_line": 45,
+     "first_text": "(6) Mysterious Patchy Piecey: Uncertain."
+    }
+   ],
+   "checkpoints": [
+    6,
+    10,
+    15,
+    16,
+    18
+   ]
+  },
+  {
+   "pid": "threadstar_active_now",
+   "proposition": "Threadstar is still kidnapping Pieceys in the present day.",
+   "question": "Is Threadstar still kidnapping Pieceys in the present day?",
+   "negated_question": "Is it false that Threadstar is still kidnapping Pieceys in the present day?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 0,
+     "first_line": 11,
+     "last_line": 15,
+     "first_text": "Golden Tango Julie: The story of the hunt is a long one. Threadstar's been around for hundreds of years. If it hadn't been for Yarny, I wouldn't have suspected they were still active."
+    },
+    {
+     "eid": "E2",
+     "step": 0,
+     "first_line": 19,
+     "last_line": 20,
+     "first_text": "Golden Tango Julie: Threadstar's costumes are all woven with some kind of forbidden power. For centuries, Cersei's wishes have fought tirelessly against the Dark Essence. She reawakened just a few short years ago."
+    },
+    {
+     "eid": "E3",
+     "step": 5,
+     "first_line": 7,
+     "last_line": 8,
+     "first_text": "???: Chase... chase them! I... kidnapping..."
+    },
+    {
+     "eid": "E4",
+     "step": 9,
+     "first_line": 1,
+     "last_line": 12,
+     "first_text": "Liora: This looks like Threadstar's ledger..."
+    },
+    {
+     "eid": "E5",
+     "step": 9,
+     "first_line": 31,
+     "last_line": 32,
+     "first_text": "Nikki: Ah, it was Tommy! The senior columnist he mentioned, his name is Mr. Simon."
+    }
+   ],
+   "checkpoints": [
+    0,
+    5,
+    9
+   ]
+  }
+ ]
+}

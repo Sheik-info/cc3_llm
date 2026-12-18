@@ -1,0 +1,706 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) The ceaseless tide surges forth, and the grand Tide Sending Ceremony is about to begin. Are those lingering souls in the Boneyard, bound by the past, willing to accept rebirth?
+
+=== STEP 1: Dialogue > Head to Meghill's study
+1.0	Momo: Nikki, Meghill said there's a ceremony they'd like us to attend. Let's open your Pear-Pal and take a look!
+1.1	(Optional, check Meghill's Pear-Pal message)
+1.2	(Approach Meghill
+1.3	Meghill: Is this the full list of those who lost their lives during the Soul Tide anomaly? Let me see...
+1.4	Meghill: Alaire, Celine... Joseph and Linnea.
+1.5	Meghill: I remember them, those lovebirds. Before the anomaly, they even invited me to their 50th wedding anniversary.
+1.6	Meghill: Eros, and...
+1.7	Meghill: Medael.
+1.8	Nikki: We're here, Meghill. We heard that...
+1.9	Nikki: Oh, sorry... Are you okay?
+1.10	Meghill: I'm fine. It's just... I didn't get to see her. Sometimes I wonder how she wound up this way.
+1.11	Nikki: This locket is...
+1.12	Meghill: It's nothing, just an old memento.
+1.13	Meghill: Ahem, let's begin.
+1.14	Meghill: After a Soul Tide, Parksolians bid their souls farewell with the Tide Sending Ceremony. Their memories are then erased and they move toward a new life.
+1.15	Meghill: This sacred ceremony needs a Witness, who uses the Ferry Song to escort the souls toward reincarnation.
+1.16	Nikki: It sounds like this "Witness" is important to all Parksolians.
+1.17	Meghill: She is the key to the Tide Sending Ceremony. With her guidance, souls won't lose their way on the path to rebirth.
+1.18	Meghill: You brought us hope in our darkest hour... You were our unanimous choice.
+1.19	???: Take this!
+1.20	Momo: What's that noise outside? I've heard that voice before!
+
+=== STEP 2: Dialogue > Go outside and check the situation
+2.0	(Leave Meghill's study)
+2.1	Lucian: I'll take you down, even if you are a soul! Take this!
+2.2	Lucian: You brat! Show a ferryman some respect!
+2.3	Nikki: Long time no see, Lucian. What happened to you?
+2.4	Lucian: Nikki! Chief Meghill! Thank the dragon's grace. Quick! You have to help me, I'm in trouble!
+2.5	???: This scene feels strangely familiar.
+2.6	Lucian: Listen! A ton of souls are gathering near the Healing Ground... *cough*
+2.7	Lucian: Please, let me go! I messed up! I'll guide you more gently next time, I swear!
+2.8	Lucian: Phew, I'm alive again! Chief Meghill, a riot broke out near the Healing Ground. I checked and it's those "Lingering Souls" causing trouble!
+2.9	Lucian: Those souls are pretty eccentric. They refuse to reincarnate for so many reasons. Take this one right here...
+2.10	Momo: ...Just get to the point.
+2.11	Lucian: Fine! These souls are really hard to ferry. I was hoping you could send more ferrymen to help. Otherwise, the Healing Ground will be turned upside down!
+2.12	Nikki: In that case...
+2.13	Angert: Are you talking about me?
+2.14	Angert: Don't push me, "Your Excellency." I don't know how to ferry souls.
+2.15	Meghill: Although we are short-handed at the moment, I will handle this.
+2.16	Nikki: Maybe I could help? I can communicate with souls. A good chat might make it easier to ferry them!
+2.17	Lucian: That's perfect! You're a genius, Nikki! I'll wait for you at the market, then.
+2.18	Meghill: But, Nikki has already helped us so much.
+2.19	Angert: We'll repay our debts to "Your Excellency" at some point, but this is an emergency. Why not ask for help one last time?
+2.20	Nikki: Let me try. I want to help!
+2.21	Meghill: I understand. Be careful, Nikki.
+2.22	Momo: If you're not gonna help, what are you even doing here?
+2.23	Angert: I needed to talk to Meghill and got caught up in this somehow. You all get going. I should head out, too.
+2.24	Angert: Good luck ferrying, "Your Excellency"!
+
+=== STEP 3: Dialogue > Go with Lucian to the Healing Ground
+3.0	(Optional, talk to Meghill)
+3.1	Meghill: Please be careful, Nikki. I'll investigate the lingering souls as well.
+3.2	Meghill: Keep in contact with me if any emergency occurs.
+
+=== STEP 4: Dialogue > Head to the area near the Healing Ground
+4.0	Lucian: Welcome to the Ferrymen Squad, Nikki! My pro-tips are essential to ferrying these Lingering Souls!
+4.1	Nikki: Pro-tips?
+4.2	Lucian: Hehe! To start, for souls whose obsession keeps them in the Boneyard, my secret technique is... complimenting them!
+4.3	Lucian: First, try calling them Sir or Boss to build rapport with them. Then, praise them endlessly, even if they're just a Knight Stallion!
+4.4	Momo: Isn't that just... brown-nosing?
+4.5	Lucian: Not at all! Once the soul feels good from the praise, that's when you can suggest reincarnation. They'll agree without a second thought!
+4.6	Nikki: O-Okay... Thanks, Lucian. I'll try that out if I get the chance!
+4.7	(Reach the marked location)
+4.8	Veli: Swinging, passionate! There you go!
+4.9	Veli: Their music is usually bland, like a requiem for the dead. Boss would think it's really boring.
+4.10	Knut: Agreed... But, wait. Aren't WE the dead?
+4.11	Nikki: —There! Two souls causing trouble!
+4.12	Veli: For Boss!
+4.13	Knut: For the send-off!
+4.14	Veli & Knut: For—MUSIC!
+4.15	Momo: Those souls seem to be possessing the instruments. Let's look for them, Nikki! That's how we'll find the troublemakers.
+
+=== STEP 5: Dialogue > Investigate the instrument and catch the disruptive souls!
+5.0	(Optional, talk to Bess the Stringbreaker)
+5.1	Bess the Stringbreaker: Becoming one with the instrument—rock 'n' roll without even playing a note. That's my ultimate goal!
+5.2	Bess the Stringbreaker: Since I heard that music that wasn't mine... my rock 'n' roll soul has been burning ever since!
+5.3	(Optional, talk to Lucian)
+5.4	Lucian: By the dragon spirits... These annoying lingering souls are really wearing me down. My tail scales are about to fall off...
+5.5	Lucian: Nikki, you'll definitely figure something out! You can do it!
+5.6	(Optional, investigate the bone instrument or the hanging instrument)
+5.7	Momo: It doesn't look like this is the one, Nikki. Let's keep searching.
+5.8	(Investigate the Soul Ocarina)
+5.9	Veli: Quit daydreaming, Knut! Someone saw us... We've got to get out of here!
+5.10	Knut: Oh, right! Coming! Let's be careful...
+5.11	Nikki: I see you! Stop!
+
+=== STEP 6: Dialogue > Chase down the fleeing soul
+6.0	Knut: Why does it feel like someone's been chasing us this whole time?
+6.1	Veli: But we're hiding so well! How could they see us? Go, go, go!
+6.2	(Approach Veli and Knut)
+6.3	Nikki: Don't go! I have something I'd like to ask you...
+6.4	Veli: Something feels off... Hurry up. Boss is waiting.
+6.5	Knut: Uh... Veli? Do you think we're in trouble?
+6.6	Veli: Come on, dummy! How could it be us? Nobody's found...
+6.7	Nikki: I. HAVE. FOUND. YOU.
+6.8	Knut: I-Is that lady actually talking to us?
+6.9	Veli: Really? Well then, let the Great Veli hear what she has to say!
+6.10	Nikki: I'm ferryman Nikki, dear sirs. Now, explain why you're causing a ruckus at the Healing Ground, otherwise...
+6.11	Lucian: Praise them, praise them!
+6.12	Nikki: Ahem... Your entrance was really unique and ingenious. Is there some deeper meaning to this little act?
+6.13	[Choice] Keep complimenting
+6.14	  Nikki: Your performance was spectacular! Consider this ferryman amazed! So... Tell me!
+6.15	[Choice] Ask Lucian to save the day
+6.16	  Nikki: Help me, Lucian!
+6.17	  Lucian: Here! You handsome, unparalleled gentlemen, will you do me the honor of following my song towards reincarnation?
+6.18	  Momo: That's pretty direct, don't you think?
+6.19	Knut & Veli: ...Hmm?
+6.20	Heloise: Don't believe in Lucian's nonsense...
+6.21	Heloise: His tips never work. The only reason we succeeded before was because I played my Ferry Song so well.
+6.22	Lucian: No way, I don't believe it!
+6.23	Heloise: Oh, we'll see in a few minutes whether or not your tips actually worked.
+6.24	Veli: I knew I had good taste! Even the ferryman is singing my praises. Folks in the Boneyard clearly know how to appreciate my niche music.
+6.25	Knut: That's great! Boss is gonna be so happy with us!
+6.26	Nikki: Excuse me, are you... ready to stop causing trouble and enter the cycle of reincarnation?
+6.27	Veli: Ha! What are you talking about? We weren't causing trouble! We were picking out music for the Farewell Party.
+6.28	Nikki: Farewell Party? Who are you saying goodbye to?
+6.29	Knut: Boss says it's tradition. We always hold a Farewell Party for the souls before the Tide Sending Ceremony.
+6.30	Veli: Hey! Quit talking so much!
+6.31	Nikki: Who is this "Boss?"
+6.32	Knut: She's so cool! Always posing over at the cliff across from the Great Lumie Tree...
+6.33	Veli: You just told her everything, you idiot! Hello?! She's a ferryman!
+6.34	Heloise: It's fine. We already know everything we should and shouldn't know anyway.
+6.35	Nikki: I don't think they're going to tell us anything else. Heloise, I'm worried about this Boss of theirs...
+6.36	Nikki: Let's look for her. Maybe that way we can figure out the cause of the riot.
+6.37	Heloise: Stay safe, Nikki. Lucian and I will report this to Chief Meghill. Let us know if anything new develops!
+6.38	According to the clue given by Veli and Knut, Nikki and Momo arrived at where the boss of the Lingering Souls was...
+
+=== STEP 7: Dialogue > Head to the cliff opposite the Great Lumie Tree to find the boss
+7.0	(Enter the area)
+7.1	Momo: This place looks so... desolate. Nikki, do you think this "Boss" would really settle down here?
+7.2	Nikki: Important people can hide in some pretty unexpected places. Let's get closer.
+7.3	(Approach the strange soul at the marked location)
+7.4	???: Is Elva with the clan chief? She might be in trouble. Please go bring her back.
+7.5	???: As for the Farewell Party...
+7.6	???: A human girl and her furry friend... You must be the ones who saved the Boneyard.
+7.7	Nikki: You know about us?
+7.8	???: Of course. Every soul has heard about you. They say you're special since you can speak directly to us.
+7.9	???: I'm just not sure what the saviors of the Boneyard would want with me.
+7.10	Nikki: Knut and Veli started a riot near the Healing Ground. They said you were planning a "Farewell Party," Boss.
+7.11	???: ...Why did I send those boneheads?
+7.12	???: The souls call me Boss Bones... But it's odd for a human to call me that.
+7.13	[Choice] Call her Bones
+7.14	  Nikki: Why don't I just call you Bones, then?
+7.15	[Choice] Ask for Boss Bones's real name
+7.16	  Nikki: Boss Bones sounds like a pseudonym. May I have your real name?
+7.17	Bones: Names aren't important.... Now, the Farewell Party is a ritual, not a conspiracy. Knut and his friend felt it needed some music.
+7.18	Bones: Like a good student needs decent textbooks, a good party needs decent music. I hope those two haven't caused you too much trouble, Great Saviors of the Boneyard.
+7.19	Momo: We may be saviors, but hearing it feels weird coming from you...
+7.20	Nikki: Was that a... compliment? But I'm more curious about you than the party. You must be extraordinary for all these souls to follow you!
+7.21	Nikki: I'm curious, why did you stay in the Boneyard instead of reincarnating?
+7.22	Bones: Ha, that question again.
+7.23	Bones: More ferrymen have tried to ferry me than spines on a Skirt Tail. Some with Soul Ocarinas, others with flattery... Only to find that I'm the biggest spine of all.
+7.24	Bones: Hmm... You're probably the twenty-eighth ferryman who's tried to ferry me.
+7.25	Nikki: Sounds like quite the challenge.
+7.26	Bones: I can't remember my name anymore... That's why I said they aren't important.
+7.27	Bones: My memory's like a bottle that's shattered in an instant. The herbal juices evaporated right away, leaving nothing behind.
+7.28	Bones: I may not remember much, but I know why I'm still here. There's one thing I haven't finished yet.
+7.29	Nikki: Once you finish it, would you be willing to be ferried toward reincarnation?
+7.30	Bones: Yes. Think you've got what it takes? It will be harder than ferrying a hundred souls at once. If you give up now...
+7.31	Nikki: No, we can do it.
+7.32	Nikki: But if I fulfill your wish, you've got to keep your friends out of trouble!
+7.33	Bones: I've always cooperated with ferrymen. If you're sure, let's give it a try.
+7.34	Nikki: We have to find your memories first if we want to know what to do. Let's start with your home... Do you remember where you lived?
+7.35	Bones: Near Great Lumieville. Let's go.
+
+=== STEP 8: Dialogue > Go to Bones's former home and help her recover her memories
+8.0	(Approach Bones)
+8.1	Nikki: We're here.
+8.2	Momo: But this is just a shop. Did you forget where to go, Bones?
+8.3	Bones: Who knows? Maybe I'm just giving you the wrong directions.
+8.4	Momo: Hey! Are you even serious about finding your memories?
+8.5	Bones: The last twenty-seven Ferrymen said the same thing! Fine, let's go back. I told you...
+8.6	Nikki: Actually, Bones, I don't think you remembered it wrong. This may be your home.
+8.7	Nikki: Even though your words are still sharp, your whole soul seemed relaxed from the moment we got here. Your aura softened, too!
+8.8	Nikki: People can't help but loosen up in the comfort of their home. That must explain it.
+8.9	Bones: M-My aura...? It did?
+8.10	Nikki: Let's start here. It's okay if you were wrong. You can take a moment to think.
+8.11	Bones: ...You really are a strange one.
+8.12	Nikki: What?
+8.13	Bones: Nothing. This place has definitely changed. Ferrymen have brought me here before, but I can never remember a thing.
+8.14	Bones: In the end, the shopkeeper was the real winner. The Ferrymen thought I'd remember something by looking at the merchandise...
+8.15	Bones: She must recognize me by now... A flying skeleton with a passion for spices. Her eyes always light up when she sees me, like right now!
+8.16	Momo:Uh, it really seems like she knows you.
+8.17	Nikki: Let's look around. It could jog Bones's memory, even if it looks a little different.
+8.18	Momo: Makes sense! Let's get moving!
+
+=== STEP 9: Dialogue > Search for suspicious traces
+9.0	Bones: I don't think anything will be left here. If there was, it should have been discovered long ago.
+9.1	Bones: ...Wait, is there something on that wall over there?
+9.2	(Optional, talk to Bones)
+9.3	Bones: There's something on that wall. Let's take a look.
+9.4	(Approach the scratches on the wall)
+9.5	Nikki: This wall... It looks like it's been scratched really hard.
+9.6	Momo: Maybe it was a cat? Cats do love scratching walls.
+9.7	Momo: Uh... Not me, of course!
+9.8	Nikki: Those don't look like scratches made by animal claws. They look human.
+9.9	Bones: Maybe...
+9.10	Nikki: What's this?
+9.11	Momo: Did you see something, Nikki? Why can't I see it?
+9.12	Nikki: Let me try taking a photo of it with my camera.
+
+=== STEP 10: Dialogue > Try to photograph the "Soul Ball"
+10.0	(Optional, talk to Bones)
+10.1	Bones: Those scratches feel familiar. I've seen them before, haven't I? When was it...?
+
+=== STEP 11: Dialogue > Explore the unknown space
+11.0	Nikki: Where is this...? It looks a bit different from where we just were.
+11.1	(Approach the two Parksolians)
+11.2	Garde: Who am I, exactly...?
+11.3	Garde: Healer... Please, save me...
+11.4	Nikki: Is it a Soulrift flare-up? Wait! I'll find some Dragonbreath Potion to ease your symptoms!
+11.5	Nikki: How can this be? ...It's like I can't change what happens here.
+11.6	???: Lie flat. Don't hold your breath. Breathe.
+11.7	???: This is a specially made Dragonbreath Potion. It's a high dosage, so it might smell strong. Just inhale, then exhale slowly five times in a row.
+11.8	Garde: *cough* Ahem—
+11.9	Garde: That's better. I thought I was going to meet the dragon spirits just now.
+11.10	???: You still have plenty of strength. You're far from death's door. Look, you even had the energy to scratch into the wall over there.
+11.11	Garde: Thank you. Your healing techniques aren't inferior to the genius Medael's at all!
+11.12	???: Naturally.
+11.13	Nikki: That healer's voice sounds so familiar. Could she be...
+11.14	(Optional, talk to the healer)
+11.15	???: ...
+11.16	(Investigate and read Compulsory Healing Course: Soul Ocarina
+11.17	  Teaching Objective:
+11.18	Help students quickly acclimate to the Cultivarium, deepen their understanding of healing, and prove that healing studies are, without question, the most worthwhile classes among all.
+11.19	Key Focus:
+11.20	Introduce the basic use of Soul Ocarina and teach the fundamentals of healing.
+11.21	Lesson Plan:
+11.22	This course serves as an introductory course for Cultivarium freshmen. We begin with a simple icebreaker, followed by a discussion of how much everyone already knows about healing (usually nothing at all, though some are convinced otherwise). In the spirit of encouragement-based instruction, I make a point of praising the students appropriately to build up their confidence.
+11.23	Next, each student will receive a Soul Ocarina. We start with the most basic scales and rhythms, explaining how music can soothe and stabilize the soul.
+11.24	Note: Under no circumstances should students be allowed to play their ocarinas during this stage. Otherwise, it will result in an epic catastrophe: my head is going to explode from the pain.
+11.25	Once all key concepts have been explained, the students may proceed to practical exercises. To make the lesson more engaging, I recommend pairing them together and allowing them to perform melodies of their own choosing.
+11.26	Challenges:
+11.27	1. Some students are possibly tone-deaf and possess little to no sense of rhythm. Extra supervision may be required.
+11.28	2. Lessons must remain engaging at all times to prevent new students from drifting into a meditative trance.
+11.29	Nikki: Introductory Course for Cultivarium Freshmen... This looks like a lesson plan.
+11.30	Nikki: ("My head is going to explode from the pain?" That's a vivid description... This mentor with the headache is actually quite cute.)
+11.31	(Investigate the painting)
+11.32	Nikki: A painting? I feel like I've seen this place somewhere before...
+11.33	(Think about the clues)
+11.34	Nikki: (Hmm, I've gathered quite a few clues now. Let me try to organize my thoughts!)
+11.35	(Begin deduction)
+11.36	A young healer working at the Cultivarium. Although a bit eccentric, this healing mentor always prepares her lesson plans seriously. Judging from her way of speaking and the tone of her voice, this young healer is highly likely to be Bones, meaning this place could very well be a past memory.
+11.37	Based on the conversation between Garde and the healer, the decoration of this space, and the lesson plan, this appears to be a healing place, and the healer is likely a staff member of the Cultivarium. Taking that together with her manner of speaking, she's most likely Bones, the boss of the lingering souls. Since I can't interact with her directly, this place is probably not real, but rather a memory of hers.
+11.38	[Choice] Bones used to be a healing mentor at the Cultivarium. This place is a recreation of her memory.
+11.39	Bones used to be a healing mentor at the Cultivarium. This place is a recreation of her memory.
+11.40	(After completing the deduction)
+11.41	Nikki: It's like both this place and everything I'm seeing could be Bones's memories...
+11.42	Nikki: (In that case, she was probably a healing mentor at the Cultivarium at one point... I should head out and tell her about my discoveries!)
+11.43	(Obtain Illustration of Days Long Gone)
+
+=== STEP 12: Dialogue > Report the findings to Bones
+12.0	(Talk to Bones)
+12.1	Nikki: Bones, I have something to tell you about your identity.
+12.2	Nikki: I entered this strange space... and saw a healer treating the Parksolians that looked just like you
+12.3	Nikki: Based on what I found, you must have been a healing mentor at the Cultivarium.
+12.4	Bones: Ugh, so my identity is that ordinary?
+12.5	Bones: I thought my identity would be legendary, like a world-famous leader that everyone loved.
+12.6	Bones: Or a traveler with no name, a hooded shadow performing miracles in secret... Someone who swoops in just in time to save the day, only to vanish moments later, leaving nothing behind but a legendary silhouette.
+12.7	Momo: How vain can you be?! Quit daydreaming and accept your reality, Boss.
+12.8	Nikki: That sounds like a plot from a novel... But ordinary people don't become healing mentors. It's a noble profession!
+12.9	Bones: You're right. Truth be told, I don't dislike being a mentor. It even feels familiar. My friends say I know a lot about souls, like a "Soul Encyclopedia." More importantly...
+12.10	Bones: I remember treating clan members during the Soulrift flare-ups. I'm afraid what you just saw was indeed a fragment of some lost memory of mine.
+12.11	Nikki: Wonderful! To be able to feel your memories like that... Could it be some special connection between souls?
+12.12	Bones: I didn't think I'd remember a thing... Thank you, "Memory Detective."
+12.13	Bones: Don't get your hopes too high just yet. Wishful thinking can lead to disappointment.
+12.14	Nikki: And you don't be so pessimistic! Losing your memory is incredibly painful. Even if we don't succeed, I still want to try my best to help you.
+12.15	Nikki: Let's keep investigating! Maybe we can find more clues inside the Cultivarium?
+12.16	Bones: Yes! Let's go, Nikki! I declare you Miraland's first soul-serving Memory Detective!
+
+=== STEP 13: Dialogue > Head to the Cultivarium
+13.0	(Optional, talk to Bones)
+13.1	Bones: Come on, Memory Detective. What are you waiting for?
+
+=== STEP 14: Dialogue > Take a look around the Cultivarium
+14.0	Nikki: So, this is the Cultivarium... Do you remember anything, Bones?
+14.1	Bones: I think I'm piecing things together... I get the feeling I didn't like this place very much.
+14.2	Momo: Well, who actually likes being at work?! Why don't we walk to different parts of the Cultivarium and see what she remembers
+14.3	(Approach the marked location)
+14.4	Bones: Ah, the plaza... What a boring place.
+14.5	Bones: Walking through here reminds me of my colleagues' lectures... Oh, how'd they drag on! I used to close my eyes and pretend I was reflecting on their words in deep meditation.
+14.6	Nikki: I've heard speeches like that, too. Such boring content and far too long. They were almost hypnotic...
+
+=== STEP 15: Dialogue > Explore the area around the classroom
+15.0	Nikki: Huh? This place looks familiar... Right, it's the place from that painting!
+15.1	Bones: This layout... This was my classroom! Let's look around! After you, Memory Detective.
+15.2	(Optional, talk to Bones)
+15.3	Bones: You can enjoy the view from here. A perfect place for class.
+15.4	Bones: It's just after all these years, the Cultivarium still hasn't put up something to keep out the wind and rain.
+15.5	(Cutscene begins by investigating the carving)
+15.6	  (Nikki picks up the carving, brushing her fingers over the hair details.)
+15.7	  Nikki: What a unique carving. This is...
+15.8	  (Bones floats over and examines the carving carefully. Bones touches the carving and a light shines from it, raising Nikki into the air and transforming her outfit into Steps Against Order. Nikki strikes a pose to Momo's delight. As Bones looks at Nikki, a memory surfaces. A healer dressed in Steps Against Order receives the carving from her students.)
+15.9	  Students: Hello there, Mentor Astrid!
+15.10	  Students: It's for you! The best mentor in the world!
+15.11	  Astrid: Thank you, everyone. I love it.
+15.12	  (Bones returns to the present with a somber expression before shaking it off with some taps to her face. Her behaviour catches Nikki and Momo's attention.)
+15.13	(Cutscene ends)
+15.14	Bones: ...This looks just like a set of clothes I once cherished. At the graduation ceremony one year, I gave every single student a hug while wearing it.
+15.15	Bones: Someone had found out what my favorite things were and carved a wooden version of me as a farewell gift.
+15.16	Momo: I had no idea you were so popular! Hmm... If this gift meant that much to you, how did it end up lying in some corner?
+15.17	Bones: I'm not sure... But, at least I finally know who I am now. Allow me to reintroduce myself. I am Astrid, former healing mentor here at the Cultivarium.
+15.18	Nikki: I'm not used to you being so serious. I'll just stick with Bones for now.
+15.19	Nikki: It's hard for me to believe that the Bones I see standing in front of me was once a skilled, popular healing mentor!
+15.20	Bones: Ahem... Anyhow, it seems we've had a major breakthrough in finding my memories! But I still don't know what the last thing I have to finish is...
+15.21	Nikki: Don't worry! Knowing your name makes things easier. Maybe we can go ask the other mentors at the Cultivarium?
+15.22	Momo: That's right! You were so popular, Bones! There must be some colleagues who remember you. Let's go!
+
+=== STEP 16: Dialogue > Ask other mentors at the Cultivarium
+16.0	(Approach the entrance to the student dorms)
+16.1	Bones: The student dorms. The noisiest place in the Cultivarium.
+16.2	Bones: You never know what those students are giggling about. I can relate to the ones who bang their dragon horns against the wall though.
+16.3	Bones: Sometimes I wanted to do that too, especially during class.
+16.4	Momo: Nikki, I think I heard someone talking about an "Asti" over there. Doesn't that sound like "Astrid?"
+16.5	(Idle dialogue)
+16.6	Hannes: Have you heard of Asti?
+16.7	Karel: Who is that...?
+16.8	(Talk to Hannes and Karel)
+16.9	Nikki: Sorry to bother you. I was wondering if you've heard of a healing mentor named Astrid?
+16.10	Karel: Huh? No idea. I'm a soul-ferrying mentor. I'm not too familiar with anyone in the healing department.
+16.11	Hannes: Karel, how could you not know! There's only one "Astrid" in our Cultivarium!
+16.12	Karel: ...Which one?
+16.13	Hannes: "Love-Her-or-Hate-Her Asti," of course!
+16.14	Momo: Whoa, Bones! I didn't know you had a nickname like that!
+16.15	Bones: That nickname is so tacky... Besides, how could someone as gentle and approachable as me be called "love-her-or-hate-her"?
+16.16	Karel: Huh? Is someone else talking? All I see are you two... and this weird skeleton?
+16.17	Nikki: Oh, don't mind that! Anyway, we're looking for Mentor Astrid and want to learn more about her.
+16.18	Hannes: Then you've come to the right place! I'm Hannes, the know-it-all of this Cultivarium. Asti was quite the celebrity here back in the day.
+16.19	Hannes: Many students liked her. I heard she trained quite a few talents. The most outstanding healer of the last century was her student.
+16.20	Hannes: ...Plenty of people disliked her, too. Rumor has it, she was blunt with a sharp tongue. Many people didn't like dealing with her.
+16.21	Bones: I was only telling the truth!
+16.22	Nikki: "Rumor has it?" So, you've never met her?
+16.23	Hannes: She was gone before we started working here, but stories about her still circulate through the Cultivarium.
+16.24	Nikki: I see. Thank you for the information. Do you know who else we could ask?
+16.25	Karel: Mentor Sterre over there is a veteran of the Cultivarium. She teaches healing. Maybe you could ask her.
+16.26	Momo:Perfect! Come on, Nikki. Let's talk to Mentor Sterre!
+
+=== STEP 17: Dialogue > Look for Mentor Sterre
+17.0	(Optional, talk to Hannes and Karel)
+17.1	Karel: Hannes, did you hear something strange just now? Like someone arguing with you...
+17.2	Hannes: Yeah... Wait, can you really hear when someone's talking behind your back?
+17.3	Karel: Huh? That coworker left the Cultivarium ages ago. How could she hear anything?
+17.4	Hannes: Unless... that floating soul, Bones, is actually Asti?
+17.5	Hannes: Haha... I'm probably imagining things. That can't be a coincidence.
+17.6	(Idle dialogue)
+17.7	Sterre: I need more Dragonbreath Flowers...
+17.8	(Talk to Sterre)
+17.9	Sterre: The formula for making Dragonbreath Potion is quite complex. Only Asti could explain it to the students without missing a single word...
+17.10	Nikki: Excuse me, are you Mentor Sterre? We have a few things we'd like to ask you about Mentor Astrid.
+17.11	Sterre: Astrid... You mean Asti? What a coincidence. I was just thinking about her.
+17.12	Sterre: It's been ages since I've heard that name... It feels a bit nostalgic.
+17.13	Momo: Oh, it sounds like Mentor Sterre is an old acquaintance of Bones's!
+17.14	Nikki: You seem to know Mentor Astrid pretty well! We've heard there are quite a few stories about her. Could you tell us a few?
+17.15	Sterre: Well, many students had a love-hate relationship with her, but she was actually quite popular among her colleagues.
+17.16	Sterre: We clicked right away and even taught a class together. She was very serious about her work and often prepared for class late at night.
+17.17	Sterre: But that mouth of hers... Once, she scolded a student who was always sleeping in class, saying he worked so hard at staying up late that it was no wonder he couldn't learn healing.
+17.18	Bones: I'm still wondering why he couldn't wake up. Aren't you?
+17.19	Sterre: That student's face turned bright red. I bet he never dared to sleep in her class again.
+17.20	Nikki: That sounds exactly like Mentor Astrid's style. Do you know what happened to her?
+17.21	Sterre: She hasn't been at the Cultivarium in ages. It must be... at least eight years now? I recall her resignation announcement was pretty sudden. She was never heard from again after that.
+17.22	Nikki: She suddenly resigned? Do you know why?
+17.23	Sterre: She didn't tell me. All she said was that she was leaving.
+17.24	Nikki: (This could be really important! We have to find out why Mentor Astrid resigned.)
+17.25	Nikki: Is there any other way we can find out more about Mentor Astrid?
+17.26	Sterre: Perhaps the Archives have a record? All information about the Parksolians is kept there. However, personal files are private and aren't open to just anyone.
+17.27	Sterre: That is, unless you have a very good reason for the clan chief's approval. I've never tried it myself, so I'm not sure it will work.
+17.28	Nikki: The Archives... That's a great idea. Thank you, Mentor Sterre. We'll think of something!
+17.29	Nikki: (Meghill seems to be in trouble... Shall we go find him now?)
+17.30	[Choice] Let's go
+17.31	  Nikki: I'm a little bit worried. Let's go check on him.
+17.32	[Choice] Not now
+17.33	  Nikki: There are other things to do now. We'll check on him later.
+17.34	(Optional, talk to Sterre again)
+17.35	Sterre: Working with Asti felt very nostalgic. She seemed undisciplined, but she had a real gift for teaching.
+17.36	Sterre: She always knew how to deal with students. Whether they admired her or feared her, she was like a guiding star in their hearts.
+17.37	Sterre: The same goes for me. I still find myself imitating her... as if she's still here, helping me improve.
+
+=== STEP 18: Dialogue > Meet with Meghill
+18.0	(Optional, talk to Bones)
+18.1	Bones: The clan chief's study. My memories of it are not quite pleasant.
+18.2	Bones: I once waited here for a long time over some paperwork. But seeing how many files the clan chief had to deal with, I just held my tongue. You know, I was meant to offer some mild remarks about it.
+18.3	Bones: Poor clan chief. Even I couldn't bring myself to hurry along.
+18.4	(Enter Meghill's study)
+18.5	Angert: If I knew you'd be this obsessed, I wouldn't have brought this back.
+18.6	Meghill: I'm not obsessed with anything.
+18.7	Angert: You think I'd believe that, knowing you?
+18.8	Meghill: It's none of your business.
+18.9	Angert: Oh, now it's none of my business?
+18.10	Angert: Her mind was impossible to read. She'd never bare her heart to anyone. You knew that, yet...
+18.11	Momo: Hey! You've got guests!
+18.12	Angert: Ah, I didn't even have time to welcome you, "Your Excellency."
+18.13	Meghill: Sorry about all this, Nikki. We accidentally touched the Pear-Pal while chatting and didn't have time to tell you about what we found.
+18.14	Nikki: Oh! Well, as long as you're okay!
+18.15	Meghill: We found out the souls are hosting a Farewell Party where the lingering souls listen to the stories of those about to reincarnate.
+18.16	Bones: That's old news! Nikki already knows that.
+18.17	Angert: It's only been a few days and "Your Excellency" already has a sidekick? A flying skeleton... Fitting for the Boneyard.
+18.18	Angert: Not as cute as Zappy, though. How sad.
+18.19	Bones: Don't compare me to a Looptail Pika!
+18.20	Nikki: That's Astrid, the leader of the lingering souls. She's a former healing mentor from the Cultivarium, but she's since lost her memory.
+18.21	Nikki: We have a favor to ask! We'd like to see her record in the Archives to learn about her past and why she left the Cultivarium.
+18.22	Meghill: Astrid...
+18.23	Meghill: That name isn't common among the Parksolians. I only know of one person with that name: Medael's mentor.
+18.24	Nikki: Medael's mentor?!
+18.25	Bones: ...
+18.26	Meghill: I'll go with you. If I'm there, you'll be able to access some of the private files.
+18.27	Momo: I thought you just had to write an authorization letter?
+18.28	Meghill: I could, but there are some things I want to see for myself.
+18.29	Meghill: I've handled most of the ceremony arrangements. I'll leave the rest to Angert.
+18.30	Angert: Fine... Don't blame me if I mess it up.
+18.31	Meghill: Suit yourself. Let's go, Nikki.
+
+=== STEP 19: Dialogue > Go with Meghill to the Archives
+19.0	(Begin following Meghill)
+19.1	Nikki: Meghill, are the things you want to see... about Medael?
+19.2	Meghill: Yes. I want to know what she was actually thinking. She clearly wanted to save everyone... So, why did she end up like this?
+19.3	Meghill: I've tried to ignore my confusion for some time... That was until Angert found Medael's locket among the remnants of the Docilists.
+19.4	Nikki: A locket? Ah, so that was Medael's locket.
+19.5	Meghill: Yes. I'm sorry... I wasn't sure how to bring it up.
+19.6	Meghill: I remember she always cherished that locket. She said it contained "something important."
+19.7	Meghill: Now it's finally in my hands... But it's empty.
+19.8	Momo: Wait, will the records we're looking for in the Archives tell us anything about the locket?
+19.9	Meghill: I'm not sure. I remember Medael mentioning that the locket was a gift from her mentor, Astrid.
+19.10	Meghill: I have a feeling that perhaps by investigating Mentor Astrid, we can understand Medael's state of mind a bit better.
+19.11	(Approach Otali)
+19.12	Otali: Are you here for the Archives? I must tell you that according to regulations, private files aren't open to the public.
+19.13	Meghill: Pardon the intrusion, Ms. Otali. If it's alright, I'd like to apply to view some private files.
+19.14	Otali: Meghill! It's been so long. Please, come in!
+19.15	Momo: Wow! Being a clan leader really has its perks!
+19.16	Nikki: Are you two... old acquaintances?
+19.17	Meghill: Yes. Ms. Otali is an old friend of my parents. We were neighbors growing up. After my parents passed, she took care of me.
+19.18	Otali: It's been ages. You're all grown up! I still remember you riding on your sister's back, running around the settlement.
+19.19	Otali: You'd be fast asleep on her shoulder while she teased you with such a serious face.
+19.20	Meghill: Th-That was a long time ago...
+19.21	Nikki: So that's what Meghill was like as a kid. That's so cute! Do you have any other stories, Ms. Otali?
+19.22	Otali: Plenty! Meghill was so childish back then, but Medael was so mature, like a little adult!
+19.23	Bones: ...!
+19.24	Otali: She was so meticulous, but sometimes she'd play with her younger brother. She got into trouble a few times, begging me to bail her out.
+19.25	Momo: I never imagined Medael was like that as a child!
+19.26	Meghill: ...Mhm.
+19.27	Otali: It feels like ages since I last saw your sister. She came to the Archives a few years ago to look around!
+19.28	Meghill: Yes... I haven't seen her in ages either.
+19.29	Meghill: Thank you, Ms. Otali. We won't disturb you any further. The Tide Sending Ceremony is coming up. You should see it.
+19.30	Nikki: Bones, are you okay? You got so quiet...
+19.31	Bones: What could be wrong with me? Don't worry, Memory Detective. Let's focus on getting into the Archives!
+
+=== STEP 20: Dialogue > Investigate Bones's past in the Archives
+20.0	Meghill: Let's split up to look for clues and regroup afterwards.
+20.1	(Optional, talk to Otali)
+20.2	Otali: Medael was a good child. Back then, she often left only after closing time, and still cared for those afflicted by Soulrift at night... I wonder if she ever truly rested.
+20.3	Otali: Meghill was the same. Such burdens are too heavy for children of that age.
+20.4	Otali: Let's not dwell on the past. The Cultivarium archives are in the deepest section. You might find something there.
+20.5	(Optional, talk to Meghill)
+20.6	Meghill: "Miscellaneous Notes on Parksolian Public Building Repairs," "Tidefoam Beach Development Proposal..." These seem like architectural records. I should check elsewhere.
+20.7	Meghill: But there are still some unrelated files mixed in. I'll have to ask Ms. Otali to reorganize this place.
+20.8	(Optional, talk to Bones)
+20.9	Bones: "On the Anesthetic Effects of Various Soul Ocarina Materials." This sounds like a thesis...
+20.10	Bones: Even student theses are stored here? How are we supposed to find the files we need?!
+20.11	Bones: The Archives really need to sort out these academic wastes...
+20.12	(Investigate and read Casualty List of the Parksolian Disaster (Partial)
+20.13	  Name Age Identity Location
+20.14	Adeline 28 Pharmacist Healing Ground
+20.15	Aila 7 Unemployed Tidefoam Beach
+20.16	Astrid 35 Unemployed Memorial Site
+20.17	Dion 54 Soul Researcher Observatory
+20.18	Gail 19 Student Cultivarium
+20.19	Ismene 23 Observer Ferryman Guild
+20.20	Jonas 62 Arithmetician Ferryman Guild
+20.21	Christie 37 Ferryman Tidefoam Beach
+20.22	Marit 41 Shop Owner Great Lumieville
+20.23	Pascal 37 Healer Tidefoam Beach
+20.24	Petrina 13 Student Cultivarium
+20.25	Nikki: Adeline, Aila, Astrid...
+20.26	Nikki: (Astrid? So, Bones died in that disaster five years ago... That tragedy took so many lives...)
+20.27	(Obtain Casualty List)
+20.28	(Investigate and read Resignation Letter and Reply)
+20.29	  Dear Ms. Johanna,
+20.30	Due to personal reasons, I can no longer serve as a healing mentor. Regarding the subsequent teaching duties, I have already communicated with Mentor Sterre, and she will take over my courses for the next academic year.
+20.31	I am very sorry that I can no longer continue to teach here, but I will never forget anything about the Cultivarium. I have had a wonderful time here, and I once hoped to be a healing mentor here for the rest of my life. Now, it seems that was merely a beautiful wish.
+20.32	I appreciate all the help I've received in the Cultivarium; I am deeply grateful.
+20.33	Applicant: Astrid
+20.34	Dear Astrid,
+20.35	Has something happened? If you're going through a difficult time, please don't hesitate to talk to me. I'll do my absolute best to help.
+20.36	You are the star mentor of the Cultivarium, Asti. You are the one who brings joy to all your colleagues, and you are my dear friend. We don't want to lose you. Perhaps you could tell me about your plans after leaving. Whether it is traveling across Miraland or simply staying at home, whatever it is, I will support you.
+20.37	Belladonna
+20.38	Dear Ms. Belladonna,
+20.39	I am sorry, but I must leave. I will never mentor again, for as long as I live. Please approve my resignation.
+20.40	Astrid
+20.41	Nikki: Ah, it's Bones's resignation letter. "Due to personal reasons... I can no longer serve as a healing mentor." Hmm... That sounds a bit vague.
+20.42	Nikki: It sounds like Ms. Belladonna from the Cultivarium tried to convince her to stay, but Bones had made up her mind.
+20.43	Nikki: "I will never mentor again, for as long as I live..." There's got to be more to this letter than meets the eye. It sounds like she went through something terrible...
+20.44	(Obtain Resignation Application)
+
+=== STEP 21: Dialogue > Talk to Meghill
+21.0	Meghill: Nikki, I found something over here.
+21.1	Nikki: I'm coming!
+21.2	(Approach Meghill)
+21.3	Meghill: Nikki, I found some student lists. They record the students' mentors, progress, graduation status, and potential career paths.
+21.4	Meghill: The students on this list were all under Astrid's supervision, but the strange thing is...
+21.5	Meghill: Medael's name isn't here.
+21.6	Momo: How could that be?!
+21.7	Nikki: Are there any pages missing?
+21.8	Meghill: The files are carefully verified before being archived. Nothing should be missing.
+21.9	Nikki: Could the person who submitted the records have withheld some of the files?
+21.10	Momo: Or maybe someone took them?!
+21.11	Nikki: Could there be another connection between Bones and Medael that we don't know about...?
+21.12	Nikki: Just like before... Let's try taking a photo!
+
+=== STEP 22: Dialogue > Explore Bones's memory space
+22.0	Nikki: It looks like the space before... Wait, is the person over there...?
+22.1	(Approach Astrid's first memory)
+22.2	Astrid: Is it... No, not possible. Medael was clearly healthy.
+22.3	Astrid: Found it! The request list for Dragonbreath Potion! Looks like she applied...
+22.4	Astrid: ...Fourteen times?!
+22.5	Astrid: How?! She was in agony that whole time? So, what I said was... No, I've got to do something!
+22.6	(Approach Astrid's second memory)
+22.7	Astrid: There just has to be a way!
+22.8	Astrid: Maybe there's early research I haven't seen yet. Keep searching, Astrid!
+22.9	Astrid: Not here... No, not here either...
+22.10	Astrid: It's not over yet. If I can't find it, I'll do it myself!
+22.11	(Approach Astrid's third memory)
+22.12	Astrid: Are you alright? I...
+22.13	Astrid: Yeah... Even so, I destroyed Medael in the end.
+22.14	Astrid: I was the one who led her astray.
+22.15	Astrid: I can't... I don't deserve to be a mentor.
+22.16	Nikki: (Could her teachings have led Medael...? That's why she left the Cultivarium, saying she'd never mentor again.)
+22.17	Nikki: (Bones used to be a "star mentor" and everyone loved her. How did things end up like this?)
+22.18	Nikki: (There shouldn't be any more clues here. I need to find Meghill and tell him what I found.)
+22.19	(Obtain The Tangled Knot)
+
+=== STEP 23: Dialogue > Discuss with Meghill
+23.0	(Approach Meghill)
+23.1	Nikki: Meghill, Momo, I've made some new discoveries.
+23.2	Nikki told Meghill and Momo everything she saw...
+23.3	Momo: Is that even possible?
+23.4	Meghill: Medael was led to a dead end because of Mentor Astrid... Is that really the truth?
+23.5	Nikki: I don't want to believe Bones would do something like that.
+23.6	Nikki: She might be eccentric and blunt, but she's actually very sweet!
+23.7	Nikki: She calls me "Memory Detective," introduced herself so passionately, and has so many fun underlings.
+23.8	Momo: I don't want to think that about her, either... But she's the culprit in her memories.
+23.9	Nikki: Maybe we're only seeing part of her memories!
+
+=== STEP 24: Dialogue > Check the situation inside the Archives
+24.0	Nikki: Bones? Why are you...?
+24.1	Meghill: Is this... Astrid? What happened to her?
+24.2	Nikki: She's no longer in these remains. She's gone...
+24.3	Nikki: There's an open file on the ground. She must've seen it and remembered the truth.
+24.4	Nikki: Maybe she chose to flee because she couldn't accept the reality...
+24.5	Meghill: Regardless, she couldn't have gone far. We have to find her!
+24.6	Momo: Nikki, uhm...
+24.7	Meghill: Something's happened. Let's go!
+
+=== STEP 25: Dialogue > Go investigate the random event
+25.0	Momo: What happened here? Even the decorations are destroyed!
+25.1	Nikki: It must be related to Bones... Those people standing over there look like Lucian and Heloise. Let's go ask them.
+
+=== STEP 26: Dialogue > Ask everyone what happened
+26.0	(Talk to Meghill, Lucian, Heloise, Veli, and Knut)
+26.1	Lucian: Everyone, please calm down! Listen to me...
+26.2	Lucian: You're all the most wonderful, emotionally stable souls I know. Please, calm down and stop this rioting!
+26.3	Knut: Oh, okay...
+26.4	Veli: "Oh, okay" my foot! I'm worried sick over here. This ferryman only knows how to make people feel good. He doesn't know how to solve the problem!
+26.5	Heloise: ...Lucian, are you still relying on your "Pro-tips"?
+26.6	Heloise: Lead the souls to the open ground. I'll play the Soul Ocarina.
+26.7	Nikki: Lucian, Heloise, what happened here? Have you seen... a Soul fleeing from this direction?
+26.8	Heloise: Chief Meghill, Nikki! You're here! Sorry, I didn't see you through all the other souls.
+26.9	Veli: Huh? Isn't this that ferryman who spoke with us before? Ferryman, please help us!
+26.10	Nikki: Don't panic! What happened? Tell me, one at a time.
+26.11	Knut: It's Boss! She... It was like she made this big decision all of a sudden, that she was going to...
+26.12	Veli: Cancel the Farewell Party. As soon as she said that, all the souls exploded. We've been preparing for this party for so long! How could she just cancel it?!
+26.13	Meghill: Sounds like Mentor Astrid learned the truth. That explains her acting strangely.
+26.14	Veli: The truth? What truth?
+26.15	Veli: Anyway, we don't know what set Boss off. She was acting so strange, it was like she was a completely different soul.
+26.16	Knut: *sigh* ...It looks like there's no room to negotiate. Everyone got so mad that they accidentally ruined the decorations. I guess it doesn't matter now...
+26.17	Veli: How could it not matter? Boss was just acting out of anger. She's never one to give up on her goals.
+26.18	Nikki: I think she'd just be heartbroken... Anyhow, I can try to use my Dragonbone Master ability to fix those decorations.
+
+=== STEP 27: Dialogue > Use the Dragonbone Master Ability to repair the decorations
+27.0	(Optional, talk to Lucian and Heloise)
+27.1	Lucian: No way... My pro-tips didn't actually work?
+27.2	Heloise: You finally realized.
+27.3	Lucian: Heloise... You're so cold! I'm hurt, and I'm going to be alone for a while.
+27.4	Heloise: ...You still have work to do. Instead of sulking, why not think about upgrading your pro-tips?
+27.5	(Optional, talk to Knut and Veli)
+27.6	Knut: Ferryman, what you need to fix is not just a decoration!
+27.7	Veli: It's our hearts. You know, the ones Boss Bones broke so badly!
+27.8	Veli: Anyway, everything's in your hands now, ferryman!
+27.9	(Optional, talk to Meghill)
+27.10	Meghill: Nikki, don't worry about us. I'll take care of calming these angry souls.
+27.11	Meghill: Once this is over, we'll go find Bones together.
+27.12	(Optional, pick up the wrong dragon bone)
+27.13	Momo: Nikki, this doesn't look like the dragon bone Veli and the others are looking for.
+27.14	(After placing the dragon bone back in the correct spot)
+27.15	Veli: Wow! You're the most skilled ferryman I've ever met!
+27.16	Nikki: It's nothing. Oh, I have a question for you and Knut.
+27.17	Knut: Ask away!
+27.18	Nikki: Besides telling you the party was canceled, did your boss say anything else?
+27.19	Veli: She was muttering something about a "disaster"? I thought I misheard her at first. Nothing bad's happening...
+27.20	Nikki: Did she remember dying in the disaster after reading those files?
+27.21	Meghill: Or maybe she was connected to the disaster itself...
+27.22	Veli: We're not sure. I've got a bad feeling about this, Knut.
+27.23	Knut: Me, too... We don't know what happened to Boss Bones, but Veli and I really hope you can help her.
+27.24	Knut: She's not a bad person! She's our friend. Everyone wants her to get better and be the boss we know again.
+27.25	Nikki: I hope so, too. That's why I want to find her, but I don't know where she went.
+27.26	Veli: I think Boss was headed that way. If you float over there, you should reach the Memorial Site.
+27.27	Nikki: The Memorial Site. Got it. Let's go, Meghill!
+27.28	Heloise and Lucian came running from nearby in a hurry...
+27.29	Lucian: Chief Meghill, we have a problem! After knowing that the Farewell Party is canceled, many long-term residents are in a bad mood, and it's hard for us to calm them down in such a short time. We need your help!
+27.30	Momo: Look at all those angry souls! Being a clan chief is tough!
+27.31	Meghill: I'll be there, for the sake of the ceremony.
+27.32	Meghill: Sorry, Nikki. As much as I want to continue investigating, I'm afraid I can't come...
+27.33	Nikki: Leave it to me. I'll uncover the truth. Bones, Medael, the disaster... All our questions will be answered!
+27.34	Meghill: The Memorial Site isn't far off. Please be extra careful. As soon as things are settled here, I'll come and meet you!
+
+=== STEP 28: Dialogue > Go to the Memorial Site to find Bones
+28.0	(Optional, talk to Meghill, Veli, and Knut)
+28.1	Meghill: Excuse me, souls. What are your grievances?
+28.2	Veli: You're the clan chief, right? Then you must already know our grievances. Aren't clan chiefs supposed to know everything?
+28.3	Knut: Yeah! Exactly! Chief Meghill definitely knows we just want to hold a Farewell Party!
+28.4	Veli: Knut, you... *sigh*!
+28.5	(Approach the Memorial Site)
+28.6	Momo: This is the Memorial Site, Nikki. If Bones is really here, we might find traces of her.
+28.7	(Approach Bones)
+28.8	???: It's all over...
+28.9	Nikki: Bones, is that you?
+28.10	Nikki: Why are you here all by yourself? Momo and I have been looking everywhere for you.
+28.11	Nikki: Your underlings, too. Everyone is worried. They say you were never like this.
+28.12	Bones: I was never like... what? Great Savior, you've only spent a little time with me. How well do you think you know me?
+28.13	Bones: Those souls... The person they know is the one who lost her memory. They know nothing of my life. How well do they know me?
+28.14	Momo: Hey! We're just trying to help. What's with that tone?
+28.15	Bones: I'm just telling the truth. Leave this place. I'm not worth your trouble.
+28.16	Nikki: I think you are, and I don't think the truth is exactly what you think it is.
+28.17	Bones: The truth is exactly this. I remember everything now. I said such horrible things back then... I led Medael astray.
+28.18	Bones: So many people suffered... Because I drove Medael to make that irreversible decision. It's my fault.
+28.19	Nikki: You mean... the disaster from five years ago?
+28.20	Bones: I don't deserve to be buried alongside the victims of that disaster. Just think... How would you feel being buried next to your enemy?
+28.21	Nikki: But...
+28.22	Bones: No "buts!" I'm the coward who ran away from everything. I don't deserve to be a mentor, let alone stay in the Boneyard.
+28.23	Bones: Ugh...!
+28.24	Bones: Go. Don't come looking for me again...
+28.25	"...I don't want to remember that day."
+28.26	"Ever since then, dreams have turned into the cruelest nightmares. They cling to me relentlessly, leaving no space for me to escape."
+
+=== STEP 29: Dialogue > Explore Bones's memories
+29.0	Nikki: The atmosphere is so heavy... What happened here?
+29.1	(Reach the first marked location)
+29.2	Suffering Parksolian: Don't leave me! Please, wake up...
+29.3	(Reach the second marked location)
+29.4	Panicked Parksolian: What happened? Why are so many people collapsed on the ground?
+29.5	Fleeing Parksolian: I've never seen so many Esselings here! This must be the disaster!
+29.6	Fleeing Parksolian: Get out of here! If you're too late, you'll...
+29.7	(Encounter the third group of Esselings)
+29.8	Nikki: Esselings? How can there be so many here...?
+29.9	(Come into view of Meghill and Angert)
+29.10	Nikki: Those figures over there... They look a bit like Angert and Meghill.
+29.11	(Approach Meghill and Angert)
+29.12	Angert: So many Esselings, so many people afflicted by Soulfall... How did this happen...?
+29.13	Meghill: There's no time to think about that right now. We have to go save them.
+29.14	Angert: Have you seen Grandmother? I can't find her anywhere...
+29.15	Meghill: Grandmother will be fine... I'm sure of it.
+29.16	Nikki: This is what it must have been like five years ago.
+29.17	(Come into view of Medael and Astrid)
+29.18	Nikki: Medael... I'd know that figure anywhere! Wait... Who's that standing across from her?
+29.19	(Approach Medael and Astrid)
+29.20	Medael: Finally, my people will experience a true rebirth!
+29.21	Medael: Let us step toward a brand-new cycle. Let every Parksolian be reborn in this land with new hope and complete souls.
+29.22	Medael: Let those souls tampered with by the dragons perish along with the cycle...
+29.23	Nikki: (Was the disaster from five years ago Medael's plan?)
+29.24	Nikki: (And what about Bones? Why is she here? Was she really Medael's accomplice?)
+29.25	Do you like this ending, Mentor Astrid?
+29.26	Soon, the Parksolians will be rid of the shackles imposed upon us by our god. We shall be free!
+29.27	If we can't remove the shackles, it's better to destroy them through death. That's what you taught me, Mentor.
+29.28	Nikki: What on earth are you two talking about?! Bones, you...
+29.29	Medael: Hmph. Seeking your own demise.
+29.30	Momo: Nikki... Nikki!
+29.31	Momo: Thank goodness, you're back!
+29.32	Nikki: I saw a few more memories just now. Wait, where did Bones go?
+29.33	Momo: She curled into a ball all of a sudden and floated away! I wanted to chase her, but she was too fast!
+29.34	Momo: By the time I got back, you were still standing in the same spot.
+29.35	Nikki: I saw the disaster in Bones's memories... And then I learned...
+29.36	Nikki: Medael was behind the disaster. She's the only reason so many fell into Soulfall!
+29.37	Momo: What?! The disaster five years ago wasn't a natural disaster?
+29.38	Nikki: Bones was standing with her... Medael said that the disaster was all thanks to Bones's teaching.
+29.39	Momo: How could this be...? Nikki, do you... still trust Bones?
+29.40	[Choice] Trust her
+29.41	  Nikki: I still trust her.
+29.42	  Momo: But Medael said Bones guided her to plan the entire disaster...
+29.43	  Nikki: If Bones were truly a villain, she wouldn't feel this much guilt or collapse in despair.
+29.44	  Nikki: I want to find out what happened between her and Medael. Maybe there's been a misunderstanding.
+29.45	[Choice] Have doubts
+29.46	  Nikki: I don't want to doubt her, but Bones did call herself a "sinner"... which lines up with Medael's claims.
+29.47	  Nikki: Plus, she was standing with Medael when the disaster happened.
+29.48	  Momo: *sigh* ...I don't think we can fully trust her right now.
+29.49	  Nikki: But what exactly happened between them? I feel like it isn't that simple.
+29.50	Nikki: Either way, I have to find her.
+29.51	Momo: But where? We have no idea where she went.
+29.52	Nikki: ...The cavern.
+29.53	Momo: The cavern?
+29.54	Nikki: I saw Medael walking into a cavern at the end of that memory. Maybe something's hidden there.
+29.55	Momo: If they were partners, Bones might be hiding there! That cavern could be their secret base.
+29.56	Nikki: That makes sense. Let's head out!
+29.57	(Obtain The Unfinished Wish)

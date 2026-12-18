@@ -1,0 +1,117 @@
+{
+ "quest": "Who Took My Blings?",
+ "propositions": [
+  {
+   "pid": "skymo_is_the_scammer",
+   "proposition": "Skymo is the scammer who posed as the Saintess to collect Blings.",
+   "question": "Is Skymo the scammer who posed as the Saintess to collect Blings?",
+   "negated_question": "Is it false that Skymo is the scammer who posed as the Saintess to collect Blings?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 4,
+     "first_line": 3,
+     "last_line": 12,
+     "first_text": "(Investigate the papers)"
+    },
+    {
+     "eid": "E2",
+     "step": 4,
+     "first_line": 33,
+     "last_line": 35,
+     "first_text": "Photo-Loving Adventurer: This person definitely looks shady."
+    },
+    {
+     "eid": "E3",
+     "step": 4,
+     "first_line": 66,
+     "last_line": 73,
+     "first_text": "Stubborn Grannyshroom: Good! Don't let that good-for-nothing get off so easily! Ahem... Your Excellency, if I may, even an old Shroomling like me can be of help."
+    },
+    {
+     "eid": "E4",
+     "step": 5,
+     "first_line": 7,
+     "last_line": 15,
+     "first_text": "Nikki: Shimmering Blings..."
+    },
+    {
+     "eid": "E5",
+     "step": 6,
+     "first_line": 5,
+     "last_line": 7,
+     "first_text": "Nikki: Talk. What have you been up to on Shell Island? How many Shroomlings have you scammed out of their Blings?"
+    },
+    {
+     "eid": "E6",
+     "step": 6,
+     "first_line": 14,
+     "last_line": 33,
+     "first_text": "Nikki: Just arrived? That's funny, because a photographer snapped you lurking around Shell Island days ago. That doesn't exactly line up with what you just told us, does it?"
+    },
+    {
+     "eid": "E7",
+     "step": 6,
+     "first_line": 34,
+     "last_line": 36,
+     "first_text": "Left speechless by Nikki's interrogation, the scammer had nothing left to say. Before long, the Shroomlings who had been scammed, along with Raltett, Chiagaga, and Chagaga, arrived on the scene."
+    }
+   ],
+   "checkpoints": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "pid": "scammer_is_on_shell_island",
+   "proposition": "The fake Saintess is somewhere around Shell Island.",
+   "question": "Is the fake Saintess somewhere around Shell Island?",
+   "negated_question": "Is it false that the fake Saintess is somewhere around Shell Island?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 3,
+     "first_line": 43,
+     "last_line": 46,
+     "first_text": "Nikki: Listen to me, don't lose hope yet! We'll figure out a way to get those Blings back. Now think... did any of you ever see this scammer around? Is there anything you can remember about what they look like?"
+    },
+    {
+     "eid": "E2",
+     "step": 4,
+     "first_line": 3,
+     "last_line": 6,
+     "first_text": "(Investigate the papers)"
+    },
+    {
+     "eid": "E3",
+     "step": 4,
+     "first_line": 33,
+     "last_line": 35,
+     "first_text": "Photo-Loving Adventurer: This person definitely looks shady."
+    },
+    {
+     "eid": "E4",
+     "step": 4,
+     "first_line": 67,
+     "last_line": 69,
+     "first_text": "Stubborn Grannyshroom: The Saintess's envoy... No, that scammer! He actually messaged me on my Pear-Pal by the name of Skymo."
+    },
+    {
+     "eid": "E5",
+     "step": 5,
+     "first_line": 7,
+     "last_line": 12,
+     "first_text": "Nikki: Shimmering Blings..."
+    }
+   ],
+   "checkpoints": [
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ ]
+}

@@ -1,0 +1,540 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) The journal thief has just been caught, yet new cases keep emerging. The Dawn's First Light was poisoned, the important suitcase missing... what hidden conspiracy lurks within this tangled web?
+
+=== STEP 1: Dialogue > Go to the "Dawn's First Light" preparation area to gather information
+1.0	Momo: Hey... Ripple Estate sounds so lively again. Nikki, do you think the Pieceys are starting to wake up?
+1.1	Momo: We should head to the Dawn's First Light prep area and ask around there. We need to find out exactly what happened that morning!
+1.2	(Approach Alan)
+1.3	Shower Cap Alan: Who would do this to the Silvergale wreath?! This isn't just a stain on the world of detergent, it is a disgrace to the entire Abandoned District!
+1.4	Nikki: Hold on, slow down, Alan! Why are you so fired up?
+1.5	Momo: Careful, buddy! You're so puffed up, you might float away!
+1.6	Shower Cap Alan: Ah! Uh... Miss Nikki and Mr. Momo! I... I didn't expect you to catch me in such a... ruffled state...
+1.7	Shower Cap Alan: Urgh, this is infuriating! Someone really messed up the crates. Give me a break! Who in their right mind leaves Silvergale wreaths lying around? Everyone in the Abandoned District knows those are sacred!
+1.8	Shower Cap Alan: Back in the day, if I so much as bumped into one, I'd have to recite three of the Silvergale's verses by heart on the spot!
+1.9	Nikki: Calm down, Alan. Just tell us where the crates go. We'll help you sort them out.
+1.10	Shower Cap Alan: Really? Oh, over by the Silvergale... Thank you both very much!
+1.11	Shower Cap Alan: Someone must have switched the detergent crates with the Silvergale wreath crates. I just finished sorting the detergents. Oh! But those other crates still need to be moved.
+1.12	Shower Cap Alan: Would you mind moving these crates back and saving me from this massive heartache?
+
+=== STEP 2: Dialogue > Help restore the preparation area, moving the boxes back to Shower Cap Alan
+2.0	(Talk to Alan, optional)
+2.1	Shower Cap Alan: Miss Nikki, help me move these crates over there and save me from this frustration! Please!
+
+=== STEP 3: Dialogue > Talk with Shower Cap Alan
+3.0	(After moving the boxes back)
+3.1	Shower Cap Alan: Yes, perfect! Thank you so much, Nikki. You're the strongest, smartest, most stylish person this side of the Estate!
+3.2	Nikki: You're all too kind...
+3.3	Nikki: Wait... Alan! Actually, I need to ask you something. The poisoned Dawn's First Light detergent... Did Jenny's team find anything?
+3.4	Shower Cap Alan: Yikes! I almost forgot! That's on me... I got so fired up, my bag nearly popped.
+3.5	Shower Cap Alan: But, yes. It turns out the saboteur mixed up "Super Duper Pomed," "One Breath Bliss," and "One Wash Fresh." It was a total disaster.
+3.6	Momo: Woah, woah woah! Whenever we start talking formulas, my head starts spinning. "Super Duper Pomed..." Wasn't Pomey talking about that stuff?
+3.7	Shower Cap Alan: Here, I just finished updating the usage chart. Take a look. It should make more sense.
+3.8	Shower Cap Alan: Ahem... The colors are just for identification, not the actual detergent color. Don't sue me, alright?!
+3.9	  (Read The "Super Duper Pomed" Formula)
+3.10	  Red = "Super Duper Pomed" (latest product); Yellow = "One Breath Bliss" (common fragrant detergent); Blue = "One Wash Fresh" (common cleaning detergent)
+3.11	Super Duper Pomed + One Breath Bliss = Super Scented Pomed = Long-lasting scent, hard to mask
+3.12	Super Duper Pomed + One Wash Fresh = Super Clean Pomed = Fabric fades or even wears through
+3.13	Super Duper Pomed + One Breath Bliss + One Wash Fresh = Totally Not Pomed! = None of the above side effects, but causes poisoning and hallucinations
+3.14	Shower Cap Alan: The red label means that it's "Super Duper Pomed." You have heard of that stuff, right? It doesn't have any scent of its own, but it's able to supercharge other detergents.
+3.15	Shower Cap Alan: The yellow one there is called "One Breath Bliss," which can be used to make "Super Scented Pomed." It's not a dangerous detergent... the smell is just impossible to cover up.
+3.16	Nikki: We've definitely seen that one...
+3.17	Shower Cap Alan: Oh, and the blue one? That one's "One Wash Fresh." It's used to make "Super Clean Pomed." It can fade fabrics and wear them out if it's used too much.
+3.18	Shower Cap Alan: Now, if you blend all three together? You get a cocktail that doesn't clean, doesn't freshen... just wrecks Pieceys!
+3.19	Momo: It, uh... causes severe hallucinations, so it's called "Totally Not Pomed."
+3.20	Shower Cap Alan: Yep. I just checked the inventory, and several bottles of "Super Duper Pomed" were emptied out, and the amount missing matches the dose used.
+3.21	Nikki: They used what was already here, nothing from the outside. Catching this culprit just got even harder.
+3.22	Shower Cap Alan: Tell me about it. At first, I just figured that some brand-new, barely-trained worker had just messed up the crates. But I looked into it and the shift logs were clean. That's when I realized... someone did this on purpose.
+3.23	Shower Cap Alan: The thing is, we've warned people not to mix the three. Loudly. Repeatedly. Who overheard us and chose to poison people? We still don't know...
+3.24	Nikki: Wait! The work log wasn't messed up by the workers... Oh... I just realized! One more thing's out of place.
+3.25	[Choice] A silk scarf tossed around
+3.26	  Nikki: It's the scarf from the Savoring Garden!
+3.27	  Momo: Nikki, did you mix up the two cases? That was from the last one! We're investigating the "Case of the Missing Suitcase," not the "Case of the Missing Journal" anymore.
+3.28	  Nikki: Ah, sorry, let's try again...
+3.29	  [Choice] A silk scarf tossed around
+3.30	  [Choice] Misplaced crates
+3.31	[Choice] Misplaced crates
+3.32	Nikki: It's the crates! Alan, do we have work log records for the crates being put back in place?
+3.33	Shower Cap Alan: No, we don't. But even the clumsiest Piecey wouldn't misplace the Silvergale wreath. It's a long-standing tradition in the Abandoned District, even Pieceys who don't work at Ripple Estate still show respect for the Silvergale!
+3.34	Nikki: Right, unless... it's an outsider.
+3.35	Momo: Oh! You mean that only a Piecey who doesn't believe in the Silvergale wouldn't have noticed the wreath was totally misplaced?
+3.36	Nikki: Exactly. If that's true, then the one who tampered with the batch is more likely a guest from Cicia.
+3.37	Shower Cap Alan: Wait, those guys? They are so annoying! I heard that only four guests arrived here from Cicia, so do we have to check them one by one?
+3.38	Suddenly, Pomey appeared, gasping for breath...
+3.39	Sugar-Rag Pomey: Nikki! There's been a development! I think you should know...
+3.40	Momo: Hey, this feels pretty familiar...
+3.41	Sugar-Rag Pomey: Coolyn and I found a new guest unconscious in the raw material fermentation zone. He told us that he had run into a suspicious Piecey!
+3.42	(Obtain The "Super Duper Pomed" Formula)
+
+=== STEP 4: Dialogue > Ask Pomey what happened
+4.0	(Talk to Alan, optional)
+4.1	Shower Cap Alan: Outsiders are such a nuisance! They scattered our precious Silvergale wreaths everywhere, and even poisoned our detergents...
+4.2	Shower Cap Alan: The most reliable, most capable, and most stylish Miss Nikki! Thank you for your help. Go check with Pomey, quickly! What a mess of a day!
+4.3	(Talk to Pomey)
+4.4	Nikki: Pomey! What happened here?
+4.5	Sugar-Rag Pomey: A guest was just attacked! They were knocked out near a big wooden barrel by the raw material fermentation zone.
+4.6	Sugar-Rag Pomey: On the day the Dawn's First Light detergent was poisoned, even after everyone slowly started to recover, Coolyn was still a bit dizzy, but she insisted on doing the nightly tour as usual.
+4.7	Sugar-Rag Pomey: She asked if I could accompany her. I was worried about her, so I agreed to go along. When we got near that area late at night, she suddenly asked, "Do your employees always come here to rest?"
+4.8	Sugar-Rag Pomey: It was only then that I finally saw what was peeking out from the edge of the barrel, a button foot and a white glove!
+4.9	Sugar-Rag Pomey: I leaned in closer, that's no lazy employee, I thought... that's definitely a knocked-out Piecey!
+4.10	Nikki: Good thing you passed by in time! How is the Piecey that was attacked? Where are they now?
+4.11	Sugar-Rag Pomey: We took him to get patched up. Coolyn often takes care of guests who pass out in the bar, so I left the injured piecey in her care and rushed to find you!
+4.12	Sugar-Rag Pomey: He's woken up now and he said he's a talent scout from Cicia. He's probably the kind who hunts for big stars like Madame Julie.
+4.13	Sugar-Rag Pomey: Ugh, all these poisonings and attacks... this is such a headache... Detective Nikki, only you and your sharp deductions can catch the culprit. Please, we're counting on you!
+4.14	Nikki: Don't worry, we won't let you down, Pomey! Could you take us to see this new guest?
+
+=== STEP 5: Dialogue > Follow Pomey to where Coolyn is
+5.0	Sugar-Rag Pomey: The guest is also from Cicia. He arrived just before dawn yesterday, but he got lost while looking for a staff member to register.
+5.1	Sugar-Rag Pomey: He said he only remembered asking for directions from a Piecey covered in patches, then all of a sudden he just blacked out...
+
+=== STEP 6: Dialogue > Ask Coolyn and Benny about the situation
+6.0	(Approach Coolyn and Benny)
+6.1	Scarface Benny: Ughhh, that was brutal.
+6.2	Nightshade Coolyn: Is it really that painful?
+6.3	Scarface Benny: This is unbearable.
+6.4	Scarface Benny: The gaps in the fabric were packed with dirt, and each of the threads reeked of dust. I was able to wash my hands, but I just touched my portable detergent bottle...
+6.5	Nightshade Coolyn: It's just dirt... it won't kill you.
+6.6	Momo: If you still have the energy to worry about washing your hands, I'd say you're recovering well!
+6.7	Sugar-Rag Pomey: Benny, this is Nikki, and her little yellow friend down there is Momo. They're very trustworthy! Whatever happened, you can tell them!
+6.8	Nikki: Hi, Benny. Don't worry, we'll catch the attacker for you. How are you feeling?
+6.9	Nikki: Wait... are those?
+6.10	Scarface Benny: They're old wounds.
+6.11	Sugar-Rag Pomey: When I pulled him out of the barrel, his threads were standing on end from fright! That gash was so massive I figured another Piecey had... Ugh...
+6.12	Sugar-Rag Pomey: Ugh... Fortunately, another Piecey just knocked into him pretty hard. No major injuries. He was out for a long time, but thanks to the Ripple Estate's stitching skills, he's fine now!
+6.13	Nikki: I'm glad it wasn't serious! Benny, what do you remember from the attack?
+6.14	Scarface Benny: How can I forget that?
+6.15	Scarface Benny: I arrived in the Abandoned District just past midnight and missed the Choo-Choo Train. But I'd visited long ago, so I knew I could float from Golden Fields straight to Ripple Estate.
+6.16	Scarface Benny: I was doing that... but then I lost my way.
+6.17	Scarface Benny: *cough* It had been a very long time, and the Stonetrees had changed so much. After I wandered around for what seemed like forever, I finally spotted a Piecey and went to ask for directions.
+6.18	Nikki: Did you see their face clearly?
+6.19	Scarface Benny: Just one glance was enough. They wore a dark green hat, had a pocket watch, and most terrifying of all... they were covered in irregular patches.
+6.20	Scarface Benny: When they noticed me, they charged straight at me. Next thing I knew, I woke up here.
+6.21	Sugar-Rag Pomey: The day Benny mentioned was exactly the same day as when the Dawn's First Light detergent was poisoned!
+6.22	Nightshade Coolyn: Right! While on my usual rounds that night, I saw a button foot and a glove sticking out of a barrel. That must've been him..
+6.23	Momo: Uh... you really like midnight strolls, don't you? Why didn't you report what you saw?
+6.24	Nightshade Coolyn: I figured it was just a Ripple Estate Piecey taking a nap. Running a detergent bar, I see guests lying around all the time. I don't have the luxury to fuss over each and every one. Who could have known they'd been unconscious there all day?
+6.25	Nikki: That makes the mysterious patchy Piecey look like a pretty suspicious character! Coolyn, Pomey...have you seen this Piecey around?
+6.26	Nightshade Coolyn: Of course not. A Piecey "covered in patches"? That only really happens in Cicia's Ghost Stories!
+6.27	Sugar-Rag Pomey: I've been patrolling lately. I haven't seen any Piecey that scary.
+6.28	Sugar-Rag Pomey: But I did ask Windy. She confirmed to me that Benny had arrived in the Abandoned District that evening. She also informed me that, later on, she saw a strange-looking Piecey dart past! She couldn't stop them!
+6.29	Nikki: A new attack, a new suspect... Looks like we've got another mystery to solve.
+6.30	Nikki: Let's check out the place where Benny was attacked. We might find some clues pointing to that "patchy Piecey."
+6.31	Nikki: Let's also check the scene of the missing suitcase. The Pieceys should be up by now, we can ask them what they saw.
+6.32	Momo: Detective Nikki, where would you like to start? I'll stick close behind and be your trusty assistant!
+6.33	Momo: Benny's attack scene and the missing suitcase scene are both worth checking. Detective Nikki, pick one, and we'll head out right away!
+6.34	[Choice] The scene where Benny was attacked
+6.35	  Nikki: Maybe we should first check where Mr. Benny was attacked... that sudden appearance of the "patchy Piecey" really has me curious.
+6.36	[Choice] The suitcase theft scene
+6.37	  Nikki: Everyone should be clear-headed by now. Let's ask around, maybe we'll find some key clues and finally catch the suitcase thief!
+6.38	  Nikki: Let's first go check the scene where the suitcase was stolen!
+6.39	(Talk to Benny, Coolyn, and Pomey, optional)
+6.40	Sugar-Rag Pomey: One problem after another, trouble upon trouble! Mr. Benny, do you have any new information for us?
+6.41	Scarface Benny: I've told you all I know. My button is filthy, and my top aches... I need rest.
+6.42	Nightshade Coolyn: So dramatic.
+
+=== STEP 7: Dialogue > Investigate Benny's attack > Go to the scene where Benny was attacked
+7.0	(Approach the marked spot)
+7.1	Nikki: This place is far from the Ripple Estate's main boulevard. Seems like Benny really did get lost.
+7.2	Momo: But why would that "Patchy Piecey" come all the way here? The more I think about it, the more suspicious it seems. Nikki, I think we should look around some more!
+
+=== STEP 8: Dialogue > Investigate Benny's attack > Investigate the scene where Benny was attacked
+8.0	(Investigate the wood chips)
+8.1	Nikki: Look at these wood chips... they look like they fell here recently, and there are a bunch of loose threads caught on them.
+8.2	Momo: Huh...it seems like a Piecey crashed into that cracked barrel over there, and they knocked off the rotten planks in the process!
+8.3	Momo: Nikki, let's check the ground nearby for more wood chips!
+8.4	(Obtain Wood Chips)
+8.5	(Investigate the scissors)
+8.6	Nikki: A pair of scissors... the attacker must have dropped these.
+8.7	Momo: Scissors, torn fabric, a patched-up Piecey... ugh, just picturing it is giving me goosebumps! Thank goodness Benny was only knocked out...
+8.8	(Obtain Scissors)
+8.9	(Investigate and read Benny's Journal Page (Damaged))
+8.10	  █/█
+8.11	6:30 – Get up, wash up
+8.12	10:00 – Gallery: Piecey Costume Design Exhibition (reservation confirmed)
+8.13	14:00 – Home: Take a bath
+8.14	15:00 – Station: Meet contact, hand over candidate list
+8.15	16:00 – Home: Take a bath
+8.16	21:00 – Triple-Clean Detergent Bar: Search for target
+8.17	(Travel time approx. 2h40m—read the script "A Kingdom for a Costume" on the way)
+8.18	█/█
+8.19	6:30 – Get up, wash up
+8.20	7:00 – Plaza: Open stage show
+8.21	11:00 – Home: Take a bath
+8.22	12:00 – Commercial Street: Attend opening event as guest/supporter
+8.23	17:00 – Home: Take a bath
+8.24	22:00 – Nightshade Lounge: Settle monthly bill
+8.25	(Travel time approx. 1h15m—organize notes on the new batch of candidates on the way.)
+8.26	Momo: Whoa, such a packed schedule! A Piecey this good at managing time is bound to succeed at anything.
+8.27	Nikki: But, Momo... don't you think there's something odd about this schedule?
+8.28	Momo: Oh yeah! Benny is taking baths way too often! He's gonna scrub his fabric thin.
+8.29	Nikki: Right? Last time I saw him, he was cleaning himself too. He's always carrying detergent.
+8.30	Nikki: But what really catches my attention is that Benny keeps scouting for new talent, yet never schedules meetings with companies or makes time to give them the resources.
+8.31	Momo: So, then... could it be that he doesn't have a single signed artist?
+8.32	Nikki: I think so too. Benny's career seems not to be going very well...
+8.33	(Obtain Benny's Journal Page)
+8.34	(Investigate and read FERMENTATION ZONE NOTICE (ATTENTION))
+8.35	  Location: This area is the Ripple Estate Fermentation Zone.
+8.36	Daily Operations:
+8.37	Every day at noon, place the fresh ingredients scheduled for fermentation.
+8.38	After 3:00 a.m., this area will have the noticeable aroma of that day's stored ingredients.
+8.39	Important Notice:
+8.40	If, after 3:00 a.m., no aroma is detected, it means that day's fermentation process has gone completely wrong!
+8.41	Immediately report this to Jenny! (or any Ripple Estate staff Piecey you can reach)
+8.42	Thank you for your attention and cooperation!
+8.43	Daily Inspector Signature:
+8.44	...
+8.45	Nikki: The materials in the fermentation zone have been normal lately, and Alan's analysis confirms it. So, the Dawn's First Light incident likely didn't start here...
+8.46	(Obtain Fermentation Zone Notice About the Smell)
+8.47	(Investigate the wooden stick)
+8.48	Nikki: Hey! Looks like the culprit used this wooden stick to knock him out. Let's hang onto it.
+8.49	(Obtain Wooden Stick)
+
+=== STEP 9: Dialogue > Investigate Benny's attack > Track the mysterious patchy Piecey
+9.0	Momo: Poor Benny. His career's a mess, he came all the way to the Ripple Estate Soiree seeking opportunity, and then while just asking for directions, he almost lost his life to a suspicious Piecey!
+9.1	Nikki: Luckily he's safe, and we've got more leads now. Momo, we should follow that trail of wood chips up ahead.
+9.2	Nikki: Maybe someone else spotted the same Patchy Piecey!
+9.3	(Approach the wood chips)
+9.4	Nikki: Benny reported that he had no external injuries, and the trail of wood chips leads away from the main boulevard...
+9.5	Nikki: Which means these wood chips weren't from the attack on Benny. They were left behind by the Patchy Piecey as they escaped!
+9.6	(Approach the marked location)
+9.7	???: (Humming...)
+9.8	Momo: Ah! Who is that?!
+9.9	???: Mommy sing something else... "Looking for scraps of cloth! What a lovely piece I found..." Oh, there, there, don't cry, little one...
+9.10	Nikki: Who's crying?
+9.11	???: N-no, don't! Help! Help me, mommy! Save me!!!
+9.12	Momo: Wh-what the heck are you?! Quit your creeping around... You better watch out for my claws!
+9.13	Nikki: What is happening?
+9.14	???: Haha! So, this is the "work" you're talking about? No, no, it's alright! Those are plenty of Blings, trust me!
+9.15	Nikki: Were you the one who attacked Benny? Are you working for someone?
+9.16	???: Threadstar!
+9.17	???: Chase... chase! No, don't let him get away!
+9.18	Nikki: H-hey, wait!
+9.19	Momo: Huff... wow, she's already gone!
+9.20	Nikki: A hat, a pocket watch, and then she also had all those patches covering over half her body... she definitely has to be the Piecey who attacked Benny. But then she also said something so strange... I couldn't make heads or tails of any of it.
+9.21	Momo: Exactly, she's rambling complete nonsense, talking and talking without making a bit of sense! Wait a second, Nikki, look over there! I think she just dropped something!
+9.22	Nikki: Let me see...
+9.23	Nikki: A serial Piecey trafficking case?! This "Threadstar" looks so familiar... Ah, I saw it on Tommy's newspaper too!
+9.24	  (Read Cicia Daily)
+9.25	  (It seems to be a very old newspaper, heavily worn, with much of the text faded or unclear)
+9.26	"Operation Starstrike" Catches the "Threadstar" Costume Rental Company in a Shocking Conspiracy!
+9.27	In the early hours yesterday, the Kingdom Guards raided the HQ of the "Threadstar" costume rental company, code-named "Operation Starstrike." This company, once boasting that it could "make every star shine," was hiding a dark trade that had gone on for years.
+9.28	..."Costumes That Consume Pieceys and People" Shock the Industry... Countless young people chasing stardom were lured into renting these costumes at high prices. However, these so-called custom costumes not only... multiple victims reported that once the costume was removed, they would fall into a "collapse of being unseen," ranging from depression at the mild end to... at the severe end, even worse consequences...
+9.29	Even more horrifying, the power of these costumes was linked to the long-standing "serial Piecey abduction case" that the Kingdom Guards had been monitoring. Investigations revealed that "Threadstar" had been kidnapping Pieceys for years, sewing their Whim-infused fabrics into costumes, thereby creating outfits that irresistibly attracted attention...
+9.30	Thanks to decades of relentless efforts by the Kingdom Guards... the upper management was collectively apprehended... and the HQ mansion mysteriously exploded, possibly to destroy evidence, and possibly for other nefarious reasons... In any case, the dark chapter of "Threadstar" has now come to an end...
+9.31	Juliette Attends the Ripple Estate Soiree! How Did the Vin des Ripples of Prosperville Become the Banquet's Top Choice?
+9.32	...The legendary actress Juliette, long retired from the public eye, made a rare appearance, stunning everyone at the Ripple Estate Soiree in her signature straw coat. As the grandest banquet in Prosperville, the Ripple Estate Soiree gathered the most fragrant and rare brews...
+9.33	Sources indicate that Juliette has deep ties with Ripple Estate. Insiders suggest she may be the mysterious investor behind the scenes... working with the estate's owner to revive Ripple Estate from its decline... Vin des Ripples has become a bestseller all over the land, with every barrel in high demand...
+9.34	Nikki: It really is the same company. When Cersei passed away, they were really famous, a hot name in stage costume rentals...
+9.35	  (Read Mr. Leon Breaks Down! Shocking Secret Three Years Ago!)
+9.36	  Mr. Leon, who previously collaborated with Cersei in "As Rain Falls, As Flowers Bloom" (playing Patrolman A), lost control of his emotions on set upon hearing the tragic news! He said, "Just like the line she once delivered, true sorrow is like every drop of water, falling straight into a hidden wound of one's heart." Even more astonishing, his solo play tour, twenty years in the making, was about to begin, originally with Cersei performing the opening piece!
+9.37	Insiders reveal a shocking detail: the two first met three years ago through "Threadstar!" It is reported that they once rented the brand's legendary costume series, with several top stars rumored to have fought backstage for the chance to wear it! Today, Threadstar has set a new benchmark in costume design: ultra-high-end tailoring, dreamy designs, and the instant ability to make anyone who wears them the center of attention. What are you waiting for? Rent yours now!
+9.38	Momo: But the clothes they rented out were actually made from Pieceys... ugh, that's so cruel! How could such an evil company exist?!
+9.39	Nikki: Luckily, the Kingdom Guards uncovered their plot. Without Operation Starstrike, who knows how many more Pieceys may've suffered...
+9.40	  (Read Cicia Daily (same article))
+9.41	Nikki: But looking at the rest of the headlines, that was all during the days of Prosperville. A case from centuries ago... Why would that patchy Piecey still carry this around?
+9.42	Nikki: She also shouted "Threadstar" a moment ago...
+9.43	Momo: Her whole body is covered in all kinds of patches. Does that mean... Whoaaa, Nikki, wait a second… could she actually be a part of that evil organization?!
+9.44	Nikki: Don't worry, Momo. At least she didn't attack us. She just ran off.
+9.45	Nikki: Too bad we couldn't catch up to her and question her face to face...
+9.46	(If Nikki has not investigated the missing suitcase yet)
+9.47	  Momo: Nikki, let's go to the scene of the missing suitcase first and see if we can find any other clues. If it turns out this is connected to the mysterious patchy Piecey, we'll ask everyone to help track her down and get to the bottom of it!
+9.48	(If Nikki has investigated the missing suitcase)
+9.49	  Momo: Nikki, let's report both of these scenes to Jenny first. Maybe we can look at all the facts and figure out a new lead together!
+
+=== STEP 10: Dialogue > Investigate the missing suitcase > Go to the scene of the missing suitcase case
+10.0	(Approach the marked location)
+10.1	Momo: This is where the suitcase was stolen, Detective Nikki. Let's start the investigation!
+
+=== STEP 11: Dialogue > Investigate the missing suitcase > Investigate the scene of the missing suitcase case
+11.0	(Investigate the detergent bottles)
+11.1	Nikki: A few detergent bottles, all lined up... this isn't where they're usually stored. Let's collect them for now.
+11.2	(Obtain Neatly Arranged Detergents)
+11.3	(Investigate the door)
+11.4	Nikki: Looks like the door was pried open. While everyone else was trapped in the hallucination, the thief must have opened it and stolen the suitcase full of scraps.
+11.5	(Investigate and read Quite Important Duty Schedule)
+11.6	  Day Shift 07:00 – 19:00: Juicing Drummer Squeaky; Shirtmmelier Chali; ...
+11.7	Night Shift 19:00 – 07:00: Bell Bottom Belford; Sugar-Rag Pomey; ...
+11.8	Each shift includes multiple rotating members. Adjustments can be made depending on other work duties, with the daily assignments confirmed by Granny Rags or Jenny.
+11.9	Note: Every shift must allow a 15-minute handover period before and after to prevent gaps between shifts.
+11.10	Inspecting Staff: Granny Rags
+11.11	Latest Update: Everything is normal. No late arrivals or early departures. Thank you all for your hard work.
+11.12	Nikki: Such a meticulous shift schedule... totally Granny Rags and Jenny's style. All the important checks and confirmations are supervised by the two of them, so it's unlikely anything went wrong.
+11.13	Momo: Looks like if the shifts had been normal, the thief wouldn't have had any chance to steal the suitcase.
+11.14	Nikki: So that's why they spiked the Dawn's First Light, taking advantage of everyone's hallucinations to steal... This thief must be very cautious.
+11.15	(Obtain Quite Important Duty Schedule)
+11.16	(Investigate the crack in the roof)
+11.17	Nikki: Here's a crack... but it's so narrow, even a Piecey probably couldn't get in.
+
+=== STEP 12: Dialogue > Question the nearby witnesses
+12.0	Nikki: Seems like there aren't any other clues at the scene... Momo, let's ask nearby witnesses. Maybe they saw something!
+12.1	(Talk to Quirky Gordon)
+12.2	Quirky Gordon: I can't believe it... I would never take that fabric, even if it was for the greatest experiment the world has ever seen! Hmph! Once I give my statement, I'm going straight back to the lab to check on my beautiful fabric...
+12.3	Nikki: Hello, Gordon. We really appreciate you offering to help us with the missing suitcase investigation!
+12.4	Quirky Gordon: Of course I'll cooperate. That was just any old ordinary fabric... I can't believe that thief didn't leave a single scrap behind!
+12.5	Nikki: As the "cloth inspector," did you check the scraps? Find anything unusual?
+12.6	Quirky Gordon: Those scraps were nearly full to the brim with Whim, great materials for experimentation! My work may be paused, but my new ideas keep piling up every day...
+12.7	Quirky Gordon: But there is no soul left within those scraps. Even I am not able to stitch them together into a full body...
+12.8	Momo: Hey, those scraps are from a Piecey! Don't you think your "ideas" sound a little distasteful?
+12.9	Quirky Gordon: Ahem... I haven't lost myself to craziness. I'm simply telling you my findings.
+12.10	Quirky Gordon: I examined them thoroughly. The culprit was incredibly careful, leaving no clear traces of a weapon. All I can infer is that the cuts were likely made with scissors.
+12.11	Nikki: Scissors are so common... it'll be hard to narrow down. Gordon, did you see anything else unusual this morning?
+12.12	Quirky Gordon: Nothing at all... I applied the Dawn's First Light detergent and went to see Jenny. My job was done, so I could finally get back to my experiments! I didn't pay any attention to scraps of cloth drifting past!
+12.13	Quirky Gordon: Wait... I do remember passing the Barrel Home and seeing a Piecey that I didn't know arranging the venue...I'm certain they were orange.
+12.14	Quirky Gordon: They were shouting nonsense, but I didn't pay attention... Now I realize it was a warning! Terrifying inspiration was about to flood in, and I would be drowned by crazy thoughts!
+12.15	Nikki: An orange stranger that was setting up the venue... That must have been Liora. Which means when Gordon saw her she was already in a state of hallucination.
+12.16	Nikki: And the Barrel Home is far from here. Even if the poisoning wasn't severe, she couldn't have made it in time.
+12.17	Momo: So, Liora wouldn't have been fast enough to make it there in time for the suitcase theft... good. Good! That's one more innocent Piecey to rule out!
+12.18	Nikki: Thank you, Gordon. No further questions. I hope your experiments go well back in the village!
+12.19	(Obtain Quirky Gordon's Testimony About "Dawn's First Light")
+12.20	(Talk to Squeaky)
+12.21	Juicing Drummer Squeaky: Ugh... so frustrating! Not enough fruit juice, and I lost my rhythm!
+12.22	Nikki: Calm down, Squeaky. Could you tell us a little more about what happened this morning?
+12.23	Juicing Drummer Squeaky: I got poisoned by the detergent, hallucinations swirling out of view... As for the Piecey who stole the case? No clue.
+12.24	Nikki: It's fine, there might be clues in your hallucination. Tell us all about it!
+12.25	Juicing Drummer Squeaky: Trying to remember... Let's see... Pressing juice with all my might, the fruit, it goes flying. What a sight! The fruit bag sprouts arms and legs, scurrying and scampering around in fright!
+12.26	Juicing Drummer Squeaky: The bag, it said its Stonetree no longer had Handkerfins, no matter how deep the water was...
+12.27	Momo: This hallucination... I honestly can't tell if it's supposed to be literal or abstract...
+12.28	Nikki: But a bag with arms and legs, and it could talk... that's basically a Piecey!
+12.29	Momo: That makes sense! Which can only mean that Squeaky probably saw the thief at some point! Quick, what else did you see? The more detail, the better!
+12.30	Juicing Drummer Squeaky: I... I shared the stage with the Sovereign of Sexy, and showed off the art of juice-pressing... but that sack screamed so loud, I completely lost the rhythm!
+12.31	Juicing Drummer Squeaky: The crowd ran away in fright, the other sack lost its fight, fruits tumbling left and right, spilling all the juice that night...
+12.32	Nikki: Don't be sad, Squeaky, all that juice, it was just a hallucination... What happened to that loud Piecey afterward?
+12.33	Juicing Drummer Squeaky: It kept floating, upside-down and round, but where it went? I never found.
+12.34	Momo: This is really strange, Nikki... Why would the thief move upside down? Could it maybe have something to do with how they committed the crime?
+12.35	Nikki: I've got no clue... Let's go ask some other potential witnesses.
+12.36	(Obtain Squeaky's Testimony About "Dawn's First Light")
+12.37	(Talk to Belford)
+12.38	Bell Bottom Belford: Oh Silvergale, I've made a disaster! I worked so hard to stack the crates all neat and stylish. Now it's all ruined! I don't know how to fix this now, it's such a mess!
+12.39	Nikki: Hello, Belford. Did something strange happen over here?
+12.40	Bell Bottom Belford: No, nothing strange happened... except me... I was the strange one! When I got poisoned, I completely messed up the cargo. And of course I was transporting the trendiest "Super Duper Pomed" detergent!
+12.41	Bell Bottom Belford: Oh, if only I hadn't thought this Dawn's First Light detergent was the trendiest thing those Pieceys in Cicia had never even glimpsed! I went and slathered on three whole bottles at once...
+12.42	Momo: Oh man...you REALLY got poisoned, huh?
+12.43	Bell Bottom Belford: But I gotta say... not every Piecey gets the chance to see hallucinations as fashionable as mine!
+12.44	Bell Bottom Belford: I was striking a pose on a Catapult Seal, when suddenly—boom!—two red suns lit the sky, with a huge orange one too! The Stoneheart burst into crackling fireworks just for me, and that scent was otherworldly!
+12.45	Momo: Well... hallucinations can be like that. Nothing surprising...
+12.46	Nikki: There's nothing here that connects to the missing suitcase... So, have you seen any Pieceys around this area lately, acting suspicious or mentioning Madame Julie's suitcase?
+12.47	Bell Bottom Belford: You're asking the right Piecey! I've been delivering loads and loads of detergent recently, and I pass by here all the time.
+12.48	Bell Bottom Belford: Not sure why, but that so-called "Center Stage Star" from Cicia has been pacing around here. He's muttering to himself so theatrically that his fabric looks wrinkled! Is this just what passes for trendy these days?
+12.49	Nikki: Was it Leon? Maybe he was caught up with mourning again? Probably best not to imitate him right now... Thank you for the information, Belford.
+12.50	Nikki: Momo, let's question some of the other witnesses.
+12.51	(Obtain Belford's Testimony About "Dawn's First Light")
+12.52	(If Nikki hasn't investigated Benny's attack)
+12.53	Momo: Nikki, I think we've done enough investigating about the suitcase theft around here, don't you? Why don't we look into the scene where Benny was attacked?
+
+=== STEP 13: Dialogue > Report the situation to Jenny and review existing clues
+13.0	Momo: Nikki, let's report both of these scenes to Jenny first. Maybe we can look at all the facts and figure out a new lead together!
+13.1	(Talk to Jenny)
+13.2	Momo: Phew... The Dawn's First Light prep area, the site of Benny's attack, the missing suitcase scene, we finally investigated them all!
+13.3	Momo: Wow, I'm exhausted... Does it always take this much hard work just to uncover the truth and solve a case?
+13.4	Nikki: Well, Momo, now you know. Being a detective isn't easy after all, huh?
+13.5	Rippling Reverie Jenny: Thank you, both of you... Once this is all over, I'll tell everyone in the Estate about the heroic deeds of our two great detectives. And the Estate's resources are always open for you to use.
+13.6	Nikki: Of course, Jenny. Anytime! We really want to catch the suitcase thief, too! Besides, the investigation wasn't fruitless, we uncovered plenty of clues.
+13.7	Nikki: Let me think... let's start from here...
+13.8	[Choice] Poisoned Dawn's First Light
+13.9	  Nikki: Though the method of the poisoning was clever and doesn't directly pinpoint the culprit, it does still have one tiny flaw...
+13.10	  Momo: The misplaced crates!
+13.11	  Nikki: Right! Every Piecey in the Abandoned District holds the Silvergale in high regard. According to Alan, no one would dare put the Silvergale wreath in the wrong place.
+13.12	  Rippling Reverie Jenny: Yeah. Even if they're not Estate staff, no one would casually break the Abandoned District's traditions or disrespect the Silvergale.
+13.13	  Nikki: So, it's just like we suspected, the outsiders from Cicia are the more likely suspects.
+13.14	  Rippling Reverie Jenny: Right now there are half a dozen guests at the Estate who come from Cicia. You two must know about them already. Our suspects must be among those six.
+13.15	  Nikki: Apart from those things...
+13.16	  (Select another topic)
+13.17	[Choice] Benny's attacked
+13.18	  Nikki: That patchy Piecey is definitely suspicious, but apart from Benny's testimony, we don't have any solid evidence against her yet.
+13.19	  Momo: And she's so skilled we haven't even been able to catch her for questioning yet. Also, we couldn't understand what she said... interrogating her could be pointless!
+13.20	  Nikki: True, but her skills actually make me less suspicious of her. If she were the thief, couldn't she have knocked out the guards and taken the suitcase right then?
+13.21	  Rippling Reverie Jenny: That's right... if she was so strong that even Miss Nikki couldn't handle her, ordinary Pieceys from the Estate wouldn't have stood a chance.
+13.22	  Nikki: Causing large-scale chaos with poison would be unnecessary then. Still... this is all just speculation, not proof, so we should still keep her on our suspect list.
+13.23	  Nikki: Apart from those things...
+13.24	  (Select another topic)
+13.25	[Choice] Missing Suitcase
+13.26	  Nikki: The suitcase was the thief's real target, so the missing suitcase is the key event! Based on the shift schedule we saw, the thief acted during the chaos caused by the poisoning.
+13.27	  Nikki: We questioned several witnesses at the scene. No one saw anyone suspicious, meaning the thief only had the chance during that short time when they were all hallucinating.
+13.28	  Rippling Reverie Jenny: Yes, and by the time Miss Nikki finished questioning Tommy, the theft was already over. By then, Granny Rags had already noticed that the suitcase was missing.
+13.29	  Nikki: That short time frame helps us rule out a few of our suspects, like Tommy and Coolyn!
+13.30	  Momo: Oh! They were tangled up with each other earlier. Nikki and I interrogated one of them, and Pomey took the other away, it couldn't have been them!
+13.31	  Nikki: Exactly! Also, according to Gordon's testimony, Liora was poisoned on the other side of the Ripple Estate, so she's off the suspect list for now.
+13.32	  Nikki: And as for Benny, judging by the state Coolyn and Pomey found him in, he was unconscious all along and couldn't have done it.
+13.33	  Nikki: Apart from those things...
+13.34	  (Select another topic)
+13.35	(After discussing each topic)
+13.36	Momo: Wow, you're right! This really narrows down the suspect list!
+13.37	  (Read Nikki's Detective Notes: Case of the Poisoned Dawn's First Light and the Missing Suitcase)
+13.38	  Case of the Poisoned "Dawn's First Light": Suspected to be committed by an external Piecey.
+13.39	Case of the Missing Suitcase: Timeline analysis excludes suspects.
+13.40	List of Suspects (arranged in order of acquaintance):
+13.41	(1) Tommy: Distracted by Coolyn. Interrogated by Detective Nikki. Had no opportunity to steal.
+13.42	(2) Liora: Poisoned at another location. Had no opportunity to steal.
+13.43	(3) Mr. Leon: Uncertain.
+13.44	(4) Coolyn: Together with Tommy after the poisoning, and later accompanied by Pomey. Had no opportunity to steal.
+13.45	(5) Benny: Unconscious in the Fermentation Zone. Had no opportunity to steal.
+13.46	(6) Mysterious Patchy Piecey: Uncertain.
+13.47	Nikki: This means that only Mr. Leon and the mysterious patchy Piecey had the opportunity to commit the crime.
+13.48	Rippling Reverie Jenny: Well then, because Miss Nikki... I mean Detective Nikki, thinks the patchy Piecey is less suspicious, I'll represent Ripple Estate and invite Mr. Leon for a talk.
+13.49	Momo: Hehe, is it finally time to nab the bad guy? Count me in!
+13.50	Nikki: Not yet Momo. Jenny, these are just preliminary deductions. If we rush to arrest Mr. Leon now, we might alert the culprit, or worse, harm an innocent Piecey.
+13.51	Nikki: I think Momo and I should have a little chat with him first. He might slip up in conversation, and say something that matches the suspect that witnesses saw in their hallucinations...
+13.52	(Obtain Nikki's Detective Notes: Case of the Poisoned Dawn's First Light and the Missing Suitcase)
+
+=== STEP 14: Dialogue > Ask Mr. Leon
+14.0	(Talk to Jenny, optional)
+14.1	Rippling Reverie Jenny: Detective Nikki, thank goodness for your careful thinking. Hopefully talking with Mr. Leon will bring us closer to the truth...
+14.2	(Approach Leon)
+14.3	Center Stage Leon: So that's it! You all want to erase this misunderstood, imperfect, ugly ME! But from this moment on, my art is no longer an act... it is existence itself!
+14.4	Nikki: Excuse us, Mr. Leon! Could we ask you a few questions?
+14.5	Center Stage Leon: Haha! An interview? I oblige!
+14.6	Nikki: You could call it that! We just want to ask what you were doing when all the Pieceys were poisoned.
+14.7	Center Stage Leon: Ah... normally, I'd be by the window, watching the sunset, I mean, the break of day. You see, an artist's mind will always paint in a few more details that extend beyond reality.
+14.8	Momo: Didn't you get a bottle of "Dawn's First Light?" Let me smell! Let me smell!
+14.9	Center Stage Leon: Oh, goodness! Wait wait wait, I remember now! I went to get my bottle of detergent, then headed back to the Barrel Home to meditate... and to draw myself a bath.
+14.10	Center Stage Leon: After all, I'm a seasoned artist from Cicia, who once shared the stage with Juliette and Cersei. I must stay elegant at all times!
+14.11	Nikki: In that case, you must have fallen into hallucinations too. Oh, if you don't mind, what did you see?
+14.12	Center Stage Leon: Th-That... has nothing to do with the case, does it? I was alone the whole time. I... saw nothing!
+14.13	Nikki: Alright. Please rest up, Mr. Leon. We'll go ask the others.
+14.14	Center Stage Leon: W-Wait... those were just hallucinations! Nothing worth asking about, right?
+14.15	Nikki: Oh, but Pomey was awake at the time. Gordon has been deep in his research for many years, so he might have ways to stay alert.
+14.16	Momo: Yeah, you're right! We'll be sure to ask every single one of them, and we'll question a second time just to be sure!!
+14.17	Center Stage Leon: Hold on! If I'm honest, that wasn't the truth. After washing myself using the detergent, I went to the suitcase storage area.
+14.18	Momo: What for? Don't tell me you were up to something shady?
+14.19	Center Stage Leon: An artist's inspiration is not a dirty trick! I only went there to drown myself with sorrow after losing Julie, to give myself space to feel.
+14.20	Center Stage Leon: As the scent of detergent lingered, I used those new sensations to reimagine the climactic scene of Act Seven...
+14.21	Nikki: Mr. Leon, could you recreate the scene for us? Your art could really help our investigation!
+14.22	Center Stage Leon: Oh, but of course! I see the twinkle of true artistic yearning in your eyes! Now, behold... Act Seven of The Fool's Submission!
+14.23	Momo: Ooooh! Nikki and I have never seen a live Cician performance before! Mr. Leon, your show is amazing... would you let me take a photo to remember it?
+
+=== STEP 15: Dialogue > Try to photograph the upside-down Piecey
+15.0	(After taking the photo)
+15.1	Center Stage Leon: "You'd rather embrace a perfect lie, than accept the raw truth I bring!" Well? What is it? Do you not feel your hearts being moved by my words?
+15.2	Momo: What a performance, he's so full of conviction!
+15.3	Nikki: And very helpful to our investigation! Looks like your shadow is an "upside-down Piecey," just like the witnesses said!
+15.4	Center Stage Leon: What?! Who dares desecrate my art! Attempted murder upon the artistic spirit! Was it that lady guarding the suitcase, or the clumsy little rascal hauling all those bottles and jars?
+15.5	Center Stage Leon: Could it be Liora?! Ah, the tragedy of Cicia! A betrayal from a fellow country spirit cuts deeper than the boos of the crowd!
+15.6	Momo: Whoa, whoa, calm down. Nope, it wasn't Liora.
+15.7	Nikki: But, can I ask why would you assume it was her? Don't tell me that you saw her near the suitcase storage area at the time...
+15.8	Center Stage Leon: Of course! I had no intention of playing the harsh critic, but that scene was more absurd than any absurdist play in existence!
+15.9	Center Stage Leon: Beside the stage I so carefully set, two bumbling performers—Liora and that clumsy rascal—came staggering out like little marionettes with their strings cut!
+15.10	Center Stage Leon: And that lady, fiddling with the air, shouted the most profound line of the show—"Juicing is art!" I was about to ask her for advice, when...
+15.11	Center Stage Leon: I saw a flock of sheep cast off their disguises and charge toward the curtains! I heard the audience cheer: "Welcome, dear colleague—"
+15.12	Momo: Sounds like that's when you started hallucinating, huh?
+15.13	Nikki: Ahem... A very vivid testimony, thank you, Mr. Leon.
+15.14	Momo: Nikki, when we talked to Gordon earlier, didn't he tell us that he saw Liora near the Barrell Home? So, who's lying here?
+15.15	[Choice] Gordon is lying
+15.16	[Choice] Mr. Leon is lying
+15.17	  Nikki: I suspect it's Mr. Leon! He wanted to throw himself onto Madame Julie's suitcase in mourning... maybe he was making another attempt.
+15.18	  Momo: But that other witness talked about him in their testimony. He sounded poisoned, and with his hallucinations, he probably couldn't have stolen the suitcase, right?
+15.19	  Nikki: Good point. Then maybe...
+15.20	  [Choice] Gordon is lying
+15.21	  [Choice] Mr. Leon is lying
+15.22	Nikki: It's Gordon who's lying!
+15.23	Nikki: Also present at the scene back then were Squeaky and Belford. Belford mentioned earlier that he saw "two red suns and a big orange sun" in his hallucination.
+15.24	Nikki: If that's referring to Liora's red glasses and her bright orange hair... it all makes sense.
+15.25	Momo: Right! But then, why would that experiment-obsessed guy give Liora a false alibi? He doesn't even know her...
+15.26	Nikki: Who says he doesn't? Momo, let's follow him and see if anything is out of the ordinary. We just have to be careful not to alert him!
+15.27	(Obtain Mr. Leon's Testimony About "Dawn's First Light")
+15.28	(Talk to Leon, optional)
+15.29	Center Stage Leon: "You'd rather embrace a perfect lie, than accept the raw truth I bring!" Hmph! Such a grand performance could never be a mere handstand. How little these Pieceys understand art!
+
+=== STEP 16: Dialogue > Visit Prosperville at night to investigate the relationship between Gordon and Liora (22:00–04:00)
+16.0	Momo: I can't believe that Gordon would help a Piecey from Cicia cover up evidence...
+16.1	Nikki: They must be hiding some kind of shared secret. If we ask him directly, he might not tell us anything. We should be sure to tail him for a while first.
+
+=== STEP 17: Dialogue > Visit Prosperville to investigate the relationship between Gordon and Liora
+17.0	(Approach the marked location)
+17.1	Momo: Nikki, Gordon should be living over there. Let's crouch behind that rock and watch the house quietly!
+
+=== STEP 18: Dialogue > Wait at the designated location for Gordon to appear
+18.0	(Wait behind the rock)
+18.1	Nikki: He's really trying to avoid the others... Where is he going?
+18.2	Momo: Shh... Nikki, let's follow quietly!
+
+=== STEP 19: Dialogue > Follow Gordon quietly, making sure not to be noticed
+19.0	(If Nikki is noticed by Gordon)
+19.1	Quirky Gordon: Not good. I feel like someone's watching me...
+19.2	Quirky Gordon sensed something was wrong and left quickly...
+
+=== STEP 20: Dialogue > Sneak a photo of Gordon meeting with Liora
+20.0	Momo: If we could snap a photo of them secretly meeting, we'd have the evidence to confront him! Nikki, don't get too close, we don't want them to catch us...
+
+=== STEP 21: Dialogue > Look for Gordon in the village during the day in preparation for interrogation (04:00–22:00)
+21.0	(After taking the photo)
+21.1	Nikki: They really do know each other! Once it's daytime, we'll visit Gordon and ask why he lied!
+21.2	(Talk to Gordon during the day)
+21.3	Quirky Gordon: Nikki? What are you doing here?
+21.4	[Choice] Start questioning
+21.5	  (Begin interrogation)
+21.6	[Choice] Wait a moment
+21.7	  Nikki: I need a minute to think...
+21.8	Nikki: Gordon, I have a question for you. What exactly are you doing here?
+21.9	Nikki: Why did you give false testimony for Liora? Tell me, what's your connection to her, and to the missing suitcase?!
+21.10	Quirky Gordon: I don't understand what you're talking about. I would never fake experimental data, and I would never falsify evidence.
+21.11	Quirky Gordon: I examined the fabrics seriously, just as Jenny asked me to. They were full of Whim, very interesting, great subjects for experimenting.
+21.12	Quirky Gordon: After I applied the "Dawn's First Light" detergent, I saw a Piecey arranging the venue at the Barrel Home. You say it was Liora? So then it was her.
+21.13	Momo: Urgh... This fluffbag's tougher than I thought. Nikki, let's hit him with the evidence! Tear those lies to shreds!
+21.14	(Discuss Gordon's denial or Gordon's experiment results with Momo)
+21.15	Momo: What's he mumbling about, huh? He really loves his experiments!
+21.16	(Discuss Gordon's claim he saw Liora at Barrel Home with Momo)
+21.17	Momo: That's not what we've been hearing from the other witnesses.
+21.18	(Present incorrect evidence)
+21.19	Quirky Gordon: What are you showing me this for? If it is nothing important, leave and stop getting in the way of my experiments. Only crazy experiments can create crazy miracles, you know!
+21.20	(Present Mr. Leon's Testimony About "Dawn's First Light" to Gordon's claim he saw Liora at Barrel Home)
+21.21	Nikki: Is that so? Mr. Leon doesn't seem to agree with that. On that day, he also saw Liora, except... it was near the scene of the missing suitcase!
+21.22	Quirky Gordon: What? Could such a coincidence actually occur? This is a disgrace to my experiments...
+21.23	Nikki: Before Mr. Leon started hallucinating, he recalled seeing Liora appear there, which is pretty far away from the Barrel Home that you mentioned earlier.
+21.24	Nikki: I don't think Liora can split herself in two. She couldn't have been in both places at once. So... who did you actually see?
+21.25	Nikki: Or maybe... you never saw Liora that day at all. Maybe... you just wanted to give her a fake alibi!
+21.26	Quirky Gordon: Why should you believe Leon? He may look crazy, but he's not truly crazy! He just rambles on about meaningless art.
+21.27	Quirky Gordon: No matter what he says, I didn't lie for her. I don't buy data with insignificant trends, and I don't lie for a Piecey I don't even know.
+21.28	Quirky Gordon: Ha! Leon's a Piecey from Cicia too. Maybe he's got a grudge against Liora. Why don't you just accuse him of framing her?! Just leave me alone!
+21.29	Momo: Still won't come clean, huh? Nikki, we can't let him weasel his way out of this. There's gotta be a hole in his story!
+21.30	(Discuss either of Gordon's statements about Leon with Momo)
+21.31	Momo: This Gordon Piecey... why's he so aggressive all the time? If he keeps it up, I'll give him a taste of my claws!
+21.32	(Discuss Gordon's claim that he doesn't know Liora with Momo)
+21.33	Momo: Nikki, he claims he doesn't know Liora, but that's not what our investigation shows, is it?
+21.34	(Present incorrect evidence)
+21.35	Quirky Gordon: Shh... you're driving me crazy! My experiment with crafting Pieceys is nearly successful! Stop distracting me with this nonsense!
+21.36	(Present A Photo of Quirky Gordon Meeting Liora to Gordon's claim that he doesn't know Liora)
+21.37	Nikki: This should be more than enough to prove that you and Liora do know each other. Who knows how long you've secretly been in contact!
+21.38	Quirky Gordon: Impossible... the data is flawed. It can't be like this... it can't be!
+21.39	(After disputing both of Gordon's testimonies)
+21.40	Nikki: Stop denying it! Why are you hiding your connection with Liora? Why risk giving her a fake alibi? Why are you disrupting our investigation?!
+21.41	Nikki: You'd better have a convincing explanation. If not, I'll have to hand you and Liora over to Jenny and the others as the prime suspects for the missing suitcase, and for...
+21.42	Nikki: The murder of Madame Julie!
+21.43	(After completing the interrogation)
+21.44	Quirky Gordon: I...
+21.45	Liora: Miss Nikki, please don't trouble Gordon anymore.
+21.46	Nikki: Liora...
+21.47	Momo: You've been here the whole time?! Tell us! What do you two have up your sleeve?
+21.48	Liora: I apologize for being deceitful earlier. Please, allow me to reintroduce myself to you...
+21.49	Liora: I am Cersei, one of Juliette's friends.
+21.50	Nikki & Momo: What?!
+21.51	Nikki: Juliette's close friend back home, the one who died in that accident... That Cersei?
+21.52	Liora: Yes. That's who I once was.
+21.53	Liora: Miss Nikki, allow me to share a story, one of Cicia from a century ago. It was the time of flowers before the storm, growth before ruin... an age of indulgence where everything was driven by the spotlight...
+21.54	Liora: A girl from Prosperville chased her dream of fame, stepping into the dazzling lights.
+21.55	Liora: Never expecting that, behind the spotlight, grew desire and power... just like a Threadstar costume, concealing the sewn-in corpse of another life inside.
+21.56	Nikki: You discovered what Threadstar was doing back then?!
+21.57	Liora: That's right... The dazzling facade was ripped away, and I witnessed the awful darkness lurking beneath. So I started my search.
+21.58	Liora: Naive, silly... call me what you'd like, I tried to uncover the truth myself, seeking atonement for my time spent in lavish distraction.
+21.59	Nikki: But you failed...
+21.60	Liora: That was Cersei's fate. A wardrobe burned to ashes, and a vague, mysterious accident.
+21.61	Liora: Fortunately, there was more. Cersei left behind a Threadstar costume and a letter she had meant to send to Juliette, all hidden in a secret safe.
+21.62	Liora: Hundreds of years later, Liora was born from that legacy. Now, in this body, I've reunited with my old friend.
+21.63	Nikki: Oh, Madame Julie met you in Cicia, that's the good news she wrote about! But, what about the bad news...
+21.64	Liora: The true evil of Threadstar still has not faded. Julie was nearly assassinated by its remnants, possibly because we knew too much about them.
+21.65	Liora: Luckily, we were together this time, so the two of us set a trap.
+21.66	Liora: The Choo-Choo Train arrived in the Abandoned District, and Julie...
+21.67	Golden Tango Julie: Makes her entrance as a box of scraps!
+21.68	Nikki: Madame Julie?! You, you're alive?!
+21.69	Golden Tango Julie: Ha! Darling, I may be old, but I've still got death beat! I won't go down before we catch Threadstar's remnants and avenge my little Cersei!
+21.70	Liora: Don't get too excited. Don't forget, right now, you're Threadstar's biggest target.
+21.71	Golden Tango Julie: Oh trust me, I'm well aware! They somehow think that they still have me cornered, but that's alright with me! Faking my death is bound to turn the tables and smoke them out, once and for all!
+21.72	Momo: So, that box of fabric is...
+21.73	Quirky Gordon: It's my experiment. I'm infusing it with Whim, mimicking Pieceys' fabric, all part of the experiment.
+21.74	Golden Tango Julie: Haha! Gordon really is a crazy genius, isn't he? This has all been the performance of a lifetime, thanks to his brilliance!
+21.75	Liora: My apologies, Miss Nikki. We didn't want to drag everyone into this plan, so we hid this from you. Gordon's false testimony was meant to divert your investigation away from me.
+21.76	Quirky Gordon: Well, I also owe you an apology. I'm sorry.
+21.77	Nikki: It's okay. I'm just still processing all this... Given how complicated this is, I understand why you kept things secret...
+21.78	Nikki: Ah! The one who stole the suitcase is very likely a remnant of Threadstar!
+21.79	Golden Tango Julie: Precisely! My dear, you're a remarkably smart girl. You exposing this little scheme isn't a failure for us at all.
+21.80	Golden Tango Julie: Don't worry, we're not just sitting around eating bonbons! Gordon is helping develop a reagent to keep tabs on the suitcase, and friends from Prosperville are gathering the materials.
+21.81	Golden Tango Julie: "The end of the storm is the prelude to a clear day!"

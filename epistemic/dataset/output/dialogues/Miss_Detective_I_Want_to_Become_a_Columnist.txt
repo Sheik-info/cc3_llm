@@ -1,0 +1,519 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) The evil Golden Vision has been thwarted, but the wounds on the heart remain. When a century-long obsession turns into a confrontation, how can one bear the weight of the truth?
+
+=== STEP 1: Dialogue > Ask Scarlet for the latest information
+1.0	(Talk to Scarlet)
+1.1	Scarlet the Seeker: I'll stop the letter here for now... the rest of the details still need to be investigated. Ah, Detective, you've come at just the right time.
+1.2	Scarlet the Seeker: I'm still following the case from the Abandoned District. Coolyn's attitude has been fairly cooperative, and she's shared a lot... I want to go over it with you and see if we can figure out what really happened.
+1.3	Scarlet the Seeker: Back during Operation Starstrike, we let Leon slip away. That was a hard-learned lesson. This time, we can't have any gaps in the case.
+1.4	Nikki: Understood! Actually, I have a few questions of my own... I was on my way to get some answers.
+1.5	Scarlet the Seeker: You can talk to the suspect any time. Oh, there's one more thing I need your help with.
+1.6	Scarlet the Seeker: Coolyn asked to meet the journalist before she leaves.
+1.7	Nikki: Do you mean Tommy? I suppose they have a lot to talk about.
+1.8	Momo: How about we bring him along when we collect testimonies? With Nikki there, he won't dare talk nonsense!
+1.9	Scarlet the Seeker: Yeah, let's keep an eye on that one. He's been snooping around Threadstar lately. Don't let him interfere with the questioning or jot down any half-baked theories in his notebook.
+1.10	Momo: Huh, doesn't Tommy usually stick to entertainment gossip? Why's he suddenly interested in crime stories? Did something happen?
+1.11	Nikki: Maybe this case is just too shocking, or... maybe it's personal. Regardless, I'm not sure where he's going to snooping for information, so let's go find him!
+1.12	(Optional - Talk to Scarlet again)
+1.13	Scarlet the Seeker: Tommy has been asking around about Threadstar. Some nearby Pieceys may have seen him. Please let him know that Coolyn would like to talk.
+
+=== STEP 2: Dialogue > Inquire about Tommy's whereabouts
+2.0	(Approach the Pieceys by the sunflowers near Top Hat Timothy)
+2.1	(Speech Bubbles)
+2.2	Gossipy Piecey: Not Juliette!
+2.3	Enamored Piecey: Such a beautiful dance...
+2.4	(Talk to the Pieceys)
+2.5	Gossipy Piecey: I can't believe it wasn't Juliette who beat Julie, but Nikki! But during the Ripple Estate Soiree, Julie swore she'd challenge her again. Why did Nikki just run off?
+2.6	Enamored Piecey: Huh? The styling duel? I'd almost forgotten about that. All I remember is Julie coming back with her "Killer Move," then dancing that incredible dance...
+2.7	Gossipy Piecey: Yeah, the whole crowd joined in. I've been replaying it in my head for days, and only just remembered there was even a styling duel...
+2.8	(Approach the Pieceys next to the signboard opposite Top Hat Timothy)
+2.9	(Speech Bubbles)
+2.10	Excited Piecey: Nikki should start a Detective Agency!
+2.11	Leisurely Piecey: No rush...
+2.12	(Talk to the Pieceys)
+2.13	Excited Piecey: You're so behind on the news! The real culprit was Mr. Leon! Luckily, Detective Nikki uncovered the truth... When will she open a detective agency out here in the Abandoned District?
+2.14	Leisurely Piecey: Patience. Let her take her time. Out here in the Abandoned District, we only get one case every few centuries anyway...
+2.15	(Approach the Pieceys near the Warp Spire)
+2.16	(Speech Bubbles)
+2.17	Agitated Piecey: I'm harassed by a Piecey!
+2.18	Honest Piecey: He's looking for Benny.
+2.19	(Talk to the Pieceys)
+2.20	Agitated Piecey: Hey, did that Piecey with the camera bother you too? He doesn't even like detergent. Why won't he just go back to Cicia?
+2.21	Honest Piecey: I don't get it either... He kept asking me about that thug Benny. But isn't he locked up already? Why not just go ask him directly?
+2.22	(After talking to only the last group of Pieceys)
+2.23	Momo: Looks like nobody knows what Benny actually did... Nikki, do you think Tommy's in the dark too, and that's why he went to the cabin where Benny is being held?
+2.24	Nikki: So, should we ask other Pieceys first, or go straight there? I'll stick close to you, Detective Nikki!
+2.25	(After talking to all three groups of Pieceys)
+2.26	Momo: Looks like nobody knows what Benny actually did... Nikki, do you think Tommy's in the dark too, and that's why he went to the cabin where Benny is being held?
+2.27	Nikki: That makes sense. Let's go check it out.
+
+=== STEP 3: Dialogue > Search for Tommy
+3.0	(Approach the Cabin)
+3.1	Momo: My nose has already picked up a suspicious scent! Tommy must be nearby... Nikki, look, over there!
+3.2	(Talk to Tommy)
+3.3	Snapshot Tommy: That smell... Ugh, it reeks of Woolfruit! Don't tell me it's that cheap detergent from the Nightshade Lounge. Wait, this paper is...
+3.4	Momo: It's you again, Tommy! We caught you red-handed! Now hand over what you stole!
+3.5	Snapshot Tommy: Th-this is called gathering evidence in the name of justice! Coolyn, Benny, even that narcissist Leon... especially Leon! I'll expose their shady Threadstar schemes!
+3.6	Nikki: That's a noble idea. But... is this really just payback for Leon whacking you on the head?
+3.7	Snapshot Tommy: *sob* Miss Nikki, you've got to back me up! Leon ruined my chance to interview Madame Julie, and I spent three whole days and nights on that draft!
+3.8	[Choice] Be understanding
+3.9	  Nikki: Your approach was a little over the top, but it's not often you put so much heart into a piece...
+3.10	  Momo: Don't go soft on him, Nikki. Going through Benny's things like that is just wrong.
+3.11	[Choice] Expose Tommy
+3.12	  Nikki: No excuses, Tommy. Sneaking through Benny's things for your own gain is not justice!
+3.13	  Momo: That's right, so hand whatever you took, or we'll report you!
+3.14	Snapshot Tommy: *sob* I only just decided on a plan of action. This old shed was my first stop. All I found was a pile of empty bottles and this half-used bottle of cheap detergent.
+3.15	Momo: Don't try playing the pity card! My claws aren't buying it! What else did you take?
+3.16	Snapshot Tommy: I... I was just about to show you! I also found this note...
+3.17	(Read Benny's Wish Card)
+3.18	  I dreamed again of that Wish Card I cast into the flames: "Find me a perfect star." I once believed that star was Cersei, the one who taught me how to wish.
+3.19	But she fell. And after that, I no longer knew what I was searching for.
+3.20	(Ink stains slash across the page. The words beneath are lost.)
+3.21	Why give everything, only to lose it all? Why let the cursed Threadstar drive me to this end? No matter how I fought, no matter how I clawed—everything was wrong.
+3.22	Failure. Nothing but failure.
+3.23	In the century I spent imprisoned, I plotted escape after escape. I picked locks, forged passes, dug tunnels... every attempt futile. Eventually, even the guards stopped chasing me. Why bother? What could a filthy scrap of cloth ever do on the outside? Who would care?
+3.24	The only time I succeeded was here.
+3.25	Perhaps that was the first time fate smiled on me—allowing me, at last, a glimpse of peace.
+3.26	If I had a choice again, I would never let "dreams" drive me, nor chase a perfect star. I would rather be a stone, buried beneath a tree in some quiet wheat field. At least then, I could guard someone's wish—or simply rest beneath a tender gaze.
+3.27	Nikki: Is this... a Wish Card?
+3.28	Nikki: A hundred years of imprisonment, countless escape attempts, all ending in failure. Even after getting out, he faced nothing but cold stares. Finally free, he still turned back, worried about Liora...
+3.29	Nikki: In the end, Benny never got the freedom or peace he longed for, all because he tried to save a friend.
+3.30	Momo: *sigh* Nikki, what should we do with this Wish Card?
+3.31	Nikki: If we get the chance, we should give it to the Pieceys here. Wishes born in the Abandoned District should be handled according to the District's customs.
+3.32	Snapshot Tommy: Something about this feels a bit off... it's making me feel uncomfortable.
+3.33	Nikki: Maybe what you're feeling is what some call sadness. Are you feeling sad over Benny's situation?
+3.34	Snapshot Tommy: Hah! As if! I... I'm just sad he didn't leave me more dirt on Leon! Then I could've written "The Tragic Tale of the Threadstar-Scapegoated Piecey." That bestseller would drive that narcissist crazy!
+3.35	Nikki: Let's just leave it at that. By the way, Coolyn wants to see you. She knows more about Leon. Maybe you'll find the answers you want from her.
+3.36	Snapshot Tommy: M-me? I actually get to meet her? I thought imprisoned Pieceys weren't allowed to speak freely with ordinary Pieceys.
+3.37	Snapshot Tommy: I'd better think carefully about what to say. Oh, and there's the gift Mr. Simon prepared for her...
+3.38	Momo: You mean that scarf? Don't worry, Nikki already made sure it got back to its owner!
+3.39	Snapshot Tommy: Thank you, Miss Nikki! That's perfect! Now we won't have to worry about Ms. Scarlet giving us the cold shoulder. Let's meet at Barrel Grove!
+3.40	(Obtain Benny's Wish Card)
+3.41	Nikki: Tommy, are you nervous? Maybe we should wait a bit...
+3.42	Snapshot Tommy: No, no... I'm a seasoned columnist! Nothing fazes me!
+3.43	(Optional - Talk to Tommy again)
+3.44	Snapshot Tommy: I have so many questions I want to ask Coolyn. Whether it's about Mr. Simon, or that scum Leon...
+3.45	Snapshot Tommy: Let me take a moment to get ready, then I'll head to Barrel Grove and meet you there. See you!
+
+=== STEP 4: Dialogue > Ask Coolyn for the truth
+4.0	(Follow Tommy to meet Coolyn)
+4.1	Snapshot Tommy: H-Hello! Uh, I'm Tommy, a journalist... you probably already know that, right? I, uh... you... uh...
+4.2	Nikki: So Tommy does get tongue-tied sometimes. Relax, Coolyn asked to meet you. She has questions of her own.
+4.3	Nightshade Coolyn: That's right.
+4.4	Nightshade Coolyn: Did Norento ever tell you why he insisted on traveling so far away?
+4.5	Snapshot Tommy: Huh? He's a journalist, so chasing stories, uncovering secrets, bringing people joy...
+4.6	Nightshade Coolyn: Joy? What does a journalist... have to do with bringing joy?
+4.7	Snapshot Tommy: You asked the right Piecey! I didn't get it at first either, until Mr. Simon explained it to me. Journalists can dig up hidden stories from everyday life... that's basically gossip!
+4.8	Snapshot Tommy: When people talk about gossip, they get excited, absorbed, and happy. Especially me! As a Piecey born from a restaurant tablecloth, if I don't hear some juicy gossip every day, I get restless.
+4.9	Snapshot Tommy: Even though Mr. Simon isn't into gossip, he once invited me to collaborate on writing "interesting things about other Pieceys." So yes, journalists do bring joy!
+4.10	Nightshade Coolyn: What a load of nonsense.
+4.11	Nightshade Coolyn: The stories he investigates are about people disappearing, families torn apart... how is that supposed to bring any joy?
+4.12	Snapshot Tommy: But... he said he wanted to become a journalist because of a "delivery game" he played with his sister. It brought smiles to people, and this made his sister really happy.
+4.13	Nikki: Was that a game he played with his sister back when they were humans?
+4.14	Snapshot Tommy: Mr. Simon and his little sister would find lost letters, track down their original owners, and return the letters to them. Every time they did this, his sister would light up with joy! How is that not creating joy?
+4.15	Nightshade Coolyn: Ha! You're saying he became a journalist... because of me?!
+4.16	Nightshade Coolyn: Nonsense! You were just a measly tablecloth. You've never lived as a human, so how could you possibly know... what the joys and sorrows you love to hear about really feel like...
+4.17	Snapshot Tommy: I...
+4.18	Nightshade Coolyn: In your brief, finite life, have you ever waited for a letter that never arrived?
+4.19	Nightshade Coolyn: To chase these stories, my brother always traveled far, far away, earning the resentment of others. And I? I could only wait... until that one time, when he never came back.
+4.20	Nightshade Coolyn: You don't understand, but Norento... he should have. Why... why did he have to become a journalist?!
+4.21	Snapshot Tommy: I thought... I believed...
+4.22	Unable to say more, Tommy staggers back a few steps, then runs away, vanishing from sight..
+4.23	Nikki: Tommy! I've never seen him like this... Let him gather his thoughts first, then you can ask about Norento again.
+4.24	Nightshade Coolyn: No, Detective... forget it. It's pointless. My brother isn't coming back anyway.
+4.25	Nightshade Coolyn: Scarlet told me you're still investigating this... I've already written everything I know in my confession.
+4.26	(Read Coolyn's Confession Statement)
+4.27	  I, Coolyn, hereby admit that over the past two centuries, I have served Threadstar and committed the following crimes:
+4.28	1. I used the Detergent Bar as a front for Threadstar's operations—scouting out Pieceys for abduction, drugging them with detergent until they blacked out, and keeping them locked away in the basement, hidden from search parties.
+4.29	2. As a high-ranking member of Threadstar, I issued repeated orders to persecute Pieceys, and signed off on "processing" the victims.
+4.30	3. During the Golden Vision on Julie in the Abandoned District of Wishfield, I poisoned the Dawn's First Light. The entire Ripple Estate experienced hallucinations, sowing chaos and giving my partners the opportunity they needed to steal the suitcase.
+4.31	Nikki: Did you... know what you were doing?
+4.32	Nightshade Coolyn: At first, no. But by the time I realized what was happening, I was already an accomplice. So I told myself that as long as I could find my brother...
+4.33	Nightshade Coolyn: ...
+4.34	Nikki: There's a testimony attached. It was probably recorded by Ms. Scarlet...
+4.35	(Read Appendix: Coolyn's Testimony About Leon's Plans)
+4.36	  Q: What exactly did Leon order you to do?
+4.37	A: Like I said—poison the guests, sow chaos, take the suitcase.
+4.38	Q: How did you receive his orders?
+4.39	A: Always one-way. Hidden messages. Even after I crossed into the Abandoned District, his commands would appear in the ledger—then vanish once I read them. He's crafting a forbidden outfit, brimming with powerful Whim. With that kind of talent, being able to pull off tricks like this isn't surprising. I never asked questions.
+4.40	Q: Do you remember the wording of those orders—and when they came?
+4.41	A: Perfectly. The first came right after Julie's Special Express arrived: "It had been confirmed that the fabric in the suitcase is Juliet. Prepare to act."
+4.42	The second followed shortly after: "Steal the suitcase, but do not leave the Abandoned District. There's a safe spot inside. Wait there for the next order." So I started scouting, figured I'd use the detergent on hand to poison the guests through Dawn's First Light.
+4.43	The third order came once I had the suitcase: "Bring the case out. Complete the Golden Vision." But about the same time, Benny tipped me off—you were tracking the scent on the suitcase and closing in. So I ditched it, kept only the fabric, and planned to lie low before slipping out. Leon never reached out again after that.
+4.44	Nikki: Leon said... "The fabric in the box has been confirmed as Julie's." But that fabric was clearly experimental material made by Gordon...
+4.45	Nightshade Coolyn: That's just what he said... I don't know anything, and I don't want to remember. You should just go.
+4.46	Nikki: Okay... Momo, let's go check on Tommy.
+4.47	(Obtain )
+
+=== STEP 5: Dialogue > Check on the silent Tommy
+5.0	(Talk to Tommy)
+5.1	Snapshot Tommy: I've decided! It's now or never!
+5.2	Momo: Hey! Don't shout so loud, you scared the whiskers off me! What have you decided now?
+5.3	Snapshot Tommy: I'm off to discover the true meaning of being a journalist!
+5.4	Snapshot Tommy: Coolyn was right. I've never been human, so I really don't understand all those complicated emotions that Pieceys feel...
+5.5	Snapshot Tommy: Maybe that's why I misunderstood what it means to be a journalist! And that's why, after all this time, I'm still stuck writing filler pages!
+5.6	Momo: Huh? That's the conclusion you drew from Mr. Simon's story?!
+5.7	Snapshot Tommy: Not just that! I've also realized... I may never get the chance to become human, but there's still a chance I can become a journalist like Mr. Simon.
+5.8	Snapshot Tommy: I have a feeling... if I can uncover every last detail about Leon, and then write a proper, earth-shattering exposé like Mr. Simon, I'll finally understand what it truly means to be a journalist.
+5.9	Nikki: Such complex logic... but it sort of makes sense. An article on Threadstar is definitely a chance worth taking.
+5.10	Snapshot Tommy: Right? You think so too, don't you, Miss Nikki? If that's the case, will you please come with me to investigate?
+5.11	Snapshot Tommy: Over the past few days, I've picked up quite a bit of useful information from everyone, and I've roughly deduced where Leon was hiding when Madame Julie was attacked in Prosperville.
+5.12	Snapshot Tommy: But the leader of Prosperville is a bit... intimidating, and I'm not familiar with the area at all. I really need you to come with me.
+5.13	Snapshot Tommy: *sob* Miss Nikki, you know I've never been human, and I've never had a home, not even someone to...
+5.14	Nikki: Stop, stop, Tommy... we'll go with you, alright?
+5.15	Snapshot Tommy: Yayyy! Let's head there now. That way, we'll be back just in time for Yarny's exclusive interview...
+5.16	Nikki: Yarny?! You mean the Yarny that was kidnapped by Threadstar?
+5.17	Snapshot Tommy: That's right! I just heard the Kingdom Guards already rescued the Pieceys trapped in the Nightshade Lounge's basement. Yarny is on the way back to the Abandoned District as we speak.
+5.18	Nikki: You've gathered so much intel in such a short time. I'm impressed. Looks like Mr. Simon was right... you really are cut out for this kind of work!
+5.19	Snapshot Tommy: Oh, it's nothing! It's all thanks to my sharp nose. The moment I caught the scent of a big story, I had my colleagues keeping watch on the Nightshade Lounge twenty-four-seven.
+5.20	Momo: Are we going to investigate Leon or not?
+5.21	Snapshot Tommy: Let's go! Let's go! The place is in Prosperville, a bit out of the way. Let's meet first at the spot where Madame Julie was attacked.
+5.22	(Optional - Talk to Tommy again)
+5.23	Snapshot Tommy: That place is a bit tricky to explain, so let's head to Prosperville and meet up first at the spot where Madame Julie was attacked.
+
+=== STEP 6: Dialogue > Search Leon's secret hideout
+6.0	(Speech Bubble)
+6.1	Snapshot Tommy: So much evidence...
+6.2	Snapshot Tommy: We can really dig into the secrets now!
+6.3	(Talk to Tommy)
+6.4	Snapshot Tommy: Leon really is a nasty piece of work! Even when his own subordinates were being hunted down, all he could think about was getting Madame Julie.
+6.5	(Investigate the note on the ground)
+6.6	(Read Leon's Journal (Fragment))
+6.7	  (Much of this journal was ripped out in a frenzy. Just the last two pages remain—discarded here, as if by accident.)
+6.8	Page One:
+6.9	Tch. So it's settled—the scraps of fabric in that suitcase aren't Juliet's. What a pathetic performance. Nowhere near the grief I staged to prove it. That's the best you've got?
+6.10	Then by all means—come at me. I'll take your ignorance and rewrite the very rules of victory.
+6.11	Page Two:
+6.12	Quirky Gordon? Hah. You're no better than that brat of a columnist, Simon—both of you equally insufferable. But it won't matter soon. With a few careful cuts, I'll turn you into screaming rags, just like Simon.
+6.13	Momo: Looks like Leon realized partway through his plan that the fabrics in the box weren't Julie's after all!
+6.14	Snapshot Tommy: "Rewriting the Rules of Victory?" Ugh, that narcissist... Wait, what's on the second page?
+6.15	Snapshot Tommy: Is it... about Mr. Simon?
+6.16	Nikki: Tommy...
+6.17	Snapshot Tommy: I-I'm fine, Miss Nikki. Maybe it's not my Mr. Simon. Haha... hah... I'm fine!
+6.18	Snapshot Tommy: Back then, Mr. Simon wanted me to help dig up "interesting things about other Pieceys." It couldn't have been Threadstar, it just couldn't have...
+6.19	(Obtain Leon's Journal (Fragment))
+6.20	(Investigate the next note on the ground)
+6.21	(Read The Fool's Submission (632nd Edition))
+6.22	  The world's cold stares, the incomprehension of others... Though he had long since pierced through the essence of this world, exposing its staged illusions again and again in a desperate attempt to free people from their foolish delusions, his blazing artistic gift was never once acknowledged.
+6.23	He resolved to let time, and himself, bear witness to the truth. So he rose into the sky, borne aloft by four balloons. Each balloon carried a meaning: "the language of the audience," "true art," "my pursuit," and "the spotlight of the world." As he left, his mother clutched at the hem of his clothes, weeping, begging him not to embark on a journey doomed to fail. But still, he left without hesitation.
+6.24	Along the way, he weathered dark clouds and storms. Yet the raging tempest gave him his final revelation: to reveal his art in its truest form, and to face his most primal mission head-on! In the end, he let go of the four balloons, drifting freely through the sky. All who witnessed him were moved; even the doubters among the audience fell to their knees, weeping in anguish!
+6.25	Act VII–Opening
+6.26	Mother (narration): How long will you continue with this madness? The agents were right, you're not even acting! You're trading your life away for boos!
+6.27	Protagonist: Because my character is no mere role, it's the truth you refuse to face! You'd rather cling to a perfect lie than recognize the genuine work I've created!
+6.28	(Director's note: Don't perform it with the brashness of a youth. Instead, recall that unspeakable figure who once gifted me with his hand, and who taught me how to craft that storm-soaked costume! If I have touched the forbidden truth itself, why lower my head to the buzzing of insects?)
+6.29	Act XXXXII – Closing
+6.30	Protagonist: I have seen through the falsehood and glimpsed the truth beneath. I have heard the whispers of what is real. Allow me to grant this foolish world a godlike benediction!
+6.31	Protagonist (releases the four balloons as thunder roars): Take them! Have the paltry victory you crave so much!
+6.32	Protagonist (falls from the sky as the balloons slip away, yet miraculously breaks through the storm): You who kneel and watch in silence, one day you will understand how to look into the sky—
+6.33	Protagonist: —at me, your final protagonist!
+6.34	(Epilogue Notes: Since I received the forbidden manuscript, I founded Threadstar and built its legacy over a hundred years. What does it matter if hunters came for the stars? As long as one lets go, obliterating the past completely, rebirth will come! Now my great work lacks but a single element—Madame Julie! When that day comes, I'll teach you all what true worship means. And that day... is almost upon us!)
+6.35	Momo: Before, that story Leon spun about Benny giving him a performance outfit as a gift, causing him to be persecuted by Threadstar. That turned out to be a lie!
+6.36	Snapshot Tommy: Once again, Benny got blamed for everything.
+6.37	Nikki: In other words, back when Leon was human, he did receive a gift powerful enough to shake the world. But it wasn't from Benny, it came from a mysterious figure who gave him the sketch for a Forbidden Outfit.
+6.38	Nikki: That was when he founded Threadstar, abducting and harming Pieceys, all for the sake of that Forbidden Outfit. Every move he made was driven by his own selfish desires!
+6.39	Nikki: But Threadstar's ledger also contains numerous rental records from when Leon was human. Why would he rent performance outfits from his own company? Was it to hide his identity?
+6.40	Snapshot Tommy: I think I know! He was too proud. So when his acting career started going down, he decided to lean on the shady dealings of his company instead.
+6.41	Snapshot Tommy: If it weren't for those custom-made performance outfits, he probably wouldn't even have been able to land a supporting role.
+6.42	Momo: He would put himself through that? Those performance outfits were harmful to the body, weren't they?
+6.43	Snapshot Tommy: That's why he died so young. When I dug into his past, I found out that he passed away on a train platform not long after Operation Starstrike.
+6.44	Snapshot Tommy: But maybe it wasn't just from overusing the outfits. This last note says he blew up the headquarters as a diversion and made his escape. So...
+6.45	Nikki: It's very possible that while transferring the Forbidden Outfit, his human body couldn't withstand its power, and that's why...
+6.46	Snapshot Tommy: That's terrifying! It claimed his life in such a short time. Good thing Ms. Scarlet told the Kingdom Guards everything, and that unfinished outfit was destroyed on the spot!
+6.47	Nikki: Unfortunately, even though human Leon passed away, his wicked ways carried on when he became a Piecey. That's why when Mr. Simon noticed the signs, he had to...
+6.48	Momo: His crimes are endless! Tommy, make sure you really tear into him in your article!
+6.49	(Obtain The Fool's Submission (632nd Edition) (Item)
+6.50	(Investigate the last note on the ground)
+6.51	(Read A Page from "Good Night, Cicia")
+6.52	  (Julie's portrait has been violently cut from the page, leaving the yellowed paper even more fragile.)
+6.53	...In another theater, Juliette was dazzling the crowd... Yet not far away, Mr. Leon, midway through his new performance, went blank—his lines evaporated. Strangely, under the stage lights, his stunned silence seemed to hold the audience captive. Perhaps some men are destined to err beneath the spotlight.
+6.54	This reporter, seated far from the stage, can hardly claim to understand. Good night, everyone—may tomorrow's actors fare better.
+6.55	(Scrawled in the margins, tiny and furious: Fools! It wasn't a lapse, it was a silent soliloquy! You wretched philistines—go watch your Juliette! When I stitch these torn costumes full of obsession and adoration, they shall become my masterwork of the forbidden! And you—your vulgar soul shall never again screech its jarring noise!)
+6.56	Nikki: To think that the real purpose behind making those performance outfits was to siphon emotions from others and feed them into the Forbidden Outfit...
+6.57	Snapshot Tommy: No wonder. I heard their performance outfits were always rented, never sold. Even if someone wanted the same outfit again, they'd get a brand-new one instead.
+6.58	Snapshot Tommy: It was to recycle the materials. Horrible!
+6.59	Momo: On top of that, Leon was always so jealous of Juliette.
+6.60	Nikki: If she hadn't retired, that jealousy might have driven him to murder her too.
+6.61	Nikki: Later, Leon saw Madame Julie in Cicia searching for Yarny. He realized her fabric contained immense Whim... just enough to complete the Forbidden Outfit.
+6.62	Momo: No wonder he pursued her all the way from Cicia!
+6.63	Momo: Old grudges, plus the chance to finish his masterpiece... To him, Madame Julie was like a juicy piece of BBQ!
+6.64	Snapshot Tommy: Oh wow! Cicia was Threadstar's stronghold. They must have carried out countless secret attacks. That's how Madame Julie got hurt!
+6.65	Nikki: If not for Liora and Ms. Scarlet, Madame Julie would've been in real danger. Thankfully, that's all behind us now.
+6.66	(Obtain A Page from "Good Night, Cicia")
+
+=== STEP 7: Dialogue > Analyze the current clues with Tommy
+7.0	(Talk to Tommy)
+7.1	Snapshot Tommy: So much valuable information. Every part of Leon's plans laid bare! A groundbreaking exposé for the entire Heartcraft Kingdom to read is right at my fingertips!
+7.2	Momo: Why do I suddenly get the feeling that I can't trust you?
+7.3	Nikki: I agree. It's probably best if we create a mock interrogation, just like when we reconstructed the crime scene with Liora...
+7.4	Snapshot Tommy: An... interrogation?! Miss Nikki, I didn't do anything! My exposé isn't even written yet!
+7.5	Nikki: Don't be nervous. I just need you to explain how you think Leon carried out his whole plan, and I'll look for any holes or inconsistencies in your story.
+7.6	Snapshot Tommy: There's no punishment if I mess up? Alright... I'll give it a try!
+7.7	Snapshot Tommy: Miss Nikki... you'll definitely help me turn this into a grand exposé, won't you?
+7.8	[Choice] Start questioning
+7.9	  (Begin the questioning)
+7.10	[Choice] Wait a moment
+7.11	  Nikki: Hold on, I need to think about this some more...
+7.12	Nikki: Based on your analysis, how exactly did Leon carry out his plan in the Abandoned District?
+7.13	Snapshot Tommy: The moment Leon learned Julie had been killed, he rushed to pay his respects... surely it was to clear himself of any suspicion!
+7.14	Snapshot Tommy: Leon deliberately approached the suitcase, using his Whim to sense the fabric within... and in that instant, he knew Julie wasn't inside the suitcase!
+7.15	Snapshot Tommy: Although he didn't actually kill Julie, he did plan to take her fabric for himself.
+7.16	Snapshot Tommy: He immediately ordered his subordinates to steal the suitcase and bring it back to Cicia, so that he could complete the Forbidden Outfit.
+7.17	Snapshot Tommy: Even though his subordinates stole the suitcase, he let it sit in the Abandoned District for a while...
+7.18	Snapshot Tommy: Meanwhile, he was already basking in the thrill of victory, rehearsing his performance with grand flair, ready to make the debut of the Forbidden Outfit!
+7.19	Snapshot Tommy: My encounter with him was definitely part of his plan. He wanted to use my article to make a name for himself...
+7.20	Momo: If we combine this with everything we've uncovered and think it through carefully, we can definitely figure out exactly what Leon was up to in the Abandoned District!
+7.21	(Discuss Tommy's statement on Leon rushing to pay his respects with Momo)
+7.22	Momo: Wait... this doesn't add up. If he wanted to clear himself of suspicion, wouldn't it have been better to keep a low profile? His visit to pay respects must have had another purpose.
+7.23	(Discuss Tommy's statement on Leon taking Julie's fabric for himself with Momo)
+7.24	Momo: He's the lowest of the low!
+7.25	(Discuss Tommy's statement on Leon immediately ordering his subordinates with Momo)
+7.26	Momo: Are we sure it was "immediately?"
+7.27	(Discuss Tommy's statement on Leon rehearsing his performance with Momo)
+7.28	Momo: Whether the Forbidden Outfit was close to being completed or not, he was always completely obsessed with his own art...
+7.29	(Discuss Tommy's statement on Leon planning Tommy's encounter with Momo)
+7.30	Momo: The piece in the "Brazen Beacon" probably didn't give him the exposure he was craving.
+7.31	(Discuss other statements with Momo)
+7.32	Momo: His plan after arriving in the Abandoned District seems clearer now...
+7.33	(Present incorrect evidence)
+7.34	Snapshot Tommy: As a professional journalist... I still can't see how this piece of evidence ties into Leon's actions.
+7.35	(Present Leon's Journal (Fragment) to Tommy's statement on Leon rushing to pay his respects)
+7.36	Nikki: In the note, Leon mentioned that he wasn't really mourning Madame Julie, and also that he had confirmed the fabric in the suitcase wasn't Madame Julie...
+7.37	Snapshot Tommy: I see! The way I saw him "paying his respects" was him throwing himself onto the suitcase! On top of that, he was also using his Whim to work on the Forbidden Outfit...
+7.38	(Present Appendix: Coolyn's Testimony About Leon's Plans to Tommy's statement on Leon ordering his subordinates to steal the suitcase)
+7.39	Nikki: But Coolyn received orders to steal the suitcase and leave it in the Abandoned District.
+7.40	Snapshot Tommy: Ah, I forgot to get Coolyn's testimony...
+7.41	(After presenting two correct evidences)
+7.42	Nikki: So, after seeing the fabric that seemed to be Madame Julie's, Leon immediately used paying his respects as an excuse to approach the suitcase.
+7.43	Nikki: The Forbidden Outfit granted him powerful Whim, allowing him to clearly discern whether those pieces of fabric were indeed a Piecey.
+7.44	Snapshot Tommy: So, that means he realized the fabric was fake, yet still ordered Coolyn to steal the suitcase... and even had her leave it in the Abandoned District and wait? He really knows how to put on a show!
+7.45	(After successfully questioning Tommy)
+7.46	Nikki: This isn't just for dramatic effect! The third time Coolyn received a message and was about to leave the Abandoned District with the suitcase, something important happened.
+7.47	Nikki: Madame Julie was attacked in Prosperville. At that time, most of the Pieceys, including those from the Volunteer Corps, were busy chasing Coolyn.
+7.48	Momo: I get it now! He tricked Coolyn into stealing the suitcase to complete his final task, but in reality... he was just using her as bait to draw everyone's attention!
+7.49	Nikki: Exactly. And the reason he had Coolyn wait after stealing the suitcase was so he could first locate where Madame Julie was hiding.
+7.50	Snapshot Tommy: In other words, he used Coolyn as bait and had Benny take the blame. "Threadstar's Master Plan: A One-Man Show Abandoning All Accomplices" is absolutely going to be a groundbreaking article!
+7.51	Snapshot Tommy: The thing is... the truth is even more painful for Coolyn...
+7.52	Nikki: For the sake of his twisted so-called "art," Leon would trample everything in his path and destroy the lives of others.
+7.53	Nikki: His rotten wish belonged to him alone, and his absurd one-man show. Coolyn, Benny, every victim and every sacrifice, they were all just props on his stage.
+7.54	Momo: According to the Abandoned District's beliefs, even such a greedy, harmful wish can give birth to a Piecey...
+7.55	Nikki: There will never only be good people, nor only good wishes. At least this one won't have another chance. There's no way he could have survived the Waterspout and crawled back from beneath the Stonetree.
+7.56	Snapshot Tommy: Perfect! Once this exposé is out, it's sure to send shockwaves through Cicia! I won't just be some filler journalist everyone can skip over anymore.
+7.57	Snapshot Tommy: But... is attention alone enough? Leon longed for attention too. That craving twisted into a rotten wish, which was the seed of his crimes.
+7.58	Nikki: Is something wrong, Tommy?
+7.59	Snapshot Tommy: I'm just thinking out loud... Crafting a truly groundbreaking exposé definitely calls for careful, repeated consideration!
+7.60	Snapshot Tommy: Speaking of which, my informant told me when Yarny will return to the Abandoned District. He should be around now. I need to find Yarny for the perfect interview, fast!
+7.61	Momo: Let's go too, Nikki. After being locked up for so long, Yarny must have a lot to say about Threadstar.
+
+=== STEP 8: Dialogue > Ask Yarny for information
+8.0	(Talk to Yarny)
+8.1	Busy Buddy Yarny: "Fancy Foam," "Midnight Bloombright," "Berry-Go-Round." Why do my movements feel so light?
+8.2	Momo: Wait a second... Weren't you kidnapped, missing for months, and just made the long journey back from Cicia? And now you're already squeezing juice? That's a bit much, don't you think!
+8.3	Busy Buddy Yarny: But I... I'm gonna forget! If I don't squeeze now and get it down, it'll just vanish from my mind! "Fancy Foam," "Midnight Bloombright," and...
+8.4	Snapshot Tommy: Oh! The poor Piecey keeps muttering to himself after coming back from Cicia. Has it finally remembered some important recipe, or... could this be a secret code whispered between victims, passed from one tiny cell to the next?
+8.5	Snapshot Tommy: Hello, I'd like to interview you...
+8.6	Nikki: Yarny must be exhausted. Tommy, let's let him rest for a bit. Yarny... what are you trying to squeeze? We'll help you.
+8.7	Busy Buddy Yarny: A-alright, that's very kind of you, human, whoever you are! Here, take the recipe I copied!
+8.8	(Read Yarny's Notes on Detergent Recipes)
+8.9	  Fancy Foam, Sister's favorite!
+8.10	Recipe: 3 doses of Lampchili extract
+8.11	Midnight Bloombright, A bard's secret muse?
+8.12	Recipe: 2 doses of Daisy extract + 1 dose of Lampbloom extract
+8.13	Berry-Go-Round, Brother's eccentric taste...
+8.14	Recipe: 1 dose of Woolfruit extract + 1 dose of Starlit Breath extract + 1 dose of Buttoncone extract
+8.15	Momo: "Fancy Foam," "Midnight Bloombright," and "Berry-Go-Round." It looks like these are names of different detergents.
+8.16	Busy Buddy Yarny: Kind human, shall we start pressing the juice now?
+8.17	[Choice] I'm ready
+8.18	  Nikki: Ready! Let's give it a try!
+8.19	  (Play the juice pressing minigame)
+8.20	[Choice] Maybe later
+8.21	  Nikki: Wait, let me double-check these formulas...
+8.22	(Obtain after successfully completing the juice pressing minigame)
+
+=== STEP 9: Dialogue > Give the juice results to Yarny
+9.0	(Talk to Yarny)
+9.1	Busy Buddy Yarny: I can smell them! *sniff* I need to remember these scents. My brain may not be big enough to remember everything, but their scents... their scents will stick to my fabric.
+9.2	Nikki: Are these recipes important?
+9.3	Busy Buddy Yarny: Of course! I learned them from the other Pieceys who were locked up with me! Which one should we try first, impeccably dressed human?
+9.4	[Choice] "Midnight Bloombright"
+9.5	  Busy Buddy Yarny: Ah—achoo! The scent of "Midnight Bloombright" is so refreshing, it really wakes you up. No wonder my big sis always chooses this recipe whenever she goes to the detergent bar.
+9.6	  Busy Buddy Yarny: My big sis is really cautious! She's part of the Piecey Protection Guild, so she knows there are some shady folks in Cicia.
+9.7	  Busy Buddy Yarny: Even when locked in the basement, she stayed calm. She said she reported her location to Liora regularly, and if she ever went missing, the other Pieceys would know something was wrong with the detergent bar.
+9.8	  Nikki: Liora? Could that be the Liora we know?
+9.9	  Busy Buddy Yarny: All I've heard is that she's a Piecey who's very familiar with Threadstar. Beyond that, my big sis wouldn't say much. She even reminded me to always stay on my guard and watch out for myself...
+9.10	Busy Buddy Yarny: I can only remember things if I catch their scent, so thanks for helping me squeeze this batch. Kind human, which one should we try next?
+9.11	[Choice] "Fancy Foam"
+9.12	  Busy Buddy Yarny: Oh... that aroma is so strong, it's making my head spin! That old bard always said the scent of this detergent can inspire your creativity... so that dizzy, woozy feeling is what being in a creative mood feels like!
+9.13	  Busy Buddy Yarny: But even when locked up, with no detergent, the songs that bard sang still gave us confidence and hope.
+9.14	  Busy Buddy Yarny: "She vowed to tear through the carefully stitched starlight, to light a path for those trapped souls... as glasses clinked and alarms blared, the Pieceys formed a rope ladder for her to climb up to the skylight..."
+9.15	  Busy Buddy Yarny: She loved using this legend to lift our spirits... "From the wardrobe burned to ashes, no new hero could be born, but we, the Pieceys who stick together, will surely soar once more on the winds of freedom..."
+9.16	  Nikki: The burned wardrobe, the battles against Threadstar... it sounds like Cersei from when she was human! Maybe this song isn't just a legend... maybe it's real.
+9.17	Busy Buddy Yarny: I can only remember things if I catch their scent, so thanks for helping me squeeze this batch. Kind human, which one should we try next?
+9.18	[Choice] "Berry-Go-Round"
+9.19	  Busy Buddy Yarny: *cough* Weird, these scents are practically fighting each other! No wonder the guard said the lounge owner always yells at him for stirring up trouble. If it were me, I wouldn't want to mix this recipe either...
+9.20	  Busy Buddy Yarny: That guard may look mean, but he's actually a good guy. He used to be a member of the Kingdom Guards!
+9.21	  Busy Buddy Yarny: Ah, I almost forgot! He and the other Kingdom Guards who came to the rescue gave me a task...
+9.22	  Nikki: Is this... a Kingdom Guards' badge?
+9.23	  Busy Buddy Yarny: They said it's for a Piecey named Scarlet. She's quite famous. Everyone used to think she was crazy, always chasing a case that had long been closed.
+9.24	  Busy Buddy Yarny: Now they want to give her the old team badge, both out of guilt and to show their respect.
+9.25	  Nikki: I see... I'm about to visit her, so I can give her the badge.
+9.26	Busy Buddy Yarny: Thank you so much! I'll remember these scents! Next time I see everybody, I'll be able to mix up a batch of their favorite detergents.
+9.27	Nikki: I'm really happy too, knowing that everyone remembers those two Pieceys... now, you should get some rest.
+9.28	Snapshot Tommy: Wait a moment, Yarny! I have one more question... after you were kidnapped, were you kept locked up for a long time?
+9.29	Busy Buddy Yarny: Yes, I was locked up for six months. Some Pieceys were held even longer. During that time, my fabric grew shorter. I heard from the others that the painful things done to us were experiments. Threadstar... it's always been like that.
+9.30	Snapshot Tommy: Always... been like that?
+9.31	Busy Buddy Yarny: Oh, are you that journalist? Right after we were released, a group escorted us to have a soak. They were your colleagues.
+9.32	Busy Buddy Yarny: The head of their team couldn't stop singing your praises, saying this was going to be a big story and that you're an ace journalist...
+9.33	Snapshot Tommy: But... I couldn't save Mr. Simon. He went missing for so long. I actually had the time...
+9.34	Snapshot Tommy: If only I had written a headline-grabbing story back then... if only I had paid more attention to what he was saying about the fabric... could I have saved him and the other Pieceys?
+9.35	Nikki: Tommy...
+9.36	Snapshot Tommy: Ha! This exposé isn't even finished yet. What am I thinking? Never mind! Miss Nikki, now that we've uncovered Threadstar's schemes, shouldn't we head back?
+9.37	Nikki: Hmm... let's go report to Ms. Scarlet first, and give her the badge.
+9.38	(Obtain Badge of Scarlet (Human))
+9.39	(Optional - Talk to Yarny again)
+9.40	Busy Buddy Yarny: Thanks! I'll remember the scents of these detergents well! And could you please deliver this team badge to Ms. Scarlet?
+
+=== STEP 10: Dialogue > Hand the badge to Scarlet
+10.0	(Approaching Scarlet)
+10.1	Momo: Nikki, I just spotted Ms. Scarlet! She must have learned something from Coolyn. Let's go ask her!
+10.2	(Approach closer to the group)
+10.3	Momo: Look, Nikki! Even Quirky Gordon is here! After the Ripple Estate Soiree ended, I thought for sure he'd lock himself away and start his experiments.
+10.4	(Talk to the group)
+10.5	Quirky Gordon: Hmm... very good. I thought removing the fabric might affect your memories, or that the wounds would be too difficult to mend, but the results show your surgery... actually didn't fail.
+10.6	Momo: "Didn't fail?" This wasn't an ordinary experiment. Failure would've been disastrous!
+10.7	Nikki: Good thing everything went smoothly, Ms. Scarlet!
+10.8	Quirky Gordon: Don't be too quick to celebrate... some of the patches and base fabric are fused too tightly. Trying to remove them completely could be fatal.
+10.9	Scarlet the Seeker: Doctor, I'm not concerned about irreversible damage. Go ahead and do the surgery again.
+10.10	Scarlet the Seeker: Honestly, I never expected the fabric on me could be removed. Now that I have the chance, I want to return all the fabric to their families.
+10.11	Snapshot Tommy: So that's why you asked me to contact the victims' families! But is it really necessary to put yourself through all this?
+10.12	Nikki: I understand how Ms. Scarlet feels... just like Lia, each patch still holds a small fragment of a departed Piecey's soul, quietly breathing.
+10.13	Nikki: Still, I don't think these victims would want you, the one who helped catch their tormentor, to sacrifice your life like this!
+10.14	Scarlet the Seeker: I borrowed their fabric, and I had already decided that once Threadstar was dealt with, I was going to return it.
+10.15	Momo: But...
+10.16	Quirky Gordon: What are you two arguing about? I only said that it shouldn't be completely removed, not that I wouldn't.
+10.17	Quirky Gordon: It can still be removed. I just can't guarantee that the patches will stay intact, but I can make sure you will no longer hear voices through your fabric.
+10.18	Nikki: That's all I can ask for! Mr. Gordon, you really are a genius!
+10.19	Quirky Gordon: Ahem...
+10.20	Scarlet the Seeker: That's good news. However, if the fabric starts to break down... some of the memories it carries may be lost forever.
+10.21	Nikki: Hmm... Ms. Scarlet, perhaps you can record those memories!
+10.22	Nikki: Over the years, you've dreamed their dreams and heard their stories. If you write them all down...
+10.23	Nikki: Even if the families can't be found to inherit the memories, they'll still live on forever.
+10.24	Scarlet the Seeker: That's a very good suggestion. This way, I can undergo the surgery without being too worried.
+10.25	Snapshot Tommy: I see...
+10.26	Momo: What's wrong, Tommy? You're being unusually quiet.
+10.27	Snapshot Tommy: Huh? I... I was just thinking. No wonder Mr. Simon's journey home was so long, taking so much time... he was just like Ms. Scarlet, wanting to find someone to inherit every story.
+10.28	Snapshot Tommy: I think I know how to answer Coolyn's question! I need to go see her again!
+10.29	Scarlet the Seeker: By the way, how is your investigation into Coolyn and Leon coming along?
+10.30	Nikki: It's going really well! We've already pieced together the entire sequence of events. Later, Tommy will fill you in. He's just about to write the article.
+10.31	Nikki: Oh, his colleague even brought back your old badge for you.
+10.32	Scarlet the Seeker: It's back... When Lia was just starting to understand things, she once asked me, "Mommy, why do you have this beautiful piece of jewelry that no one else has?"
+10.33	Scarlet the Seeker: Thank you. Now, I can take this memory home with me.
+10.34	Quirky Gordon: Since you're so eager to go home, let's begin the surgery. Separating deep layers of fabric... heh, I can hardly wait!
+10.35	Nikki: Then we won't keep you any longer! Tommy, let's go see Coolyn and tell her everything we learned...
+10.36	(Optional - Talk to Gordon again)
+10.37	Quirky Gordon: I can't guarantee what will happen once all the patches are removed... but before the surgery, I'll make sure to write down all the memories I can.
+10.38	(Optional - Talk to Scarlet again)
+10.39	Scarlet the Seeker: I'll be leaving the Abandoned District soon and returning to Cicia. Once the fabric is removed, I'll seek out the remaining loved ones and return to them what's rightfully theirs.
+
+=== STEP 11: Dialogue > Accompany Tommy to deliver the answers to Coolyn
+11.0	(Approach Coolyn)
+11.1	Nikki explained everything, Leon's deception, how he treated Coolyn as a pawn, and all his hatred toward Mr. Simon.
+11.2	Nightshade Coolyn: ...
+11.3	Snapshot Tommy: Um... aren't you angry? Do you... have anything you want to say?
+11.4	Nightshade Coolyn: Angry at whom? Leon or foolish me? It was me who trusted him, obeyed him, and killed my brother.
+11.5	Snapshot Tommy: Fine then! Since you have nothing to say, then let me speak. I want to answer your question from before!
+11.6	Snapshot Tommy: Mr. Simon insisted on traveling so far, on dedicating his life to becoming a journalist because... he wanted his stories to be heard by more individuals!
+11.7	Nightshade Coolyn: What... what are you talking about?
+11.8	Snapshot Tommy: He once said that telling stories is a great responsibility. Back then I didn't get it. But during this investigation into Threadstar... I think I'm finally beginning to understand.
+11.9	Snapshot Tommy: The stories behind Yarny's detergent recipes were what gave the imprisoned Pieceys strength. Ms. Scarlet respects every patch of fabric on her because each one carries the soul of a Piecey who suffered...
+11.10	Snapshot Tommy: That's what makes a story so important.
+11.11	Nikki: It gives those forgotten lives and buried truths a chance to be seen again!
+11.12	Snapshot Tommy: Yes! It can then reach more Pieceys, more humans... creating opportunities to change the future.
+11.13	Snapshot Tommy: If I hadn't been like Leon, obsessed with gaining attention, and had actually listened carefully to what Mr. Simon said about the missing Pieceys...
+11.14	Snapshot Tommy: I might have realized Threadstar's scheme, rescued him sooner, and helped so many other Pieceys.
+11.15	Nightshade Coolyn: Ah...
+11.16	Nightshade Coolyn: Norento said something similar.
+11.17	Nikki: Mr. Norento... went through a similar experience?
+11.18	Nightshade Coolyn: It was the delivery game... Our father was a courier, and at home, there were piles of letters with no recipients.
+11.19	Nightshade Coolyn: At first, we were just having fun! Then one day, he found some letters from the outskirts asking for help. A poor family's house had been taken over by a villain.
+11.20	Nightshade Coolyn: That poor family didn't know anyone in the city, and the addresses on their letters were all jumbled. Norento was worried and asked everyone for help, but no one would listen to a child.
+11.21	Momo: That's horrible! What ended up happening to the family?
+11.22	Nightshade Coolyn: Hunger, disease, displacement. Norento thought that if his voice had been louder, if people had heard him sooner, things might have turned out differently.
+11.23	Snapshot Tommy: So that's why he wanted to be a journalist!
+11.24	Nightshade Coolyn: Maybe so... but there's no way to hear him tell his story now.
+11.25	Nikki: Regardless, that's why Tommy wanted to become a journalist... to tell the truth in a way that always reaches someone.
+11.26	Nightshade Coolyn: Thank you, all of you. At least now... I have an answer.
+11.27	Nikki: Once Ms. Scarlet is ready... she'll take you back to Cicia to face judgment.
+11.28	Snapshot Tommy: When the time comes, I'll write to you on behalf of Mr. Simon! I'll also send you a copy of my exposé on Leon.
+11.29	Snapshot Tommy: Miss Nikki, before that, could you come with me to Prosperville to meet Madame Julie? Don't worry, it won't be a long interview. I only have one question for her!
+11.30	Nikki: I haven't seen Madame Julie in a long time. Sure, let's go!
+11.31	(Optional - Talk to Coolyn again)
+11.32	Nightshade Coolyn: Thank you for helping me find my brother.
+11.33	(Optional - Talk to Tommy again)
+11.34	Snapshot Tommy: Prosperville, Prosperville... I have a question that I really want to ask. Miss Nikki, when can we head out?
+11.35	Nikki: We can go right now!
+
+=== STEP 12: Dialogue > Take Tommy to interview Julie
+12.0	(Approaching the group of Pieceys)
+12.1	Momo: It's gotten so much livelier here. So many Pieceys from Ripple Estate are here too!
+12.2	Momo: I wonder where Madame Julie is. Let's go find her and see if she's willing to do an interview with Tommy.
+12.3	(Optional - Talk to Tommy)
+12.4	Snapshot Tommy: Miss Nikki, please put in a good word for me with Madame Julie!
+12.5	Snapshot Tommy: Madame Julie has been reading letters to a pile of stones. How curious!
+12.6	Momo: You haven't been eavesdropping, have you?
+12.7	Snapshot Tommy: Eavesdropping on a lady's private conversation? That's considered shameful in Cicia!
+12.8	Nikki: What about sneaking a peek at a lady's journal?
+12.9	Snapshot Tommy: Please don't mention that, Miss Nikki! For now, I... I'll just stay here and enjoy the atmosphere of the banquet.
+12.10	(Talk to Madame Julie)
+12.11	Golden Tango Julie: Ah, that little Liora... still so sentimental...
+12.12	Nikki: Madame Julie, was that a letter from Liora?
+12.13	Golden Tango Julie: Nikki, Momo, perfect timing! Liora wrote t you as well. Here, this is for you.
+12.14	(Read Letter from Liora to Nikki and Momo)
+12.15	  To Nikki and Momo,
+12.16	By the time I put pen to paper, the train had already carried me into a landscape I'd never seen before. Outside the glass, clouds drift like tufts of cotton pulled from the sky, spread out as if drying on a line. Soft. Weightless. They remind me of you.
+12.17	Nikki, thank you. Not just for unmasking Threadstar's twisted games, but for reminding me what it feels like to dream.
+12.18	Sometimes I wonder—if Cersei had met you, would she have learned sooner that dreams don't need names others give them? They don't need fanfare, or approval, or some grand unveiling. A dream might be something small, something fleeting: the warmth of sunlight spilling across the floor, the hush of a bird's wings in the wind, the sudden thought that you could reach out and catch it. That's all it takes...
+12.19	Jenny tells me you and Momo have seen so many places together. And I ask myself—how far will I need to travel to reach that one fleeting instant?
+12.20	Perhaps, there's still a peak left to conquer. Perhaps, it all begins tomorrow.
+12.21	I wish you fair skies on your journey ahead, and may you find surprises worth the detour.
+12.22	  Liora
+12.23	Nikki: How nice! It seems Liora is enjoying her travels.
+12.24	Nikki: Maybe someday we'll cross paths with her again in some hidden corner of Miraland!
+12.25	Golden Tango Julie: There's also a handwritten letter for Benny, which I left by his grave.
+12.26	Momo: What?! These stones... are Mr. Benny's grave?
+12.27	Golden Tango Julie: So, what do you think... it's a nice spot, isn't it? Even the meet-ups for the Forgotten Pieceys and the locals are held nearby too.
+12.28	Nikki: It's very beautiful! Ah... that reminds me, we came across a Wish Card that Mr. Benny had left behind. Do you know what we should do with it, Madame Julie?
+12.29	Golden Tango Julie: This is the longest Wish Card I've ever seen! How unusual...
+12.30	Golden Tango Julie: But it's so sincere... I'll help burn it. You know the custom of Stonewoods, right? Burning a wish makes us feel lighter!
+12.31	Snapshot Tommy: Yes! Actually, um, I have a wish too...
+12.32	Momo: No wonder you asked to come along. You just couldn't bring yourself to say it, huh?
+12.33	Nikki: Madame Julie, Tommy wants to interview you!
+12.34	Golden Tango Julie: Oh, you really are persistent! Has your injury healed yet? I've always liked those with perseverance. Alright then... what is it you want to ask me?
+12.35	Snapshot Tommy: I wanted to ask you...
+12.36	Snapshot Tommy: Which story would you allow me to include in my article? Your story with Liora, or Juliette and Cersei's?
+12.37	Momo: Whoa, so privacy-conscious all of a sudden!
+12.38	Golden Tango Julie: Ha ha, well... my answer is both of them!
+12.39	Golden Tango Julie: You want to write an exposé on Threadstar, right? Then lay out all their crimes in full detail... make sure everyone remembers the truth about what really happened.
+12.40	Snapshot Tommy: Okay! I will! Now, I have just one last little request. I was thinking... could we take a photo together to remember this moment?
+12.41	Snapshot Tommy: After I get back to the office, I'll organize everything I've discovered and put it all into an article! The exciting, the ordinary, the messy, the heartwarming... all mixed together, just like those fields where wheat grows alongside wild grass.
+12.42	Snapshot Tommy: I also want to remember all of you, bravely marching toward the truth, and never once giving up.
+12.43	Golden Tango Julie: Oh my! Over the years, countless Pieceys have wanted to take a photo with me, lining up all the way from the Cicia Grand Theater to Stonecrown... but your reason is the first one that's truly touched my heart.
+12.44	Nikki: Alright then, let's take a photo together!
+12.45	Momo: I'll take it, I'll take it! Not only am I Detective Nikki's trusty assistant, I'm also a top-notch photographer extraordinaire!
+12.46	(Obtain Letter from Liora to Nikki and Momo)
+
+=== STEP 13: Dialogue > Take a group photo with everyone
+13.0	(After taking the group photo)
+13.1	Snapshot Tommy: Miss Nikki, this journey has finally helped me untangle all the loose threads in my mind.
+13.2	Snapshot Tommy: I used to think that as long as a story was explosive enough to have all of Cicia talking about it for three days... that was all that mattered. But now I see things differently.
+13.3	Nikki: Congratulations! I'm glad to hear you say that. But somehow, it feels like you're saying goodbye.
+13.4	Snapshot Tommy: Wow, classic Detective Nikki! You always see straight through the fog and grasp the truth! But you won't guess this!
+13.5	Momo: It's a sketch for a camera!
+13.6	Nikki: Is this for me? It's so beautiful! The patterns on it...
+13.7	Momo: Oh! That little red flower... is it Liora?!
+13.8	Nikki: The little blue hat is Coolyn, the green checkered hat is Leon, and those sunglasses... belong to Mr. Benny.
+13.9	Snapshot Tommy: That's right! I just had an idea! I thought... why not use this investigation as inspiration for a camera design and give it to you as a keepsake?
+13.10	Snapshot Tommy: Thank you for exposing Threadstar's schemes, and for helping me find the true meaning of being a journalist.
+13.11	Snapshot Tommy: I heard Ms. Scarlet's surgery went smoothly. I'll leave with them soon and go dumpster-diving at the next location. But this time, like Mr. Simon, I'll uncover the real truth!
+13.12	Nikki: You're definitely going to become a journalist who walks with the truth and brings real stories to the world... just like Mr. Simon!
+13.13	Nikki: Let the truth be told in a way that always reaches someone!

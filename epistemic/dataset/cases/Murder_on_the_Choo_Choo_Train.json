@@ -1,0 +1,167 @@
+{
+ "quest": "Murder on the Choo-Choo Train",
+ "propositions": [
+  {
+   "pid": "tommy_stole_journal",
+   "proposition": "Snapshot Tommy is the one who took Julie's journal from the Savoring Garden.",
+   "question": "Is Snapshot Tommy the one who took Julie's journal from the Savoring Garden?",
+   "negated_question": "Is it false that Snapshot Tommy is the one who took Julie's journal from the Savoring Garden?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 1,
+     "first_line": 32,
+     "last_line": 37,
+     "first_text": "Snapshot Tommy: I came here to dig up some juicy scoop in Julie's hometown and find out the truth behind her retirement!"
+    },
+    {
+     "eid": "E2",
+     "step": 10,
+     "first_line": 9,
+     "last_line": 13,
+     "first_text": "Nikki: It seems the journal hadn't been stolen yet when Pomey was on patrol the night before... Chali, do you have any suspects?"
+    },
+    {
+     "eid": "E3",
+     "step": 16,
+     "first_line": 29,
+     "last_line": 35,
+     "first_text": "Nikki: There was a difference in patrol times! Pomey usually patrols here around twelve at night. But Chali said she arrived here at nine and found the journal missing."
+    },
+    {
+     "eid": "E4",
+     "step": 19,
+     "first_line": 15,
+     "last_line": 21,
+     "first_text": "Nikki: If she only just arrived... then the culprit must be a different Piecey."
+    },
+    {
+     "eid": "E5",
+     "step": 20,
+     "first_line": 7,
+     "last_line": 9,
+     "first_text": "Wheat Field Windy: He arrived four days before Julie's Special Express! I saw him that night. He looked kinda... urm... not used to our weather? He kept wiping his forehead with his hankie!"
+    },
+    {
+     "eid": "E6",
+     "step": 27,
+     "first_line": 81,
+     "last_line": 90,
+     "first_text": "Nikki: Based on the time they arrived in the Abandoned District, we can rule out Liora and Coolyn. This scarf also gives us just enough evidence to identify the thief."
+    },
+    {
+     "eid": "E7",
+     "step": 29,
+     "first_line": 6,
+     "last_line": 9,
+     "first_text": "Nikki: Tommy, I suggest you answer this next question very carefully. Did you ever take anything from the Savoring Garden? Say... Madame Julie's journal?"
+    },
+    {
+     "eid": "E8",
+     "step": 29,
+     "first_line": 39,
+     "last_line": 51,
+     "first_text": "Snapshot Tommy: Ugh! Alright, alright!...I'll tell you whose scarf it is! It belongs to Mr. Simon, ok?"
+    },
+    {
+     "eid": "E9",
+     "step": 30,
+     "first_line": 3,
+     "last_line": 5,
+     "first_text": "Rippling Reverie Jenny: Nikki! I heard you were able to catch the journal thief. Any luck with the questioning?"
+    },
+    {
+     "eid": "E10",
+     "step": 31,
+     "first_line": 21,
+     "last_line": 23,
+     "first_text": "[Choice] Missing Journal"
+    }
+   ],
+   "checkpoints": [
+    17,
+    20,
+    27,
+    29
+   ]
+  },
+  {
+   "pid": "liora_stole_journal",
+   "proposition": "Liora is the thief who took Julie's journal.",
+   "question": "Is Liora the thief who took Julie's journal?",
+   "negated_question": "Is it false that Liora is the thief who took Julie's journal?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 8,
+     "first_line": 14,
+     "last_line": 17,
+     "first_text": "Liora: Speaking of which, how many guests are here from Cicia?"
+    },
+    {
+     "eid": "E2",
+     "step": 9,
+     "first_line": 2,
+     "last_line": 4,
+     "first_text": "Shirtmmelier Chali: That's Miss Liora from Cicia. She works for a theater troupe as a backstage crew member. She's actually more than just a guest here."
+    },
+    {
+     "eid": "E3",
+     "step": 10,
+     "first_line": 11,
+     "last_line": 13,
+     "first_text": "Shirtmmelier Chali: I hate to be suspicious of our guests, I really do. But to have all of this happening right now, when Ripple Estate is full of new faces? It just seems a little too convenient to me."
+    },
+    {
+     "eid": "E4",
+     "step": 17,
+     "first_line": 6,
+     "last_line": 21,
+     "first_text": "Nightshade Coolyn: Julie? Don't know her. I am just here to see if Ripple Estate's new detergent selection is worth stocking, that's all."
+    },
+    {
+     "eid": "E5",
+     "step": 17,
+     "first_line": 30,
+     "last_line": 36,
+     "first_text": "Nikki: You two! When did you arrive at the Estate?"
+    },
+    {
+     "eid": "E6",
+     "step": 19,
+     "first_line": 5,
+     "last_line": 9,
+     "first_text": "[Choice] Ask about Liora's arrival time"
+    },
+    {
+     "eid": "E7",
+     "step": 19,
+     "first_line": 15,
+     "last_line": 16,
+     "first_text": "Nikki: If she only just arrived... then the culprit must be a different Piecey."
+    },
+    {
+     "eid": "E8",
+     "step": 27,
+     "first_line": 36,
+     "last_line": 36,
+     "first_text": "Nikki: Alright! From what we know, the thief attended the \"Dawn's First Light\" event in which \"Super Scented Pomed\" was distributed. That means they got here at least four days before Julie's Special Express."
+    },
+    {
+     "eid": "E9",
+     "step": 27,
+     "first_line": 81,
+     "last_line": 81,
+     "first_text": "Nikki: Based on the time they arrived in the Abandoned District, we can rule out Liora and Coolyn. This scarf also gives us just enough evidence to identify the thief."
+    }
+   ],
+   "checkpoints": [
+    8,
+    10,
+    17,
+    19,
+    27
+   ]
+  }
+ ]
+}

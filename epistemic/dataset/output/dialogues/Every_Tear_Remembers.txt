@@ -1,0 +1,723 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) In Breezy Meadow, the deep-blue lake flows in silence, whispering sorrows long forgotten. How many hidden memories lie within its endless blue tears?
+
+=== STEP 1: Dialogue > Go to Silken Lakeside
+1.0	(Approach the Silken Lakeside)
+1.1	Nikki: Why does Dada always leave half a sentence hanging? Now we have to go find out ourselves... Anyway, let's go see how special Silken Lake's become!
+1.2	Momo: Oh! Wait Nikki! Is that someone crying by the lake?
+
+=== STEP 2: Dialogue > Talk to Craig
+2.0	(Speech Bubble)
+2.1	Craig: Waaah...
+2.2	(Talk to Craig)
+2.3	Nikki: Craig... What's wrong?
+2.4	Craig: *sob* I... I miss my grandma...
+2.5	Nikki: Your grandma? I don't think you've ever mentioned her before...
+2.6	Craig: I try not to. Whenever I think about her, it hurts so much. She was a quirky little old lady. She always carried around an old worn-out notebook full of stories.
+2.7	Craig: She used to tell me that every night, the darkness carves out a brand-new moon. She'd say there's a hidden kingdom in the snow, and even the little snakes in the meadow have wishes that sparkle...
+2.8	Craig: She told me all of that, but she also had a bad habit... she never finished her stories.
+2.9	Craig: She always said, "I'll tell you the rest next time." But after a dozen or so "next times," she... she never got the chance to finish any of them.
+2.10	Nikki: Those sound like such beautiful memories... Your grandma must've been a wise and gentle soul. Maybe those unfinished stories were a special gift she left for you.
+2.11	Craig: A gift? You... What do you mean?
+2.12	Nikki: Maybe it was always her dream to write those stories with her favorite grand-kid. So she'd start them and then wait for the day you'd pick up that old notebook and continue to write and eventually finish them yourself.
+2.13	Craig: You really think so...? *sniffle* I hope that's true. Thank you, Nikki.
+2.14	Nikki: Oh, here come the tears again. Craig, are you sure you're okay?
+2.15	Craig: During the Blue Tears season, this is what you're supposed to do... just let it all out. Cry as hard as you need, and let the Blue Tears carry your sadness away.
+2.16	Craig: Look. I mean... I already feel so much better.
+2.17	Nikki: That's great! But... what are Blue Tears?
+2.18	Craig: Oh... Just keep walking and you'll see them. There's this whole stretch of glowing blue water. At night, by the shore, it shimmers really beautifully.
+2.19	Craig: This time of year, during the Blue Tears Season, people tend to feel more emotional. So if you see someone like me crying by the lake, don't worry, just let them cry it out.
+2.20	Craig: Sometimes, sadness gets buried so deep, you just can't talk about it... But every twenty years, with the Blue Tears, you can finally let it all go.
+2.21	Nikki: I see now. The Blue Tears stay by the water, quietly listening to you... like an old friend who never interrupts.
+2.22	Craig: They help people leave their sadness in this season. That way, they can step into the future with a lighter heart.
+2.23	Nikki: But what if someone's really upset, and they don't want to cry their heart out by the lake where others might hear them?
+2.24	Craig: Well... you can always visit the Tear Bottle Vendor, and buy a special bottle full of Blue Tears. That way, you can share your sorrows with the Blue Tears anywhere, even in private.
+2.25	Craig: But... to be honest, I still prefer coming here... They say that if the Blue Tears truly bless you, they might carry you back to the past, so you can make things right.
+2.26	Nikki: Take... you back to the past?!
+2.27	Craig: When I was little, a lullaby passed around Breezy Meadow about the Blue Tears. I still remember parts of it...
+2.28	Craig: "Blue Tears, Blue Tears, secrets kept, in guarded years. Upstream I drift, soft and light, to yesterday's fading plight..."
+2.29	Craig: If this is true, I hope the Blue Tears can take me back... That way, I can tell my grandma about the story I've been writing.
+2.30	Craig: But... it's just a lullaby. I've never actually met anyone blessed by the Blue Tears.
+2.31	Nikki: Is that so...? Hey, Momo, why don't we go ahead and see the Blue Tears? If they can help people mend regrets... they must be special.
+
+=== STEP 3: Dialogue > Go to the lakeside at night, where the Blue Tears overflow (22:00&ndash;04:00)
+3.0	(On the way to the lakeside)
+3.1	Mysterious Voice: Don't cry...
+3.2	Mysterious Voice: Don't cry anymore...
+3.3	Nikki: Huh? Who's speaking...?
+3.4	(Cutscene starts by approaching the lakeside)
+3.5	  Mysterious Voice: Don't cry... Don't remember me for this moment...
+3.6	  Nikki: Don't cry...
+3.7	  Mysterious Voice: Before my death, I truly lived...
+3.8	  Momo: Nikki!
+3.9	(Cutscene ends)
+3.10	Momo: Nikki! You... you finally woke up! You passed out all of a sudden. It scared me...
+3.11	Nikki: Ugh... I did... what?
+3.12	Momo: Just now, by the lake... We were watching the Blue Tears, and then a voice suddenly started speaking to us. Then you just walked straight into the water!
+3.13	Momo: I called out but you didn't respond, and then you collapsed! Thankfully a passerby helped me pull you out!
+3.14	Momo: Her name's Deanna. She's a ranger.
+3.15	Deanna: Oh, it was nothing! And "Ranger" might be a bit of a stretch... I only just started training.
+3.16	Deanna: I actually learned how to swim by helping kids catch fish, since I could never get the hang of fishing. I never thought it'd actually come in handy someday... but I'm glad it did!
+3.17	Deanna: How are you feeling now? Do you hurt anywhere?
+3.18	Nikki: I'm alright. Thank you, Deanna. But, what about you?
+3.19	Deanna: Me? I'm fine...
+3.20	Deanna: Ah! Wait... My bracelet... It's gone!
+3.21	Momo: Oh no! Don't tell me it just fell in the lake!
+3.22	Nikki: Bracelet?
+3.23	Deanna: Ah! Please, don't worry about it. That scale bracelet is actually... a little odd.
+3.24	Deanna: It's gone missing a few times, but somehow it always finds its way back.
+3.25	Deanna: Grandma used to say people, like rivers, flow alongside each other. Things that drift along the water are sometimes returned by it too. Maybe one day, after some twists and turns, a kind soul will return it!
+3.26	Deanna: I feel a bit sad about losing it... but it was worth it to get you out safely!
+3.27	Nikki: Still, your bracelet was lost because of me. Deanna, I'll help you find it.
+3.28	Momo: It's that voice from the Blue Tears' fault! Without it, none of this would've happened...
+3.29	Deanna: A voice? What voice?
+3.30	Nikki: Hmm... It was a woman's voice. She kept telling me not to cry... and not to let death be how she's remembered.
+3.31	Nikki: Her tone was warm... but somehow, it filled me with such deep sorrow.
+3.32	Deanna: Strange. I didn't hear anything.
+3.33	Deanna: While I was helping you, I spotted some strange blue figures flickering near the water's edge. I was going to check it out, but then you woke up.
+3.34	Momo: Unheard voices... flickering figures... this is starting to give me the chills. Is that part of the Blue Tears legend too?
+3.35	Deanna: I've only heard the version where you return to the past to fix regrets. Wait, hold on... Did you hear a response from the Blue Tears?
+3.36	Deanna: Isn't that supposed to be a blessing? This sounds dangerous... It even mentioned death.
+3.37	Nikki: I'm confused too...
+3.38	Nikki: I'm worried. Whoever that voice belonged to, she sounded like she was in trouble, like she was calling out from somewhere far away... But, how is that linked to the Blue Tears' legend of regret and redemption?
+3.39	Deanna: I don't really know either... I've only just arrived in Wishfield, so I'm not too familiar with the Blue Tears.
+3.40	Deanna: That story... I heard it from a Tear Bottle Vendor I met across the river. They might know more about it! You should ask them!
+3.41	Nikki: Great! Thank you, Deanna. We'll head there now!
+3.42	Deanna: Okay! I'll look around too. I didn't hear the voice, but... if there's another clue here, maybe I can find it.
+3.43	Deanna: If you need help again, come find me!
+3.44	(Optional - Talk to Deanna again)
+3.45	Deanna: Where did these strange figures even come from?
+3.46	Deanna: They haven't done anything dangerous yet, but they're creepy enough as it is... I'd better warn anyone nearby, just in case.
+
+=== STEP 4: Dialogue > Go to the location of the Tear Bottle Vendor
+4.0	(Approach the 2 Strange Shadows)
+4.1	Momo: The Tear Bottle Vendor should be somewhere close by... Wait! Are they that glowing blue thing?
+4.2	Momo: Ah...! Nikki... What are those things?
+4.3	Strange Shadow: O' Wishing One, how could this be...? Alesiya was killed by the Serpent?! How could that monster do that?
+4.4	Strange Shadow: Madness... Everything's falling apart! At least the Serpent handed over the Aurosa Scepter, otherwise...
+4.5	Momo: The shadows... are... are they talking?
+4.6	Nikki: Don't be scared! I'll go ask...
+4.7	Nikki: Who are you? Why are you here? And what's all this about the Serpent killing Alesiya?
+4.8	Strange Shadows: ...
+4.9	Nikki: No response...
+4.10	???: Nikki, ribbit, can you hear that terrifying shadow's voice?
+4.11	Momo: Ahhh!! A ghost?! What?!... a Croaker? What are you doing here?
+4.12	Croaker: Ribbit. I'm here to collect the Blue Tears for the Tear Bottles! The Blue Tears are so sad. When humans cry to them it makes them feel a little better. Ribbit.
+4.13	Croaker: Ribbit. I can trade Tear Bottles for art supplies and for stories... and then I can make tons of new graffiti!
+4.14	Momo: So, you're the Tear Bottle Vendor we've been looking for...
+4.15	Nikki: Phew, you scared me for a second. I thought something strange had happened again. Long time no see, Miss Croaker.
+4.16	Momo: It's strange, but seeing you here by this eerie shadow gives me a bizarre sense of comfort...
+4.17	Nikki: Me too. Miss Croaker, do you know what these shadows are?
+4.18	Croaker: Ribbit. I don't know anything about them. Not long ago, a bunch of blue shadows appeared at the lake with blue tears. Ribbit. This is the first time I've seen them!
+4.19	Croaker: I was going to hide upstream by the river, but there were more shadows over there... So, I got scared and I ran back here, ribbit.
+4.20	Nikki: So then, the strange figures Deanna noticed... must've been these shadows.
+4.21	Croaker: Actually, ribbit, I have an idea. These shadows might be related to the original legend of the Blue Tears, ribbit!
+4.22	Momo: The one about going back to the past to fix regrets?
+4.23	Croaker: Yes, ribbit. A long, long time ago, some saw the shadows of their loved ones who'd died in a war by the Lake, ribbit.
+4.24	Croaker: They cried their heart out, telling their loved ones how much they missed them, and made up for the regret of never saying goodbye. That's how the legend started, ribbit.
+4.25	Croaker: Other Croakers say it happened almost a few centuries ago. Maybe those people saw those strange shadows back then, ribbit!
+4.26	Croaker: But there's no mention of these shadows speaking. It's only you who can hear them, Nikki, ribbit! Maybe... you're the Blue Tears' chosen one, ribbit!
+4.27	Nikki: Maybe? I came from far away to get here, so we might be linked somehow... Maybe that's why I keep finding strange things.
+4.28	Nikki: Miss Croaker, we're tracking a mysterious voice. It always appears at the same time as the shadows. But just now, when they showed up, I didn't hear the voice at all.
+4.29	Momo: Maybe still... They could be connected to the mysterious voice somehow.
+4.30	Nikki: Could be... Oh! Earlier, we overheard the shadows saying that the Serpent killed Alesiya.
+4.31	Nikki: So, if these shadows were once real people... then what they're talking about might actually have happened in the past. Miss Croaker, have you ever heard of Alesiya and the Serpent?
+4.32	Croaker: Ribbit. Ribbit... Alesiya? Never heard of her, ribbit... But the Serpent? That's super scary, ribbit...
+4.33	Croaker: They say it's big enough to coil around the entire Well of Fortune, and its fangs are longer than three Croakers stacked on top of each other! They say it snatches up all the naughty little Croakers, ribbit!
+4.34	Momo: That doesn't sound like a good thing... Oh, wait can we even still call it a... "thing"?
+4.35	Nikki: The Serpent killing people... Could that be what the mysterious voice was referring to when it mentioned death?
+4.36	Nikki: Why am I the only one who can hear it? Is it asking me to do something...?
+4.37	Croaker: Ahh! So creepy... The weird voice is back again! Bye bye, Nikki, ribbit! I'm getting out of here!
+4.38	The Croaker hurried off, clutching her little lily pad in a panic.
+4.39	Momo: So fast...
+4.40	Nikki: Let's go, Momo. We should get moving too. Maybe if we keep investigating these shadows, we'll find out more about that mysterious voice.
+4.41	Nikki: The Croaker mentioned those shadows appeared upstream along the river, too. If we keep investigating, we'll get to the bottom of this!
+
+=== STEP 5: Dialogue > Go to where the shadows are and listen to what they're saying
+5.0	(Speech Bubble)
+5.1	Excited Man: Let our god's light shine...
+5.2	(Listen to the shadow to the North)
+5.3	Excited Man: Hahahaha! With the key we were given, the gates of the Serpentine Ruins will swing wide open for us...
+5.4	Excited Man: The main force is already hidden under a veil of mist. Once the time is right, we'll strike Florawish and start the war.
+5.5	Excited Man: It's been centuries since the Veilfall, since our god left this world... This time, we must discover how to use the Scepter, and let our god's light shine once more.
+5.6	Excited Man: Hmph. Those ignorant fools. They have the audacity to call us the "Fanatic Wishers." But they have no idea. We carry a sacred mission to revive our god...
+5.7	(Speech Bubble)
+5.8	Indignant Man: The Serpent is a liar!
+5.9	Hesitant Woman: Maybe there's more to the story...
+5.10	(Listen to the shadows to the East)
+5.11	Indignant Man: Sith the Serpent is a liar! She tricked everyone!
+5.12	Hesitant Woman: That's hard to believe... Maybe there's more to the story...
+5.13	Indignant Man: Heh! It'll be too late for second guesses when misfortune strikes!
+5.14	Indignant Man: We must take back the Aurosa Scepter. The hands of traitors must not hold our god's power!
+5.15	(Speech Bubble)
+5.16	Devout Elder: Please watch over us, Divine Envoy...
+5.17	Approving Woman: Give the Scepter to the Divine Envoy!
+5.18	(Listen to the shadows to the West)
+5.19	Devout Elder: May The Wishing One's blessings remain. Even though He has long since departed, He still cares for His people, and called forth the Serpent to watch over us.
+5.20	Approving Woman: Give the Scepter to the Divine Envoy! No one's more worthy than Sith!
+5.21	(After listening to all the shadows)
+5.22	Momo: Nikki, the shadows mentioned the Mistveil War and the Fanatic Wishers!
+5.23	Nikki: If I remember correctly, all of this actually happened in Wishfield. It seems these shadows really are echoes from the past, living snapshots of history.
+5.24	Nikki: But there is still one thing that I don't get... Why are they always talking about the Serpent?
+5.25	Nikki: From the sound of it, the Serpent named Sith was alive during the Mistveil War... Well, if you can call it "alive."
+5.26	Nikki: She disguised herself as The Wishing One's Divine Envoy as a means to get a hold of the Aurosa Scepter. And after that, she even murdered someone!
+5.27	Momo: These shadows... Could they be the souls of those persecuted by the Serpent...? Ghosts trapped here by their regrets?
+5.28	Nikki: Possibly. Isn't there a Blue Tears legend about "returning to yesterday"?
+5.29	Nikki: Maybe that's what it means, bringing people back from the past... Like these shadows and that mysterious voice. Maybe she's a person who was alive... long ago.
+5.30	Nikki: She mentioned death... Maybe she was one of the victims of the Serpent, too.
+5.31	Nikki: And what we're hearing is an old cry for help...
+5.32	Momo: B-But... Why would the Blue Tears come find us? Whatever happened to her, it's been centuries. She's probably long gone now...
+5.33	Nikki: "Upstream I drift, soft and light, to yesterday's fading plight..." Maybe it's not just a cry for help. Maybe she actually wants us to help make things right.
+5.34	Nikki: But we still don't know who she is, or what regret she left behind...
+5.35	Momo: Nikki, d-did you hear something just now?
+5.36	Nikki: That noise... Someone's following us!
+
+=== STEP 6: Dialogue > Track the suspicious movements and catch the stalker
+6.0	(After the conversation)
+6.1	Momo: It came from somewhere over that way. Come on, let's go!
+
+=== STEP 7: Dialogue > Find the stalker hidden in the leaf pile
+7.0	(Search the East leaf pile)
+7.1	Momo: Whoa! Esselings! Don't worry, Nikki, I'll keep myself safe!
+7.2	(Defeat 1 Sad Sack)
+7.3	(Search the West leaf pile)
+7.4	Momo: Doesn't look like it's here either. Let's keep looking around.
+7.5	(Defeat 1 Tough Octopack)
+7.6	(Search the pink leaf pile)
+7.7	Momo: Found you! Hah, nowhere to hide now!
+7.8	Nikki: Gotcha!
+7.9	Momo: Alright, spill it! Why were you stalking us?
+7.10	Suspicious Woman: Ahem... I wasn't stalking you. I was just lurking, watching what you were doing, and trying to figure out these shadows.
+7.11	Momo: That's called stalking!
+7.12	Suspicious Woman: I just noticed a bunch of shadows suddenly pop up around the ruins... Then you and this weird cat showed up, and it looked like you could talk to them...
+7.13	Nikki: So... you got curious?
+7.14	Suspicious Woman: Exactly! I thought maybe these "ghosts of history" had summoned you. So I decided to tail you and see what I could find out...
+7.15	Nikki: I see now, you misunderstood. We don't know where these "ghosts of history" came from, and we can't talk to the shadows, but we can hear what they're saying.
+7.16	Nikki: So, the "ghosts of history"... Is that what you're calling them?
+7.17	Phoebe: Yes. Allow me to reintroduce myself. I'm Phoebe, and I'm a historian. I came to these ruins because I'm researching a subject related to the Mistveil War.
+7.18	Phoebe: And for this particular topic, I have a special connection... An ancestor who was a Fanatic Wisher.
+7.19	Nikki: Fanatic Wishers...
+7.20	[Choice] Heard of them
+7.21	  Nikki: I remember! Centuries ago, under the mist's veil, the Fanatic Wishers launched a surprise attack. They hit Florawish and Stoneville at the same time. The Aurosa Scepter went missing in the chaos.
+7.22	  Nikki: And... those shadows we saw—they seemed to be telling stories from that same time... the Serpent disguised herself as a Divine Envoy and stole the Aurosa Scepter... Phoebe, do you know anything about that?
+7.23	[Choice] Don't know much about them
+7.24	  Nikki: Not really. I just picked up some bits and pieces from the shadows. I was hoping to find someone who knows more!
+7.25	  Nikki: If I remember right, the Fanatic Wishers raided Florawish and Stoneville under the mist's veil... and they stole the Aurosa Scepter, didn't they?
+7.26	  Nikki: And those shadows we saw—they said the Serpent disguised herself as a Divine Envoy and took the scepter... Phoebe, do you know anything about that?
+7.27	Phoebe: Strange. Unlike my family, you don't seem afraid of the name "Fanatic Wishers."
+7.28	Nikki: Well, if you said you wanted to destroy Wishfield and make everyone miserable, then yes, I'd be scared. Actually, no... I'd be really mad.
+7.29	Nikki: But, since you haven't told us why you mentioned them, I figured I'd listen till the end.
+7.30	Phoebe: Haha... If only more people thought like you.
+7.31	Phoebe: The truth is, my family is full of people we're proud of. It's just that one ancestor who joined the Fanatic Wishers. No one ever talks about him. It's like... he's a "ghost."
+7.32	Nikki: Being afraid of someone long gone. Someone you can't even see... It does sound like facing a ghost.
+7.33	Phoebe: Exactly. But I've never liked pretending things didn't happen. All these years, I've been chasing the truth behind that ghost.
+7.34	Phoebe: Ah sorry, I still haven't answered your question. That "Divine Envoy" you mentioned might actually be linked to my ancestor.
+7.35	Nikki: Really?!
+7.36	Phoebe: Yes. That so-called "Divine Envoy" is rarely mentioned. In fact, in all the historical records I've read there's nothing connecting them to the Mistveil War, and nothing at all that links them to the Aurosa Scepter.
+7.37	Phoebe: Only a single journal page I found buried in my family's archives.
+7.38	Phoebe: It briefly mentions that "Divine Envoy." From what I gathered, I believe my ancestor might not have joined the Fanatic Wishers out of malice... but for some greater purpose.
+7.39	Phoebe: Nikki, I happened to overhear you speaking to the shadows earlier... So I'd like to ask for your help...
+7.40	Momo: Hold up! How do you know Nikki's name? How long were you eavesdropping for?!
+7.41	Phoebe: Erm... all of it. The things you've discovered are incredibly valuable. I was actually planning to include it in my thesis...
+7.42	Phoebe: I'll list you in the acknowledgments of course.
+7.43	Nikki: That's tempting, Phoebe. Actually, I've also been investigating a mysterious voice that... may be linked to that so-called Divine Envoy. Maybe we can team up?
+7.44	Phoebe: Amazing! Who knows, I might be able to uncover the voice's identity from historical records. Then, you can help me prove that the forgotten ghost was actually someone remarkable.
+7.45	Phoebe: In that case, Nikki, I'd make you a co-author on my thesis...
+7.46	Momo: What about me?! Me!
+7.47	Phoebe: Of course, and Momo too! I can't wait to start working with you both.
+7.48	Phoebe: Nikki, I've cross-referenced several locations where the shadows are gathering in large numbers. I found that many of them overlap with key sites from the Mistveil War.
+7.49	Phoebe: So, based on that I made some educated guesses about where else the shadows might gather. Let's start right away!
+
+=== STEP 8: Dialogue > Follow Phoebe to the location of the shadows
+8.0	(Follow Phoebe)
+8.1	Phoebe: From what I've observed, blue fireflies tend to gather around the shadows. They could lead the way.
+8.2	Momo: Nikki, look! The blue fireflies are moving. Let's follow them!
+8.3	(Continue following Phoebe)
+8.4	Phoebe: It shouldn't be far now... I wonder what we'll discover.
+
+=== STEP 9: Dialogue > Talk to the shadows
+9.0	(Optional - Talk to Phoebe before talking to the shadows)
+9.1	Phoebe: There might be valuable historical discoveries hidden in these shadows' conversations. If it's not too much trouble... please help me, Nikki.
+9.2	(Talk to Alesiya and the Nervous Woman)
+9.3	Nervous Woman: I'm sorry, Alesiya. I didn't mean to bother you! I just wanted to quietly leave these two sprigs of soft daisies at your door...
+9.4	Nervous Woman: My sister headed out early this morning, after you defeated the monsters in that area. She said she was gathering materials for the Whimancer to patch up some clothes.
+9.5	Nervous Woman: I was thinking... If there's anything you need, just say the word. We can't fight monsters like you do, but we can help collect materials...
+9.6	Alesiya: Oh, I totally forgot about mending clothes! Don't worry about it! And please thank your sister for me. The flowers she picked are absolutely beautiful.
+9.7	Nervous Woman: You...
+9.8	Alesiya: Of course I remember. I remember the path to the riverside was blocked too. I'll figure something out. About your sister's eyes, and those monsters... There will be a way.
+9.9	Momo: That voice... Nikki, that's the same mysterious voice we heard by the lake!
+9.10	Nikki: So, that was Alesiya... The one killed by Sith the Serpent... That voice we heard... must've been left behind after she was attacked by Sith!
+9.11	Nikki: From the sound of it, during the Mistveil War, she was a hero to many. No, "hero" might not be the right word.
+9.12	Nikki: The war brought terrible suffering to innocent people. But because of those like her, hope could still live in their hearts.
+9.13	Momo: What a tragedy... someone like her was taken by the Serpent.
+9.14	Momo: Nikki, do you think she was so well-loved back then... that maybe Phoebe can find her in some of the history books?
+9.15	Nikki: Maybe! And if we can figure out what kind of life she had, maybe we'll understand what kind of regrets she had. Then, we can help her in the present.
+9.16	Nikki: Also, she was called a "Whimancer." That's a weird title. Do you think people made it up back then because the Fanatic Wishers didn't like the term "stylist"?
+9.17	Nikki: Let's ask Phoebe when we see her.
+9.18	(After the conversation)
+9.19	Phoebe: Strange... many of the shadows we passed on the way don't quite match my hypothesis.
+9.20	Phoebe: Nikki, I'd like to check another location later to confirm my hypothesis. Could you help by listening to the nearby shadows and recording what they say?
+9.21	(Optional - Talk to Phoebe before talking to the next shadow)
+9.22	Phoebe: Is there a flaw in my theory... or could it be that the existing historical records are far from the truth?
+9.23	Phoebe: Nikki, I still need to verify my hypothesis—could I trouble you to investigate the nearby shadows?
+
+=== STEP 10: Dialogue > Head to where the shadows are and assist Phoebe with the investigation
+10.0	(Speech Bubble)
+10.1	Uneasy Man: That scale bracelet...
+10.2	Sentimental Elder: *sigh* Poor thing...
+10.3	(Talk to the shadows by the cliff)
+10.4	Uneasy Man: Hey, is he okay? He keeps talking to that scale bracelet. Laughing and crying... like a conversation.
+10.5	Uneasy Man: That bracelet... doesn't it look just like the Divine Envoy's scales?
+10.6	Sentimental Elder: *sigh* You don't know the story. He and his little brother fled here together, but they ran into a monster along the way. His brother threw himself in front of the attack.
+10.7	Sentimental Elder: A few days ago, he volunteered to help haul supplies, and the Divine Envoy gave him that bracelet. She said it would bring him protection.
+10.8	Sentimental Elder: He returned and broke down in tears, saying that maybe if he'd had that bracelet earlier and given it to his brother... maybe he'd still be alive.
+10.9	Momo: Nikki, they mentioned the scale bracelet!
+10.10	Nikki: Could it really be that Sith made it from her own scales? That she made it... to protect people?
+10.11	Momo: But she's not even a real Divine Envoy. Why would she do that?
+10.12	Nikki: If it was just about gaining people's trust, they already believed she was a Divine Envoy. Everyone believed in her. She didn't need to do something like that...
+10.13	Nikki: Unless she was up to something... but he seemed like just an ordinary person.
+10.14	Momo: No way she did all this just to be nice, right?
+10.15	Nikki: Wait, didn't Deanna also lose a scale bracelet? You don't think the two bracelets are connected somehow, do you?
+10.16	Nikki: Momo, let's head to the lakeside and ask her!
+10.17	(Speech Bubble)
+10.18	Joyful Man: O please, grant us shelter...
+10.19	Aged Woman: He has truly returned!
+10.20	(Talk to the shadows on the hill)
+10.21	Joyful Man: Hey, did you hear? During the last wishing ceremony, people asked the Divine Envoy to grant them shelter, and they actually got it! They say we can all hide in that huge cavern now!
+10.22	Joyful Man: The Wishing One really did send an envoy to protect us! There's still hope!
+10.23	Aged Woman: Divine envoy... when the Silvergale left us for good, my children were taken too. Now that the prophecy has returned, maybe they're on their way home, too...
+10.24	Aged Woman: Please, plant a Lampbloom for them. That way, they can find their way back...
+10.25	(After the conversation)
+10.26	Nikki: A "wishing ceremony"... I guess there are some wishes even The Wishing One can't fulfill.
+10.27	Momo: And the Divine Envoy was actually the Serpent in disguise!
+10.28	Nikki: But... The Serpent did build a shelter for them. She tried to make their wishes come true. Was that all really... just to win people's trust?
+10.29	Nikki: Also, something a shadow said earlier was kinda strange... It was like... they'd actually been there, back when The Wishing One still roamed the land as the Silvergale.
+10.30	Nikki: We really need to tell Phoebe about all of this.
+
+=== STEP 11: Dialogue > Find Deanna and ask about the scale bracelet
+11.0	(After the conversation)
+11.1	Momo: Before we head back to Phoebe, let's go ask about the scale bracelet!
+11.2	(Speech Bubble)
+11.3	Deanna:	Gotta take another round of patrol...
+11.4	(Approach Deanna)
+11.5	Deanna: Looks like everyone nearby has been told... One more time, let's circle the lake, just in case anyone's in trouble.
+11.6	Momo: Deanna, what are you muttering about?
+11.7	Deanna: Ah! Nikki and Momo!
+11.8	Deanna: It's kind of a long story... Not long after you two left, a bunch of strange shadows started appearing around the Blue Tears. So I figured I'd hang around, just in case.
+11.9	Deanna: Why are you two back here?
+11.10	Nikki: Well...
+11.11	Nikki shared the story of the shadows and the scale bracelet with Deanna...
+11.12	Deanna: This scale bracelet was given to my ancestor a long time ago when a passing ranger and her companion saved him from a monster.
+11.13	Deanna: "This can protect you from Esselings. Keep it close... until you don't need it anymore." That's all the ranger said before hurrying off.
+11.14	Deanna: So how long would they need it for? For generations this remained unanswered. Back in that age of disaster and chaos, who wouldn't want something like that?
+11.15	Momo: Exactly! A life-saving item? You'd never let it go!
+11.16	Deanna: But when someone else collapsed right in front of my ancestor... That's when he understood.
+11.17	Deanna: The apocalypse shattered the old ways of life, like a storm or a wildfire. Everyone got swept up in it. No one could stand against it alone.
+11.18	Deanna: The ranger couldn't save everyone. Neither could my ancestor. But at the very least... he could save the person in front of him.
+11.19	Deanna: Since then, that bracelet has been passed along, and our family began to travel.
+11.20	Deanna: They went from one country to another. The more suffering they witnessed, the more they realized how much more suffering there was in places we couldn't see.
+11.21	Nikki: For one bracelet... that's very profound.
+11.22	Deanna: Ah! I didn't want to burden you before, so I didn't tell you.
+11.23	Deanna: I grew up hearing that story often. I dreamed of becoming someone like that ranger. Someone who could give others strength.
+11.24	Deanna: To me she felt like a faraway friend. Like a star in the sky. I always wondered, all those centuries ago, what kind of person was she? And where did she travel?
+11.25	Deanna: My family believes the bracelet is meant for whoever dares to go the farthest—where danger lurks in the unknown. Before my grandmother passed, she gave it to me and encouraged me to start my own journey.
+11.26	Deanna: That's why I came to Wishfield. I wanted to learn more about the ranger. This is where she came from. But... these past few days, I haven't had much luck.
+11.27	Momo: What's her name? Maybe we've heard of her!
+11.28	Deanna: Alesiya... Ranger Alesiya and her friend, Sith.
+11.29	Nikki: Wait, Sith? You mean... Alesiya and Sith the Serpent were friends?!
+11.30	Nikki: Deanna, When your ancestor met her, was Sith a giant serpent?
+11.31	Deanna: I... I've never heard anything like that. If she was a giant serpent, I'm sure my ancestor would've mentioned it.
+11.32	Nikki: But the bracelets are the same and have the same power. Just one was given by Alesiya... and the other by Sith the Serpent.
+11.33	Nikki: What exactly was their relationship? Were they allies or enemies?
+11.34	Deanna: That era was so long ago. Most of its history has been lost to time. I've been here for so long, and until you showed up, I hadn't heard a single word about Alesiya.
+11.35	Deanna: But you've uncovered a lot. I'm sure you'll figure it out!
+11.36	Nikki: You're right! Come on, Momo. Let's check out the rest of the shadows nearby!
+11.37	Deanna: Good luck! And please, if you do discover anything about Alesiya, promise you'll tell me!
+11.38	Deanna: You can find me at the Meadow Wharf.
+
+=== STEP 12: Dialogue > Talk to Phoebe
+12.0	(After the conversation)
+12.1	Momo: Investigation complete! Nikki, let's go back and talk to Phoebe about everything we've discovered.
+12.2	(Optional - Talk to Deanna)
+12.3	Deanna: I thought I was going to leave empty-handed... but things took a turn after all.
+12.4	Deanna: The bracelet led me to you two—and you brought news of Alesiya. That's kind of incredible...
+12.5	(Speech Bubble)
+12.6	Phoebe:	It's... my family's crest.
+12.7	(Talk to Phoebe)
+12.8	Nikki:	Hi Phoebe! We're back.
+12.9	Phoebe:	Just a moment, I...
+12.10	Phoebe:	Let's put the rest aside for now. Nikki, could you help me sense this shadow here?
+12.11	Phoebe:	I think I just saw... my family's crest on him.
+12.12	Phoebe:	Nikki... I think the ghost I've been chasing this whole time might be standing right in front of me.
+12.13	Nikki:	I see.
+12.14	Mad Young Man: Let go, let go... We didn't get the item yet... We have to go back!
+12.15	Man with Family Crest: Go back? Hah... hahahah! I dragged you all the way out of that cursed cavern, and you want to run back in?!
+12.16	Man with Family Crest: They told you there was treasure in that cavern, but not that it's filled with traps and hidden weapons.
+12.17	Man with Family Crest: You told me there was treasure too, but left out the part where the "treasure" is just some worthless legend!
+12.18	Mad Young Man: Tsk, you shortsighted fool. Once we find a way to wield the Aurosa Scepter, there's no wish we won't be able to grant!
+12.19	Man with Family Crest: It's not possible! People died! And all we got was a page torn from an old journal! It's got nothing to do with the Scepter!
+12.20	Nikki: Wait... so the journal was taken from inside the cavern...
+12.21	Phoebe: What's wrong? What did you hear?
+12.22	Nikki recounted the conversation she just heard, along with the information she gathered from previous investigations of other shadows.
+12.23	Phoebe: This means... my entire premise is wrong. That journal wasn't written by my ancestor. It was an old record they found in the cavern.
+12.24	Phoebe: The Aurosa Scepter, the Divine Envoy... They're even more ancient.
+12.25	Nikki: So, the shadows appearing near the Blue Tears, the "ghosts of history," they're not just from the Mistveil War, are they?
+12.26	Phoebe: That's right. The term "Whimancer" only appears in documents that predate the rise of The Eight. It refers to those who wielded Whim before the discovery of the stone tablets, through more primitive means.
+12.27	Phoebe: The stone tablets discovered by The Eight allowed more people to access and use Whim. After that, the word "stylist" gradually replaced the term "Whimancer."
+12.28	Phoebe: So, going off of what the shadows have been saying, there are actually two separate different time periods here. One is from the Mistveil War, and one is from after the Veilfall, but before The Eight emerged.
+12.29	Nikki: So there are shadows from two different eras... That's why it felt like the time they were describing... didn't line up with the Mistveil War.
+12.30	Phoebe: So, further in the past, the Serpent posed as a Divine Envoy and obtained the Aurosa Scepter.
+12.31	Phoebe: Later, she killed a Whimancer named Alesiya. She was exposed, and she lost the Scepter.
+12.32	Phoebe: It matches the historical records. After Florawish was rebuilt, the Aurosa Scepter was in the hands of The Wishing One's statue, until the Fanatic Wishers took it.
+12.33	Nikki: After that, the story we heard before starts—when the Fanatic Wishers went into the cavern to find a way for humans to use the Aurosa Scepter, right?
+12.34	Phoebe: Yes. About the Fanatic Wishers... Nikki, could you help me investigate one more location?
+12.35	Phoebe: I know it might not be connected to the major historical events we just uncovered... but it's important to me.
+12.36	Nikki: No problem! Don't worry Phoebe. We'll head right over!
+
+=== STEP 13: Dialogue > Follow Phoebe at night and check on her ancestor's shadow (22:00&ndash;04:00)
+13.0	(Approach the shadow)
+13.1	Phoebe: Over here.
+13.2	Man with Family Crest: What about the records? About how to use the Scepter... Were they stolen?
+13.3	Mad Young Man: I... I don't know what happened. I didn't even see what the attacker looked like...
+13.4	Man with Family Crest: Tsk... He was just waiting for us to remove the records. We've been completely fooled. From start to finish, it was all a scam.
+13.5	Man with Family Crest: Hah, The Wishing One is never coming back. I've done so much to revive Him. He should've granted my wish to have the finest clothes and endless wealth...
+13.6	Mad Young Man: What are you doing?! You threw away the "key"?!
+13.7	Man with Family Crest: Yes. Now no one can enter the Serpentine Ruins. This page here is the only thing I took from the cavern. It better be worth something.
+13.8	Nikki recounted the conversation she had just overheard.
+13.9	Nikki: That's everything I heard... I'm so sorry, Phoebe.
+13.10	Phoebe: Greedy, stupid, arrogant, selfish. All this time... the ghost I was chasing was actually like this?
+13.11	Nikki: Phoebe...
+13.12	Phoebe: No, don't try to comfort me.
+13.13	Phoebe: Since finding that ghost and the journal page, I've been combing through dusty archives, chasing a name lost to time. I wanted to prove that even someone ignored by history could've lived a life full of glory and meaning.
+13.14	Phoebe: The truth is, I've been afraid all along. Afraid that one day, my research would yield conclusions I'd rather not find.
+13.15	Phoebe: I've been... afraid of the truth.
+13.16	Nikki: I think it's okay to be afraid of the truth, Phoebe. What matters most is how you choose to face it.
+13.17	Nikki: Historians are often confronted with many truths. Often times, they don't match their original assumptions...
+13.18	Phoebe: That's true... History isn't all glory and triumph. There's also destructive greed, whispered grief, and kindness that burns bright. Sometimes, it's these fragile, forgotten fragments that make history what it truly is.
+13.19	Phoebe: Sorry, Nikki. I got a little shaken up. But I haven't forgotten... who I am.
+13.20	Phoebe: Whether it's ugly, foolish, or noble, it's my duty as a historian to record it truthfully.
+13.21	Phoebe: Anyway, thank you both for helping me. Our work together isn't over yet though. I promised to help you uncover the story behind that mysterious voice, so let's keep going!
+13.22	Phoebe: Actually, something you said caught my attention. Those shadows you found mentioned a place called the "Serpentine Ruins," and running into layers of traps.
+13.23	Phoebe: Based on everything else you've discovered, that cavern might be a massive shelter built by the Serpent.
+13.24	Nikki: Back to the Serpent again. Well, that explains why we heard Alesiya's voice there. She must've been very important to Sith.
+13.25	Nikki: If they were truly friends, and the Serpent killed her in the end... Phoebe, does the name Alesiya ring any bells?
+13.26	Phoebe: The records are scattered and conflicting. Even the Serpent had barely any reliable records, let alone an ordinary person struggling to survive after the Veilfall.
+13.27	Nikki: Then I guess... Alesiya is just another ghost buried by time.
+13.28	Phoebe: Yes. The more desperate the era, the more ghosts we find... Hm, I have a bold theory, Nikki. Are you willing to take this journal page with you?
+13.29	Nikki: Take it? Isn't it a precious family heirloom?
+13.30	Phoebe: You know the truth now. It's not really linked to my family. But for the theory I'm entertaining, it may be the only clue we have left.
+13.31	Phoebe: I've been wondering... why do these shadows come from two wildly different eras? Maybe the Serpent really was active after the Veilfall, but what about during the Mistveil War?
+13.32	Phoebe: I have a feeling that hidden in that cavern, lay the answers we seek.
+13.33	Nikki: I see! Thank you, Phoebe!
+13.34	Phoebe: No need. I'm also curious about this "Alesiya" ghost... Maybe when my curiosity gets too strong to ignore, I'll come chasing after you, haha.
+13.35	Momo: Nikki, be extra careful when you open this. It's so old and fragile!
+13.36	  This is the sacred day we've long been waiting for. Our chosen one begged the Divine Envoy to show mercy, which is why we have today's Wishing Ceremony, where people follow the chosen one to the wishing altar, hoping to converse with the Divine Envoy.
+13.37	The night was long, so the Divine Envoy told us to place Glimmerdrops in our lanterns to light the road ahead. As others began to pray, I nervously looked around, terrified they'd discover my wish was too greedy. I want to make a wish that benefits everyone, and since the Divine Envoy possesses the Aurosa Scepter, she should be able to help me achieve it.
+13.38	Anyway, Divine Envoy of The Wishing One, please hear my voice...
+13.39	Nikki: "People followed the priest to the wishing altar, hoping to speak with The Wishing One's Divine Envoy..." Looks like this was torn from a regular person's diary.
+13.40	Nikki: "O' Wishing One, please hear my voice..."
+13.41	(Obtain A Torn Page about the Wishing Ceremony x1)
+13.42	(After the conversation, Nikki's clothes transform into Nightlight Whispers)
+13.43	Momo: Nikki, y-your clothes!
+13.44	Phoebe: This is unbelievable... maybe it's because of the prayer you just said?
+13.45	Nikki: This lamp. It seems to attract the Glimmerdrops.
+13.46	Phoebe: In the past, people would collect Glimmerdrops to light up the road. Maybe it's some kind of guide...
+13.47	Momo: Nikki, let's try to collect more Glimmerdrops, then light up the lights!
+13.48	(Optional - Talk to Phoebe)
+13.49	Phoebe: I'm sorry, Nikki... I need a bit more time to sort out my thoughts.
+13.50	Phoebe: I hope you can find that Whimancer named Alesiya and uncover the true history of that time.
+
+=== STEP 14: Dialogue > Listen to what the shadows are saying (optional)
+14.0	(Approach the shadows)
+14.1	Sorrowful Woman: She'll hear us for sure... She's the Divine Envoy!
+14.2	Devout Man: O' Wishing One, may Your light shine, and Your blessings endure...
+14.3	Soft-Spoken Woman: No rush. My love, Let's take our time.
+14.4	Soft-Spoken Woman: As long as we make it... the Divine Envoy will save you...
+14.5	Depressed Youth: When will this kind of life finally be over?
+14.6	(Talk to the 2 shadows across the river)
+14.7	Whispering Man: Are the ceremonies getting more frequent?
+14.8	Whispering Woman: It's not like we have a choice... At least, our family doesn't...
+14.9	(Talk to the shadow by the treeline)
+14.10	Frail Child: Hurry up! Hurry! We need to be in the front row! I want to ask where Daddy went!
+14.11	(Talk to the shadow by the small waterfall)
+14.12	Sad Youth: What about the Esselings? Will they come back? When will it happen again?
+14.13	(After talking to the shadows)
+14.14	Restless Crowd: Who can answer us?
+14.15	Restless Crowd: Can the Divine Envoy answer us?
+
+=== STEP 15: Dialogue > Use the Bug-Catching ability at night to collect Glimmerdrops and light the lamp 0/5
+15.0	(After collecting Glimmerdrop x5)
+15.1	Momo: Hehe... The lamp is fully lit!
+15.2	Momo: Nikki, there are a lot of shadows gathering on the island up ahead, let's go check it out.
+
+=== STEP 16: Dialogue > Go to the island at night and start the ceremony (22:00&ndash;04:00)
+16.0	(Cutscene without dialogue starts and ends by approaching the island)
+16.1	Nikki: Wait, is that... a key?
+16.2	Momo: Is that the one Phoebe's ancestor lost in the lake centuries ago? If so... does that mean we can get into that cavern now?
+16.3	Nikki: But it seems like something's missing...
+16.4	Momo: Can it even be used? It's so worn out.
+16.5	Alesiya: Don't cry... When the sun trembles in the sky, look to the children and the flowers.
+16.6	Nikki: Huh...? That's Alesiya's voice!
+16.7	Alesiya: Don't cry, those of us who survived... long not for tomorrow, only for each night.
+16.8	Alesiya: Light the bonfire. Let the Knitmoths dance.
+16.9	Alesiya: They fly toward me, as if in this world, there is still light.
+16.10	Nikki: "Long not for tomorrow, only for each night..." Is that what Alesiya from that era was trying to say?
+16.11	Momo: According to Phoebe, she lived after the Veilfall, but before The Eight appeared... It's hard to imagine what that time must've been like.
+16.12	Nikki: I guess... back then, right after the gods vanished, the dark ran rampant, and the natural disasters never stopped. Life was nothing like it is now here in Wishfield.
+16.13	Nikki: Constantly losing their loved ones without warning, they were forced to leave everything they cherished, praying often for the smallest of wishes, like just having a normal day...
+16.14	Nikki: But The Wishing One who once heard their prayers... was long gone.
+16.15	Momo: Threatened by Esselings each day, too afraid to sleep because your house might collapse... That kind of life sounds utterly hopeless!
+16.16	Nikki: Yes. In times like that, who even has the strength to dream of tomorrow?
+16.17	Nikki: Holding on to that tiny flicker of light beside her, fighting to stay alive. Maybe it was the only thing left that Alesiya could do.
+16.18	Nikki: And because of her, that faint light kept spreading, reaching more and more people. She held onto hope and it survived the dark—just long enough to keep on burning.
+16.19	Momo: Alesiya was incredible...
+16.20	Nikki: It's sad that she was killed by the Serpent. Only a few fragments of sound and shadow remain... and so many questions.
+16.21	Nikki: Momo, the Blue Tears gave us this key... Do you think it'll help us uncover more of the truth?
+16.22	Momo: It's definitely possible! Isn't it like what Craig said in that lullaby? Blue Tears... Guarded years... How did it go?
+16.23	[Choice] Something about secrets
+16.24	  Nikki: "Blue Tears, Blue Tears, secrets kept, in guarded years."
+16.25	  Momo: Yeah yeah! That's the one! These mysterious shadows have been telling us so many old secrets.
+16.26	  Nikki: Not just secrets... sadness, too. Alesiya kept saying, "Don't cry." I wonder who she was saying it to...
+16.27	[Choice] Something about regrets
+16.28	  Nikki: "Upstream I drift, soft and light, to yesterday's fading plight..."
+16.29	  Momo: Wait, we still haven't figured out what her regret was!
+16.30	  Nikki: Right... like this key, and the secrets whispered by the Blue Tears... It feels like we're missing something.
+16.31	Momo: Ahhh! Nikki! It... it moved!
+16.32	Nikki: Momo! Quick! Maybe if we follow the key, it'll lead us to more of the truth... Maybe we can help her!
+16.33	Momo: Yeah, yeah! I'm with you all the way!
+16.34	(Obtain Damaged Key to the Serpentine Ruins x1)
+
+=== STEP 17: Dialogue > Follow the key's guidance and explore echoes of those who once lived
+17.0	(Investigate the floating key for the 1st time and obtain Key Fragment (I))
+17.1	Nikki: It feels like something's missing...
+17.2	Momo: Nikki, the key is moving again. Let's keep up!
+17.3	(Investigate the floating key for a 2nd time and obtain Key Fragment (II))
+17.4	Momo: Another fragment! Nikki, let's keep following it!
+17.5	(Investigate the floating key for a 3rd time and obtain Key Fragment (III))
+17.6	Momo: Looks like we're close to collecting all the fragments!
+17.7	(Investigate the floating key for a 4th time and obtain Key Fragment (IV))
+17.8	Momo: Oh yay! The key is complete now! Wait... what's that over there?
+17.9	(Approach where the floating key stops)
+17.10	Panicked Woman: But if we escape Wishfield, where else can we go? O' Wishing One, please show us the way...
+17.11	Grieving Man: Enough. The gods won't hear our prayers anymore. We need to run before the monsters catch up. Just run! Don't look back...
+17.12	Alesiya: Tell us... where're the monsters?
+17.13	Grieving Man: Where? Nowhere is safe anymore... You outsiders, don't go any further into Wishfield!
+17.14	Alesiya: Sith... this time, I know we'll save everyone.
+17.15	Relieved Woman: A giant serpent... She must be a Divine Envoy of The Wishing One sent to protect us! The ground won't collapse anymore, and the Esselings won't devour us!
+17.16	Excited Man: Divine Serpent, I offer you my loyalty. Please keep us safe. I want to live... I want to live!
+17.17	Alesiya: The Wishing One's been gone too long. Driven to the edge by The Dark, they need something to believe in.
+17.18	Alesiya: You see, even if that belief is built on a lie... it's still better than endless despair.
+17.19	Desperate Woman: The Divine Envoy's hurt? Even the Envoy is bleeding? I knew it... We're not gonna make it. This is the end!
+17.20	Resentful Man: What are those cursed Esselings?! We keep killing them, but they keep coming! Why do we have to suffer like this?!
+17.21	Worried Girl: Mommy... the Divine Envoy swallowed a whole bunch of Esselings, but she's still hurting... Why can't even she use her Whim to make the pain go away?
+17.22	Alesiya: Sith... how long have you kept your body in its serpent form? Since we arrived in Wishfield, have you rested even once?
+17.23	Alesiya: There has to be a way... I've almost deciphered the ancient scroll you gave me. If I can unlock its divine power, you'll finally be able to rest...
+17.24	Panicked Woman: What?! Why are there so many Esselings all of a sudden?! Save us! Divine Envoy, please, save us!
+17.25	Angry Man: Divine Envoy?! What good is that name?! Look at her, crying like she actually cares. She killed Alesiya. She lied to all of us!
+17.26	Enraged Crowd: Imprison her! Imprison her! Throw her into that cavern she dug!
+17.27	Alesiya: Don't cry... Sith...
+17.28	Alesiya: Don't cry... It's okay...
+17.29	Alesiya: Even if I turn to ash... My life burned brighter... than any legend.
+17.30	Alesiya: Don't... cry...
+17.31	Nikki: Strange... Why does Alesiya's shadow always sound as if she's talking directly to us, as if we're someone else?
+17.32	Momo: Someone else? Come to think of it, she kept repeating, like she was talking to Sith... "Don't cry, Sith..."
+17.33	Momo: Does she think... we're Sith?!
+17.34	Nikki: No way. They weren't really speaking to us. It's like they're just reliving something...
+17.35	Momo: Like... their memories?
+17.36	Nikki: Right! They're memories!
+17.37	Nikki: And if it's Sith's memories, then it all makes sense! Everything we saw of Alesiya—her travels, her return home, the chaos during the Mistveil War when the Fanatic Wishers stormed the ruins...
+17.38	Nikki: But not once... did we ever see Sith the Serpent!
+17.39	Momo: Those shadows show two different time periods. Only someone like Sith could've lived for such a long time.
+17.40	Momo: Nikki, I think you're right. These shadows... must be Sith's memories!
+17.41	Nikki: They're all ancient, from so long ago... That's why most of them are so blurry. But Alesiya's voice is always so clear.
+17.42	Momo: It must be because... Alesiya meant the world to Sith.
+17.43	Nikki: That's right. They fought side by side, and they bravely protected this land together.
+17.44	Nikki: The Divine Envoy, she only pretended to be it to give people hope...
+17.45	Nikki: They were both wounded, always teetering on the edge of despair, but they never gave up...
+17.46	Momo: So then... how did it all end up like that?
+17.47	Momo: They loved each other so much. Even in her final moments, Alesiya never blamed Sith. And Sith... she was in so much pain...
+17.48	Nikki: Then... maybe this is their regret—a regret only the Blue Tears remember.
+17.49	Nikki: But now the key is complete, we can head to the Serpentine Ruins. We can find out the truth! Why... Sith killed Alesiya.
+17.50	Momo: It's been so long. Nikki, do you really think Sith is still there?
+17.51	Nikki: I don't know... but during the Blue Tears Season her memories still flood, and Alesiya's voice still hasn't faded.
+17.52	Nikki: I believe that whether she's still there or not, the cavern she built for everyone, the one that never collapsed, must hold the answers we're looking for!
+17.53	Nikki: And if... If she's still there, we need to free her from that prison of water... from all her sorrow. In my heart, I believe that's what Alesiya would've wanted.
+17.54	Momo: Alright! Let's go to the Serpentine Ruins and see!
+17.55	(Obtain Complete Key x1)
+
+=== STEP 18: Dialogue > Venture deep into the Serpentine Ruins
+18.0	(Cutscene starts by approaching Sith)
+18.1	  Nikki: Is that... Sith the Serpent?
+18.2	  Momo: Nikki, why isn't she moving?
+18.3	  (Nikki is transformed to wear Tide of Tears)
+18.4	(Cutscene ends and Nikki enters Sith's Memory Realm)
+18.5	(Cutscene starts by approaching Alesiya's shadow)
+18.6	  Alesiya: ...For you, Sith!
+18.7	  Alesiya: See? This little blue flower... Looks a lot like the one we talked about.
+18.8	  Alesiya: Hmm... How does it grow here? The land is ruined but these flowers still bloom.
+18.9	  Alesiya: Hopefully one day, it can bloom far, far away...
+18.10	(Cutscene ends)
+18.11	(Cutscene starts by approaching Alesiya's shadow)
+18.12	  Alesiya: Sith, I dreamt of crying... Back in my hometown... So many people were weeping.
+18.13	  Alesiya: You want to go back with me? No... it's too dangerous.
+18.14	  Alesiya: You're not afraid? I see. In a world like this, the scariest thing is just facing one more day...
+18.15	  Alesiya: Then... let's go back to Wishfield together, Sith.
+18.16	(Cutscene ends)
+18.17	(Cutscene starts by approaching Alesiya's shadow)
+18.18	  Alesiya: Sith, you're still wounded!
+18.19	  Alesiya: We need strength. More of it. You said it yourself... The Aurosa Scepter?
+18.20	  Alesiya: Just wait for me. I'll get it... the divine power.
+18.21	(Cutscene ends)
+18.22	(Cutscene starts by approaching Alesiya's shadow)
+18.23	  Alesiya: The Divine power... I understand...
+18.24	  Alesiya: It is so heavy. I... I'm no longer myself... Sith.
+18.25	  Alesiya: Is this the price? But I can't let go...
+18.26	  Alesiya: Even if it destroys me... I must... always... always protect...
+18.27	(Cutscene ends)
+18.28	(Purify the first wave of Shadow Esselings)
+18.29	Shocked Man: Esselings!
+18.30	Desperate Boy: Mommy, No...
+18.31	(Purify the second wave of Shadow Esselings)
+18.32	Grieving Elder: Please...
+18.33	Panicked Woman: ...Where did they come from?
+18.34	(Cinematics start after purifying the third wave Shadow Esselings)
+18.35	  Alesiya: We... are friends...
+18.36	  Alesiya: My name's Alesiya!
+18.37	  Alesiya: Hello, Sith!
+18.38	  Alesiya: Starting today... we're friends.
+18.39	  Alesiya: Friends...
+18.40	  Alesiya: Look... those flowers.
+18.41	  Alesiya: Sith! Look what I found...
+18.42	  Alesiya: ...blooming all over the hillside.
+18.43	  Alesiya: For you, Sith...
+18.44	  Alesiya: ...Flowers, where are they...
+18.45	  Alesiya: Tomorrow, let's go home... Sith...
+18.46	  Alesiya: Back to Wishfield...
+18.47	  Alesiya: Don't be scared, Sith...
+18.48	  Alesiya: Let this all... end.
+18.49	  Alesiya: Don't cry... for me...
+18.50	  Sad Girl: The Divine Envoy...
+18.51	  Angry Man: That wicked Serpent... killed Alesiya!
+18.52	  Angry Woman: She was a liar!
+18.53	(Cinematics end)
+18.54	(Cutscene starts)
+18.55	  Reflective Elder: Did you hear? A new stone tablet appeared...
+18.56	  Joyful Elder: The great Dexter is here! We're saved!
+18.57	  Surprised Woman: Come! Let's go listen! The Eight are teaching about harnessing Whim!
+18.58	  Excited Guy: This is great. Now we can become Stylists and fight The Dark together!
+18.59	  Indifferent Man: Alesiya? She died two months ago...
+18.60	  Regretful Woman: Such a shame. She was amazing. If she was still alive, she might've become one of The Eight.
+18.61	  Sith: No... Why...?
+18.62	  Sith: No!!!
+18.63	(Cutscene ends)
+18.64	Sith: (*Hiss sound*)
+18.65	Nikki: Don't cry, Sith.
+18.66	Nikki: Alesiya guided us to you. I believe she would've wanted to tell you this herself...
+18.67	Nikki: "Don't cry, Sith. When the sun trembles in the sky, look to the children and the flowers."
+18.68	Nikki: "Those of us who survived long not for tomorrow, only for each night... Light the bonfire. Let the Knitmoths dance. They fly toward me, as if in this world there is still light."
+18.69	Nikki: "Don't cry... Don't remember me for this moment... Before my death, I truly lived..."
+18.70	Nikki: "Don't cry, Sith. Even if I turn to ash... My life burned brighter... than any legend."
+18.71	Sith: But she'll never know! Only two months. Two months, and she would've become one of The Eight... Her name would've been known by everyone!
+18.72	Sith: It's been centuries. I gave up my body, and let my soul wander endlessly in the twenty years we shared... I kept asking myself—where it all went wrong.
+18.73	Nikki: Sith...
+18.74	Sith: In the end, I finally understood. From the moment she fell into the canyon and met me... "The Serpent's friend." "That kind Whimancer." "The voice of the Divine Envoy"...
+18.75	Sith: It was my presence that erased her name. My presence that pushed her down that path.
+18.76	Sith: If she'd never met me... If I hadn't given her that scroll of divine power, she never would've...
+18.77	Nikki: No, Sith. She never regretted even a single choice she made.
+18.78	Sith: She didn't know in just two more months...
+18.79	Nikki: Even if she had known she'd likely become one of The Eight, she still would've chosen to use that divine power.
+18.80	Nikki: Because... she wanted to save people.
+18.81	Nikki: Do you remember Alesiya's dream? The one she used to talk about all the time... The hope that kept her going, night after night.
+18.82	Sith: To make the world's pain... less.
+18.83	Nikki: Because she knew, throughout most of history, no savior... existed.
+18.84	Nikki: Before a true savior arrives... her, you, and all the ordinary souls out there, we're all we have. Only if we don't give up, will we survive long enough to see the light.
+18.85	Nikki: So... when she lifted the Aurosa Scepter, she knew the price she had to pay.
+18.86	Sith: But the price... it was too much. She deserved such a better ending!
+18.87	Nikki: But Sith, history is full of tragedies like this. Those who come later always wonder, "What if that person had made a different choice? Could they have had a better life?"
+18.88	Nikki: But I think Alesiya would say, "That's just a 'what if'." Real life only exists in the present.
+18.89	Nikki: In the pain of the present, in the darkness, she couldn't ignore it. No one knows if the future will be brighter or worse...
+18.90	Nikki: No matter what the future held, she'd made her choice—the kind of person she was.
+18.91	Nikki: She didn't live for grand legacies. She only lived for life itself.
+18.92	Sith: "For life... itself"?
+18.93	Nikki: Yes. Every second of her life burned bright. For herself, for others, for everything she held dear, she fought and risked it all.
+18.94	Nikki: Even if she could do it a thousand more times, Alesiya wouldn't change a thing.
+18.95	Nikki: While she was alive, she gave it her all. She lived true to herself. And to her, that was enough.
+18.96	Sith: That was enough...
+18.97	Sith: So many years have passed. Is the land she protected... Is Wishfield still okay?
+18.98	Nikki: It's great.
+18.99	Nikki: Kingdoms and towns rose again, and Stylists skilled in Whimancy joined forces, creating the Stylist's Guild to fight off the monsters.
+18.100	Nikki: The Dark was driven back into the Abyss. Wishfield found peace once more, and Florawish was rebuilt.
+18.101	Nikki: Breezy Meadow... is now the perfect spot for picnics, biking, games, and spending time with loved ones.
+18.102	Sith: It sounds wonderful... I wish Alesiya could've seen it with her own eyes.
+18.103	Sith: She loved trying new things, and she'd get all flustered if she ever lost. Haha... If only she were still here...
+18.104	Nikki: She is still here. Maybe the grand tales of history forgot Alesiya, but someone remembers.
+18.105	Nikki: Someone you once saved, their descendant became a ranger. She traveled all this way just to find you and to uncover your story.
+18.106	Nikki: And now, I'll remember it too. I'll tell as many people as I can that even in the darkest of times, there was still starlight shining down upon us.
+18.107	(Cutscene starts)
+18.108	  Sith: Thank you, Nikki...
+18.109	  Nikki: Goodbye, Sith!
+18.110	  Nikki: Thank you, Alesiya...
+18.111	(Cutscene ends and Nikki exits Sith's Memory Realm)
+18.112	Momo: Nikki! Where were you?! I couldn't find you anywhere!
+18.113	Nikki told everyone what happened in Sith's Memory Realm...
+18.114	Nikki: Momo, I...
+18.115	Nikki: When I came out, I think I brought something with me...
+18.116	Nikki: Here...
+18.117	Momo: That looks like Deanna's scale bracelet!
+18.118	Nikki: I can't believe it! It actually floated here with the current.
+18.119	Nikki: Sith must've seen it. This bracelet once witnessed her and Alesiya's dreams.
+18.120	Nikki: It's crossed thousands of years and countless miles, passed from hand to hand by those who were helped, and chose to help others in turn...
+18.121	Nikki: Kindness passed on, over and over, until at last it made its way back to Wishfield, to see Alesiya's old friend one last time.
+18.122	Momo: Now... Sith is finally free.
+18.123	Momo: Thankfully, you were here, Nikki. Otherwise, no one would've heard her pain...
+18.124	Nikki: Yeah. We crossed time and space, and heard the grief that echoed through it. We never stopped searching for the voice that called out to us. And in the end... we found Sith.
+18.125	Nikki: Don't cry, Momo. The Blue Tears already carried away their sorrow.
+18.126	Nikki: No more endlessly shedding Blue Tears. No more pain or regret of her best friend's death on her hands.
+18.127	Nikki: Only this bracelet, and the love that never faded... remains.
+18.128	Nikki: It's time to go. Let's return this bracelet to Deanna.
+18.129	(Obtain Scale Bracelet x1)
+
+=== STEP 19: Dialogue > Return to Meadow Wharf and speak with Deanna
+19.0	(Speech Bubble)
+19.1	Deanna:	Why it took so long...
+19.2	Deanna:	They're still not out yet...
+19.3	(Talk to Deanna)
+19.4	Deanna: They're still not out yet. Should we go in and check on them?
+19.5	Phoebe: If you're really that worried, we'll face it together. Oh, just keep an eye on the ground for me. There might still be some old records...
+19.6	Nikki: Don't worry, we're back!
+19.7	Nikki: We even found your scale bracelet, Deanna!
+19.8	Phoebe: At the Serpentine Ruins?!
+19.9	Deanna: Wh-What in the world?!
+19.10	Nikki shared the full truth about Sith and Alesiya's past with Deanna and Phoebe.
+19.11	Deanna: I can't believe... the ranger I looked up to, my guiding star, wound up like that...
+19.12	Phoebe: I've read nearly every historical text about Wishfield. Not a single one mentions their names... Sith, and Alesiya.
+19.13	Nikki: They're like... ghosts of history. It's a story long buried in the ashes of time.
+19.14	Phoebe: The truth of history is often cruel. There's always regret...
+19.15	Phoebe: A cold unfeeling balance. A life, heavy and meaningful to you, on one side; on the other, just a few scraps of worthless paper.
+19.16	Deanna: But it actually does matter, doesn't it? They mattered. To me. To my ancestors. To the survivors of the apocalypse...
+19.17	Deanna: Just like Nikki said, history may forget about them, but I won't. Alesiya... she may not have become one of The Eight, but in my heart, she's the greatest legend.
+19.18	Deanna: Thank you, Nikki... Thank you for helping me hear their story.
+19.19	Deanna: And thank you for making me more sure than ever of my dream. I'll journey to faraway lands, helping all those who need it!
+19.20	Deanna: And wherever I go, I'll pass on the story of Alesiya and Sith. I'll also pass on your tale—the story of one remarkable stylist!
+19.21	Nikki: Okay! And I hope someday, someone will tell me the tale of a wandering ranger... named Deanna!
+19.22	Phoebe: And me. I want to thank you too, Nikki.
+19.23	Phoebe: I was chasing the ghosts of my family's past. I've always been drawn to the stories of "forgotten people" in history, because I believed there had to be something bright about them.
+19.24	Phoebe: But now, I think I see history differently...
+19.25	Nikki: You mean, as a historian, it's your responsibility to record it all truthfully?
+19.26	Phoebe: That and more. There's also the history that lies outside of history—the forgotten, the foolish, the failed... And one person's story.
+19.27	Nikki: Right. Not every "forgotten person" gets a grand tale. Most are just droplets in the river of time, but it's those droplets that form the river that pushes history forward.
+19.28	Phoebe: So, I want to record them. Capture the texture and light of each droplet, and give the souls back to these "ghosts of history."
+19.29	Phoebe: Nikki, I will formally submit an application to the Florawish Stylist's Guild. I want to write a true account of history, including my own ancestor, the so-called Fanatic Wisher, and of course, Alesiya and Sith.
+19.30	Phoebe: When that time comes, will you help me write their story? I want the world to remember who they truly were.
+19.31	[Choice] Resolutely agree
+19.32	  Nikki: No problem! I want to write it too. I'd like to write about their fury against the monsters, their trust in each other, their courage...
+19.33	  Nikki: But also the quiet moments sitting around a fire, gazing at the little blue flowers, dreaming of happiness...
+19.34	  Nikki: And... the sorrowful Blue Tears.
+19.35	[Choice] Hesitantly agree
+19.36	  Nikki: Me? Can I really do it? I've never written anything like that...
+19.37	  Phoebe: Why not? Writing history isn't some exclusive right. And you were there, Nikki. You witnessed their story. No one alive knows them like you do.
+19.38	  Phoebe: You found their tale, which means it should be you who writes it.
+19.39	  Nikki: Okay... Thank you for believing in me, Phoebe. I'll write it all down, just as it happened.
+19.40	Nikki: Oh, I'll end it on the most important line—
+19.41	Nikki: "Sith and Alesiya remained friends forever..."

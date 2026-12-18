@@ -1,0 +1,241 @@
+{
+ "quest": "A Magical Night at Summer Camp",
+ "propositions": [
+  {
+   "pid": "forest_ghost_exists",
+   "proposition": "There is a ghost in the forest near the camp.",
+   "question": "Is there a ghost in the forest near the camp?",
+   "negated_question": "Is it false that there is a ghost in the forest near the camp?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 1,
+     "first_line": 1,
+     "last_line": 5,
+     "first_text": "Raltett: No, no, no... you can't just leave camp and wander about without a counselor. What if something dangerous happens?"
+    },
+    {
+     "eid": "E2",
+     "step": 1,
+     "first_line": 7,
+     "last_line": 8,
+     "first_text": "Raltett: Your Excellency! These little ones found some pages covered in writing on the side of the road, and now they're dead set on leaving camp to investigate a \"ghost.\" I can't talk them out of it!"
+    },
+    {
+     "eid": "E3",
+     "step": 1,
+     "first_line": 34,
+     "last_line": 35,
+     "first_text": "Momo: Strange. Since when did the Fearless Five do that? This is so cool!"
+    },
+    {
+     "eid": "E4",
+     "step": 1,
+     "first_line": 39,
+     "last_line": 41,
+     "first_text": "Nikki: Hmm... the letter mentions some kind of a meetup. Could they be planning an event?"
+    },
+    {
+     "eid": "E5",
+     "step": 5,
+     "first_line": 3,
+     "last_line": 3,
+     "first_text": "Jon-43: Phew... There's been a mysterious white figure wandering around near the camp entrance lately. It's starting to make me paranoid."
+    },
+    {
+     "eid": "E6",
+     "step": 8,
+     "first_line": 1,
+     "last_line": 2,
+     "first_text": "Momo: There! A Shroomling leaving camp at this hour? It has to be Micoco! But wait... why is she dressed up like a Shroomsera?"
+    },
+    {
+     "eid": "E7",
+     "step": 15,
+     "first_line": 21,
+     "last_line": 23,
+     "first_text": "Courageous Crew: Team Captain: I went through all that trouble sneaking out of camp... and there's not a single ghost to be found."
+    }
+   ],
+   "checkpoints": [
+    1,
+    5,
+    8,
+    15
+   ]
+  },
+  {
+   "pid": "white_figure_is_micoco",
+   "proposition": "The mysterious white figure seen near the camp entrance is Micoco.",
+   "question": "Is the mysterious white figure seen near the camp entrance Micoco?",
+   "negated_question": "Is it false that the mysterious white figure seen near the camp entrance is Micoco?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 4,
+     "first_line": 6,
+     "last_line": 7,
+     "first_text": "(After listening to all Shroomseras around the bonfire area)"
+    },
+    {
+     "eid": "E2",
+     "step": 5,
+     "first_line": 3,
+     "last_line": 3,
+     "first_text": "Jon-43: Phew... There's been a mysterious white figure wandering around near the camp entrance lately. It's starting to make me paranoid."
+    },
+    {
+     "eid": "E3",
+     "step": 5,
+     "first_line": 12,
+     "last_line": 13,
+     "first_text": "Jon-43: Come to think of it... lately, the moment the Spin & Shroom Dance Club ends, Micoco just bolts out of there."
+    },
+    {
+     "eid": "E4",
+     "step": 8,
+     "first_line": 1,
+     "last_line": 2,
+     "first_text": "Momo: There! A Shroomling leaving camp at this hour? It has to be Micoco! But wait... why is she dressed up like a Shroomsera?"
+    }
+   ],
+   "checkpoints": [
+    5,
+    8
+   ]
+  },
+  {
+   "pid": "manuscript_events_real",
+   "proposition": "The events told in the 'Strange Tale' manuscript about the Fearless Five and the little ghost really happened.",
+   "question": "Did the events told in the 'Strange Tale' manuscript about the Fearless Five and the little ghost really happen?",
+   "negated_question": "Is it false that the events told in the 'Strange Tale' manuscript about the Fearless Five and the little ghost really happened?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 1,
+     "first_line": 1,
+     "last_line": 3,
+     "first_text": "Raltett: No, no, no... you can't just leave camp and wander about without a counselor. What if something dangerous happens?"
+    },
+    {
+     "eid": "E2",
+     "step": 1,
+     "first_line": 7,
+     "last_line": 8,
+     "first_text": "Raltett: Your Excellency! These little ones found some pages covered in writing on the side of the road, and now they're dead set on leaving camp to investigate a \"ghost.\" I can't talk them out of it!"
+    },
+    {
+     "eid": "E3",
+     "step": 1,
+     "first_line": 34,
+     "last_line": 38,
+     "first_text": "Momo: Strange. Since when did the Fearless Five do that? This is so cool!"
+    },
+    {
+     "eid": "E4",
+     "step": 3,
+     "first_line": 2,
+     "last_line": 2,
+     "first_text": "Jon-08: Phew... I just barely finished! This is my first time taking all the ideas in my head and making them into an actual story. I must've rewritten it so many times!"
+    },
+    {
+     "eid": "E5",
+     "step": 9,
+     "first_line": 3,
+     "last_line": 3,
+     "first_text": "Jon-08: This is so exciting! Nikki, I've got tons of fan fiction about the Fearless Five I've been dying to share!"
+    },
+    {
+     "eid": "E6",
+     "step": 10,
+     "first_line": 1,
+     "last_line": 5,
+     "first_text": "Jon-08: ...Right when the Dark Lord was about to flatten the castle! Rabubu whipped out his Microphone Sword and dropped an improvised incantation that shook everyone to their core!"
+    },
+    {
+     "eid": "E7",
+     "step": 15,
+     "first_line": 14,
+     "last_line": 14,
+     "first_text": "Vigo-99: Even though we haven't met the real Fearless Five yet, just being part of all this has already filled me with so much joy."
+    }
+   ],
+   "checkpoints": [
+    1,
+    3,
+    10,
+    15
+   ]
+  },
+  {
+   "pid": "micoco_organizes_meetup",
+   "proposition": "Micoco is organising a fan meetup for the Fearless Five.",
+   "question": "Is Micoco organising a fan meetup for the Fearless Five?",
+   "negated_question": "Is it false that Micoco is organising a fan meetup for the Fearless Five?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 1,
+     "first_line": 39,
+     "last_line": 39,
+     "first_text": "Nikki: Hmm... the letter mentions some kind of a meetup. Could they be planning an event?"
+    },
+    {
+     "eid": "E2",
+     "step": 3,
+     "first_line": 4,
+     "last_line": 7,
+     "first_text": "Jon-35: I'm sure they'll love it! I'm just a little worried about Vigo-99. She's not really going to skip out, is she? The surprise we prepared..."
+    },
+    {
+     "eid": "E3",
+     "step": 4,
+     "first_line": 7,
+     "last_line": 15,
+     "first_text": "Momo: An obsessed Fearless Five fan, a mysterious white figure, and an urgent deadline... Nikki, what do you think Micoco is really up to?"
+    },
+    {
+     "eid": "E4",
+     "step": 6,
+     "first_line": 0,
+     "last_line": 3,
+     "first_text": "Head-Shaking Shroomsera: It's official. Micoco has completely won me over. I just caught myself humming the Fearless Five's new song without even realizing it!"
+    },
+    {
+     "eid": "E5",
+     "step": 7,
+     "first_line": 12,
+     "last_line": 12,
+     "first_text": "High-EQ Aspiring Shroomsera: Micoco? She's been kind of scary lately. She keeps muttering things like \"this line is good\" or \"I can still make it in time.\""
+    },
+    {
+     "eid": "E6",
+     "step": 9,
+     "first_line": 1,
+     "last_line": 12,
+     "first_text": "Jon-35: Nikki, Momo! I didn't expect you two to show up!"
+    },
+    {
+     "eid": "E7",
+     "step": 11,
+     "first_line": 0,
+     "last_line": 0,
+     "first_text": "Shroomling from Spira: Micoco put together a really great event. What an eye-opening experience! It was definitely worth the all-nighters I pulled to finish my work early."
+    },
+    {
+     "eid": "E8",
+     "step": 13,
+     "first_line": 0,
+     "last_line": 8,
+     "first_text": "Momo: Micoco is over there with Vigo-99. She's the one who organized this meetup. Nikki, let's go say hi."
+    }
+   ],
+   "checkpoints": [
+    3,
+    4,
+    9,
+    11
+   ]
+  }
+ ]
+}

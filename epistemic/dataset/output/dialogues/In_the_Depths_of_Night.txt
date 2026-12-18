@@ -1,0 +1,262 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) The strange phenomena under the night sky have left the residents of Florawish fearful of the Queen's curse. To uncover the truth, venture into Queen Philomia's Palace Ruins and explore its secrets.
+
+=== STEP 1: Dialogue > Go to the Queen's Palace Ruins and talk to Locke during the day (04:00-22:00)
+1.0	(Talk to Locke)
+1.1	Locke: Strange... Why can't I hear it anymore?
+1.2	Nikki: Excuse me, are you Investigator Locke?
+1.3	Locke: WAAAAH! A ghost!—Wait, you're human.
+1.4	Locke: Whew! You scared me! I thought a ghost had appeared in broad daylight!
+1.5	Momo: And just what are you doing here, mister?
+1.6	Locke: Shhh! Keep it down! You'll bring those things right to us! I just heard some rustling sounds... probably the ghosts from the ruins!
+1.7	Momo: W-What?! I'll, uh, find a place to hide!
+1.8	Nikki: Are there really ghosts there? The ruins were quiet and desolate when we walked through, but certainly not as creepy as everyone said.
+1.9	Locke: Don't be fooled! It's calm during the day, but at night, the eerie singing starts...
+1.10	Locke: Crows cry, ghosts wander, will-o'-wisps float around... some say people even turn into bear plushies if they get too close! Gives me chills...
+1.11	Nikki: Do you think Queen Philomia's song... really cursed the ruins?
+1.12	Locke: Hard to say. But the strange events seem to center around the palace at the heart of the ruins.
+1.13	Momo: Then why don't you just go in and check? Wouldn't that clear things up?
+1.14	Locke: I'd love to, but the palace is sealed with powerful magic. For centuries, no one's been able to break it, no matter how hard they tried.
+1.15	Locke: Still... with all the weird stuff going on, maybe the seal's weakening. Maybe we should try our luck tonight.
+1.16	Locke: How about it? Dare to explore the ruins at night?
+1.17	Nikki: ...If we want answers, we're gonna have to face our fears!
+1.18	Locke: You've got guts! You'd make a great adventurer!
+1.19	Momo: Well, if Nikki's going, I-I'm going too! I'm not scared... not really... I just hope I don't turn into a bear plushie!
+1.20	Locke: Haha, see you at the ruins entrance tonight! I'll do some investigating in the meantime.
+
+=== STEP 2: Dialogue > Go to the entrance of the Queen's Palace Ruins and investigate at night (22:00-03:00)
+2.0	(Approach the Quest Marker at the correct time)
+2.1	Momo: Huh? Where'd Investigator Locke go? Do you think he chickened out?
+2.2	Nikki: He doesn't seem the type... Maybe he just got caught up with something. Let's go check out what's up ahead.
+2.3	(Cutscene starts by approaching the suitcase)
+2.4	  Livie: Philene... find sister... Philene... Help me...
+2.5	(Cutscene ends)
+
+=== STEP 3: Dialogue > Investigate the strange doll
+3.0	(Investigate Strange Doll)
+3.1	???: Philene... I must find Philene... Sister...
+3.2	Momo: The doll... it's talking! Is it cursed too? Nikki, I'm scared!
+3.3	Nikki: It... shouldn't be. Didn't Dada say everyone who was cursed was dragged into the palace?
+3.4	Nikki: Uh... hi there? I'm Nikki, and this is my friend Momo. You were talking about "Philene." Is that your name?
+3.5	???: No... not Philene... Livie... must find Philene... she's in the dark palace... Livie has to find her...
+3.6	Nikki: So you're Livie? But the palace is sealed. How could Philene be inside?
+3.7	Livie: Philene... is always... in the palace. Master said... once the seal is broken... we can enter... and find her...
+3.8	Livie: Master once said—
+3.9	Livie: "Sleep, sleep, my dear Philene. I weave sweet dreams in the place where you recline."
+3.10	Livie: "Sleep, sleep, my dear Philene, I seal the halls. The doors I will entwine."
+3.11	Livie: "The Silent Sword, no words to say. Its silence turns to chains that stay."
+3.12	Livie: "A Shadowed Grin and a wily cat. Thoughts turn to Blings, just like that."
+3.13	Livie: "White Hands play, calm and deep. Friendships transform to melodies, sweet."
+3.14	Livie: "When power gathers, I will then lift the veil, and cleanse the air with distant gale..."
+3.15	Nikki: Such somber words... It sounds like your master was saying goodbye. Philene must be important to both of you.
+3.16	Livie: Seeing Philene... it is both Livie and the Master's wish.
+3.17	Momo: Uh... I'm a bit confused. What does this song have to do with breaking the seal?
+3.18	Nikki: Entwined doors, a sword, a grin, hands, and gathered power... Sounds like we need to find some kind of power to unlock the gate.
+3.19	Momo: And how are we supposed to find something invisible like "power"?
+3.20	Nikki: The key seems to be in "Silent Sword," "Shadowed Grin," and "White Hands," but the poem doesn't go into much detail...
+3.21	Livie: ...It's the tokens. Collect the tokens from the guardians, and the seal on the palace will be lifted.
+3.22	Livie: But Livie can't do it all on her own... Nikki, will you help Livie?
+3.23	Momo: Nikki, can we really trust this strange doll? It's so late now, Investigator Locke probably isn't coming.
+3.24	Nikki: It's possible that he got held up. As for Livie...
+3.25	Livie: Livie... means no harm... Nikki and Momo... are the only ones... who didn't run away from Livie... Please... help... Livie...
+3.26	Livie: Livie... wants to see... sister... please...
+3.27	Nikki: Livie, you're in luck—Momo and I need to investigate the palace too. Since you know how to enter, let's go together!
+3.28	Livie: Together... we'll find Philene! Thank... thank you, Nikki... Momo...
+3.29	Livie: Let's start by finding the Silent Sword guarding the gate. The sword... doesn't speak much but has a small friend. We'll need to find the little friend first.
+3.30	(Obtain Livie's Suitcase)
+
+=== STEP 4: Dialogue > Go to the gate at night to find the "Silent Sword" (22:00-03:00)
+4.0	(Approach the violin statue)
+4.1	Momo: Is this the place? There's nothing here.
+4.2	Livie: The sword's friend likes to play hide-and-seek, but it really loves those little machines that go "click-click" and print little pictures.
+4.3	Nikki: Click-click and prints pictures... Livie, are you talking about a camera?
+4.4	Livie: Ca...mera? I think that sounds right. After the click-click sound, the sword's friend will appear.
+4.5	Momo: I get it! Livie must mean those spooky stories where you take a photo in a dark, empty room, and something shows up! Nikki, try it!
+
+=== STEP 5: Dialogue > Take a photo of the strange violin statue in the square at night (22:00-03:00)
+5.0	(After taking a photo including ???)
+5.1	Momo: It worked! I was right! B-But... it's a ghost? Ahh! Is it going to eat me?!
+5.2	Livie: Momo... so little courage... in such a big head... The sword's friend... won't eat Momo.
+5.3	Nikki: Hold on, it's heading that way! Follow it!
+
+=== STEP 6: Dialogue > Chase after the Ghost Sentinel (22:00-03:00)
+6.0	(Follow the Ghost Sentinel)
+6.1	Silent Sword: ...A long time has past, since the last human visited this place.
+6.2	Momo: It... It spoke! It's not going to chop us up, is it?
+6.3	Nikki: What are... you trying to do?
+6.4	???: Hmph! The knight would never be so rude, shak-shak!
+6.5	Momo: Nikki, did you hear that? He has backup, and they're all coming to chop us up!
+6.6	???: That's not backup! I'm the knight's most reliable sentinel, shak-shak!
+6.7	Silent Sword: Though trapped in the form of this sword, I am still Her Majesty's loyal knight. I would never harm a guest.
+6.8	Ghost Sentinel: See? See? Pink-haired girl and yellow fuzzball, since you managed to keep up with me, I'll let you stay for now, shak-shak!
+6.9	Nikki: Was that the little ghost we met earlier? Why are you hiding if we've already seen you?
+6.10	Ghost Sentinel: A sentinel must stay hidden, shak-shak! Stealth is the first rule of scouting, shak-shak!
+6.11	Nikki: Mister Sword... uhm... Sir Knight, there's something we need your help with. We're actually here because...
+6.12	Nikki explained the reason for their visit, hoping the knight would lend her one of the tokens...
+6.13	Silent Sword: No.
+6.14	Ghost Sentinel: As Her Majesty's personal guard, the palace and its tokens are too important to give away so easily, shak-shak!
+6.15	Just then, Livie suddenly woke up and burst out of the suitcase...
+6.16	Livie: Her Majesty's guard... Livie remembers now. You're Percy.
+6.17	Silent Sword: Wait...!
+6.18	Momo: Am I seeing things? That sword just shook!
+6.19	Livie: To see Philene... must enter... the palace. Percy, please, help us...
+6.20	Silent Sword: Philene? Who are you? How do you know that name?
+6.21	Livie: My master called me Livie...
+6.22	Silent Sword: Livie? ... I understand now.
+6.23	Silent Sword: You're so worn out, I didn't even recognize you. Now that I know it's you... Your Excellency, I will bestow upon you the token.
+6.24	Nikki: Thank you for your trust, but why the sudden change?
+6.25	Silent Sword: It's for a promise made centuries ago. I thought fate's path had long withered, but now it bears fruit. Perhaps your arrival will allow her to...
+6.26	Silent Sword: Apologies, I digress. Your Excellency, this token is a royal insignia badge. Please take good care of it.
+6.27	Nikki: A royal insignia to unlock the seal? Does that mean the ruins were sealed by a member of the royal family?
+6.28	Silent Sword: I'm afraid I can say no more.
+6.29	Momo: What's up with knights? Why are they all like this...
+6.30	Nikki: Anyway, now we've got the first token. Next, for the second one, we need to find the Shadowed Grin and cunning cat.
+6.31	Silent Sword: ...Oh, him. Your Excellency, take this photograph.
+6.32	Silent Sword: The holder of the second token and I don't get along... If he gives you any trouble, the photograph might help.
+6.33	The ghost sentinel swiftly handed over the photo, then vanished again...
+6.34	Nikki: This photo must be precious... The sentinel sure was holding onto it tightly.
+6.35	Ghost Sentinel: Yes, yes, shak-shak! He looks at it often every day, shak-shak!
+6.36	Silent Sword: Well... Time for you to go.
+6.37	Silent Sword: Be cautious when facing the "Shadowed Grin." He'll try to toy with you, and be aware: he only appears at night. Good luck.
+6.38	(Obtain Ancient Badge & Damaged Old Photo)
+
+=== STEP 7: Dialogue > Go to the gate at night to find the "Shadowed Grin" (22:00-03:00)
+7.0	(Approach ???)
+7.1	Momo: Is it that masked figure up ahead? How can they stand being here at night? Aren't they scared?
+7.2	Nikki: Hello, are you... the "Shadowed Grin"?
+7.3	Nikki: Hello? Can you hear me?
+7.4	Momo: The doll and the sword can talk, and now a living person stays silent. To be honest, that's even spookier...
+7.5	Nikki: Momo, his body looks kinda... spiky. And smells faintly of... grass... like straw...
+7.6	Momo: Oh, is he just a scarecrow?
+7.7	???: Such bold scrutiny would make anyone shy.
+7.8	Momo: Who's talking?!
+7.9	???: I am... the one who holds the second token.
+7.10	Momo: Is the cat talking?
+7.11	Nikki: So you do have it! I'm not sure how you seem to already know why we're here, but we do urgently need to borrow the token...
+7.12	Nikki explained the purpose of their visit...
+7.13	???: Haha! How curious. It's been a while since anyone asked me for something. Call me Strange.
+7.14	Strange: A merchant never trades at a loss. Bring me enough Black Blings, and I might consider giving you the treasure you seek.
+7.15	Nikki: A Black Bling? What's that?
+7.16	Strange: Here, right behind you.
+7.17	Momo: But there was nothing here when we arrived!
+7.18	Strange: Sometimes, there's more to the world than what your eyes see. There are many Black Blings hidden in the ruins.
+7.19	Nikki: We haven't seen any Black Bling so far. Do we need some sort of... special way to reveal them?
+7.20	Strange: Clever girl. I like you. I'll give you a special suggestion!
+7.21	Strange: "The Black Bling feeds your greed, the Black Bling curses your greed."
+7.22	Strange: "Wandering in the dark of night, your path is not your return. The real road lies within the frame."
+7.23	Momo: More cryptic riddles? C'mon, what's that supposed to mean?
+7.24	Strange: Hmph. The meaning? That's for you to figure out, of course. To get the token, you'll need enough Black Blings. Don't miss a single one!
+7.25	(Optional - Talk to Strange again)
+7.26	Strange: My intriguing young lady, if you wish to obtain the token, you should look for Black Blings in this dark night.
+7.27	Strange: If you cannot find it, look back at your path. What you seek may have appeared in the square.
+
+=== STEP 8: Dialogue > Investigate the frame of the painting at night to collect more Black Blings (22:00-03:00)
+8.0	(Approach the Esselings "guarding" the strange frame)
+8.1	Nikki: The real road lies within the frame. Does that mean the Black Bling is inside this picture?
+8.2	Momo: This painting doesn't look special at all. How do we take something out of it? Maybe, another click-click?
+8.3	Livie: Click-click... it works.
+8.4	(Optional - Talk to Strange)
+8.5	Strange: Want to hear the hint again, miss? Sure, you can hear it as many times as you like.
+8.6	Strange: "The Black Bling feeds your greed, the Black Bling curses your greed."
+8.7	Strange: "Wandering in the dark of night, your path is not your return. The real road lies within the frame."
+8.8	Strange: As for its meaning... well, that's for you to figure out. Come back to me when you have collected 99 Black Blings.
+
+=== STEP 9: Dialogue > Talk to Strange at night and hand over the Black Blings (22:00-03:00)
+9.0	(After collecting enough Black Blings)
+9.1	Nikki: There's something strange about those Blings, they give me a prickly feeling.
+9.2	Livie: Strange loves tricks. Now that we have enough Black Blings, let's return to Strange.
+9.3	(Approach ??? & Peculiar Cat)
+9.4	Nikki: OK Strange, we brought the Black Blings you asked for!
+9.5	(Lose Black Bling x99)
+9.6	Strange: I'm glad my intuition was correct. You weren't affected by the Blings. You're the first one, Nikki.
+9.7	Momo: Affected? What do they do? Turn your nails black?
+9.8	Strange: Oh, nothing too serious—greedy fools might grow an extra head or limb.
+9.9	Momo: What?! Let me check... Phew! One head, two legs. You're all good, Nikki. Nothing extra that I can see!
+9.10	Momo: Alright, let's hand them over and get that token, Nikki!
+9.11	Strange: Hmm? What token?
+9.12	Momo: We gave you the Black Blings just like you asked! You promised to give us the token!
+9.13	Strange: Promised? Oh no, I only said I'd "consider" it, remember?
+9.14	Momo: How could you...?!
+9.15	Nikki: Well then Strange, would this photo change your mind?
+9.16	(Lose Damaged Old Photo)
+9.17	Strange: This... This is a photo of Her Majesty! After all this time... It was you that stole it!
+9.18	Nikki: No, no, it's not like that. Sir Percy's sentinel found it and asked us to bring it to you.
+9.19	Strange: Hmph, that fool. I doubt he's somehow suddenly grown a heart.
+9.20	Strange: Before dreaming of basking in the moonlight, he should ask himself if that stiff, dull manner of his is doing him any favors...
+9.21	Strange: But... if he's willing to give you his treasured photo, he must trust you.
+9.22	Strange: His loyalty is likely his only strength. Since he conceded, I'll give you the second token.
+9.23	Nikki: The missing part of the locket's photo fits perfectly with Sir Percy's!
+9.24	Nikki: This must be Queen Philomia, but looking at this... she doesn't seem as cruel as all the rumors made her out to be. And who's the girl?
+9.25	Momo: Maybe ask Livie! She knew the knight's name, so she might know who's in the picture!
+9.26	Nikki awakened Livie and showed her the photo on the token...
+9.27	Livie: The face... it's familiar, but Livie can't remember...
+9.28	Strange: It would seem that even a doll's gears will begin to rust with the passage of time. After all that we have become, it is a miracle that you are even still standing here before me.
+9.29	Peculiar Cat: Meow, meow!
+9.30	Momo: The cat said—wait, I didn't understand a word this time!
+9.31	Strange: Look, even the cat's amused. Beautiful lady, since we share a fondness for cats, I'll tell you a secret...
+9.32	Strange: Humans are often misled by their own beliefs. What you think is the truth may be merely just a distorted illusion.
+9.33	Nikki: ...Are you talking about Queen Philomia?
+9.34	Strange: Shh, our deal is done. Go seek the next token.
+9.35	Strange: Follow the sound of the music, deeper into the ruins. Under the night sky, in the place closest to the moon, a lonely lady awaits your harmony.
+9.36	(Obtain Ancient Locket)
+9.37	(Optional - Talk to Strange again)
+9.38	Strange: Humans are often misled by their own beliefs. What you think is the truth may be merely just a distorted illusion.
+9.39	Strange: Looking for more information? That'll cost extra. What you have isn't nearly enough.
+9.40	(Optional - Talk to the Peculiar Cat again)
+9.41	Peculiar Cat: Meow? Meow!
+
+=== STEP 10: Dialogue > Go to the tower at night to find the "White Hands" (22:00-03:00)
+10.0	(Cutscene starts by approaching the piano)
+10.1	  Momo: It... It's a pair of gloves playing the piano!
+10.2	(Cutscene ends)
+10.3	Ms. Glove: Finally, someone can see me and hear my music.
+10.4	Ms. Glove: I haven't felt such joy since I bade farewell to Her Majesty. You've brought back the beauty of playing together after centuries of solitude.
+10.5	Ms. Glove: Generous lady, how can I repay you?
+10.6	Nikki: No need for repayment! But there is something we'd like to ask.
+10.7	Nikki explained the situation to Ms. Glove, asking if she could lend her the third token...
+10.8	Ms. Glove: The token... isn't it already in your hand?
+10.9	Nikki: This ring... when did it appear?
+10.10	Ms. Glove: It chose you. Perhaps it's been waiting for you this whole time.
+10.11	Momo: Look. There's something engraved on it.
+10.12	Nikki: It says "Livie." Is it Livie's ring?
+10.13	Hearing Nikki call her name, Livie struggled out of the suitcase...
+10.14	Livie: No... it's not... it's not... mine...
+10.15	Nikki: Livie, are you okay?
+10.16	Livie: I... I'm fine... The tokens... You need to take them... Take them... to the palace...
+10.17	Ms. Glove: Everything has its rhythm, and even the strings need rest after a long night of playing. She looks tired, let her rest.
+10.18	Nikki: Livie, why don't you go back into the suitcase and rest? I'll wake you when we reach the palace.
+10.19	Livie: Yes... wake me... at the palace...
+10.20	Ms. Glove: Go ahead. The palace hasn't heard a new song in a long time. I believe she'll welcome you.
+10.21	(Obtain Ancient Ring)
+10.22	(Optional - Talk to Ms. Glove again)
+10.23	Ms. Glove: It's been so long since I've played like this...
+10.24	Ms. Glove: Generous lady, thank you for giving me the happiest day I've had in a century.
+10.25	(Optional - Talk to Ms. Glove after completing 'In the Lonely Song')
+10.26	Ms. Glove: I'm glad we can meet again, generous lady. I'm still savoring our previous duet. It was so wonderful!
+10.27	Ms. Glove: I can feel... the dissonant sound in her soul fading away - after a moving melody. If I still had a physical form, I'd definitely shed tears.
+10.28	Ms. Glove: I'll continue playing here, guarding this hard-earned peace of hers...
+
+=== STEP 11: Dialogue > Go to the inner court entrance of the Queen's Palace Ruins at night (22:00-03:00)
+11.0	(Approach the door)
+11.1	Nikki: Livie, we're here.
+11.2	Nikki placed the suitcase on the ground, but Livie just sat on top of it, completely motionless...
+11.3	Momo: Livie, are you asleep?
+11.4	???: Don't bother! The little one's exhausted. Give her some time to recover. She needs to rest for now.
+11.5	Momo: It's a will-o'-wisp!
+11.6	Nikki: After meeting so many strange beings, a will-o'-wisp feels... kind of expected.
+11.7	Eerie Will-o'-Wisp: Strange beings? What strange beings? Around here, you're the ones who are strange.
+11.8	Momo: We're strange? What do you mean?
+11.9	Eerie Will-o'-Wisp: Sorry, um... you're the two... well, live ones here!
+11.10	Nikki: Now that I think about it, everyone else we've seen so far has been...
+11.11	Momo: A talking sword, a shadowy scarecrow, piano-playing gloves and... ghosts. Yikes! Now I'm getting chills!
+11.12	Eerie Will-o'-Wisp: This place is a giant playground for the dead! You're very brave to come and go like this.
+11.13	Nikki: If everything here is from hundreds of years ago, how does Livie know it all so well? And who is this "Philene" she's looking for...?
+11.14	Momo: Ugh! I don't even want to think about it anymore!
+11.15	Nikki: Why are you telling us all of this?
+11.16	Eerie Will-o'-Wisp: Like I said, you're different. Maybe... you can help her finally let go.
+11.17	Momo: Her? You mean Queen Philomia?
+11.18	Eerie Will-o'-Wisp: I've told you all I can. The rest is up to you. If you want to know more about Livie, ask her yourself.
+11.19	Eerie Will-o'-Wisp: She'll wake up soon. Be patient. But she only wakes in the ruins, so if you want to wake her you'll have to go back there.
+11.20	(Optional - Check Livie's Suitcase)
+11.21	Momo: Livie hasn't woken up yet... Let's wait!

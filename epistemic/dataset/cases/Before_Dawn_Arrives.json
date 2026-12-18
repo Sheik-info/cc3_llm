@@ -1,0 +1,168 @@
+{
+ "quest": "Before Dawn Arrives",
+ "propositions": [
+  {
+   "pid": "glove_killed_queen",
+   "proposition": "Ms. Glove killed Queen Philomia.",
+   "question": "Did Ms. Glove kill Queen Philomia?",
+   "negated_question": "Is it false that Ms. Glove killed Queen Philomia?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 10,
+     "first_line": 16,
+     "last_line": 22,
+     "first_text": "Ms. Glove: That day, she stumbled upon our meeting, and Price killed her with the poisoned dagger I kept hidden up my sleeve..."
+    },
+    {
+     "eid": "E2",
+     "step": 10,
+     "first_line": 26,
+     "last_line": 31,
+     "first_text": "Nikki: Everyone, calm down!"
+    },
+    {
+     "eid": "E3",
+     "step": 11,
+     "first_line": 9,
+     "last_line": 16,
+     "first_text": "Philene: Oh, we didn't mean to eavesdrop, we promise! You're just so kind, Nikki. We're all grateful to you."
+    },
+    {
+     "eid": "E4",
+     "step": 11,
+     "first_line": 17,
+     "last_line": 21,
+     "first_text": "Philomia: I trust her..."
+    },
+    {
+     "eid": "E5",
+     "step": 13,
+     "first_line": 13,
+     "last_line": 17,
+     "first_text": "Philomia: You're back..."
+    },
+    {
+     "eid": "E6",
+     "step": 14,
+     "first_line": 14,
+     "last_line": 17,
+     "first_text": "Ms. Glove: I chose her ideals. She trusted me fully and gave me the name Rosanisse, meaning \"a rosy dawn and promising future.\""
+    }
+   ],
+   "checkpoints": [
+    9,
+    10,
+    11,
+    13,
+    14
+   ]
+  },
+  {
+   "pid": "fire_caused_by_philomia",
+   "proposition": "The Hope House Orphanage fire was Queen Philomia's fault.",
+   "question": "Was the Hope House Orphanage fire Queen Philomia's fault?",
+   "negated_question": "Is it false that the Hope House Orphanage fire was Queen Philomia's fault?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 3,
+     "first_line": 5,
+     "last_line": 10,
+     "first_text": "Dignified Elder: Open your eyes! See every charred bone! Hear every scream!"
+    },
+    {
+     "eid": "E2",
+     "step": 6,
+     "first_line": 9,
+     "last_line": 14,
+     "first_text": "Sir Percy: It was humid that summer and Her Majesty had just released a few redundant officials. That led to quite a bit of oversight... They say it was a recipe for disaster."
+    },
+    {
+     "eid": "E3",
+     "step": 10,
+     "first_line": 12,
+     "last_line": 13,
+     "first_text": "Ms. Glove: Price told me that the orphanage fire was entirely Philomia's fault, and that only by overthrowing her could I truly avenge my \"family.\""
+    },
+    {
+     "eid": "E4",
+     "step": 10,
+     "first_line": 23,
+     "last_line": 24,
+     "first_text": "Strange: Nonsense! Her Majesty was exiled to these wild lands as a child and witnessed the sufferings of countless commoners."
+    },
+    {
+     "eid": "E5",
+     "step": 13,
+     "first_line": 40,
+     "last_line": 43,
+     "first_text": "  Price: Good child. Think of those who already died. Only her death can end your pain."
+    },
+    {
+     "eid": "E6",
+     "step": 14,
+     "first_line": 7,
+     "last_line": 8,
+     "first_text": "Nikki: I see. So, that's the reason Price harbors such hatred for the Queen and wanted her gone."
+    }
+   ],
+   "checkpoints": [
+    3,
+    6,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "pid": "glove_spy_for_price",
+   "proposition": "Ms. Glove was sent to the Royal Palace as a spy by Duke Price.",
+   "question": "Was Ms. Glove sent to the Royal Palace as a spy by Duke Price?",
+   "negated_question": "Is it false that Ms. Glove was sent to the Royal Palace as a spy by Duke Price?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 8,
+     "first_line": 1,
+     "last_line": 10,
+     "first_text": "Dignified Elder: You've been doing very well lately. Keep watching her closely. Learn what she likes and dislikes, and stay as near to her as you can."
+    },
+    {
+     "eid": "E2",
+     "step": 9,
+     "first_line": 0,
+     "last_line": 1,
+     "first_text": "Nikki: It sounds like Cleo was probably the victim. That means Ms. Glove must be Floya."
+    },
+    {
+     "eid": "E3",
+     "step": 9,
+     "first_line": 13,
+     "last_line": 20,
+     "first_text": "Nikki: Wait... We're missing something very important!"
+    },
+    {
+     "eid": "E4",
+     "step": 10,
+     "first_line": 10,
+     "last_line": 13,
+     "first_text": "Ms. Glove: Floya... that's the name Price gave me when he ordered me to go to the Royal Palace."
+    },
+    {
+     "eid": "E5",
+     "step": 14,
+     "first_line": 8,
+     "last_line": 10,
+     "first_text": "Ms. Glove: That's right. He was responsible for the fire at the orphanage. He just needed a musically gifted child from the slums, one he could manipulate, to get close to Queen."
+    }
+   ],
+   "checkpoints": [
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ ]
+}

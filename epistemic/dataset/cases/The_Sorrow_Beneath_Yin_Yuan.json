@@ -1,0 +1,312 @@
+{
+ "quest": "The Sorrow Beneath Yin Yuan",
+ "propositions": [
+  {
+   "pid": "jin_stole_gou_hoe",
+   "proposition": "Jin Sangzi stole Gou Erduo's hoe.",
+   "question": "Did Jin Sangzi steal Gou Erduo's hoe?",
+   "negated_question": "Is it false that Jin Sangzi stole Gou Erduo's hoe?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 1,
+     "first_line": 24,
+     "last_line": 25,
+     "first_text": "Although Gou appears burly and rough, he's actually quite deft and meticulous, and is one of the best at making Xiang Bao fillings. Gou usually keeps to himself, but has long been at odds with Jin Sangzi, a neighbor who earned his enmity. Jin is easygoing and compassionate. He makes an effort to avoid conflicts, yet somehow always ends up arguing over every trivial matter with Gou. For that reason, Gou is suspicious of Jin for turning his hoe to ink. A hoe is far from valuable enough to warrant hostility, yet it's not the case between these two. I fear I may be caught in the crossfire if I intervene."
+    },
+    {
+     "eid": "E2",
+     "step": 2,
+     "first_line": 6,
+     "last_line": 10,
+     "first_text": "Gou Erduo: Jin Sangzi! You stole my hoe, now give it back!"
+    },
+    {
+     "eid": "E3",
+     "step": 2,
+     "first_line": 18,
+     "last_line": 23,
+     "first_text": "Gou Erduo: Jin Sangzi's hoe broke recently, that much I know. But today, I saw him out with a new one. It looked real familiar, so I took a closer look. Sure enough, I smelled a floral scent that only comes from my yard!"
+    },
+    {
+     "eid": "E4",
+     "step": 3,
+     "first_line": 1,
+     "last_line": 2,
+     "first_text": "Jin Sangzi: Hmph, if it weren't for Xiaoxian showing up, I would've given him a real talking-to! Let's see who's really in the right!"
+    },
+    {
+     "eid": "E5",
+     "step": 4,
+     "first_line": 5,
+     "last_line": 12,
+     "first_text": "Nikki: Auntie Caiping, I tried restoring the hoe. Can you take a look? Does it belong to Uncle Gou?"
+    },
+    {
+     "eid": "E6",
+     "step": 6,
+     "first_line": 10,
+     "last_line": 11,
+     "first_text": "Nikki: It was just a misunderstanding! Uncle Gou smelled flowers on that hoe and assumed he stole it. That's how it all started."
+    },
+    {
+     "eid": "E7",
+     "step": 6,
+     "first_line": 31,
+     "last_line": 34,
+     "first_text": "Jin Ziyan: Nikki, Miss Bai... I need to apologize to the both of you."
+    },
+    {
+     "eid": "E8",
+     "step": 8,
+     "first_line": 19,
+     "last_line": 21,
+     "first_text": "Jin Ziyan: Ugh... Seems I can't hide it anymore. Nikki, Miss Bai, I'm sorry. Earlier I... I lied."
+    },
+    {
+     "eid": "E9",
+     "step": 9,
+     "first_line": 4,
+     "last_line": 7,
+     "first_text": "Gou Erduo: This time, I misunderstood and wrongly accused you... I'm sorry."
+    }
+   ],
+   "checkpoints": [
+    1,
+    2,
+    4,
+    8
+   ]
+  },
+  {
+   "pid": "lanhui_bought_jin_hoe",
+   "proposition": "The hoe Jin Sangzi found at his house was bought by Du Lanhui.",
+   "question": "Was the hoe Jin Sangzi found at his house bought by Du Lanhui?",
+   "negated_question": "Is it false that the hoe Jin Sangzi found at his house was bought by Du Lanhui?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 2,
+     "first_line": 20,
+     "last_line": 21,
+     "first_text": "Jin Sangzi: Hey! I stay quiet for one second and you just spew nonsense, huh? Sure, my old hoe was broken, but the one I've got now is definitely the one I found at home this morning."
+    },
+    {
+     "eid": "E2",
+     "step": 4,
+     "first_line": 12,
+     "last_line": 14,
+     "first_text": "Nikki: At least we know Uncle Jin's hoe and Uncle Gou's inked hoe... aren't the same hoe."
+    },
+    {
+     "eid": "E3",
+     "step": 6,
+     "first_line": 6,
+     "last_line": 8,
+     "first_text": "Nikki: Uncle Jin told us he found an extra hoe in the house this morning. You didn't happen to buy it, did you?"
+    },
+    {
+     "eid": "E4",
+     "step": 6,
+     "first_line": 31,
+     "last_line": 37,
+     "first_text": "Jin Ziyan: Nikki, Miss Bai... I need to apologize to the both of you."
+    },
+    {
+     "eid": "E5",
+     "step": 6,
+     "first_line": 44,
+     "last_line": 46,
+     "first_text": "Nikki: No need to thank us! But now we're back to square one, where do we go from here?"
+    },
+    {
+     "eid": "E6",
+     "step": 7,
+     "first_line": 11,
+     "last_line": 20,
+     "first_text": "Nikki: Classic Mr. Wu! We actually want to ask... Has anyone recently bought a hoe?"
+    },
+    {
+     "eid": "E7",
+     "step": 8,
+     "first_line": 14,
+     "last_line": 21,
+     "first_text": "[Choice] Direct"
+    },
+    {
+     "eid": "E8",
+     "step": 9,
+     "first_line": 30,
+     "last_line": 30,
+     "first_text": "Jin Sangzi: Hey, I'm not shouting! Nikki and Miss Bai got to the bottom of it. Turns out this hoe was a gift from your son to my family!"
+    }
+   ],
+   "checkpoints": [
+    4,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "pid": "xiaozhi_vanished_in_rain",
+   "proposition": "Liu Xiaozhi disappeared because she was caught in the rain.",
+   "question": "Did Liu Xiaozhi disappear because she was caught in the rain?",
+   "negated_question": "Is it false that Liu Xiaozhi disappeared because she was caught in the rain?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 1,
+     "first_line": 35,
+     "last_line": 38,
+     "first_text": "  Of all the recent strange happenings, this one is perhaps the most puzzling. The Liu family's daughter, Liu Xiaozhi, has been missing for several days. Her mother, Liu Cangxia, has searched every corner of Inkville but found no trace of her."
+    },
+    {
+     "eid": "E2",
+     "step": 20,
+     "first_line": 0,
+     "last_line": 0,
+     "first_text": "(Quest description) It's been heard that the Liu family's little girl hasn't been seen in days. Everyone's saying she's likely gone missing, just like Meng Xiuzhu and the others from the village. Lives are at stake, this matter cannot be delayed. It's best to visit the Liu family first and ask about the situation."
+    },
+    {
+     "eid": "E3",
+     "step": 21,
+     "first_line": 10,
+     "last_line": 12,
+     "first_text": "Tian: *sob* She's been missing for so long... Her parents have looked all over Danqing Island, but there's still no sign of her..."
+    },
+    {
+     "eid": "E4",
+     "step": 21,
+     "first_line": 15,
+     "last_line": 18,
+     "first_text": "  Nikki: Disappearing in the rain? Did anyone actually see Xiaozhi get caught in it?"
+    },
+    {
+     "eid": "E5",
+     "step": 21,
+     "first_line": 37,
+     "last_line": 43,
+     "first_text": "Liu Cangxia: *sigh* That girl! You can't say a word without her storming off! And now she's run away from home..."
+    },
+    {
+     "eid": "E6",
+     "step": 21,
+     "first_line": 46,
+     "last_line": 51,
+     "first_text": "Liu Cangxia: That morning, the three of us went to Artisan Cheng to ask him to repair Xiaozhi's umbrella."
+    },
+    {
+     "eid": "E7",
+     "step": 21,
+     "first_line": 53,
+     "last_line": 58,
+     "first_text": "Liu Cangxia: Now that you mention it, there was something strange! That evening, we both heard someone knocking on the door. The knocking got louder and faster, so I rushed over and opened it, but when I did..."
+    },
+    {
+     "eid": "E8",
+     "step": 25,
+     "first_line": 4,
+     "last_line": 10,
+     "first_text": "Artisan Cheng: *sigh* On that day, the Liu family brought their child to me to fix her umbrella. So I coated it with a special ointment we craftsmen developed. Then, the umbrella was completely waterproof, enough to withstand even that strange rain."
+    },
+    {
+     "eid": "E9",
+     "step": 25,
+     "first_line": 13,
+     "last_line": 18,
+     "first_text": "Artisan Cheng: That's true. I fixed it for her, but..."
+    },
+    {
+     "eid": "E10",
+     "step": 25,
+     "first_line": 20,
+     "last_line": 22,
+     "first_text": "Artisan Cheng: I heard her say her parents didn't understand her, they want her to be someone else."
+    },
+    {
+     "eid": "E11",
+     "step": 25,
+     "first_line": 33,
+     "last_line": 34,
+     "first_text": "    Artisan Cheng: Artist Nikki, for now, keep the umbrella. When you can, please give it to Xiaozhi's parents."
+    },
+    {
+     "eid": "E12",
+     "step": 26,
+     "first_line": 20,
+     "last_line": 27,
+     "first_text": "Miss Bai: And so, she had a big fight with her parents and stormed off. Although Tian chased after her, she took her rage out on him, discarded the umbrella, and ran away."
+    },
+    {
+     "eid": "E13",
+     "step": 26,
+     "first_line": 37,
+     "last_line": 46,
+     "first_text": "Momo: Nikki, that cat that just passed by... stopped making any sound!"
+    },
+    {
+     "eid": "E14",
+     "step": 28,
+     "first_line": 7,
+     "last_line": 10,
+     "first_text": "  Nikki: What I'm about to say might be hard to hear..."
+    },
+    {
+     "eid": "E15",
+     "step": 29,
+     "first_line": 1,
+     "last_line": 2,
+     "first_text": "Miss Bai: We've investigated all the strange happenings in the village. Xiaozhi's dissolving into ink in the rain storm was... truly shocking."
+    }
+   ],
+   "checkpoints": [
+    1,
+    21,
+    25,
+    26
+   ]
+  },
+  {
+   "pid": "knocking_was_wind",
+   "proposition": "The knocking at the Liu family's door on the evening Xiaozhi disappeared was caused by the wind.",
+   "question": "Was the knocking at the Liu family's door on the evening Xiaozhi disappeared caused by the wind?",
+   "negated_question": "Is it false that the knocking at the Liu family's door on the evening Xiaozhi disappeared was caused by the wind?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 21,
+     "first_line": 2,
+     "last_line": 4,
+     "first_text": "Momo: Huh? What's with that gross dark mark on the door?"
+    },
+    {
+     "eid": "E2",
+     "step": 21,
+     "first_line": 53,
+     "last_line": 57,
+     "first_text": "Liu Cangxia: Now that you mention it, there was something strange! That evening, we both heard someone knocking on the door. The knocking got louder and faster, so I rushed over and opened it, but when I did..."
+    },
+    {
+     "eid": "E3",
+     "step": 26,
+     "first_line": 41,
+     "last_line": 46,
+     "first_text": "Nikki: I'm afraid... the ink stain on the Liu family's door... was left there three days ago... by Xiaozhi."
+    },
+    {
+     "eid": "E4",
+     "step": 28,
+     "first_line": 8,
+     "last_line": 13,
+     "first_text": "  Nikki: That day, Xiaozhi didn't have an umbrella. When the rain started, she tried to come home to take shelter from it. So, that knocking sound you heard was her trying to get in..."
+    }
+   ],
+   "checkpoints": [
+    21,
+    26,
+    28
+   ]
+  }
+ ]
+}

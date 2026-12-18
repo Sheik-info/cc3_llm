@@ -1,0 +1,425 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) The music cuts off, and a nameless soul sinks into the eternal night. Candlelight flickers in the cold reality, turning the warmth in one's heart into a riddle: The one who vanished from memory... who are you truly?
+
+=== STEP 1: Dialogue > Go to Queen Philomia's Palace Ruins
+1.0	(Approach the Ghost Sentinel)
+1.1	Ghost Sentinel: Night would never be so rude, shak-shak! What do we do? What do we do? What do we do?!
+1.2	Eerie Will-o'-Wisp: Uhh... Is anybody here? Hello? Can anybody hear me?
+1.3	Nikki: What's going on? Why are you panicking?
+1.4	Ghost Sentinel & Eerie Will-o'-Wisp: It's Nikki!
+1.5	Ghost Sentinel: Oh man! Nikki, you have to help us! It's Ms. Glove... she just passed out, shak-shak!
+1.6	Eerie Will-o'-Wisp: Y-yeah, she passed out!
+1.7	Ghost Sentinel: Oh man! We've tried everything to wake her up... We even called for help, but when everyone turned to look at us, they just screamed "Ghost!" and ran away, shak-shak!
+1.8	Eerie Will-o'-Wisp: They saw us and just took off!
+1.9	Ghost Sentinel: What if... Ms. Glove... Please don't die, shak-shak!
+1.10	Momo: I-I'm pretty sure ghosts don't die a second time, so... shouldn't she be fine?
+1.11	Nikki: Where is she now? Take us to her!
+1.12	Eerie Will-o'-Wisp: She's up in the high tower. This way, Nikki!
+
+=== STEP 2: Dialogue > Head to the attic of the tower in the Queen's Palace Ruins to find Ms. Glove
+2.0	(Approach the group)
+2.1	Philomia: You're here.
+2.2	Nikki: This is...
+2.3	Strange: ...a spell that seals the dead away, yes. It has the power to shatter a ghost's truest obsessions and wipe them out... permanently.
+2.4	Momo: Why would anyone wanna cast that on a ghost?
+2.5	Eerie Will-o'-Wisp: The ruins have seen a lot of visitors recently. Someone must've triggered some nasty old thing the ancients left behind, and she got caught in it.
+2.6	Momo: Maybe one of the Super Styling Contest's contestants set it off by mistake...
+2.7	Nikki: Focus, everyone! We need to stop Ms. Glove from fading away!
+2.8	Nikki: You understand ancient Whimancy much better than I do. Is there any way we can save her?
+2.9	Livie: Her name...
+2.10	Philomia: What?
+2.11	Livie: Master once said: love is a miracle, but also a curse. The best way to keep a ghost from leaving is to softly call her name.
+2.12	Strange: It's a requiem spell! The only way to stop a ghost from completely fading away is to call out her real name.
+2.13	Livie: Come back... Come back... my wandering friend. Give me a moment, so I can leave your gentleness in the world...
+2.14	Livie: The world... The world... um...
+2.15	Momo: Why'd you stop?
+2.16	Livie: I-I... I can't remember her name...
+2.17	Nikki: Mr. Strange, quickly. Please tell Livie Ms. Glove's first name.
+2.18	Strange: Uh...
+2.19	Momo: You don't remember either? What about Shak-shak? Shak-shak, you must know!
+2.20	Ghost Sentinel: Hmm...
+2.21	Nikki: Does nobody remember Ms. Glove's name?
+2.22	Momo: Hold on... You're telling me not one of you knows?
+2.23	Strange: How odd... It seems the memories of her have vanished from my mind. All I can remember is her time as a court musician. Other than that, I can't recall a single thing about her.
+2.24	Philomia: Even though I can't remember her name or much of her past, my feelings for her haven't changed. She must've been a dear friend to me.
+2.25	Nikki: How curious... How could someone be so important, and yet be completely forgotten by everyone?
+2.26	Eerie Will-o'-Wisp: We don't have a lot of time to figure this out right now. Maybe we could check out her books and photos? They might give us a clue about what's going on.
+2.27	Ghost Sentinel: I'm not so sure. When we searched the ruins, we looked through every single book and stone.
+2.28	Ghost Sentinel: Nothing has Ms. Glove's name on it. The only things we found said "musician" on them, shak-shak...
+2.29	Philomia: This is the Memory Candleholder. Justice Penelope used it to find the truth. It has the ability to reveal people's pasts and the memories of the departed.
+2.30	Philomia: After I died, Olivia tried to use it to relive our memories together, but it didn't work. Only people with great strength can use the candleholder.
+2.31	Philomia: Memory is a power that belongs only to the living. We dead souls can no longer call upon it. Nikki, you're strong enough. With the candleholder, you might be able to reveal her true name.
+2.32	Nikki: I'll try my best, but how do I use the candleholder to learn about Ms. Glove's past?
+2.33	Philomia: We'll need her belongings. The more sentimental the object, the easier it can reveal the past.
+2.34	Philomia: I'll search through the ruins and try to find something as soon as possible.
+2.35	Ghost Sentinel: I'll inform Sir Percy, and I will join the search as well!
+2.36	Strange: Then I'll stay here and watch her. If anyone finds a clue, please bring it back here!
+2.37	Nikki: We'll come with you! Ms. Glove usually plays in the high tower. Let's start looking around there!
+2.38	(Obtain Ancient Memory Candleholder)
+
+=== STEP 3: Dialogue > Find clues in the tower of the Queen's Palace Ruins
+3.0	(Talk to Strange, optional)
+3.1	Strange: She is closely tied to that tower you mentioned earlier. There might still be clues up there, waiting to be found.
+3.2	(Investigate the papers on the floor in the tower)
+3.3	Crying Child: Aaaahhhhhhhhhhh!
+3.4	Sad Girl: Owh... So hot!
+3.5	Dignified Elder: Open your eyes! See every charred bone! Hear every scream!
+3.6	Dignified Elder: It's her indulgence... her negligence... that led to today's tragedy!
+3.7	Sad Girl: Why... What did we do wrong?
+3.8	Dignified Elder: Wipe away your useless tears. Now, my dear Amy, you can stop all of this.
+3.9	Sad Girl: ...Me?
+3.10	Dignified Elder: The gods gave you a gift... the dagger that can rewrite fate. Only you can sever this endless cycle of tragedy.
+3.11	Sad Girl: What should I do?
+3.12	Dignified Elder: Follow me... for our future's sake.
+3.13	(Obtain Tattered Music Sheet)
+
+=== STEP 4: Dialogue > Return to the attic and call for Ms. Glove
+4.0	Momo: That's so awful... I had no idea that Ms. Glove had such a tragic past. I feel like my little furry heart is breaking.
+4.1	Nikki: "Amy..." That must be Ms. Glove's name! Let's take this sheet music back to Mr. Strange.
+4.2	(Approach Strange and Ms. Glove)
+4.3	Strange: So... did you find it?
+4.4	Nikki: Momo and I found a piece of sheet music in the tower...
+4.5	Nikki told Strange about the vision she had seen...
+4.6	Strange: I see... It looks like a lullaby. This may be simple, but it already shows the flair Ms. Glove became known for later on... Amy... yes, that child must be her.
+4.7	Strange: But this rough bark paper and cheap ink... Even for the slums, this was poorly made.
+4.8	Momo: Wow... You got all of that just from a piece of sheet music?
+4.9	Strange: Momo, you must understand... back in our day, your class couldn't be changed, you were born into it. Nobles and commoners shared nothing but the moon and stars. They didn't even speak the same language.
+4.10	Nikki: So... that vision the candleholder revealed was Ms. Glove's childhood? Hmm... She must have lived in poverty.
+4.11	Strange: The vision you described and this sheet music remind me of something.
+4.12	Strange: Back when I was in the undercity, the neighboring Hope House Orphanage caught fire. The flames raged for days, lighting up the sky brighter than any noble feast.
+4.13	Strange: Seventy-two children and twelve adults died in the fire. One little girl made it out alive... That little girl must have been Ms. Glove.
+4.14	Nikki: Recovering such painful memories... I wonder if it's a blessing or a curse for her...
+4.15	Strange: At least we know her name now. Now we can save her!
+4.16	Nikki: Okay!
+4.17	Nikki: Come back... Come back... my wandering friend. Please, give me this moment to have your tenderness here among us in the world...
+4.18	Nikki: Amy—
+4.19	Ms. Glove: Uh...
+4.20	Momo: Amy? Amy! Why...
+
+=== STEP 5: Dialogue > Speak with Strange to discuss a plan
+5.0	(Talk to Strange)
+5.1	Nikki: The fading seems to have slowed down. The requiem spell should've taken effect, but for some reason, it hasn't stopped it completely...
+5.2	Momo: Did we cast the spell wrong or something? Maybe our timing was off. Why isn't she back to normal?
+5.3	Strange: Perhaps she has more than one name...
+5.4	Nikki: More than one name? Are you saying...
+5.5	Strange: Back when I was scavenging spoiled food with the stray dogs in the undercity, people called me York the Flea.
+5.6	Strange: After I won the Queen's favor, I gave myself a new name to serve at court. Eventually, people forgot about "York" in favor of "Strange."
+5.7	Strange: But after I passed away, Percy remembered my old name, and carved "York" on my tombstone. One of the few kind acts he committed in his life, if I'm honest.
+5.8	Nikki: Mr. Strange...
+5.9	Strange: There's no need to be sad. For a ghost, death is just one of countless bad memories. It's not worth mourning.
+5.10	Strange: My point is... if someone called me York now, it might take me a second to realize it was me they were talking to.
+5.11	Nikki: So "Amy" could have been Ms. Glove's name when she was a child. Once she got older and became a court musician, she must have started going by a different name.
+5.12	Strange: Exactly.
+5.13	Nikki: A different name... That reminds me: you said that, apart from Amy, every adult and child at the orphanage lost their life in the fire, is that right?
+5.14	Nikki: If that's true, then who was that old man I saw speaking with Amy in the middle of the flames...
+5.15	Strange: It sure is puzzling... Miss Nikki, perhaps you should talk to Percy. Her Majesty had him deal with the aftermath of the fire on her behalf.
+5.16	Strange: Even if Ms. Glove's memories were erased, I'm certain he would remember all the details of his assignment. He's always been very dedicated to tasks Her Majesty gives him.
+5.17	Nikki: Alright, I'll go visit Sir Percy. Will you come with us, Mr. Strange?
+5.18	Strange: Hah! You wouldn't want to be there for our reunion, my dear. I think it's best if I stay behind and keep an eye on our unconscious companion.
+5.19	Nikki: That makes sense... Sometimes you two act like allies, and others, you're like sworn enemies... It's hard to figure you two out.
+5.20	Strange: Perhaps we're both. After all, death is the most peculiar peacemaker.
+5.21	Strange: I think you ought to pay a visit to Percy, Miss Nikki. Hopefully, his memory hasn't faded with time, and he can give you the answers you're looking for.
+
+=== STEP 6: Dialogue > Talk with Sir Percy
+6.0	(Talk to Strange, optional)
+6.1	Strange: Have you spoken with Percy yet? Hopefully, time and ashes of that great fire have not clouded his memory.
+6.2	Strange: Follow the path he speaks of. Maybe you'll find the answers you're looking for.
+6.3	(Talk to Sir Percy)
+6.4	Ghost Sentinel: It's Nikki! Nikki is here!
+6.5	Sir Percy: Your Excellency! It's been a while. I heard about what happened to Ms. Glove. Is there anything I can do for you?
+6.6	Nikki: Yes... Can you tell us about the fire at Hope House Orphanage?
+6.7	Nikki shared all the information and concerns about Hope House with Sir Percy...
+6.8	Sir Percy: My, what a tragedy. That memory still haunts me to this day.
+6.9	Sir Percy: It was humid that summer and Her Majesty had just released a few redundant officials. That led to quite a bit of oversight... They say it was a recipe for disaster.
+6.10	Nikki: Did you say it was humid? How could a fire of that scale break out with all that moisture in the air?
+6.11	Sir Percy: You're sharp. After days of thorough investigation, they revealed the fire was no accident. Quite the opposite... It was arson.
+6.12	Sir Percy: Her Majesty had just ascended the throne, and her rule was so new, so our investigation was met with quite a bit of resistance. On top of that, there was this mysterious force working against us in the shadows.
+6.13	Sir Percy: After days of not finding anything, a fight suddenly broke out on the border, pulling me away. The case was left unsolved...
+6.14	Nikki: I see... It seems like the public always blamed the Queen, which explains why that older... Oh right! There was an old man talking to Amy. Did he survive the fire, too?
+6.15	Sir Percy: No. I supervised the burial of all the victims. I know for a fact that the only one to survive that night was Amy. I have to be honest... I have no idea who that man was.
+6.16	Momo: *sigh* Seems like a dead end...
+6.17	Nikki: Sir Percy, the other ghosts don't remember Ms. Glove at all. Do you remember anything?
+6.18	Momo: Wait a sec... since you're a sword, do those strange ancient spells even affect you?
+6.19	Sir Percy: Unfortunately, I wasn't spared either. But I do recall investigating a murder in the Royal Palace. The victim was Her Majesty's personal musician.
+6.20	Sir Percy: Ms. Glove was also a court musician. We might be able to find some clue about her past with the rest of the case's evidence, don't you think?
+6.21	Momo: Hmm... I just hope that poor musician wasn't Ms. Glove...
+6.22	Nikki: Shouldn't the Queen's residence be the safest place to be? I had no idea such a heavily guarded fortress could be so dangerous.
+6.23	Sir Percy: For those in the Royal Palace, Her Majesty's ideal future would come at the expense of the prosperous life they enjoy today.
+6.24	Momo: So, that's why they hated the Queen?
+6.25	Sir Percy: I believe they were motivated by a fear of change... The fear that a strong, ambitious woman in power might take everything from them.
+6.26	Sir Percy: And they knew she would, so they resorted to slander, false accusations, and even countless assassinations...
+6.27	Nikki: I... I don't know how to respond. Your era, your ideals, the future you hoped for... I don't understand it.
+6.28	Nikki: I've been in Wishfield for quite a while. I've weathered some storms, but all that remains in my heart are mostly warm and cherished memories.
+6.29	Nikki: I walk alongside the people of this land as they work to bridge gaps and live in harmony. I would have to imagine that this is what you'd hoped this land would become...
+6.30	Sir Percy: You're right. This is what we wanted Wishfield to become. If only Her Majesty could see the good that has come out of her beautiful kingdom...
+6.31	Ghost Sentinel: Ah! I just remembered! The evidence from the investigation into the murdered musician is kept in the front yard. Nikki, I'll take you there.
+6.32	Sir Percy: My apologies... I was searching my memories again. I won't take up more of your time, Your Excellency.
+
+=== STEP 7: Dialogue > Talk to the Ghost Sentinel in front of the Queen's Palace ruins
+7.0	Ghost Sentinel: All the evidence related to the case is here, shak-shak!
+7.1	Nikki: Shak-shak... Did you interrupt Sir Percy's memories on purpose?
+7.2	Ghost Sentinel: Ah... You caught me. Actually, after Her Majesty passed away, Sir Percy was exiled to guard the palace. He ended up being the only one to actually live out his days without them being cut short.
+7.3	Ghost Sentinel: Watching his companions die one by one, he spent decades reliving those painful memories, trapped in unending solitude...
+7.4	Ghost Sentinel: Sir Percy is far more regretful of his past than the other lords... I didn't mean to make him sad, and I really didn't mean to interrupt you. I'm sorry, shak-shak...
+7.5	Nikki: I don't blame you, Shak-shak. Sir Percy was able to gradually move past the shadows thanks to your thoughtfulness. You deserve a lot of credit.
+7.6	Ghost Sentinel: Huh? Th-That's awfully kind of you Nikki... Ah! I think I'm blushing, shak-shak!
+7.7	Momo: Alright, cool your jets! Nikki and I are going to get those belongings!
+
+=== STEP 8: Dialogue > View the evidence for the musician's case.
+8.0	(Investigate the violin)
+8.1	Dignified Elder: You've been doing very well lately. Keep watching her closely. Learn what she likes and dislikes, and stay as near to her as you can.
+8.2	Taciturn Musician: Yes, My Lord.
+8.3	Dignified Elder: I heard you've been getting along with one of her favorite musicians, is that right?
+8.4	Taciturn Musician: My Lord, Cleo... Cleo has nothing to do with it! I beg you, My Lord... Please don't drag her into this.
+8.5	Dignified Elder: Enough! Dwelling upon these meaningless attachments will only distract you from achieving your goals.
+8.6	Dignified Elder: Or... have you already forgotten the eighty-four lives that were reduced to ashes in that fire?
+8.7	Taciturn Musician: I beg your forgiveness, My Lord.
+8.8	Dignified Elder: Remember your mission, dear child. Your fate and the fate of this kingdom depend on you.
+8.9	Dignified Elder: Do not let fleeting compassion lead you to betray those still suffering in the abyss.
+8.10	Taciturn Musician: Yes, My Lord.
+8.11	Lively Musician: Your instrument is tuned. We...
+8.12	Taciturn Musician: Cleo?
+8.13	Lively Musician: Duke Price! What are you doing here? What are you doing to Floya?!
+8.14	Dignified Elder: Aww, she really seems to trust you. It's too bad... That trust ends here.
+8.15	Lively Musician: What do you mean? Are you... working together?
+8.16	Dignified Elder: My child... Fate is teaching you a valuable lesson: only the dead keep secrets.
+8.17	Lively Musician: No, what are you...
+8.18	Lively Musician: Save... save me! Floya!
+8.19	Taciturn Musician: No...
+
+=== STEP 9: Dialogue > Return to talk with Sir Percy
+9.0	Nikki: It sounds like Cleo was probably the victim. That means Ms. Glove must be Floya.
+9.1	Nikki: But then there's the murderer, Price... How are they connected? What's happening?
+9.2	(Talk to Sir Percy)
+9.3	Nikki told Sir Percy what she had witnessed...
+9.4	Sir Percy: ...
+9.5	Momo: What's happening? Sir Percy's been frozen like this for a while. Is it really that hard to comprehend...?
+9.6	Ghost Sentinel: Sir Percy...
+9.7	Sir Percy: I'm sorry... Duke Price was Her Majesty's fiercest political rival during her reign. He was a leading figure among the opposition nobles.
+9.8	Sir Percy: Her Majesty wanted equality and happiness for everyone, even commoners. Naturally, the conservative nobles saw that as a threat.
+9.9	Sir Percy: And... my mother came from that family. I wasn't sure how to talk about it...
+9.10	Momo: I see... No, it can't be!
+9.11	Nikki: Hmm... it sounds to me that your loyalty to the crown over family is all the more admirable, Sir Percy.
+9.12	Sir Percy: I couldn't choose the family I was born into, and neither could my mother... but I could choose where I belong.
+9.13	Nikki: Wait... We're missing something very important!
+9.14	Nikki: If Floya is Ms. Glove, and Price is the Queen's political rival... why would two people from opposing sides meet in secret?
+9.15	Nikki: So secretly that... They felt like they had to eliminate Cleo immediately, just because she stumbled upon them?
+9.16	Momo: Exactly! This sounds pretty shady, if you ask me. Ms. Glove... was she some kind of spy?
+9.17	Sir Percy: She might be. If she truly serves Price... even as a ghost, I won't just stand by and do nothing!
+9.18	Ghost Sentinel: Huh? Right. Protecting Her Majesty is our mission, shak-shak!
+9.19	Nikki: Maybe we should try to wake her up by calling her Floya just in case. Then, we'll ask her.
+9.20	Nikki: When playing her music to call out to the Queen under the moonlight, she looked so devoted ... I find it hard to believe that it was just an act.
+9.21	Nikki: Momo, what's wrong?
+9.22	Momo: I feel like... someone's here... Ah!!!
+9.23	"Eerie Will-o'-Wisp": Why are you shouting so loudly? You scared me half to death!
+9.24	Ghost Sentinel: It's the Will-o'-Wisp! Umm... what are you doing here, shak-shak?
+9.25	"Eerie Will-o'-Wisp": Ah, I'm just a side character. I can't help you lead all that much.
+9.26	"Eerie Will-o'-Wisp": I just thought I'd be on the lookout to make sure no outsiders come near the ruins. I wouldn't want your work to be interrupted and have folks be affected by those strange spells!
+9.27	Momo: So you're tough in words but soft at heart... I gotta say, your "ghostly" look is kinda cute!
+9.28	"Eerie Will-o'-Wisp": Finally!
+9.29	"Eerie Will-o'-Wisp": It looks like you have found another name for her. We should wake her up, quickly now! I just ran into Her Majesty's doll. She seemed really worried.
+9.30	Nikki: Okay, we're on our way!
+
+=== STEP 10: Dialogue > Return to the attic and call for Ms. Glove again
+10.0	(Talk to Sir Percy, optional)
+10.1	Sir Percy: Ms. Glove... could she truly have served Duke Price? All this time, and I never realized...
+10.2	(Approach Strange and Ms. Glove)
+10.3	Nikki: Come back... Come back... my wandering friend. Please, give me this moment to have your tenderness here among us in the world...
+10.4	Nikki: Floya...
+10.5	Momo: Look! She's awake!
+10.6	Ms. Glove: I... I...
+10.7	Nikki: Floya, are you alright?
+10.8	Ms. Glove: Don't call me that! I...
+10.9	Strange: What's wrong?
+10.10	Ms. Glove: Floya... that's the name Price gave me when he ordered me to go to the Royal Palace.
+10.11	Strange: What?!! Price? You... How could you be...?
+10.12	Ms. Glove: Price told me that the orphanage fire was entirely Philomia's fault, and that only by overthrowing her could I truly avenge my "family."
+10.13	Ms. Glove: After rescuing me from the orphanage fire, he gave me the identity, Floya, and sent me to the Palace to eavesdrop, waiting for the perfect moment...
+10.14	Momo: So... Was Cleo part of your plan, too?
+10.15	Ms. Glove: Cleo, Cleo... my poor Cleo...
+10.16	Ms. Glove: That day, she stumbled upon our meeting, and Price killed her with the poisoned dagger I kept hidden up my sleeve...
+10.17	Ms. Glove: I shouldn't have let her help me restring my instrument... She was the kindest person to me in the whole palace. Even these gloves were a gift from her... I've really let her down...
+10.18	Strange: So you're saying... you were Price's spy, and you had a poisoned dagger?
+10.19	Nikki: I remember Philomia saying she died from poisoning too...
+10.20	Ms. Glove: Was it me who killed the Queen?
+10.21	Ms. Glove: I'd already caused the death of my best friend, and now... No, I was only fulfilling my mission to avenge my family for their fiery deaths!
+10.22	Ms. Glove: I should hate her. I should... But why does it hurt so much?
+10.23	Strange: Nonsense! Her Majesty was exiled to these wild lands as a child and witnessed the sufferings of countless commoners.
+10.24	Strange: She spent her whole life fighting for everyone else's happiness, taking countless insults and ultimately, paying with her life. How could she possibly have anything to do with the orphanage fire?
+10.25	Ms. Glove: I don't know... I just don't know...
+10.26	Nikki: Everyone, calm down!
+10.27	Nikki: I can tell Ms. Glove's pain is real. If she really were a spy, how could she break down like this over harming the Queen?
+10.28	Nikki: Memories may fade, but the light left in your heart will never go out... We all remember the peace and comfort she brought us, don't we?
+10.29	Strange: Go to the palace underground. I saw a poisoned dagger there once. You're still fading... So, you may still have other names.
+10.30	Strange: I hope that dagger leads to your other names, and that whatever's behind it proves your innocence.
+10.31	Ms. Glove: But what if it proves I'm guilty?
+10.32	Strange: ...
+10.33	Nikki: Standing around changes nothing, but hope... Hope is always on the road ahead.
+10.34	Nikki: Go... Go to the palace underground. Find the dagger, and find your hope.
+
+=== STEP 11: Dialogue > Go to the Palace Relics Cavern
+11.0	(Talk to Strange, optional)
+11.1	Strange: I have nothing to say for now. Go find the truth, the final answer you've all been looking for.
+11.2	(Approach the cavern)
+11.3	Momo: Look! It's Philene and Livie!
+11.4	Philene: Traitors don't deserve to see tomorrow.
+11.5	(Get close to Philene and Livie)
+11.6	Philene: You're a traitor. You betrayed Her Majesty's trust!
+11.7	Momo: Philene, Livie... How did you know?
+11.8	Nikki: You overheard our conversation, didn't you? You must be those eavesdroppers Momo sensed while we were at Sir Percy's place.
+11.9	Philene: Oh, we didn't mean to eavesdrop, we promise! You're just so kind, Nikki. We're all grateful to you.
+11.10	Philene: But her? She's the one who killed Her Majesty! I'll never let you find your name and go unpunished! As the culprit you must pay!
+11.11	Nikki: Calm down. Nothing has been confirmed yet. We need to find the dagger and recover her lost memories if we want to get to the bottom of this!
+11.12	Nikki: The first time I met Ms. Glove, she was performing for the Queen. Her playing, her singing, everything about her... was all for the Queen.
+11.13	Nikki: Their bond must be deeper than death itself. That's why they can reunite here as ghosts hundreds of years after they passed away.
+11.14	Nikki: How could someone like that kill the Queen?
+11.15	Philene: We can't take that risk anymore... If Her Majesty had lived another five or ten years, then she would've seen that her dream for this land had come true at last.
+11.16	Philene: But Price's assassin had to ruin everything with a single drop of that deadly poison! Philene would never let her near Her Majesty after something so heinous. Never in a thousand years!
+11.17	Philomia: I trust her...
+11.18	Philene: Her Majesty!
+11.19	Ms. Glove: ...
+11.20	Philomia: After my passing, Olivia had entrusted you with keeping one of the palace's three tokens safe. It truly illustrates her faith in you.
+11.21	Philomia: I trust Nikki. I trust my instincts, and I trust Olivia. That means you must be a trustworthy ally... Or at least, you once were.
+11.22	Philene: But...
+11.23	Philomia: Thank you, my Philene, and my Livie. Thank you for caring for me so deeply. This kindness is enough to heal my wounds.
+11.24	Philene: Since it appears that you both believe it to be so, we promise to comply.
+11.25	Livie: The dagger lies in the deepest part of the cavern. Please see to it that the truth is uncovered.
+11.26	Nikki: I will!
+11.27	Ms. Glove: Thank you for still believing in me... Your Majesty.
+11.28	Philomia: Until the truth comes to light, you're still my subject. Upholding the dignity of my people is what a ruler should do.
+11.29	Philomia: You may leave now.
+
+=== STEP 12: Dialogue > Explore the Palace Relics Cavern
+12.0	(Cutscene starts by approaching the marked spot)
+12.1	  Ms. Glove: This is it
+12.2	  (Nikki, with the Ancient Memory Candleholder in hand, steps closer to the box holding the poisoned dagger. The dagger floats up out of its box and the candleholder begins shaking in Nikki's hand. Tendrils of blue light travels from the dagger to the candleholder and Nikki struggles to hold onto it. Ms. Glove steadies Nikki's hands before lifting the candleholder and turning into more tendrils of blue light that light the candles. The tendrils surround Nikki, transforming her outfit to Nameless, Selfless. Nikki and Momo look around in surprise as their surroundings dim.)
+12.3	(Cutscene ends)
+
+=== STEP 13: Dialogue > Talk to the figure in the Relics Cavern
+13.0	(Approach the first Remembrance Shadow)
+13.1	Frail Woman: Chief Musician, Her Majesty is waiting for you.
+13.2	Frail Woman: May your music finally grant her peace... This is the only other thing we can do for her.
+13.3	Nikki: Chief... the music... Am I back in Ms. Glove's past?
+13.4	Nikki: Philo... How is Her Majesty?
+13.5	Frail Woman: Go see her... She resisted the poison for quite some time, but now? She's barely hanging on by a thread...
+13.6	(Approach the second Remembrance Shadow)
+13.7	Familiar Male Voice: Who...who could have done such a thing? Where were the knights during all of this?
+13.8	Familiar Male Voice: Darn it. I was so close... so close!
+13.9	Momo: That voice... It sounds like Strange! Mr. Strange!
+13.10	Familiar Male Voice: Even if Her Majesty... Even if I'm the only one left... I will carry on...
+13.11	Nikki: He's consumed by grief and rage... He can no longer hear us.
+13.12	(Approach the third Remembrance Shadow)
+13.13	Philomia: You're back...
+13.14	Philomia: The poison burned my eyes... I can't see your face... Please, come closer...
+13.15	Nikki: You... how are you?
+13.16	Philomia: Don't be sad for me. I wasn't too hungry that day, so I only took two sips of the poisoned tea. If it weren't for that... I wouldn't have had the chance to say goodbye to you...
+13.17	Momo: Hmm... So it sounds like the Queen's poisoning had nothing to do with either that dagger or Ms. Glove.
+13.18	Philomia: I thought I had decades to plan and proceed at my own pace, but now I must change my course.
+13.19	Philomia: Percy has already set out. Olivia will be back at the Royal Palace by tomorrow. If I don't make it until dawn...
+13.20	Philomia: I need you to tell her: no matter how Price and the others slander me, she must not argue back. She would do well to stand with them and openly denounce my tyranny.
+13.21	Philomia: Only then will those misled by the nobles' words, those convinced that I was a tyrant, support her reign. Only then will she bring about real change.
+13.22	Philomia: It is then that she will finally be able to outwit those hawks and give our ideals a chance. Her reign will spread happiness to all.
+13.23	Nikki: You... you want to bear this stain yourself to highlight Olivia's virtue... just to pave the way for your sister's rule?
+13.24	Philomia: Yes. This is... The best case scenario.
+13.25	Nikki: But if no one defends you, their slander will go down in history as the "truth." No one will ever know the real you. They'll never know everything you've done for this land!
+13.26	Nikki: Is there really no other way?
+13.27	Philomia: I recall this dream I had... it was of someone I'd never met, but somehow she still felt quite familiar to me.
+13.28	Philomia: She said she also had a goal that must be accomplished, and for it, she'd failed countless times, as many times as there are stars in the sky.
+13.29	Philomia: A younger me then asked her: Had she seen my fate hidden in any of those failures? Had she seen my ideals realized on this beloved land?
+13.30	Philomia: She said nothing, but I found the answer in her eyes: regardless of success or failure, I'd taken a step forward with courage.
+13.31	Philomia: My life has been a constant struggle. Only death is unconquerable. Since the end is inevitable, I'm willing to become the first cornerstone in building a better world.
+13.32	Momo: That person you saw in your dream... That sounds like...
+13.33	Philomia: *cough*... I may not live to see the sun rise tomorrow.
+13.34	Philomia: Do you remember it? I return it to you. Once a weapon of hatred, it can now become a shield that protects what we value most.
+13.35	Philomia: My ideals... My kingdom... My Olivia... I leave them in your hands.
+13.36	Nikki & Ms. Glove: I will, Philomia... For the ideals we share...
+13.37	Philomia: I knew you could. The day you gave me this dagger, I knew you could do it...
+13.38	(Cutscene starts)
+13.39	  (Philomia's Remembrance Shadow drifts away and Nikki reaches out to it. Price, Strange, and Cleo's Remembrance Shadows surround her.)
+13.40	  Price: Good child. Think of those who already died. Only her death can end your pain.
+13.41	  Strange: He's lying!
+13.42	  Cleo: I looked into that fire. The truth is not what it seems.
+13.43	  Crying Child: Amy, Amy! It hurts...!
+13.44	  (Sir Percy and Philomia's Remembrance Shadows appear behind Nikki.)
+13.45	  Sir Percy: How much will you sacrifice?
+13.46	  Philomia: From the first day you stepped into the Royal Palace, I knew who you were.
+13.47	  (The Remembrance Shadows close in on Nikki and Momo. She turns to look up at the stained glass window where she sees Philomia's Remembrance Shadow looking at an unknown female Remembrance Shadow.)
+13.48	  ???: Why! Why did you deceive me?
+13.49	  (Philomia steps closer to the other woman.)
+13.50	  Philomia: I am willing... to give you one more chance to choose.
+13.51	  (The woman looks up at Philomia as the latter kneels before her. Philomia puts the dagger in the woman's hands and raises them towards her chest.)
+13.52	  Philomia: Pierce my heart. Bury the life eaten away by hatred.
+13.53	  (Nikki and Momo watch with anticipation.)
+13.54	  Philomia: Or... let go of it. Forget the lies that have bound you your whole life, and chase the dawn you deserve.
+13.55	  (Philomia lets go of the woman's hands. The woman closes her eyes and she lowers her shaking hands.)
+13.56	  ???: The world you envision, will it truly come to be?
+13.57	  (The woman looks back up at Philomia.)
+13.58	  ???: No more children cowering in flames... no souls enslaved to hatred...
+13.59	  ???: No hunger...? No tears? Equal genders? Equal status?
+13.60	  (The woman throws the dagger to the side.)
+13.61	  ???: A world where everyone can understand one another, and even commoners are free to sing...
+13.62	  ???: I... I want to see that world with my own eyes.
+13.63	  Philomia: I understand why Price chose you...
+13.64	  (Nikki and Momo watch as Philomia smiles and helps the woman to her feet.)
+13.65	  Philomia: I swear on my late mother's name: I will dedicate my life to this, until the dawn of that new world shines upon everyone.
+13.66	  Philomia: Now, come to me.
+13.67	  (Philomia holds her hand out and the woman takes it. Nikki quietly says the woman's name.)
+13.68	  Rosanisse.
+13.69	(Cutscene ends)
+
+=== STEP 14: Dialogue > Talk with Ms. Glove
+14.0	Nikki: Ms. Glove, I just saw your farewell with Philomia...
+14.1	Ms. Glove: Thank you for everything you've done for me. I've finally regained my memories, thanks to you! That is a kindness I won't soon forget. This time... let me tell the story.
+14.2	Ms. Glove: In our time, wealth, knowledge, and even art were controlled by the nobles. Their power was so far-reaching and entrenched that even the king had to show them deference.
+14.3	Nikki: No wonder I felt something was wrong when speaking with Sir Percy. Poisoning the monarch, planting spies... I just couldn't believe a noble could possibly commit such horrible crimes.
+14.4	Ms. Glove: They only supported Her Majesty's ascension because she'd been raised in exile far from the capital. Her parents died and she was easily manipulated.
+14.5	Ms. Glove: But they didn't anticipate that their royal puppet would turn out to be far more rebellious than they imagined.
+14.6	Ms. Glove: She wanted to enforce laws that benefited the common people, unify the languages of nobles and commoners, and curtail the nobles' power. How could they possibly allow that?
+14.7	Nikki: I see. So, that's the reason Price harbors such hatred for the Queen and wanted her gone.
+14.8	Ms. Glove: That's right. He was responsible for the fire at the orphanage. He just needed a musically gifted child from the slums, one he could manipulate, to get close to Queen.
+14.9	Ms. Glove: A decade later, I went by Floya and became driven by revenge. I thought I hid my motives from the Queen, but she had seen through my facade from the very beginning.
+14.10	Ms. Glove: She did not expose me. First, she wanted to use me to flush out other spies. Second... she saw herself in me, a girl ground down by power struggles.
+14.11	Ms. Glove: On the night of the assassination, she told me the truth and even gave me a chance. She wanted me to leave the Royal Palace and run far away to pursue a life that was truly my own.
+14.12	Nikki: But in the end, you chose to stay behind. That's what I saw in my visions...
+14.13	Ms. Glove: Because I wanted to see the world she envisioned... One with no hunger, no tears, everyone speaking the same language, and even commoners being free to sing...
+14.14	Ms. Glove: I chose her ideals. She trusted me fully and gave me the name Rosanisse, meaning "a rosy dawn and promising future."
+14.15	Ms. Glove: In return, I gave her my dagger to prove my loyalty. Everything was going smoothly. I watched as our ideals took root in the shadows... until one day, Her Majesty was poisoned.
+14.16	Momo: Yikes. What a rough ending... At least it proves you're not to blame for the Queen's death.
+14.17	Ms. Glove: ...If only I'd seen through Price's lies sooner, or if someone had caught the attendant serving the poisoned tea in time... Would things have turned out differently then?
+14.18	Ms. Glove: Her Majesty could have implemented her grand plans steadily, without bearing a stain on her name, yet she did all this to ensure Princess Olivia ascended the throne.
+14.19	Ms. Glove: She held on until the eve of Princess Olivia's coming-of-age when she would assume the throne. She entrusted her final wishes to me. Since then, I've been supporting Olivia in secret. But it's a pity...
+14.20	Momo: What's a pity?
+14.21	Ms. Glove: Follow me...
+
+=== STEP 15: Dialogue > Go to the violin statue in the Queen's Palace Ruins Front Yard
+15.0	(Approach the violin statue)
+15.1	Nikki: I never thought beautiful flowers like these could bloom in a desolate place like this...
+15.2	Ms. Glove: This... is to be my resting place.
+15.3	Ms. Glove: Five years after Her Majesty's tragic passing, Price discovered I had been disloyal.
+15.4	Ms. Glove: He robbed me of my voice with poison, severed my hands, and erased every trace of my existence. With that, he had wiped out Rosanisse completely...
+15.5	Ms. Glove: He cursed me with the most dreadful Whimancy, dooming me to be forgotten by everyone I cherished in life. It was as if I had never existed at all...
+15.6	Ms. Glove: Back then, Olivia's reign was still brand new. All she could do was order a musician's apprentice to secretly carry my hands out of the Palace and bury them with my body in this place. That's why I was able to return to this world in this form.
+15.7	Momo: If you'd chosen to leave back then... You probably could have survived!
+15.8	Ms. Glove: I don't regret my decision at all. I would rather die for hope than have to live a life of toil and ignorance under the nobles' oppression.
+15.9	Momo: But didn't you ever think it might fail? What if it did? Wouldn't all the sacrifices be for nothing...?
+15.10	Ms. Glove: Of course I did. But even without Her Majesty, there was the Princess. Without the Princess, there were Strange, Percy, myself and countless others... We were willing to sacrifice everything for hope.
+15.11	Ms. Glove: Reform is never easy, but there will always be unyielding souls to raise the banner of hope again and again, until the dawn of a new world comes.
+15.12	Nikki: Yes... There will always be those who choose hope, no matter how slim that hope may seem.
+15.13	Nikki: I would have done the same.
+15.14	Ms. Glove: Perhaps that's why I felt at ease with you when we first met.
+15.15	Momo: Ms. Glove... Oh wait! We've already found your other names, so I don't really need to call you that anymore. What should we call you now?
+15.16	Ms. Glove: Well, I was Amy, Floya, and Rosanisse. Without those thorns and roses, I'm not sure I would be who I am today.
+15.17	Momo: That's true, but we should choose a name you can use every day. Otherwise, it'll feel like we don't really know each other yet!
+15.18	Ms. Glove: What's gone is gone... It's you who matters most to me.
+15.19	Ms. Glove: Then... please call me Rosanisse! The name carries our shared ideals, and it's what almost everyone in the ruins knows me by.
+15.20	"Eerie Will-o'-Wisp": Hi, everyone... Did I miss anything?
+15.21	Livie: So many memories are flooding back, strange yet familiar... I feel dizzy...
+15.22	Ghost Sentinel: Tell us what's really going on, Rosanisse!
+15.23	Nikki: Don't worry. You'll have plenty of time to hear about the history of this land, where everyone lives in happiness and harmony.
+15.24	Rosanisse: You're right. Ghosts have all the time in the world, now don't they?
+15.25	Rosanisse: My story begins with a little girl named Amy...
+15.26	Nikki: Hundreds of years later, the Queen's and the ghosts' ideals were finally realized on this land.
+15.27	Nikki: Momo, do you think our wishes... will come true too?
+15.28	Momo: What wishes? Oh, you mean the Super Styling Contest! Of course! No matter what, we'll give it our best!
+15.29	Nikki: You're right. Let's make some miracles happen!

@@ -1,0 +1,272 @@
+{
+ "quest": "Every Tear Remembers",
+ "propositions": [
+  {
+   "pid": "serpent_true_divine_envoy",
+   "proposition": "Sith the Serpent was a genuine Divine Envoy sent by The Wishing One.",
+   "question": "Was Sith the Serpent a genuine Divine Envoy sent by The Wishing One?",
+   "negated_question": "Is it false that Sith the Serpent was a genuine Divine Envoy sent by The Wishing One?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 5,
+     "first_line": 11,
+     "last_line": 14,
+     "first_text": "Indignant Man: Sith the Serpent is a liar! She tricked everyone!"
+    },
+    {
+     "eid": "E2",
+     "step": 5,
+     "first_line": 19,
+     "last_line": 20,
+     "first_text": "Devout Elder: May The Wishing One's blessings remain. Even though He has long since departed, He still cares for His people, and called forth the Serpent to watch over us."
+    },
+    {
+     "eid": "E3",
+     "step": 5,
+     "first_line": 24,
+     "last_line": 26,
+     "first_text": "Nikki: But there is still one thing that I don't get... Why are they always talking about the Serpent?"
+    },
+    {
+     "eid": "E4",
+     "step": 10,
+     "first_line": 21,
+     "last_line": 22,
+     "first_text": "Joyful Man: Hey, did you hear? During the last wishing ceremony, people asked the Divine Envoy to grant them shelter, and they actually got it! They say we can all hide in that huge cavern now!"
+    },
+    {
+     "eid": "E5",
+     "step": 10,
+     "first_line": 26,
+     "last_line": 28,
+     "first_text": "Nikki: A \"wishing ceremony\"... I guess there are some wishes even The Wishing One can't fulfill."
+    },
+    {
+     "eid": "E6",
+     "step": 17,
+     "first_line": 15,
+     "last_line": 18,
+     "first_text": "Relieved Woman: A giant serpent... She must be a Divine Envoy of The Wishing One sent to protect us! The ground won't collapse anymore, and the Esselings won't devour us!"
+    },
+    {
+     "eid": "E7",
+     "step": 17,
+     "first_line": 43,
+     "last_line": 44,
+     "first_text": "Nikki: That's right. They fought side by side, and they bravely protected this land together."
+    }
+   ],
+   "checkpoints": [
+    4,
+    5,
+    10,
+    17
+   ]
+  },
+  {
+   "pid": "sith_killed_alesiya",
+   "proposition": "Alesiya died from an attack by Sith the Serpent.",
+   "question": "Did Alesiya die from an attack by Sith the Serpent?",
+   "negated_question": "Is it false that Alesiya died from an attack by Sith the Serpent?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 4,
+     "first_line": 3,
+     "last_line": 4,
+     "first_text": "Strange Shadow: O' Wishing One, how could this be...? Alesiya was killed by the Serpent?! How could that monster do that?"
+    },
+    {
+     "eid": "E2",
+     "step": 5,
+     "first_line": 25,
+     "last_line": 26,
+     "first_text": "Nikki: From the sound of it, the Serpent named Sith was alive during the Mistveil War... Well, if you can call it \"alive.\""
+    },
+    {
+     "eid": "E3",
+     "step": 9,
+     "first_line": 9,
+     "last_line": 13,
+     "first_text": "Momo: That voice... Nikki, that's the same mysterious voice we heard by the lake!"
+    },
+    {
+     "eid": "E4",
+     "step": 11,
+     "first_line": 28,
+     "last_line": 33,
+     "first_text": "Deanna: Alesiya... Ranger Alesiya and her friend, Sith."
+    },
+    {
+     "eid": "E5",
+     "step": 12,
+     "first_line": 30,
+     "last_line": 32,
+     "first_text": "Phoebe: So, further in the past, the Serpent posed as a Divine Envoy and obtained the Aurosa Scepter."
+    },
+    {
+     "eid": "E6",
+     "step": 17,
+     "first_line": 22,
+     "last_line": 30,
+     "first_text": "Alesiya: Sith... how long have you kept your body in its serpent form? Since we arrived in Wishfield, have you rested even once?"
+    },
+    {
+     "eid": "E7",
+     "step": 17,
+     "first_line": 46,
+     "last_line": 49,
+     "first_text": "Momo: So then... how did it all end up like that?"
+    },
+    {
+     "eid": "E8",
+     "step": 18,
+     "first_line": 17,
+     "last_line": 26,
+     "first_text": "(Cutscene starts by approaching Alesiya's shadow)"
+    },
+    {
+     "eid": "E9",
+     "step": 18,
+     "first_line": 47,
+     "last_line": 52,
+     "first_text": "  Alesiya: Don't be scared, Sith..."
+    },
+    {
+     "eid": "E10",
+     "step": 18,
+     "first_line": 71,
+     "last_line": 86,
+     "first_text": "Sith: But she'll never know! Only two months. Two months, and she would've become one of The Eight... Her name would've been known by everyone!"
+    },
+    {
+     "eid": "E11",
+     "step": 18,
+     "first_line": 125,
+     "last_line": 127,
+     "first_text": "Nikki: Don't cry, Momo. The Blue Tears already carried away their sorrow."
+    }
+   ],
+   "checkpoints": [
+    3,
+    4,
+    11,
+    17,
+    18
+   ]
+  },
+  {
+   "pid": "shadows_are_sith_memories",
+   "proposition": "The shadows appearing around the Blue Tears are Sith's memories.",
+   "question": "Are the shadows appearing around the Blue Tears Sith's memories?",
+   "negated_question": "Is it false that the shadows appearing around the Blue Tears are Sith's memories?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 4,
+     "first_line": 21,
+     "last_line": 26,
+     "first_text": "Croaker: Actually, ribbit, I have an idea. These shadows might be related to the original legend of the Blue Tears, ribbit!"
+    },
+    {
+     "eid": "E2",
+     "step": 5,
+     "first_line": 23,
+     "last_line": 31,
+     "first_text": "Nikki: If I remember correctly, all of this actually happened in Wishfield. It seems these shadows really are echoes from the past, living snapshots of history."
+    },
+    {
+     "eid": "E3",
+     "step": 7,
+     "first_line": 12,
+     "last_line": 16,
+     "first_text": "Suspicious Woman: I just noticed a bunch of shadows suddenly pop up around the ruins... Then you and this weird cat showed up, and it looked like you could talk to them..."
+    },
+    {
+     "eid": "E4",
+     "step": 12,
+     "first_line": 25,
+     "last_line": 29,
+     "first_text": "Nikki: So, the shadows appearing near the Blue Tears, the \"ghosts of history,\" they're not just from the Mistveil War, are they?"
+    },
+    {
+     "eid": "E5",
+     "step": 13,
+     "first_line": 31,
+     "last_line": 32,
+     "first_text": "Phoebe: I've been wondering... why do these shadows come from two wildly different eras? Maybe the Serpent really was active after the Veilfall, but what about during the Mistveil War?"
+    },
+    {
+     "eid": "E6",
+     "step": 17,
+     "first_line": 31,
+     "last_line": 42,
+     "first_text": "Nikki: Strange... Why does Alesiya's shadow always sound as if she's talking directly to us, as if we're someone else?"
+    },
+    {
+     "eid": "E7",
+     "step": 18,
+     "first_line": 71,
+     "last_line": 72,
+     "first_text": "Sith: But she'll never know! Only two months. Two months, and she would've become one of The Eight... Her name would've been known by everyone!"
+    }
+   ],
+   "checkpoints": [
+    3,
+    5,
+    12,
+    17
+   ]
+  },
+  {
+   "pid": "ancestor_noble_purpose",
+   "proposition": "Phoebe's ancestor joined the Fanatic Wishers for a greater purpose rather than out of greed.",
+   "question": "Did Phoebe's ancestor join the Fanatic Wishers for a greater purpose rather than out of greed?",
+   "negated_question": "Is it false that Phoebe's ancestor joined the Fanatic Wishers for a greater purpose rather than out of greed?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 7,
+     "first_line": 34,
+     "last_line": 38,
+     "first_text": "Phoebe: Ah sorry, I still haven't answered your question. That \"Divine Envoy\" you mentioned might actually be linked to my ancestor."
+    },
+    {
+     "eid": "E2",
+     "step": 12,
+     "first_line": 14,
+     "last_line": 19,
+     "first_text": "Mad Young Man: Let go, let go... We didn't get the item yet... We have to go back!"
+    },
+    {
+     "eid": "E3",
+     "step": 12,
+     "first_line": 23,
+     "last_line": 24,
+     "first_text": "Phoebe: This means... my entire premise is wrong. That journal wasn't written by my ancestor. It was an old record they found in the cavern."
+    },
+    {
+     "eid": "E4",
+     "step": 13,
+     "first_line": 4,
+     "last_line": 7,
+     "first_text": "Man with Family Crest: Tsk... He was just waiting for us to remove the records. We've been completely fooled. From start to finish, it was all a scam."
+    },
+    {
+     "eid": "E5",
+     "step": 13,
+     "first_line": 10,
+     "last_line": 15,
+     "first_text": "Phoebe: Greedy, stupid, arrogant, selfish. All this time... the ghost I was chasing was actually like this?"
+    }
+   ],
+   "checkpoints": [
+    6,
+    7,
+    12,
+    13
+   ]
+  }
+ ]
+}

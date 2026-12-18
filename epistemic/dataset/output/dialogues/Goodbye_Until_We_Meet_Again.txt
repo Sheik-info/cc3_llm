@@ -1,0 +1,285 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) In a quiet corner of the bustling market, the enigmatic Gritti peddles "ghost photos." Behind those blurred veils of light and shadow, there perhaps lies a long-buried past, and a wish yearning to be heard.
+
+=== STEP 1: Dialogue > Talk to Gritti to learn why he came to the Boneyard
+1.0	(If Nikki has completed Need 99 Pearl Wings... or Photo Investigation: The Creepy Ghost Photo)
+1.1	  Momo: Nikki! Look at that person up ahead holding the photo. Isn't that Gritti, the guy we met before?
+1.2	  Momo: I can't believe that con artist is here at the Boneyard. He's probably cooking up another one of his little scams.
+1.3	(If Nikki hasn't met Gritti before)
+1.4	  Momo: Nikki, look at the size of that crowd! Let's go see what's going on.
+1.5	(Talk to Gritti)
+1.6	[Branch: Need 99 Pearl Wings...]
+1.7	Gritti: Step right up, everyone! Genuine ghost photos! For just a few Blings, you can see a real, live ghost!
+1.8	Gritti: Hey! One at a time, no pushing! You all clearly have an eye for good quality. And you, young lady—
+1.9	Nikki: Gritti! What are you doing here in the Boneyard?
+1.10	Gritti: Huh? You must have the wrong guy. I'm a professional merchant from the Terra Alliance!
+1.11	Momo: Let me jog your memory! Florawish... ninety-nine Pearl Wings... Does that ring a bell?
+1.12	Gritti: Oh! You're Miss Nikki, the stylist who was with Hiya! My goodness, my memory isn't what it used to be. The sand must have gotten in my eyes. I didn't recognize you!
+1.13	Gritti: Now, don't get the wrong idea, that incident was a total misunderstanding! This time, I've got the real deal. Why else would all these people be so eager to line up and hand over their Blings?
+1.14	Momo: Is that so? I find it hard to believe you could run an honest business!
+1.15	Gritti: This rare treasure was originally worth 10,000 Blings, but today, I'm slashing the price! Yours for only 100 Blings! So, how about it? Want to see something amazing?
+1.16	[Branch: Creepy Ghost Photo]
+1.17	Gritti: Step right up, everyone! Genuine ghost photos, something you won't see anywhere else! For just a few Blings, you can see a real, live ghost!
+1.18	Gritti: Hey! One at a time, no pushing! You all clearly have an eye for good quality. And you, young lady—
+1.19	Nikki: Gritti! What are you doing here in the Boneyard?
+1.20	Momo: After all this time, you're still pulling that ghost photograph scam?
+1.21	Gritti: Pardon? You must have me confused with someone else. I'm a respectable businessman.
+1.22	Momo: Let me jog your memory, then! Florawish... Blue Tears... The fake ghost photo... Does that ring a bell?
+1.23	Gritti: Oh! Right! I remember now! It's Miss Nikki! Forgive me, my memory isn't what it used to be. The sand must have gotten in my eyes. I didn't recognize you!
+1.24	Gritti: I assure you, these ghostly photographs are 100% authentic. They were given to me personally by a local... uh... ferryman!
+1.25	Gritti: This rare treasure was originally worth 10,000 Blings, but today, I'm slashing the price! Yours for only 100 Blings! So, how about it? Want to see something amazing?
+1.26	[Branch: Other]
+1.27	Gritti: Step right up, everyone! Genuine ghost photos, something you won't see anywhere else! For just a few Blings, you can see a real, live ghost!
+1.28	Gritti: Hey there, young lady, want to take a look? Opportunities like this don't come around often!
+1.29	Nikki: You're not from the Boneyard, are you?
+1.30	Gritti: You've got a sharp eye! I'm just a traveler, but this photograph was a precious treasure given to me by a very powerful Parksolian ferryman.
+1.31	Nikki: A ferryman? I know quite a few ferrymen. Which one are you talking about?
+1.32	Gritti: Oh... haha... I forgot the name...
+1.33	Momo: Sounds pretty shady to me! Hey! You aren't trying to scam people with fake photos again, are you?
+1.34	Gritti: Haha! I'll have you know I'm a professor from Cicia Academy! I specialize in the study of wonders and oddities. Why would I lie?
+1.35	Gritti: It's fate that brought us together! For only 100 Blings, you can see the mysteries of the supernatural! What do you say, young lady?
+1.36	Momo: I say it sounds totally shady! Nikki, don't forget we've fallen for his tricks before. If we let him be, he's just going to scam even more people!
+1.37	Gritti: Why not see it for yourself before you judge? It's only 100 Blings. You've got nothing to lose!
+1.38	Nikki: There is another way, Momo. We could buy a photo and see what kind of trick he's playing this time.
+1.39	Nikki: If it's a scam, we can expose him once we have the evidence!
+1.40	Momo: Since you put it that way, I am a little curious. I want to see what a "10,000 Blings ghost" actually looks like.
+1.41	[Choice] Pay 100 Blings to investigate
+1.42	  Nikki: Here are the Blings, Gritti. Let's see the photo.
+1.43	  Gritti: What a bold young lady! Here, take it. However, I must warn you... Don't let whatever's in that photo scare the life out of you!
+1.44	  (Proceed to Photo Investigation)
+1.45	(If Need 99 Pearl Wings... or Photo Investigation: The Creepy Ghost Photo is completed)
+1.46	  [Choice] Reluctantly pay 100 Blings
+1.47	  Nikki: This is still very expensive. Just so we're clear, if this photo is fake, you'll be hearing from us.
+1.48	  Gritti: Don't you worry! Integrity is my middle name. Trust me, my reputation precedes me!
+1.49	  Gritti: Here's your photo. However, I must warn you... Don't let whatever's in that photo scare the life out of you!
+1.50	  (Proceed to Photo Investigation)
+1.51	[Choice] Let me think about it
+1.52	  Nikki: No, something still feels off. Let's think about it.
+1.53	  Gritti: Now is not the time to be cheap! Come back when you've made up your mind. Now get out of the way of the other customers. Next!
+1.54	Gritti: Can you find all ghosts in the photo? Try not to get spooked!
+1.55	(After selecting the wrong spots in the picture)
+1.56	Gritti: How could this possibly be a ghost? Take a closer look!
+1.57	Gritti: You can't find it? Looks like you might need to build up your courage a bit.
+1.58	(When trying to exit the photo investigation)
+1.59	Gritti: Giving up already? Is it your eyesight, or are you just scared?
+1.60	(After selecting a ghost in the picture)
+1.61	Gritti: See? It's a real, genuine ghost!
+1.62	(After completing the photo investigation)
+1.63	[Branch: Please, Guide Me Forward...]
+1.64	Gritti: Great work! So, what do you think, is it a real ghost or not?
+1.65	Nikki: Gritti, this is not a ghost. It's a soul lingering in the Boneyard, waiting to be ferried.
+1.66	Nikki: Using images of souls to deceive people for profit... If the Parksolians knew, how do you think they'd react?
+1.67	Momo: Exactly! Nikki knows some Parksolian ferrymen. She even knows their clan chief! I'm going to let them know what you're up to so they can have a little "chat" with you!
+1.68	Gritti: Wait! A human girl and a chubby cat... Don't tell me you're the two heroes who saved the Boneyard?!
+1.69	Momo: You've got a good eye for detail. I'll give you that.
+1.70	Gritti: Oh, my! I didn't realize I was speaking to Miss Nikki herself! I was just kidding about the Blings. You know me... just trying to liven up the atmosphere! I'll refund everything immediately!
+1.71	Gritti: Ugh, I shouldn't have even come out today. I haven't even made back what I spent buying the photos...
+1.72	[Branch: Other]
+1.73	Gritti: Great work! So, what do you think, is it a real ghost or not?
+1.74	Nikki: Gritti, this is not a ghost. It's a soul lingering in the Boneyard, waiting to be ferried.
+1.75	Gritti: Well, they're basically the same thing. Look how this has piqued everyone's interest. It's practically a gold mine...
+1.76	Nikki: Using images of souls to deceive people for profit... If the Parksolians knew, how do you think they'd react?
+1.77	Momo: Exactly! Nikki knows some Parksolian ferrymen. She even knows their clan chief! I'm going to let them know what you're up to so they can have a little "chat" with you!
+1.78	Gritti: Wait, wait, wait! I barely made it out of Florawish in one piece. If I get caught this time... Fine! I'm leaving! I'll leave right now!
+1.79	Gritti: Listen up, everyone! No more photos for today. I'll also be refunding all your Blings! That's it! Go! There's nothing to see here anymore!
+1.80	Gritti: Miss Nikki, Mr. Momo... I've returned everyone's Blings! I just remembered I have some urgent business elsewhere. I'll be taking my leave now! Until we meet again!
+1.81	Gritti returned the Blings to everyone and disappeared into the crowd...
+1.82	Momo: Whoa, he sure runs fast.
+1.83	Nikki: At least everyone got their Blings back. I just hope he doesn't plan on using those photos to trick anyone else.
+1.84	Momo: Speaking of the photos... look at this one, Nikki. Doesn't that soul in the corner look like it's in trouble?
+1.85	Nikki: I saw that too. Its presence is very faint. It seems like it's been lingering around here for a very long time.
+1.86	Momo: It looks so sad... Is that location somewhere here in the Boneyard? Should we go check it out?
+1.87	Nikki: Based on the tree and the background, it shouldn't be far from where we are now. Maybe we can help. Let's go!
+1.88	(Optional, talk to Gritti again)
+1.89	Gritti: Since you've already looked through these photos, I'll be setting off to track down some legendary ghosts!
+1.90	Gritti: Fame and fortune await! Try not to get too jealous. Ta-ta, everyone!
+
+=== STEP 2: Dialogue > Find the weakened Parksolian soul
+2.0	Nikki: This should be the place in the photo.
+2.1	Momo: Nikki, look! That tree up ahead is the same one in the photo! Do you think the soul is there?
+
+=== STEP 3: Dialogue > Talk to the weakened Parksolian soul to learn why she is staying at the Boneyard
+3.0	(Talk to the weakened Parksolian soul)
+3.1	???: Those distant lights, they're glowing again. Is the Tide Sending Ceremony starting? This could be... my last chance.
+3.2	Nikki: Hi, excuse me...
+3.3	???: You can see me? Did you... did you find him?
+3.4	Nikki: "Him"...? Who are you talking about?
+3.5	???: Oh, I'm sorry... I thought you were a ferryman coming to assist me...
+3.6	Nikki: My name is Nikki, and I'm a stylist. What's keeping you here? Maybe we can help you.
+3.7	Mirina: That's very kind of you... My name is Mirina. I was a healer in life. I've stayed here because I'm waiting for my beloved to return.
+3.8	Mirina: Years ago, he came to the Boneyard to gather inspiration. When I found him, he was so exhausted he could barely speak. He collapsed outside my home... and I saved him.
+3.9	Mirina: At that time, he was still a clumsy scholar who couldn't even tie his water pouch properly. He would tell stories about the stars to Parksolian children, and he would help me pick up herbs I'd accidentally knocked over.
+3.10	Mirina: We eventually fell in love, but I never expected my Soulrift to flare up so suddenly. I didn't even have time to say goodbye before I...
+3.11	Nikki: So you've been waiting here... just to see him one more time?
+3.12	Mirina: Yes. I wanted to... say a proper goodbye. That's why I stayed here. But now... my time is running out.
+3.13	Mirina: My soul is beginning to fade. Once that happens, I'll forget everything about him.
+3.14	Mirina: I heard from passersby that some travelers from afar have come to the Boneyard, and one of them could be him.
+3.15	Mirina: Nikki, would you help me? I want to see what he looks like now with my own eyes, even if he can't see me... As long as I know he's alright, I can move on.
+3.16	Nikki: Of course, we'll help you!
+3.17	Nikki: During our time in the Boneyard, every time I see souls leaving with regrets, I think... if only someone had helped them sooner, maybe they could have let go and moved on to a new life.
+3.18	Nikki: That photo might have been a sign, leading us here to help you fulfill your last wish. But... how are we going to find him?
+3.19	Mirina: Thank you, Nikki! He's about thirty years old, and he often wears a hat that I mended for him by hand.
+3.20	Mirina: With the Tide Sending Ceremony happening, he should be near Tidefoam Beach. Please look for him there!
+3.21	Nikki: A man around thirty years old wearing a hat... Alright, Momo, let's go find him.
+
+=== STEP 4: Dialogue > Go to the camp to investigate the "husband with the hat"
+4.0	(Optional, talk to Mirina)
+4.1	Mirina: He's about thirty years old, wearing the hat I mended for him by hand. Thank you so much...
+
+=== STEP 5: Dialogue > Find Mirina's "husband with the hat"
+5.0	Momo: Whoa, there are so many people here wearing hats! Nikki, where do we even start?
+5.1	Nikki: Mirina said he's about thirty years old. Let's start by looking for men around that age who are wearing hats.
+5.2	(Optional, talk to the curious traveler and the warm-hearted Shroomling)
+5.3	Curious Traveler: That spotted hat on your head is so cute! It looks so realistic...
+5.4	Curious Traveler: Where did you buy it? I want one too!
+5.5	Warm-Hearted Shroomling: Oh, please... how could a regular stall possibly sell something like this? Just look at that rosy hue, that delicate sheen...
+5.6	Warm-Hearted Shroomling: There's no way you can buy this! It's my natural Shroomcap!
+5.7	Momo: This is getting ridiculous. Someone actually mistook a Shroomling's Shroomcap for a hat...
+5.8	Nikki: Yes, that's part of their body. Definitely not the "hat" Mirina was talking about. Let's look elsewhere.
+5.9	(Optional, talk to the young adventurer and their companion)
+5.10	Young Adventurer: Ah, time really waits for no one! Where did the time go?
+5.11	Adventurer's Companion: Aren't you turning twenty-eight?
+5.12	Young Adventurer: Close enough! That's basically thirty. If I don't go on an adventure soon, I'll be too old for it.
+5.13	Adventurer's Companion: Old? Thirty is the prime of life! If you ask me, even a hundred isn't old!
+5.14	Momo: Nikki, that guy said he's thirty!
+5.15	Nikki: But his friend said he's only turning twenty-eight. Plus, he only recently arrived in the Boneyard, so it doesn't match Mirina's story.
+5.16	Momo: The age doesn't match, and neither does his background. He isn't the one Mirina is looking for.
+5.17	(Optional, talk to the excited tourist and their soft-spoken companion)
+5.18	Excited Tourist: Look at this hat! Isn't it amazing? It took me quite a while to pick out one with such a unique style!
+5.19	Soft-Spoken Companion: It's really stylish, and the colors are so vivid. Where did you get it?
+5.20	Excited Tourist: From that Parksolian stall over there. It's a special edition for the Boneyard! I heard it's made of feathers shed by Plumeveils...
+5.21	Momo: Nikki, he's wearing a hat! Could he be the one?
+5.22	Nikki: I don't think so. Mirina said she mended the hat, but his is brand new.
+5.23	Momo: That's right. It's definitely not him. Let's keep looking!
+5.24	(Talk to the elderly man in a hat)
+5.25	Elderly Man in a Hat: Strange, I remember there was supposed to be a horn repair workshop somewhere around here. We came here together. Did I remember it wrong?
+5.26	Elderly Man in a Hat: Oh? Young lady, are you here for the Tide Sending Ceremony too?
+5.27	Nikki: Yes! Hello, sir. I'm Nikki, and this is my friend, Momo.
+5.28	Nikki: From what you were just saying, you seem very familiar with the Boneyard. Have you been here before?
+5.29	Cillian: Yes. It was many, many years ago. My name is Cillian. I originally came here with an expedition team from the Heartcraft Kingdom to gather inspiration, but I fell ill and ended up staying for quite a while.
+5.30	Cillian: Fortunately, a Parksolian healer saved me. And later... well, that's all in the past.
+5.31	Nikki: A Parksolian healer? Mr. Cillian, could you tell us more about her?
+5.32	Cillian: Her? No one has asked me about her in decades. She... she became the love of my life.
+5.33	Cillian: Look, see how well this hat is mended? A thorn bush tore a huge hole in it, and she fixed it for me.
+5.34	(If Nikki asked Gritti for clues)
+5.35	  Momo: Nikki, Gritti was right! The person Mirina is waiting for has become an elderly man.
+5.36	  Nikki: Mr. Cillian, if you don't mind my asking... was the healer's name Mirina?
+5.37	  Cillian: Yes, it was. How did you know?!
+5.38	(If Nikki hadn't asked for Gritti for clues)
+5.39	  Momo: Nikki! A healer, a mended hat... It all adds up! But didn't Mirina say he was a thirty-year-old man?
+5.40	  Cillian: How do you know that name, Mirina?
+5.41	Nikki: Great, we found you! You're the one she's been waiting for!
+5.42	Nikki: Mirina asked us to find you. Her soul has been wandering the Boneyard all these years, wanting to see you one last time.
+5.43	Cillian: Mirina... is waiting for me? I thought she had moved on long ago...
+5.44	Nikki: Mr. Cillian, please go see her. Her soul is very weak and will fade away soon... If there's anything left unsaid between the two of you, now is your chance to say it.
+5.45	Cillian: Please, tell me where she is!
+5.46	Nikki: Under the Great Lumie Tree. She's been there waiting for you for a very long time.
+5.47	Cillian: That's... where we had our first date. She loved to rest under the Great Lumie Tree and enjoy the evening breeze. The night is drawing near, and nothing has changed. Mirina...
+
+=== STEP 6: Dialogue > (Optional) Ask Gritti if he knows the "husband with the hat"
+6.0	Momo: We looked everywhere, but we still haven't found him. Nikki, Mirina said he's a scholar from outside the Boneyard... Do you think Gritti might know something?
+6.1	Momo: That guy is always hanging around the Boneyard. He's bound to know something—maybe he's even seen the man we're looking for!
+6.2	(Talk to Gritti)
+6.3	Gritti: Y-You two again?! I haven't done anything this time! Didn't I return everyone's Blings already?!
+6.4	Nikki: We're not here to cause any trouble. We just wanted to ask you about someone.
+6.5	Gritti: Ask me? You've come to the right place. Nothing escapes Gritti's eyes and ears. For a small fee of 100 Blings...
+6.6	Nikki: How many Blings did you say?
+6.7	Gritti: *cough* Zero, of course! I'm a naturally helpful person! So, who are you looking for?
+6.8	Nikki: We're looking for a scholar from outside the Boneyard. He's around thirty and wears an old hat that's been mended.
+6.9	Nikki: There's a fading soul in that photo of yours named Mirina. She's been waiting for him.
+6.10	Gritti: An old hat that's been mended... A wait that persists even beyond death...
+6.11	Gritti: This sounds like a love story that transcends life and death! What a tale! If I told this to my customers, I could sell that photo for at least 200 Blings...
+6.12	Momo: Did you say something? You're not planning another scam, are you?
+6.13	Gritti: Just a habit, don't mind me! You said this soul has been waiting in the Boneyard for a very long time.
+6.14	Gritti: Have you considered this? If he was thirty when they first met... after all these years, would he still be thirty now?
+6.15	Nikki: Do you mean to say that because she's been waiting for so long, Mirina's sense of time has become blurred? So the person we're looking for is actually an elderly man?
+6.16	Gritti: That's the most logical conclusion! You won't find him looking for a thirty-year-old man.
+6.17	Gritti: As it happens, there's an old fellow from outside nearby. He wears a hat and has been asking around about ghosts.
+6.18	Nikki: That's a very important piece of information. Thank you, Gritti.
+6.19	Gritti: Don't mention it! If you need anything else, you know where to find me! Of course, a small consultation fee would be nice. I'll give you a discount... only 50 Blings!
+6.20	Momo: That guy is truly obsessed with Blings...
+6.21	(Optional, talk to Gritti again)
+6.22	Gritti: A ghost with unwavering devotion, and a gray-haired scholar... If I package this story right, my ghost photos will sell out in no time!
+6.23	Gritti: What are you waiting for? The elderly man with the hat should be around Tidefoam Beach. Go find him!
+
+=== STEP 7: Dialogue > Head to the Lumie Tree at night (22:00–04:00)
+7.0	(Talk to Mirina and Cillian)
+7.1	Nikki: Mirina... we found Mr. Cillian.
+7.2	Mirina: Cillian, is it you? How did you... get so old?
+7.3	Cillian: I can feel you, Mirina. Even though I can't see you, I can feel that you're here.
+7.4	Cillian: I never thought we'd get this chance. All these years you've been gone, I've had so much I wanted to tell you... But now that you're finally here, I don't even know where to start. I... I...
+7.5	Nikki: It's alright, Mr. Cillian. Take your time. Even if it's just a simple greeting, I'm sure she'll understand what's in your heart.
+7.6	Cillian: Alright... where should I start? Mirina, after you passed, I couldn't stay here, so I left too...
+7.7	Cillian: But no matter where I went, I always kept this hat with me. I thought that if you were ever reborn and we happened to meet again, maybe you would recognize me by it.
+7.8	Cillian: Though, my mending skills are nowhere near as good as yours were...
+7.9	Mirina: Your hands are still as clumsy as they were back then...
+7.10	Cillian: After all these years, I still can't forget... the day your Soulrift flared up, I had gone to the market to find more herbs for your medicine. If I hadn't left the house that day, maybe...
+7.11	Mirina: The Soulrift flared up so suddenly... we didn't even get the chance to see each other one last time.
+7.12	Nikki: It must have been very painful for both of you... not being able to say goodbye.
+7.13	Cillian: I'm so sorry, Mirina...
+7.14	Cillian: Now I can barely walk, and I'm old and gray. Even though I can't see you, we're finally together again. Mirina... do you blame me?
+7.15	Mirina: ...
+7.16	Mirina did not answer, but gently embraced Cillian.
+7.17	Cillian: Oh? Where did that sudden breeze come from?
+7.18	Nikki: Mr. Cillian, that wasn't a breeze. That was Mirina... giving you a hug.
+7.19	Cillian: It's Mirina... It's her...
+7.20	Momo: Nikki... is this what it means when two people love each other? Even if they can't touch, they can still feel each other's presence.
+7.21	Nikki: Momo, I was thinking, maybe we could take a photo to capture this moment. It might bring Mr. Cillian some comfort.
+
+=== STEP 8: Dialogue > Take a photo of Mirina and Cillian together (22:00–04:00)
+8.0	(Optional, talk to Cillian)
+8.1	Cillian: Nikki, can our camera really capture Mirina?
+8.2	Nikki: Yes... To capture the clearest outline, I need to find a better angle. Please give me a moment.
+
+=== STEP 9: Dialogue > Give the photo to Cillian (22:00–04:00)
+9.0	(Talk to Cillian)
+9.1	[Choice] Submit the photo
+9.2	  (Open submission screen)
+9.3	[Choice] Give me a moment
+9.4	  Nikki: I need to find a better angle to capture the traces of her soul. Please give me a moment.
+9.5	  Cillian: There's no rush, take your time. I'd like to spend as much time with her as I can.
+9.6	(After submitting the wrong photo)
+9.7	Cillian: Is Mirina in the photo? I don't see anything...
+9.8	Nikki: Oh, not this one. I gave you the wrong photo. Let me find the one with Mirina.
+9.9	(After submitting the photo of Mirina and Me)
+9.10	Cillian: Is this shadow Mirina?
+9.11	Nikki: Yes... Look at this glow. It's so gentle... just like Miss Mirina.
+9.12	Nikki: Mirina's soul... it looks like it's about to fade away.
+9.13	Mirina: Thank you, Nikki. I have no regrets now.
+9.14	Mirina: I have to go now. Goodbye, Cillian.
+9.15	Cillian: Goodbye... Mirina.
+9.16	"Goodbyes exist so that we may meet again."
+9.17	"Just as death is the beginning of a new life."
+
+=== STEP 10: Dialogue > Share thoughts with Cillian about the meeting
+10.0	(Talk to Cillian)
+10.1	Cillian: I never imagined I'd get to see her one more time. Thank you. I will treasure this photo forever.
+10.2	Nikki: We're just happy we could help you find some closure. Where will you go from here?
+10.3	Cillian: I think I'll stay in the Boneyard a while longer... Visit the plants she loved, and sit on the hillside where she used to bask in the sun. That way, I can feel a little closer to her.
+10.4	Momo: Do you think you'll look for Mirina in the next life?
+10.5	Nikki: If reincarnation really does exist, then perhaps fate will arrange for us to meet again.
+10.6	Cillian: As long as I keep her in my heart... if we ever do meet again, I'll know it's her.
+10.7	Cillian: Farewell, Nikki. Perhaps one day, we'll meet again.
+10.8	Cillian turned and walked away...
+10.9	Gritti: What a story! Truly the tearjerker of the century!
+10.10	Nikki: Gritti! What are you doing here?
+10.11	Momo: Don't tell me you've been following us this whole time.
+10.12	Gritti: Hey, don't say it like that! I just got a tip and came hoping to take an extremely rare ghost photo... But instead, I ended up witnessing such a touching story.
+10.13	Gritti: In all my years of travel, I thought I'd seen it all... yet I was still moved to tears by what I just witnessed.
+10.14	Momo: I bet you didn't miss the chance to take some photos either, did you?
+10.15	Gritti: On the contrary... Miss Nikki! I am willing to pay 10,000 Blings to buy that photo you just took!
+10.16	Nikki: Why do you want this photo? Are you planning to use it to make some quick cash?
+10.17	Gritti: Absolutely not! I'm a changed man. A story this touching about true love deserves to be shared with the world.
+10.18	Gritti: Of course, if I can earn a small writing fee along the way, I won't complain. But I'll write it exactly as I saw it, I promise!
+10.19	[Choice] Sell the photo to Gritti
+10.20	  Nikki: If it can help more people learn about their story, then I guess it's alright. I'll trust you this once.
+10.21	  Gritti: So we have a deal? Great! I'll make sure this story is a real tearjerker...
+10.22	  Momo: Hmmm, now I'm starting to get a little worried.
+10.23	  Gritti: No worries, I have integrity. It's my middle name! Well, I'll be on my way. When the story is ready, I'll send you a copy... FOR FREE!
+10.24	[Choice] Refuse Gritti
+10.25	  Nikki: I don't think so, Gritti. This photo stays in my personal collection.
+10.26	  Momo: That's right! You're definitely up to something!
+10.27	  Gritti: Huh? You're refusing 10,000 Blings? Okay, okay, how about... 20,000 Blings? You won't find a better offer!
+10.28	  Nikki: It's not about the Blings, Gritti. Some things you just can't put a price on. Even if you offered 1,000,000 Blings, I still wouldn't sell the photo.
+10.29	  Gritti: *sigh* If that's how you want to be, then it's out of my hands. Why is the pursuit of Blings so difficult...

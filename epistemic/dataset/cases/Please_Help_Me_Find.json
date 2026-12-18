@@ -1,0 +1,203 @@
+{
+ "quest": "Please, Help Me Find...",
+ "propositions": [
+  {
+   "pid": "bones_was_cultivarium_healing_mentor",
+   "proposition": "Bones was a healing mentor at the Cultivarium.",
+   "question": "Was Bones a healing mentor at the Cultivarium?",
+   "negated_question": "Is it false that Bones was a healing mentor at the Cultivarium?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 11,
+     "first_line": 6,
+     "last_line": 13,
+     "first_text": "???: Lie flat. Don't hold your breath. Breathe."
+    },
+    {
+     "eid": "E2",
+     "step": 11,
+     "first_line": 29,
+     "last_line": 30,
+     "first_text": "Nikki: Introductory Course for Cultivarium Freshmen... This looks like a lesson plan."
+    },
+    {
+     "eid": "E3",
+     "step": 11,
+     "first_line": 36,
+     "last_line": 42,
+     "first_text": "A young healer working at the Cultivarium. Although a bit eccentric, this healing mentor always prepares her lesson plans seriously. Judging from her way of speaking and the tone of her voice, this young healer is highly likely to be Bones, meaning this place could very well be a past memory."
+    },
+    {
+     "eid": "E4",
+     "step": 12,
+     "first_line": 1,
+     "last_line": 10,
+     "first_text": "Nikki: Bones, I have something to tell you about your identity."
+    },
+    {
+     "eid": "E5",
+     "step": 15,
+     "first_line": 8,
+     "last_line": 17,
+     "first_text": "  (Bones floats over and examines the carving carefully. Bones touches the carving and a light shines from it, raising Nikki into the air and transforming her outfit into Steps Against Order. Nikki strikes a pose to Momo's delight. As Bones looks at Nikki, a memory surfaces. A healer dressed in Steps Against Order receives the carving from her students.)"
+    }
+   ],
+   "checkpoints": [
+    10,
+    11,
+    12,
+    15
+   ]
+  },
+  {
+   "pid": "medael_was_astrid_student",
+   "proposition": "Medael was a student of Astrid.",
+   "question": "Was Medael a student of Astrid?",
+   "negated_question": "Is it false that Medael was a student of Astrid?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 18,
+     "first_line": 22,
+     "last_line": 25,
+     "first_text": "Meghill: Astrid..."
+    },
+    {
+     "eid": "E2",
+     "step": 19,
+     "first_line": 6,
+     "last_line": 10,
+     "first_text": "Meghill: I remember she always cherished that locket. She said it contained \"something important.\""
+    },
+    {
+     "eid": "E3",
+     "step": 21,
+     "first_line": 3,
+     "last_line": 11,
+     "first_text": "Meghill: Nikki, I found some student lists. They record the students' mentors, progress, graduation status, and potential career paths."
+    },
+    {
+     "eid": "E4",
+     "step": 22,
+     "first_line": 2,
+     "last_line": 16,
+     "first_text": "Astrid: Is it... No, not possible. Medael was clearly healthy."
+    },
+    {
+     "eid": "E5",
+     "step": 29,
+     "first_line": 25,
+     "last_line": 27,
+     "first_text": "Do you like this ending, Mentor Astrid?"
+    }
+   ],
+   "checkpoints": [
+    17,
+    18,
+    21,
+    22,
+    29
+   ]
+  },
+  {
+   "pid": "medael_caused_disaster",
+   "proposition": "Medael caused the disaster of five years ago.",
+   "question": "Did Medael cause the disaster of five years ago?",
+   "negated_question": "Is it false that Medael caused the disaster of five years ago?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 27,
+     "first_line": 18,
+     "last_line": 21,
+     "first_text": "Nikki: Besides telling you the party was canceled, did your boss say anything else?"
+    },
+    {
+     "eid": "E2",
+     "step": 28,
+     "first_line": 17,
+     "last_line": 20,
+     "first_text": "Bones: The truth is exactly this. I remember everything now. I said such horrible things back then... I led Medael astray."
+    },
+    {
+     "eid": "E3",
+     "step": 29,
+     "first_line": 20,
+     "last_line": 23,
+     "first_text": "Medael: Finally, my people will experience a true rebirth!"
+    },
+    {
+     "eid": "E4",
+     "step": 29,
+     "first_line": 35,
+     "last_line": 37,
+     "first_text": "Nikki: I saw the disaster in Bones's memories... And then I learned..."
+    }
+   ],
+   "checkpoints": [
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "pid": "astrid_teaching_led_medael_to_disaster",
+   "proposition": "Astrid's teaching led Medael to cause the disaster.",
+   "question": "Did Astrid's teaching lead Medael to cause the disaster?",
+   "negated_question": "Is it false that Astrid's teaching led Medael to cause the disaster?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 22,
+     "first_line": 11,
+     "last_line": 16,
+     "first_text": "(Approach Astrid's third memory)"
+    },
+    {
+     "eid": "E2",
+     "step": 23,
+     "first_line": 3,
+     "last_line": 9,
+     "first_text": "Momo: Is that even possible?"
+    },
+    {
+     "eid": "E3",
+     "step": 27,
+     "first_line": 19,
+     "last_line": 21,
+     "first_text": "Veli: She was muttering something about a \"disaster\"? I thought I misheard her at first. Nothing bad's happening..."
+    },
+    {
+     "eid": "E4",
+     "step": 28,
+     "first_line": 16,
+     "last_line": 22,
+     "first_text": "Nikki: I think you are, and I don't think the truth is exactly what you think it is."
+    },
+    {
+     "eid": "E5",
+     "step": 29,
+     "first_line": 24,
+     "last_line": 27,
+     "first_text": "Nikki: (And what about Bones? Why is she here? Was she really Medael's accomplice?)"
+    },
+    {
+     "eid": "E6",
+     "step": 29,
+     "first_line": 38,
+     "last_line": 49,
+     "first_text": "Nikki: Bones was standing with her... Medael said that the disaster was all thanks to Bones's teaching."
+    }
+   ],
+   "checkpoints": [
+    21,
+    22,
+    23,
+    28,
+    29
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "quest": "The Absurd Commissions",
+ "propositions": [
+  {
+   "pid": "mya_mask_curse_symptom",
+   "proposition": "Mya's mask is a symptom of the curse on the Chromafaces.",
+   "question": "Is Mya's mask a symptom of the curse on the Chromafaces?",
+   "negated_question": "Is it false that Mya's mask is a symptom of the curse on the Chromafaces?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 8,
+     "first_line": 11,
+     "last_line": 14,
+     "first_text": "Momo: Mya, your mask looks amazing! I've never seen one like it. Where can I buy one?"
+    },
+    {
+     "eid": "E2",
+     "step": 17,
+     "first_line": 12,
+     "last_line": 14,
+     "first_text": "Mya: You... You'd still call me your sister, even if your character had nothing to do with mine? I used to worry you'd get caught by the Jiuhua Bureau for that."
+    },
+    {
+     "eid": "E3",
+     "step": 20,
+     "first_line": 9,
+     "last_line": 18,
+     "first_text": "Momo: Ahhhh! His face... is... is that a mask?!"
+    },
+    {
+     "eid": "E4",
+     "step": 22,
+     "first_line": 8,
+     "last_line": 10,
+     "first_text": "Jin Zhuyu: For the Wanxiang Power, only Chroma could truly explain it. But the curse... You've probably noticed it by now... Every Chromaface on this island is cursed."
+    }
+   ],
+   "checkpoints": [
+    8,
+    17,
+    20,
+    22
+   ]
+  }
+ ]
+}

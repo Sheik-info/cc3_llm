@@ -1,0 +1,553 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) Cross the slowly flowing dark river, pass through the boundless abyss of darkness, all sorrow will fade away, and peaceful days will never end...
+
+=== STEP 1: Dialogue > Head to the Bibcoon's Chuckle Club to look for Vino
+1.0	Momo: Anniversary celebration? And a special performance by a performing troupe? That's got my attention... I've gotta check it out!
+1.1	Nikki: And I'm really curious what Vino wants us to help decide. Let's head there now!
+1.2	(Approach Vino and Ennio inside the club)
+1.3	Vino: For the stage setup, I think we should...
+1.4	Vino: You're here! Let me introduce you... This is the stylist I mentioned, Nikki, and her partner Momo. If it weren't for them, Florawish wouldn't be nearly as peaceful as it is today.
+1.5	Vino: Nikki, this is the lead of the Evermelody Troupe, Mr. Ennio. Mayor Grace and I invited him specially for this celebration.
+1.6	Nikki: Hello, Mr. Ennio! What were you talking about just now? How did Momo and I come up?
+1.7	Vino: We were just discussing which guests to invite for the celebration, and I told Mr. Ennio that no matter what, you and Momo must be invited.
+1.8	Momo: Yay! So we get to see the show too?
+1.9	Vino: Of course! On the big day, the troupe will perform their masterpiece and take everyone into the world of the "Box Theater!"
+1.10	Nikki: The Box Theater... Is it connected to this beautiful suitcase?
+1.11	Ennio: On the day of the show... you'll find out. Don't worry, we won't let a single audience member down.
+1.12	Ennio: Now that the people you're waiting for are here, I'll let you chat.
+1.13	Momo: That guy's a little standoffish.
+1.14	Vino: Haha, that's just Mr. Ennio for you. He's all about the musical arts and doesn't care much about anything else.
+1.15	Vino: If he didn't need to check out the club's stage setup in person, he'd probably still be holed up rehearsing at the Daisy Inn.
+1.16	Nikki: Oh yeah! Speaking of stage setups, Vino, Dada said you have something you "need help deciding on." What is it?
+1.17	Vino: Well, with the troupe taking part, this year's celebration is drawing twice as many people. Many of them have come from far away.
+1.18	Vino: So, to show our appreciation, we'd like to prepare a little keepsake for our guests. But after endless discussions we couldn't agree on what.
+1.19	Vino: Desserts alone feel a little too plain, but something fancy will take too long to make. I've thought about it over and over, and I think only you can help us with this.
+1.20	Momo: What could we possibly make that's meaningful but also doable in such a short time?
+1.21	[Choice] Bibcoon plushies
+1.22	  Nikki: Since it's Bibcoon's Chuckle Club, what about giving out Bibcoon plushies?
+1.23	  Vino: That's a great idea! But if we start designing them now, and then have to gather all the Bibcoon Furballs... I think we'll run out of time.
+1.24	  Momo: Alright, looks like we need more time to think about it! So, what could we make that's meaningful but doable in such a short time?
+1.25	[Choice] Troupe merch
+1.26	  Nikki: How about some Evermelody Troupe merch? Like signed photos from the troupe?
+1.27	  Vino: We thought of that too, but Mr. Ennio is really strict about protecting their privacy, so he turned that idea down.
+1.28	  Momo: Alright, looks like we need more time to think about it! So, what could we make that's meaningful but doable in such a short time?
+1.29	[Choice] Special handheld flags
+1.30	Nikki: What if we made handheld flags with special designs on them?
+1.31	Nikki: They wouldn't take long to make, but we'd need to put a lot of thought into the patterns. Maybe the Bibcoon mascot or a musical logo for the celebration!
+1.32	Nikki: And if any out-of-towners get lost and are too shy to ask for directions, they can just follow people carrying the same flags back to the club.
+1.33	Momo: Yeah! Not everyone's comfortable talking to strangers, just like not everyone can use the Warp Spire!
+1.34	Vino: Hmm... Yeah... you're right! And with everyone holding these special flags, it'd be great publicity too!
+1.35	Momo: And don't forget about the desserts! Guests can use their little flags to claim a sweet treat. That way, all the travelers from far away won't go hungry!
+1.36	Vino: Alright, let's do it!
+1.37	(Cutscene starts)
+1.38	  Ennio: Thanks.
+1.39	  Vino: Y-you're...?
+1.40	  Barolo: When did they get in here? Gave me a fright!
+1.41	  Ennio: What are you doing here...? Come on, let's go.
+1.42	  Vino: Keep going. I'll check things out.
+1.43	  Woman: So that's one of the troupe's performers? They're so dedicated!
+1.44	  Momo: Nikki, that thing over there!
+1.45	  Man: [Unintelligible] for now. Let's just finish up.
+1.46	  Man: Make way! Here comes the [unintelligible]!
+1.47	(Cutscene ends)
+1.48	Momo: Nikki... Nikki! Are you okay?
+1.49	Nikki: I... I saw a theater, engulfed in flames...
+1.50	Nikki: A beautiful stage collapsed, with smoke everywhere and curtains burning. There were struggling figures wrapped in flames, and the songs drowned out by people's screams...
+1.51	Nikki: The sadness, the despair, the blinding flames... It felt like it was going to devour everything... Was it just an illusion, or did that tragedy really happen?
+1.52	Momo: Ahh! Your description makes it sound so real! My fur is standing on end!
+1.53	Nikki: Is this brooch... trying to show me something?
+1.54	Momo: A brooch that gives you weird visions when you touch it? Urm, Nikki, maybe we should leave it alone!
+1.55	Nikki: I found it over by where that performer appeared. I guess she must've dropped it just now.
+1.56	Nikki: Let's return it to her! Then we can ask what that vision was all about.
+1.57	Momo: Yeah... let's get it back to her quick! What if it shows us more weird stuff? Urgh, my fur's tingling again!
+1.58	Nikki: But... that performer and Mr. Ennio left in such a hurry. We didn't even get to ask where they're staying...
+1.59	Momo: Right... Oh, Wait! Didn't Vino say that the whole troupe is staying at the Daisy Inn while they're here? Maybe we should head over and look for them there.
+1.60	Nikki: You're right! Good job, Momo! So then, we'll go to the Daisy Inn and try to find them! But first...
+1.61	Nikki: Before we go, let's help everyone clean up this mess!
+1.62	Everyone pitched in to tidy up the chaotic club, restoring all the decorations to how they had been before.
+1.63	(Obtain Lost Brooch)
+
+=== STEP 2: Dialogue > Go to the Daisy Inn
+2.0	(Optional, talk to Barolo and Ryan)
+2.1	Barolo: Mr. Ennio's such a mysterious person. You rarely see him outside of performances. I heard he's been holed up in the Daisy Inn rehearsing this whole time.
+2.2	Barolo: It took so much effort to get him to come to the Club, but then this happened...
+2.3	Ryan: Hope he's okay...
+
+=== STEP 3: Dialogue > Enter the Daisy Inn and look for the troupe members
+3.0	(Approach the Daisy Inn)
+3.1	Momo: We've arrived! Whoa, why are there so many people? Are those fans? And those are bodyguards!
+3.2	Momo: Do you think we'll actually get to meet Mr. Ennio and the others? What if we get stopped outside...? Whatever, let's just go in and find out!
+3.3	(Talk to Elea)
+3.4	Elea: So many guest info sheets to organize... *sigh*... When will this all be over?
+3.5	Nikki: Miss Elea, how've you been? The Inn's been packed the past few days. Wait... hang on, you're working here at the Daisy Inn now?
+3.6	Elea: Oh, Hello Nikki and Momo! Long time no see! Yes, I'm filling in here for now, but I get why you might be confused. Let me explain...
+3.7	Elea: Since the Evermelody Troupe decided to stay in the Daisy Inn, it's drawn in tons of fans, and the crowd has gotten out of hand, as I'm sure you've noticed...
+3.8	Elea: Considering public safety, and how it affects Florawish's image... Mayor Grace decided that...
+3.9	Nikki: The local government is temporarily taking over the Inn?
+3.10	Elea: Exactly! You're always so sharp, Nikki.
+3.11	Momo: Looks like popularity isn't always a good thing, huh?
+3.12	Nikki: Miss Elea, we're actually looking for someone... Can you tell us if any of the Evermelody Troupe members are here? We have something of theirs and need their room number.
+3.13	Elea: I'm sorry, but I have to protect their privacy. I can't give out that information. Not even to you, Nikki...
+3.14	Elea: The official notice even specifically says, "Due to the large number of fans and the members' privacy concerns, we ask that you exercise caution..."
+3.15	Elea: So both morally and practically, we need to protect our guests' privacy. I trust you two understand. Please don't act like these overeager fans.
+3.16	Nikki: No, no, no! Miss Elea, you've got us wrong! We're not like that at all!
+3.17	Nikki: Earlier, we picked up something a Troupe member dropped. We just wanted to return it to them...
+3.18	Elea: Oh! I see... I completely misunderstood. So sorry!
+3.19	Elea: Let's see... Quite a few of them have already checked in, so figuring out who lost it could take a while. Maybe you should try and ask Mr. Ennio?
+3.20	Elea: But Mr. Ennio just stepped out not too long ago. He probably won't be back for a while.
+3.21	Elea: Maybe you could wait for him in the lobby? Or, if you'd like, you could leave the lost item at the reception area and we'll take care of it for you.
+3.22	Nikki: I'd prefer to give it back in person. Besides, we have some questions for the owner.
+3.23	Nikki: We'll just wait here! Thank you so much, Miss Elea.
+3.24	Elea: No problem! I'm sorry I couldn't help you. Please, if the two of you could both wait in the first-floor lobby.
+
+=== STEP 4: Dialogue > Go to the lobby and wait for Ennio
+4.0	(Optional, talk to Elea)
+4.1	Elea: Mr. Ennio probably won't be back for a while yet. Sorry to make you wait! Please, if the two of you could both wait in the first-floor lobby.
+4.2	(Approach the sitting area of the lobby)
+4.3	Momo: Nikki, why don't we rest here for a bit, then... Huh?! What was that sound?
+4.4	Elea: What's that sound?
+4.5	Meli: Fireworks, that's definitely fireworks! Who's setting them off in broad daylight?!
+4.6	Stern Bodyguard: What's going on? Fireworks? Wait... didn't the boss tell us to keep an eye out for fire hazards?
+4.7	Genial Bodyguard: Oh no, Oh no! That stuff's all flammable. Please don't let it catch fire! I don't wanna lose my job!
+4.8	Stern Bodyguard: These fans, honestly... What don't they get up to?! Come on, let's check it out!
+4.9	Genial Bodyguard: O' Wishing One, don't let this be a fire hazard...
+4.10	Momo: Nikki, look! Over there! Someone's sneaking around... and they're going upstairs! Are they up to something shady?
+4.11	Nikki: Huh? That figure... looks kind of familiar.
+4.12	Momo: I remember now! She was sneaking around like that at Bibcoon's Chuckle Club, tailing Vino when he ran out.
+4.13	Nikki: That's it! No wonder she looks familiar!
+4.14	Momo: Something fishy going on! I feel it in my whiskers... Should we follow her? Or... maybe it's bad timing to go up there now...?
+4.15	Nikki: In case something serious happens... Let's go there and see what's up.
+
+=== STEP 5: Dialogue > Go to the second floor of the Daisy Inn
+5.0	(Optional, talk to Elea)
+5.1	Elea: Now that you mention it, I do remember hearing Mr. Ennio and his bodyguards say to watch out for fire hazards...
+5.2	Elea: Makes sense... If all the costumes, props, and those big stage boxes caught fire, the losses would be huge...
+5.3	(Enter the central hallway of the second floor)
+5.4	Nikki: Stop right there! Who are you? What are you doing?
+5.5	???: Ahhhh! Oh, you scared me! Okay okay... You're not the bodyguards...
+5.6	Momo: Team Nikki-Momo is way tougher than any bodyguard! What are you doing here? Come clean, or I'll call someone to haul you off!
+5.7	???: Shhh! Nikki, Momo, please! I'm begging you, keep it down! If you make a scene and someone shows up, we'll all be in trouble!
+5.8	Momo: Quit whispering nonsense and just come quietly!
+5.9	Nikki: Shifty eyes, sneaking around, slipping through doors... You look very suspicious!
+5.10	???: I-I... Come on, Nikki and Momo, have some mercy! There's too much to explain all at once...
+5.11	Genial Bodyguard: Why is this door open? Did someone just go in?
+5.12	???: Oh no! The bodyguards I distracted are almost back...
+5.13	Momo: Nikki, I just realized something... If the two of us get caught here right now, won't it be... really hard to explain?
+5.14	???: Oh, thank The Wishing One, it opened!
+5.15	???: Quick, inside! It'll be easier to talk than out here... I'll explain in a minute!
+5.16	The stranger grabbed Nikki and Momo and pulled them into the room she had just unlocked. They held their breath inside for a long moment until the footsteps in the hallway faded away...
+
+=== STEP 6: Dialogue > Talk to the strange girl
+6.0	(Talk to the girl)
+6.1	Nikki: Alright, talk! Why were you sneaking around and picking locks?
+6.2	Momo: Come clean and we'll go easy. Out with it!
+6.3	Fiona: I'm not a bad person!
+6.4	Nikki: Every bad person says that!
+6.5	Fiona: I'm really not though! Besides, you two are in someone's room now too. So, if we're being honest, none of us are totally innocent right now...
+6.6	Momo: Huh? Did you just turn this around on us?! Nikki, enough talk! Let's just hand her over to Captain Hiya's guards!
+6.7	Fiona: Oh, no, no, no! That's not what I meant! Actually, it's just...
+6.8	Fiona: I decode public opinion and seek the truth! I'm Heartcraft Youth Times columnist, Fiona!
+6.9	Momo: What's that?
+6.10	Nikki: Never heard of it...
+6.11	Fiona: Well, we're just a small newspaper that launched pretty recently. I'm not surprised you haven't heard of us.
+6.12	Fiona: But I believe that if we hold on to our sense of justice, pierce the shroud of lies, and dissect the rot of corruption lurking in the shadows... One day the Heartcraft Youth Times will become the greatest newspaper ever!
+6.13	Momo: Ohhh, a fellow champion of justice!
+6.14	Nikki: I'm glad you came clean. But I still don't understand how it all fits together... What does "justice" have to do with picking locks?
+6.15	Fiona: Because I smell something fishy about... the Evermelody Troupe!
+6.16	Fiona: To tell the truth, I've followed them for ten performances now, never missing a single one... and I discovered something shocking!
+6.17	Fiona: Every show, every performer, and every single move is exactly the same! The way they act, the angle of their smiles, even the number of stray hairs flying through the air is identical!
+6.18	Momo: You even counted their hairs?!
+6.19	Nikki: Maybe they're just really professional. Like, so good they can replicate every single detail perfectly?
+6.20	Fiona: That's what I thought at first! I was ready to write a piece about their pursuit of perfection, but then the troupe refused every single interview request.
+6.21	Fiona: So I decided to stake out their accommodation, hoping to catch a performer or two when they went out to eat. But that's when it got weird... Guess what I discovered!
+6.22	[Choice] They are replicants?
+6.23	  Nikki: You don't mean... Are they all replicants?! And then for each show they switch out the whole group?!
+6.24	  Fiona: No, no, no! It's not that wild! Actually, I waited three whole days, and besides Mr. Ennio, not a single performer left the Inn! They didn't even leave their rooms!
+6.25	[Choice] They sneak out to eat BBQ?
+6.26	  Nikki: Is it... they also sneak out to secretly eat BBQ when no one's watching?
+6.27	  Fiona: "Also"? Who else is sneaking out for BBQ?
+6.28	  Momo: That... that's not important! They're on a tour! How can they sneak out to eat BBQ? Where's their integrity? Their discipline? And where's my BBQ?!
+6.29	  Fiona: Your eyes... they look like they're about to burst into flames... I hate to disappoint you, but they didn't go out at all.
+6.30	  Fiona: In fact, I waited three whole days, and besides Mr. Ennio, not a single performer left the Inn! They didn't even leave their rooms!
+6.31	Fiona: Isn't that strange? So after that, I started investigating this Troupe.
+6.32	Fiona: That's why I disguised myself as an assistant for the club to watch them up close, and sure enough, I spotted that suspicious performer from earlier!
+6.33	Momo: So it really was you who tailed Vino out of the club!
+6.34	Fiona: Huh? You saw me? Hahaha, nothing gets by you, Momo... Gosh, darn it. The guy who sold me this gear swore it would keep me hidden...
+6.35	Momo: What are you mumbling about?
+6.36	Fiona: Ah! I mean, yes, that was me. But I lost him... so I figured I'd sneak in and investigate the inn while they were out!
+6.37	Nikki: And conveniently you just "happened" to do it while someone lit fireworks in broad daylight distracting the guards? I don't buy it.
+6.38	Fiona: You really don't miss a beat... Yes, the fireworks were my idea. I asked a kid to light them for me. He didn't know what I was planning, so please don't blame him!
+6.39	Nikki: If you want us to believe you, show us there's really something suspicious going on here. Prove it.
+6.40	Fiona: There is, I swear! I checked every one of the rooms assigned to the troupe. Apart from this one, they're all spotless! They're so clean it's like none of the performers even existed!
+6.41	Fiona: I'm telling you, Mr. Ennio must be up to no good! If the performers are in danger, I can't just stand by and watch!
+6.42	Fiona: So, on behalf of the Heartcraft Youth Times, I'm gonna uncover the Evermelody Troupe's dark secrets!
+6.43	Nikki: Rooms that look like no one ever checked in to them... performers who never leave... and Mr. Ennio refusing every interview. What's he trying to hide?
+6.44	Nikki: And that one particular performer... plus the strange vision... maybe they're connected.
+6.45	Fiona: Looks like we're all on the same page! Wait... did you say you had a "vision"? Did I hear that right?
+6.46	Nikki told Fiona about the strange scene she saw when she touched the brooch...
+6.47	Fiona: Are you serious?! If any of the performers really suffered that kind of experience, or... if it's really a premonition of something that could happen, we need to do something, fast!
+6.48	Nikki: For the safety of the performers, we need to find out what's really going on.
+6.49	Fiona: So... you agree to help me investigate?! Nikki and Momo, thank you! On behalf of the Heartcraft Youth Times, thank you so much!
+6.50	Momo: Not like you ever actually asked...
+6.51	Fiona: Alright then, let's start with this room! It's the only one that shows any real signs of life. Maybe it holds some hidden clues!
+6.52	Fiona: Oh! And for the report to be believable, we'll need real photos. So if you see anything suspicious, please take a photo for me!
+
+=== STEP 7: Dialogue > Investigate Ennio's room
+7.0	Fiona: The layout's not much different from the other rooms, but there are way more personal belongings here... This must be Mr. Ennio's room!
+7.1	Nikki: If he really did something bad to the performers, he must've left some sort of clue behind. I'll look around!
+7.2	(Optional, talk to Fiona again)
+7.3	Fiona: I've checked every room on the second floor, and only this one actually looks lived-in.
+7.4	Fiona: From my experience as an investigative journalist, if we dig through all these things, we're bound to find something!
+7.5	Fiona: Also, if you spot anything weird, please take a photo for my report!
+
+=== STEP 8: Dialogue > Investigate Ennio's room > Investigate Ennio's diary
+8.0	(Read Ennio's Diary)
+8.1	  August 12, another rainy day
+8.2	...
+8.3	And the same dream again.
+8.4	I'm running through the night and the wind, The Dark in the smoke never far behind.
+8.5	The promises he whispers bring only a cold, crushing fear. The dream wraps around me like a gown soaked in ice water, clinging so tightly that I can't breathe.
+8.6	And yet, I find myself longing for that suffocating moment, because right before my breath stops, I can hear them again. Those familiar voices I haven't heard in twelve long years.
+8.7	...
+8.8	I woke quickly. Even a dream that feels like hell won't grant me another second. The Dark in the blazing red cloak still lingers in my mind. Under the night sky, I remember that day again, unforgettable, and filled with regret. Every detail of that memory gawns at what little is left of my soul. Perhaps, just like them, I stayed behind on that day, and the person wandering here now is nothing more than a shadow called Ennio.
+8.9	I almost wish that was the case.
+8.10	...
+8.11	I hole that thing tightly in my arms, doing my best not to think about what I might lose because of it. Regret is the most useless of emotions, it will never bring tomorrow.
+8.12	I think... it's time to make a change. For all of us.
+8.13	At least... before The Dark swallows me whole...
+8.14	(The handwriting that follows is blurred beyond recognition, like the fevered work of a manic artist, or the desperate struggle of a madnman.)
+8.15	Nikki: This looks like Mr. Ennio's notebook. It says he had a nightmare, and mentions a day that fills him with endless regret.
+8.16	Nikki: "A monster in a crimson cloak... It's time to make a change..." What's that all about?
+8.17	(Obtain Ennio's Diary)
+
+=== STEP 9: Dialogue > Investigate Ennio's room > Take a photo of Ennio's puppet toolbox
+9.0	(Approach the toolbox)
+9.1	Momo: And what's this thing... with a round handle and a pointy tip?
+9.2	Nikki: Looks like some sort of special tool set. Let's snap a photo!
+9.3	Nikki: So many delicate blades... But they're not kitchen knives, and it looks like... they're not weapons either.
+9.4	Momo: And there are a few unfinished wooden blocks... They look like little wooden figures!
+9.5	Nikki: I get it now... these are tools for carving puppets. Who'd have thought a serious troupe leader like Mr. Ennio would have such an adorable hobby?
+9.6	(After searching the room)
+9.7	After searching the place, Nikki and Fiona exchanged what they had found...
+9.8	Fiona: I haven't found anything else that's useful. But about that regret you mentioned, the change, and the puppet tools...
+9.9	Fiona: Think, think... Ugh... I'm totally stumped!
+9.10	Ennio: Hmm... was it just fireworks? Hmm... what happened today, can never happen again...
+9.11	Ennio: Remember, any fire hazards must be snuffed out immediately...
+9.12	Momo: It's Mr. Ennio, he's back!
+9.13	Fiona: Don't panic! I learned a trick while investigating a duke's bribery scandal. All we have to do is jump out the window and we're home free!
+9.14	Momo: Phew, thank goodness you've got a plan...
+9.15	Fiona: Oh no, the window's locked! It won't budge!
+9.16	Momo: Spoke too soon!
+9.17	Nikki: We'll just have to hide!
+9.18	Nikki: Over there!
+9.19	Fiona: Behind the curtains!
+9.20	Momo: He's coming, he's coming! What do we do, Nikki?!
+9.21	Nikki: Shh, don't panic, I'll protect you! We can just... urm...
+9.22	Momo: Wahhh!
+
+=== STEP 10: Dialogue > Talk to the person on stage
+10.0	Momo: Nikki, you're finally awake!
+10.1	Momo: Every time this happens, I'm the first one to wake up. I was really worried seeing you passed out like that. If this keeps happening, my heart is gonna implode!
+10.2	Nikki: Don't worry, Momo. Seeing you as soon as I wake up is the most reassuring part every time.
+10.3	Momo: R-really? Well, then maybe it's not so bad that I wake up earlier... Hehe!
+10.4	Nikki: But what's going on? Why are we in a theater now?
+10.5	Momo: I have no idea... Earlier, we were squeezed together in that dark wardrobe. Then we were feeling our way around and touched something box-shaped... and then... nothing.
+10.6	Nikki: Could this be the Evermelody Troupe's "Box Theater"? Maybe what we touched in the wardrobe was Mr. Ennio's suitcase.
+10.7	Momo: Now that you mention it, it does sound possible. But...
+10.8	Momo: Isn't the Box Theater super popular? Everyone loves it, but being here makes me feel really uneasy... Nikki, we should find a way out of here fast!
+10.9	Nikki: Looks like there's someone over there...
+10.10	Momo: Hey! You over there! Hey!
+10.11	Momo: Huh? Am I too quiet? Hey! Can you hear me?
+10.12	Nikki: Let's just go over there.
+10.13	(Talk to the dancing woman)
+10.14	Momo: What a powerful pose! Such strong, graceful moves!
+10.15	???: The eternal song has never faded...
+10.16	Nikki: And such a beautiful voice. Is this what they call an all-around performer?
+10.17	Momo: Singing and dancing at the same time. Looks exhausting.
+10.18	Nikki: But she doesn't seem tired at all. She just kept repeating the same dance move without any pause just now.
+10.19	Momo: Yeah, aren't you tired?
+10.20	???: We will reunite, on the other side where the melodies echo...
+10.21	Momo: Is this what it means to have the soul of a dancer? She was completely immersed in her art.
+10.22	(Talk to the singing man)
+10.23	Nikki: Hello?
+10.24	???: Her voice still lingers...
+10.25	Momo: That... sounds really nice... Sir, do you know where we are?
+10.26	???: Amidst the endless harmonies, she shall remain...
+10.27	Momo: He's so focused, I don't even think he's noticed us.
+10.28	Nikki: Strange... I guess making art really does require your full attention, huh?
+10.29	(Talk to the violinist)
+10.30	???: Violin... violin...
+10.31	Nikki: Excuse me, miss. Hello?
+10.32	???: Violin... violin... performance...
+10.33	Momo: Her posture is so weird...
+10.34	Nikki: Seems like she's... playing an instrument?! Sounds like she's looking for a "violin!"
+10.35	(Optional, approach the violin in the corner)
+10.36	Momo: Huh? What's that place?
+10.37	Nikki: Is that... a violin? Did someone drop it?
+10.38	(Interact to obtain Lost Violin)
+10.39	(Optional, talk to the violinist after obtaining the lost violin)
+10.40	???: Violin... performance...
+10.41	Nikki: Is this what you're looking for?
+10.42	Once the violin was returned to her, the musician came to life, as if awakened, and immersed herself in a rapturous performance...
+10.43	???: Just as before... no darkness can block us anymore...
+10.44	Nikki: Such bizarre lyrics... What do they mean?
+10.45	(Optional, talk to the violinist after returning the violin)
+10.46	???: (Lyrics) Just as before... no darkness can block us anymore...
+
+=== STEP 11: Dialogue > Photograph the strange performers on stage
+11.0	Momo: *sigh*... After going around in circles, we haven't found anything useful. They just keep singing!
+11.1	Nikki: All three of them are singing similar melodies, so it's probably the same song... No clues for now, better take some photos to record this.
+
+=== STEP 12: Dialogue > Investigate the backstage area
+12.0	(Optional, read A Stack of Ornate Stage Costumes)
+12.1	  A stack of ornate stage costumes lies folded together. The once-lustrous fabrics have faded over time, now carrying a subtle yellowed tint. Up close, worn stitching at the cuffs reveals careful repairs, likely from the troupe's struggling days, when these treasured costumes were repeatedly adjusted to fit the ever-changing figures of the performers. Yet somehow, the needlework ceased. The performers have kept wearing these costumes year after year, and somehow, they still fit perfectly.
+12.2	(Optional, read Old Mirror Reflection)
+12.3	  An aged yet finely crafted vintage dressing table. The wooden mirror frame is rimmed with a ring of bright lights. In years past, that shining mirror reflected the cast both on and off the stage:
+12.4	Melissa, who loved beauty, was the one who stayed the longest in front of the mirror. She would carefully apply her eyeshadow, put on blush, and then delicately arrange all kinds of hair accessories. Even when playing a villain on stage, she worked hard to become an unforgettable dark rose of the night. Renita was quite the opposite, she never cared much for perfect makeup. Instead, she would quietly, seriously mumble the lyrics of the play, afraid of making mistakes during the performance. Only after going through everything did Renita look into the mirror and realize how beautifully Melissa had done her makeup. Gina was a free spirit who stubbornly resisted makeup. Whenever Melissa tried to put makeup on her, Gina would come up with all sorts of strange excuses to avoid it, much to Melissa's frustration. Jacob was a barrel of laughs in front of the dressing table. No one knew where he got all those funny, dry jokes, but he always had everyone cracking up. The troupe leader was his biggest fan; no matter how cheesy the joke, he'd always laugh heartily. Because of this, they became the best of mischievous friends.
+12.5	Years later, the makeup mirror framed with a ring of lights still quietly watches over everything, but those lively times are gone. No more arguments over eyeshadow, no more sudden bursts of laughter. Occasionally, when the lights flicker, it almost feels like you can still hear the joyful voices from back then, leaving fleeting shadows on the mirror's surface.
+
+=== STEP 13: Dialogue > Investigate the backstage area > Investigate the troupe's notes
+13.0	(Read The Troupe's Tour Plan)
+13.1	  The 17th revised edition of the Grand Miraland Tour Plan has been completed and will be officially implemented starting today. In order to perfectly present our carefully prepared new performances, we are now announcing all key dates. Please review and confirm them as soon as possible.
+13.2	July 5
+13.3	Complete the re-arrangement for all show pieces to get ready for the final rehearsal stage.
+13.4	Following the updates, other collaborating departments will kick into gear.
+13.5	(Confirmed.)
+13.6	(Miss Gina says she'll recreate her legendary performance from years ago: one instrument, one song, one night, one miracle.)
+13.7	August 25
+13.8	Deliver and run a double check on all costumes and stage props.
+13.9	(Have you ever seen a sewing machine running at four in the morning?)
+13.10	Make sure the purchased materials for the fireworks show are stocked.
+13.11	(Alright! Leave the fireworks design to me and the leader. You're in for a treat!)
+13.12	(Melissa has gone to contact the local farm. Hopefully, we can rent a warehouse to store these materials.)
+13.13	September 8
+13.14	First dress rehearsal at the Royal Theatre, starting at 2 a.m.
+13.15	(Why are we rehearsing in the middle of the night? Feels so sneaky.)
+13.16	(The Royal Theatre's schedule is packed. This slot was hard to get, so let's give it our all!)
+13.17	September 13
+13.18	Transport all costumes, props, and fireworks materials to the Royal Theatre backstage for setup.
+13.19	(The instruments alone take up twenty whole boxes... Let's do this, my biceps!)
+13.20	(Let's just go with a truck instead, yeah?)
+13.21	September 14
+13.22	8 p.m. — opening night of the tour.
+13.23	(Our dream is finally about to come true.)
+13.24	Momo: The "Grand Miraland Tour"... It says here that a troupe was planning a new show and they intended to tour all across Miraland.
+13.25	Nikki: Looks like they had high hopes for the upcoming performance and even organized a fireworks show. They bought a ton of fireworks for it.
+13.26	Momo: I really wish I could see how spectacular that show was... Hey, what's this loose page?
+13.27	Nikki: It's a sketch! It must be the costumes they designed for the tour.
+13.28	(Obtain The Troupe's Tour Plan)
+
+=== STEP 14: Dialogue > Investigate the backstage area > Investigate the strange painting on the wall
+14.0	(Investigate the painting)
+14.1	Momo: So many old photos... Nikki, look at this one! It's a group photo of the three people who were singing before. They're with their companions.
+14.2	Nikki: The person in the front row looks really familiar... Isn't that the performer who suddenly appeared at the Club?
+14.3	Momo: You're right! They look exactly the same!
+14.4	Momo: There's some writing on the back of the photo: Renita's Birthday Party. Could that be her name?
+14.5	Nikki: Renita... Do Renita and the three performers we saw earlier all belong to the same troupe?
+14.6	(Obtained Yellowed Old Photo)
+
+=== STEP 15: Dialogue > Investigate the backstage area > Photograph the strange floor
+15.0	(Approach the floor markings)
+15.1	Momo: Why is the floor all black and dirty? Don't they clean it?
+15.2	Nikki: The other things nearby have similar marks... Let's take photos of these too.
+15.3	(After taking the photo)
+15.4	Momo: *cough*... How long have these things been here? I'm choking on all the dust!
+15.5	Nikki: *couch* The style is really old-fashioned too. Everything's probably been piled up for years. Maybe they're even older than Momo.
+15.6	Momo: And it's all blackened, like... like BBQ that's been charred in a big fire!
+15.7	Nikki: Hey, Momo, look! There's some writing on this!
+15.8	Momo: Let me see! "The Lorelei Troupe"...
+15.9	Nikki: Could these items belong to The Lorelei Troupe? But why are they here in the Evermelody Troupe's theater?
+15.10	(After investigating the three spots)
+15.11	Momo: Since coming to this theater, I've met so many strange people and things. My head is bursting with questions!
+15.12	Momo: Where are we? Who are they? Why are they here? And why are we here?!
+15.13	Nikki: Don't worry, we've gathered a lot of info already. Let's sort out what we've had first!
+15.14	Momo: Okay, but let's go somewhere else. Being surrounded by all these weird people and things... I'm getting creeped out.
+
+=== STEP 16: Dialogue > Organize the collected clues
+16.0	(Approach the marked spot)
+16.1	Nikki: Momo, from what we've uncovered, I'm pretty sure that this is the Evermelody Troupe's "Box Theater."
+16.2	Nikki: The proof is...
+16.3	[Choice] Photo of the puppet-making tools
+16.4	  Nikki: Look at this photo, it shows the puppet-making tools from Mr. Ennio's room.
+16.5	  Momo: That doesn't seem quite right. It doesn't have anything to do with the theater.
+16.6	[Choice] Photo with the burn marks
+16.7	  Nikki: Look at this photo, it shows the items we found backstage with the burn marks on them.
+16.8	  Momo: That doesn't seem quite right. It doesn't really have anything to do with the theater.
+16.9	[Choice] Photo of the three performers
+16.10	Nikki: Look at this photo, the key lies with these three.
+16.11	Nikki: Judging by their clothes and behavior, they're most likely performers. And we came to this theater from Mr. Ennio's room, so it adds up.
+16.12	Nikki: This should be The Evermelody Troupe's "Box Theater", so it stands to reason that these performers belong here too.
+16.13	Nikki: For some reason though, they keep repeating that same song over and over again. And they can't seem to communicate.
+16.14	Momo: Right. I remember. Their singing's nice, but their hearing is terrible.
+16.15	Momo: Oh wait. That old photo backstage also shows them. There are five of them in total: these three, Renita, and a man we haven't seen before. No clue who he is...
+16.16	Nikki: There's something that's bugging me about that photo.
+16.17	Nikki: It seems like it was taken many years ago, but from the looks of it the performers haven't aged at all. They're not elves or any other long-lived creature, so how did they manage that?
+16.18	Momo: Could it be that Mr. Ennio has some special skill or tool that helps these performers stay youthful and radiant?
+16.19	Nikki: Let me think... maybe it's connected to the...
+16.20	[Choice] Photo of the three performers
+16.21	  Nikki: Could it be... the photo of the three performers?
+16.22	  Momo: Hmm... I can't see the connection. Let's keep thinking.
+16.23	[Choice] Photo with the burn marks
+16.24	  Nikki: Maybe it's connected to the burned items backstage?
+16.25	  Momo: Hmm... I'm not seeing the connection. Let's keep thinking.
+16.26	[Choice] Photo of the puppet-making tools
+16.27	Nikki: Maybe.... Do these puppet-making tools have some special purpose?
+16.28	Momo: Let me think... hmm, those tools are pretty run of the mill. They're not exactly the kind of thing that would keep someone forever-young.
+16.29	Nikki: But it feels like there's more beneath the surface... Vino said before that Mr. Ennio doesn't care about anything outside the musical arts.
+16.30	Nikki: If he really loves carving puppets so much, then why aren't there any finished puppets in his room, or the theater either? I get the feeling that that man is hiding a lot of secrets.
+16.31	Momo: That's right! And in the notebook, there's talk about fear and regret. I just don't get it! Could it be like Fiona said, that he's done some bad things to the Troupe?
+16.32	Nikki: Then there's the Troupe itself! I still have doubts about them. It seems like there's more than just the Evermelody Troupe here...
+16.33	[Choice] Photo of the three performers
+16.34	  Nikki: Let's look at the performers' photo again...
+16.35	  Momo: Doesn't seem like there's anything else to find. Maybe the key isn't in this photo.
+16.36	[Choice] Photo of the puppet-making tools
+16.37	  Nikki: Let's take another look at those puppet-making tools...
+16.38	  Momo: Doesn't seem like there's anything else to find. Maybe the key isn't in this photo.
+16.39	[Choice] Photo with the burn marks
+16.40	Nikki: Let's take another look at those burnt things...
+16.41	Momo: The stuff in the photo is all burnt and charred. It seems like something terrible happened...
+16.42	Nikki: Why are The Lorelei Troupe's belongings all mixed up in the Evermelody Troupe's stuff?
+16.43	Momo: Speaking of which, that plan for the "Grand Miraland Tour" mentioned a fireworks show. I thought it was part of the Evermelody Troupe's special performance.
+16.44	Momo: But now that I think about it, neither the club nor "the Box Theater" has enough indoor space for a fireworks show.
+16.45	Momo: Maybe it wasn't made for the Evermelody Troupe at first, but for The Lorelei Troupe instead!
+16.46	Nikki: Maybe there used to be a group named the Lorelei Troupe, but after some accident on their tour, they became the Evermelody Troupe.
+16.47	Momo: What do you think happened to them? My gut says it whatever it was... wasn't good...
+16.48	Nikki: I can't figure it out now. Let's just find the exit and meet up with Fiona. She's been investigating the Troupe longer and might have some new clues.
+16.49	(Obtain
+
+=== STEP 17: Dialogue > Investigate the corner making strange noises
+17.0	Momo: What's that sound? Is someone there?
+17.1	Nikki: It's coming from the corner. Let's check it out.
+17.2	(Cutscene starts by approaching the pedestal)
+17.3	  (Momo uncovers a harp. Nikki reaches for it and her clothing is transformed into Golden Buds. She plays a melody on the harp as Momo listens.)
+17.4	(Cutscene ends)
+17.5	Momo: Nikki, when did you learn to play the harp? That outfit looked so pure, like a forest fairy!
+17.6	Nikki: It didn't feel like I was playing by myself. It felt like the strings were guiding me...
+17.7	Nikki: When I put on this outfit, I felt something special... like I was sitting with friends on a lazy afternoon. It felt so relaxed and happy...
+17.8	Momo: Well... hearing such a cheerful tune in this creepy theater... did nothing to make me feel calmer.
+17.9	Nikki: That melody sounded familiar too, kinda like the sad song I heard when I found that brooch.
+17.10	Nikki: Those same notes contained both unrestrained joy as well as a deep sorrow... I wonder what that performer has been through.
+17.11	Momo: Ahhhhhhhhh!
+17.12	Ennio: Not here either... Maybe at the Club...
+17.13	Nikki: That's Mr. Ennio's voice! What's he looking for?
+17.14	Momo: Ahhh! Never mind! Let's just find a safe place to hide!
+17.15	Nikki and Momo hid inside a huge prop crate. After a while, the shaking of the theater finally stopped...
+
+=== STEP 18: Dialogue > Leave the Box Theater
+18.0	(Descend into the first hallway)
+18.1	Momo: That was so scary I nearly threw up!
+18.2	Nikki: The whole theater flipped upside down! What did Mr. Ennio do?!
+18.3	Momo: This place is so creepy! Nikki, we've got to find a way out of here.
+18.4	(Approach the violinist puppet)
+18.5	Momo: Look! Those performers just now... They've changed! They have seams and markings all over them, like puppets...
+18.6	Nikki: There's some kind of Dark Essence! Momo, come with me and be careful!
+18.7	(Optional, investigate the photo of four people and read A Group Photo of Four People)
+18.8	  A celebration photo taken after the troupe's successful premiere. In the photo, everyone's eyes shine with joy. They laugh freely, firmly believing that with their passion and teamwork, the troupe would soon become famous far and wide, and a bright future awaited them. But fate often writes a pause in the most thrilling moments. A raging fire devoured their passion and turned the whole stage to ashes.
+18.9	(Optional, investigate the soloist photo and read A Solo Photo)
+18.10	  A promotional photo of an actress from Lorelei Troupe, born from a beautiful mistake. A reporter had confused the Lorelei Troupe with another well-known troupe and accidentally sent out an interview invitation. When the actress realized the mix-up, she didn't turn it down. Instead, she saw it as a rare chance to introduce their small, overlooked troupe to a wider audience. She went to the interview and asked if the magazine could include a feature on the Lorelei Troupe. Though the published article was short, it sparked a surprisingly warm response. The troupe stepped into the spotlight and built a faithful fan base. Meanwhile, the actress's elegant image from that photo appeared on countless posters around the city, becoming a memorable part of the streetscape. Her name, Renita, soon became familiar to theater fans everywhere.
+18.11	(Approach the stage)
+18.12	Momo: Someone's singing on the stage... It's Renita!
+18.13	Momo: When did she get in? We didn't see her here before!
+18.14	(Optional, read A Letter to My Sister Renita)
+18.15	  Dear Renita,
+18.16	I hope this letter finds you well.
+18.17	Summer is coming to an end, and autumn is about to arrive in Florawish. The leaves are already painted with the colors of the sunset. I still remember when I was little and asked you, rather foolishly, why leaves turn red in autumn. You told me it's because leaves love the sun the most in autumn and can't wait to take on its color. I believed you then, never imagining that when we grew up, you would truly become that leaf chasing the sun.
+18.18	I heard the Lorelei Troupe is touring all across the Heartcraft Kingdom, and I'm so happy for you! Just think the lead actress standing under the spotlight is my beloved sister. What could make me prouder than that? If it weren't for Mom and Dad still holding a grudge about you leaving home, I'd be shouting ""My sister has become a great star!"" in their room every morning by now. But from what I observe, even though they don't mention you, they actually care a lot about you. I once saw a Lorelei Troupe poster by Mom's bedside, and your name was circled in the cast list. Maybe they care about you more than they say.
+18.19	I'm planning something big recently. It's not finished yet, but I couldn't wait to tell you! Actually, I designed a costume for the lead actress in one of the Lorelei Troupe's plays. I've been learning from a tailor around the corner for over half a year now, and he has taught me a lot. If I didn't know anything before, at least now I know how to make clothes. I know my design isn't very trendy, but I've attached the sketches with this letter. You better not laugh at me!
+18.20	Unfortunately, because of the tight schedule, this costume might not be ready for the next tour. I wish I were faster with my work. The tailor comforted me, saying it could be worn next year, next season. The fabric is strong enough to last for years. Hearing that made me feel better. Even if it can't be worn on tour, it can be a keepsake in the wardrobe. I really hope that when I see you next time, you'll be wearing this dress. That way, my feelings will truly be passed on to you.
+18.21	How's the weather there? Autumn always brings some chill, remember to dress warmly and don't get sick.
+18.22	Waiting for you to come home,
+18.23	Vino
+18.24	(Start ascending out of the box)
+18.25	Momo: What a strange place... Should a theater even have an area like this?
+18.26	Nikki: Look at the wall pattern... It looks like fabric.
+18.27	Nikki: Is this the lining of the box? Maybe we're inside a hidden compartment.
+18.28	(Optional, read An Unfinished Letter)
+18.29	  Dear Vino,
+18.30	I hope this letter finds you well.
+18.31	Autumn is coming, I realize. Lately, I've been rehearsing at the theater almost every day and hardly going out. Maybe I should take a day to go see the red leaves on the streets. Like you, sometimes when I see the leaves, I think of that autumn we spent at our grandmother's house—running after the red leaves together, playing and chasing the sunset on the horizon. Even now, I'm still chasing the sun in my heart. Vino, my dear little brother, I'm sure you will find your own morning sun too.
+18.32	"My sister has become a great star." Honestly, I'm not that amazing. I only stand on the stage because of hard work, passion, and countless lucky breaks. If I can become a great theater actress, leading the Lorelei Troupe to bigger cities and attracting more young people to enjoy theater, then I guess I won't have many regrets in life. I want to invite the whole family to watch the tour. Would they like it? Would they be proud of me? Maybe it's because it's been so long since we shared a meal or talked together that I feel unsure about how to get along with them. I don't know what to say or even how to smile. Don't laugh at me... I've even imagined how I'd greet them at home, but the more I think about it, the more nervous I get. Repairing the cracks from the past is hard, but I want to take that first step. Next time, I'll save the best seats and invite you all to the show.
+18.33	By then, I'm sure the costume you designed will be ready. I'm so looking forward to it. I've already pictured it in my mind just from the sketches. I've worn many beautiful costumes for performances, but none compare to the one you designed. Have more confidence in yourself, Vino. Your design is neither old-fashioned nor rough like you said, it's the best dress in my heart. When I finally get it, I'm afraid I won't even want to wear it for fear of damaging it. Maybe on one of the tours, when the whole family is sitting in the audience, I'll wear it and thank everyone on stage with all the troupe members.
+18.34	That's all for now. The troupe leader is calling me back to rehearsal. After this tour ends, I have so much to tell you!
+18.35	...
+18.36	(The letter ends here.)
+18.37	(After leaving the tilted Box Theatre)
+18.38	Momo: Wahhh, this is so scary! Nikki...
+18.39	Vino: Nikki? You...
+18.40	Ennio: Not here either...
+18.41	Ennio: Looks like it's not here. I'll check somewhere else. Sorry to bother you.
+18.42	Mr. Ennio grabbed his suitcase and ran away...
+18.43	Momo: Why did he run off as soon as he saw us? Suspicious!
+18.44	Nikki: Momo, I think I've got it. He was probably looking for the brooch we found...
+18.45	Momo: Oh yeah! Should we catch up to him and give it back? Then we can ask about the suitcase!
+18.46	Vino: Nikki, the brooch in your hand...
+18.47	Nikki: Is that what Mr. Ennio's been looking for? We're planning to return it to him.
+18.48	Vino: Uh... Maybe wait a bit!
+18.49	Momo: Wait? If we wait too long, he'll be too far ahead to catch!
+18.50	Vino: Actually... I have some questions for you both.
+18.51	Nikki & Momo: Questions for us?
+
+=== STEP 19: Dialogue > Talk to Vino
+19.0	(Talk to Vino)
+19.1	Vino: Nikki, did you just... come out of the suitcase?
+19.2	Momo: N-no! What suitcase? We didn't see anything!
+19.3	Nikki: Momo, you're not being very convincing...
+19.4	Vino: Don't get me wrong. I mean no harm!
+19.5	Vino: I'm just... really curious about that suitcase! I wanted to ask, how did you get inside? I heard that only Mr. Ennio can activate it.
+19.6	Nikki: Actually, we accidentally fell inside it. To be honest, I'm not really sure how we did it though...
+19.7	Vino: So... what's inside the suitcase? Mr. Ennio said that the suitcase is their theater, but is there anything else in there? Or anyone?
+19.8	Nikki: Well...
+19.9	Momo: Are you more curious about how to get in, or about what's inside the suitcase?
+19.10	Vino: Honestly, I'm curious about both!
+19.11	Momo: Suspicious... very suspicious! If you're that curious, why not just ask Mr. Ennio?
+19.12	Vino: I did ask him, but he wouldn't answer me... Do you remember the strange performer that day? The one who suddenly appeared here?
+19.13	Nikki: You mean Renita?
+19.14	Vino: Yeah! Renita! She looks a lot like someone... someone I used to know.
+19.15	Vino: I wanted to find her and meet her, but Mr. Ennio wouldn't let me. So I was gonna ask if you'd seen her inside the Box Theater? Or have you found any clues about her?
+19.16	Momo: Nikki, should we tell him what we found inside the suitcase? I feel like he's kinda suspicious...
+19.17	Momo: But if he really does know Renita, then maybe he knows why she's acting so strange now.
+19.18	[Choice] Tell Mr. Vino
+19.19	  Nikki: Vino, we did see Renita inside the Box Theater.
+19.20	  Vino: You saw her? Is she okay? Wait... why is she in the suitcase?
+19.21	  Nikki: Try to calm down first. We actually saw a lot of weird things inside that the Box Theater... Maybe it has something to do with why Mr. Ennio won't let you see Renita.
+19.22	[Choice] Don't tell Mr. Vino
+19.23	  Nikki: We actually saw many strange things in the Box Theater... Maybe it's related to why Mr. Ennio won't let you meet Renita.
+19.24	Nikki: Vino, do you think you could tell us a bit about her past? Maybe then we'll understand everything better.
+19.25	Vino: Okay, I understand. I trust you, Nikki.
+19.26	Vino: The thing is... Renita, the performer from the Evermelody Troupe, has the same name as my older sister and looks exactly like her. But she passed away years ago.
+19.27	Nikki: Your sister who passed away?
+19.28	Momo: For real? That's way too much of a coincidence...
+19.29	Vino: I know it's hard to believe... but I'm not lying. Look, this is a photo of my sister and me when we were kids.
+19.30	Vino: The little boy in the photo is me. Next to me is my sister, Renita.
+19.31	Momo: That's the same performer from the Box Theater!
+19.32	Momo: It's crazy! Even if two random people look identical, what are the chances they'd have the same name? Could this Renita actually be Vino's sister?
+19.33	Nikki: But Vino just said Renita passed away, so how could she show up here, alive and well?
+19.34	Momo: Exactly... Ahhh, this is getting creepier and creepier...
+19.35	Nikki: Vino, I'm sorry to bring up something so painful, but... could you tell us more about Renita's past? Maybe there's a clue that could help explain this whole mystery.
+19.36	Vino: My sister's dream... had always been to become an opera singer. But our parents thought it was ridiculous. They refused to support her.
+19.37	Vino: Eighteen years ago, she ran away and joined a troupe... all to chase her dream.
+19.38	Vino: Six years after she left home, we received news that she died in a fire... According to the message, it was a fireworks accident at a theater.
+19.39	Nikki: Was the troupe called "The Lorelei Troupe"?
+19.40	Vino: How do you know that?! Yes, it was The Lorelei Troupe. But after the fire, they disbanded.
+19.41	Nikki: We found lots of The Lorelei Troupe's old belongings inside the Box Theater, plus some other strange things...
+19.42	Nikki described the strange things they saw inside the Box Theater to Vino.
+19.43	Vino: Puppets? How is that possible...?
+19.44	Nikki: Honestly, right now, we're still not really sure... Vino, do you know what happened to Renita after she joined The Lorelei Troupe?
+19.45	Vino: After she joined, she was busy touring around. The troupe wasn't famous or anything, but she and her friends worked diligently at building their shared dream.
+19.46	Nikki: Vino, do you remember the names of any of the other troupe members?
+19.47	Vino: In her letters, my sister mentioned another performer named "Melissa."
+19.48	Momo: Nikki, we saw that person in the Box Theater!
+19.49	Vino: As for the others... my sister never mentioned them, so I don't know much.
+19.50	Vino: After she joined the Troupe, I never saw her again, just the letters, that is... until we heard about the fire...
+19.51	Nikki: Vino...
+19.52	Vino: I'm okay, Nikki. It's been a long time. I've been trying to avoid these painful memories for many years...
+19.53	Vino: I founded Bibcoon's Chuckle Club to honor my sister... I want to bring people happiness through music, just like she did.
+19.54	Momo: So that's the story behind Bibcoon's Chuckle Club...
+19.55	Vino: But over time, the Club became a place for me to escape my sadness. I figured that as long as the music being played was joyful, I could forget my painful past.
+19.56	Vino: Until my sister reappeared... I wanted to catch Mr. Ennio and ask him what was really going on, but he was so vague and evasive...
+19.57	Vino: I knew something was off... I felt like he was hiding something. I can't avoid it anymore. I want to uncover the truth about what happened to my sister!
+19.58	Nikki: Vino, do you want to come with us? We're planning to meet up with Fiona to see if she has any new clues.
+19.59	Vino: Sure, I'll go with you!
+19.60	Nikki: Then let's go find Fiona! She's probably still near the Daisy Inn. We can look for her there.
+19.61	(Obtain Testimonies about Renita and Vino's History)

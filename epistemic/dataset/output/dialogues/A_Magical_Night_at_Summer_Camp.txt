@@ -1,0 +1,257 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) The Courageous Crew found a few manuscript pages marked "Strange Stories," leading to a mysterious "Ghostly Party"—and the star is...
+
+=== STEP 1: Dialogue > Talk to Raltett
+1.0	(Talk to Raltett)
+1.1	Raltett: No, no, no... you can't just leave camp and wander about without a counselor. What if something dangerous happens?
+1.2	Courageous Crew: Team Captain: Raltett, sir! We're not just wandering about! Please, don't stand in the way of us answering the call of destiny!
+1.3	Courageous Crew: Spirited Member: Courageous Crew, get ready to move out! Our mission: to uncover the truth behind the ghost in the forest!
+1.4	Raltett: There are no ghosts out there. Just some prickly bushes and a bunch of roaring Behemoths who love to frighten naughty little Shroomseras who don't follow the rules.
+1.5	Momo: Ghosts, huh? You probably won't find any in Elderwood Forest. The Boneyard, on the other hand...
+1.6	Nikki: Raltett, I can see you've got your hands full. Camp security must be keeping you busy. What happened this time?
+1.7	Raltett: Your Excellency! These little ones found some pages covered in writing on the side of the road, and now they're dead set on leaving camp to investigate a "ghost." I can't talk them out of it!
+1.8	Courageous Crew: Team Captain: There really is a ghost! If you don't believe us, see for yourselves.
+1.9	(Read A Strange Tale Manuscript)
+1.10	  There lived a little ghost in the forest.
+1.11	But it had one big problem: It wasn't scary at all.
+1.12	It tried popping out sneakily from behind trees, but ended up tripping over itself first.
+1.13	It tried making a spooky "wooo—" sound, but the little birds thought it was a lullaby and listened to it happily.
+1.14	It even tried floating back and forth under the moonlight, but all the little animals thought it was playing a fun game.
+1.15	The little ghost felt terribly sad. It lay on a leaf, flattening itself into a tiny transparent pancake.
+1.16	Just then, five inseparable Shroomling friends came walking out from deep within the forest. Each one carried their own instrument, and they were on their way to practice a new song.
+1.17	The little ghost slowly floated over and asked in a quiet voice: "Could you teach me how to become a little scarier?"
+1.18	The Fearless Five gathered in a circle and discussed it seriously for a long time. In the end, they reached a conclusion: The little ghost wasn't suited to being a villain. It was much better suited to becoming a mysterious friend who sang songs!
+1.19	So together they rehearsed a "Ghost Song" sung with "wooos".
+1.20	The next day, all the little animals in the forest came to watch the wonderful performance.
+1.21	At last, the little ghost understood:
+1.22	Making others cry from fear wasn't the only thing worth being proud of.
+1.23	Bringing genuine smiles to everyone's faces was a wonderful thing too.
+1.24	Momo: The main characters of the story are... the Fearless Five and a little ghost?
+1.25	Nikki: There's something strangely familiar about this... Momo, don't we know about...
+1.26	[Choice] The Fearless Five
+1.27	  Nikki: "Five inseparable Shroomlings"... Momo, do you remember the Fearless Five?
+1.28	  Momo: Migugu, Rabubu... the Shroomlings who love to sing and dance!
+1.29	  Nikki: They were talking about starting a band, weren't they? Wonder how that's coming along.
+1.30	[Choice] The little ghost
+1.31	  Nikki: Let me think... where have I seen a little ghost like that before?
+1.32	  Momo: Wait, Nikki, it mentions "five inseparable Shroomlings"... Remember Migugu and Rabubu? Could they be the Fearless Five?
+1.33	  Nikki: The Shroomlings who love to sing and dance! They were talking about starting a band, weren't they? Wonder how that's coming along.
+1.34	Momo: Strange. Since when did the Fearless Five do that? This is so cool!
+1.35	Nikki: Maybe this isn't an account of something that actually happened, but a fan fiction someone wrote. I remember one little Shroomsera with a wild imagination... Huh?
+1.36	Nikki: Momo, look! There's a letter on the back of one of these pages.
+1.37	Momo: It's Jon-08! A story like this is right up her alley!
+1.38	Momo: When did she start writing fan fiction though? And with the Fearless Five as the main characters... I wonder when they all met and became friends.
+1.39	Nikki: Hmm... the letter mentions some kind of a meetup. Could they be planning an event?
+1.40	Courageous Crew: Spirited Member: It's a Ghostly Party! Come on, Raltett, sir, let us go, pleeeease...
+1.41	Raltett: Absolutely not!
+1.42	Raltett: Your Excellency, there are still more pages scattered around the area. I can't leave these youngsters unattended. Would you mind looking into them for me?
+1.43	Momo: I have to admit. My curiosity is piqued!
+1.44	Nikki: No problem, Raltett. Momo and I will get to the bottom of this "Ghostly Party."
+
+=== STEP 2: Dialogue > Follow the scattered pages
+2.0	Momo: Nikki, the pages lead further up ahead. Let's follow the trail. There should be more clues along the way.
+2.1	(Optional, talk to Raltett and the Shroomseras)
+2.2	Courageous Crew: Team Captain: Raltett, sir! If we can't leave camp, can we at least write a letter to the little ghost?
+2.3	Raltett: Of course, as long as you write it inside camp.
+2.4	Raltett: And the title cannot be "We're On Our Way to Find You."
+2.5	(Investigate the first page and read Scattered Manuscript I)
+2.6	  The Fearless Five encountered a very strange puff of wind while practicing their new song.
+2.7	Anything touched by the little puff of wind would, without even realizing it, line up in perfect order. Blades of grass lined up. Pebbles lined up. Fruit hanging from the trees lined up. Even the little bugs passing by lined up before they had time to react, slowly crawling forward in single file.
+2.8	...
+2.9	Momo: Nikki, look! A new page!
+2.10	(Obtain Scattered Manuscript I)
+2.11	(Investigate the second page and read Scattered Manuscript II)
+2.12	  ...
+2.13	Even the Fearless Five's instruments lined up in a little procession and wandered away.
+2.14	With no other choice, they chased after their instruments, running deeper and deeper into the forest. Along the way, more and more friends joined their little parade: glowing grass, birds stacked on top of one another, and gleaming Blings...
+2.15	Upon reaching a clearing, they finally saw the source of the wind.
+2.16	...
+2.17	Momo: Here's another page... I wonder what happens next?
+2.18	(Obtain Scattered Manuscript II)
+2.19	(Investigate the third page and read Scattered Manuscript III)
+2.20	  ...
+2.21	It was a tiny, transparent little puff of wind, desperately trying to use its invisible hands to arrange the scattered leaves all over the ground into a beautiful formation. Beside it lay a crumpled notice that read: "The Neatest Autumn" competition would be held in the forest tonight. But the little wind puff was so nervous that it mistook everything passing by as a potential entry for the contest.
+2.22	The Fearless Five decided to help it tidy up the forest.
+2.23	But just as they stepped forward, suddenly, a strong gust of wind swept through...
+2.24	Momo: Looks like the Fearless Five had quite a few amazing adventures!
+2.25	(Obtain Scattered Manuscript III)
+
+=== STEP 3: Dialogue > Listen in on the Shroomseras' conversation
+3.0	Momo: Nikki, look! Isn't that Jon-08 with some others? Let's just go ask them about the "Ghostly Party" and find out what's really going on.
+3.1	(Listen to the Shroomseras' conversation)
+3.2	Jon-08: Phew... I just barely finished! This is my first time taking all the ideas in my head and making them into an actual story. I must've rewritten it so many times!
+3.3	Vigo-61: The fan sign that Jon-35 and I made together is finished too! I hope everyone likes it when we put it up.
+3.4	Jon-35: I'm sure they'll love it! I'm just a little worried about Vigo-99. She's not really going to skip out, is she? The surprise we prepared...
+3.5	Jon-08: Vigo-99 may worry a lot, but she always finds the courage to overcome. I'm sure she'll be here!
+3.6	Vigo-61: Yeah, we just need to focus on doing our part. Micoco said she'd leave the Spin & Shroom Dance Club at midnight.
+3.7	Jon-35: Then we'll just meet up with Vigo-99 at the event. I'm so excited!
+3.8	Momo: Nikki, what are they talking about? Vigo-99 is scared of attending an event? And who's Micoco?
+3.9	Nikki: Micoco... that sounds like the name of a Shroomling. It seems like whatever these little Shroomseras are up to is somehow connected to her.
+3.10	Momo: Let's head over to the liveliest Bonfire Area and take a look! Maybe we can pick up some news about Micoco.
+
+=== STEP 4: Dialogue > Investigate "Micoco" in the bonfire area
+4.0	(Optional, talk to Jon-08, Vigo-61, and Jon-35)
+4.1	Nikki: Hi! What are you guys chatting about?
+4.2	Jon-08: Nikki! We... we were playing a game! The kind with secrets you can never tell... no wait, I mean the kind where you're not allowed to talk!
+4.3	Vigo-61: That's right... And it's best if we don't talk right now.
+4.4	(After talking to the Shroomseras)
+4.5	Momo: My nose is tingling... and not in a good way. Nikki, let's take some of the pressure off Raltett and back off a bit so we can listen in on what they're up to.
+4.6	(After listening to all Shroomseras around the bonfire area)
+4.7	Momo: An obsessed Fearless Five fan, a mysterious white figure, and an urgent deadline... Nikki, what do you think Micoco is really up to?
+4.8	[Choice] She's organizing an event
+4.9	  Nikki: My guess is... she's putting together some kind of fan meetup for the Fearless Five.
+4.10	  Momo: A fan meetup! I wonder what goes on in those things?
+4.11	[Choice] She's plotting something
+4.12	  Nikki: Sneaking around, making everyone feel uneasy... Could she be plotting something sinister?
+4.13	  Momo: You mean like... kidnapping Shroomseras and making them listen to her gush about the Fearless Five for three days and three nights on end?
+4.14	Nikki: We don't know exactly what Micoco's up to, but one thing's certain: whatever it is, it's definitely connected to 35, 61, and 08's strange behavior.
+4.15	Momo: Agreed. Earlier they said they were going to meet Micoco at some location at midnight.
+4.16	Nikki: So here's the plan—
+4.17	Momo: Tonight, we stake out the camp entrance and get to the bottom of this mystery!
+
+=== STEP 5: Dialogue > Investigate "Micoco" in the bonfire area > Listen to what the Scared Shroomsera is saying
+5.0	(Talk to Jon-43)
+5.1	Jon-43: AAAH! Who said that?! Who's there?!
+5.2	Momo: AAAH! It's just me and Nikki! Don't be scared!
+5.3	Jon-43: Phew... There's been a mysterious white figure wandering around near the camp entrance lately. It's starting to make me paranoid.
+5.4	Jon-43: If only someone could style an outfit to help me feel braver! The theme could be... "Radiant Courage"!
+5.5	[Choice] I'm ready
+5.6	  (Proceed to Styling Challenge)
+5.7	[Choice] Not ready yet
+5.8	  Jon-43: "Radiant Courage"... how would you even pull off a look like that?
+5.9	(After completing the styling challenge)
+5.10	Jon-43: Phew... Just seeing that outfit has already helped calm me down.
+5.11	Nikki: Glad I could help! By the way, we wanted to ask—have you noticed anything unusual around camp?
+5.12	Jon-43: Come to think of it... lately, the moment the Spin & Shroom Dance Club ends, Micoco just bolts out of there.
+5.13	Jon-43: But I've been too busy avoiding that mysterious white figure to stick around, so I never looked into it.
+5.14	(Optional, talk to again)
+5.15	Jon-43: AAAH! Oh... oh, it's just you guys.
+5.16	Jon-43: It's okay, it's okay! Thanks to your "Radiant Courage," I'm much braver now. It'll take more than that to spook me!
+
+=== STEP 6: Dialogue > Investigate "Micoco" in the bonfire area > Listen to what the Excited Shroomsera is discussing
+6.0	Head-Shaking Shroomsera: It's official. Micoco has completely won me over. I just caught myself humming the Fearless Five's new song without even realizing it!
+6.1	Excited Shroomsera: Right?! The very first dance I learned at the Spin & Shroom Dance Club was the Fearless Five's cheer routine. By now it's basically muscle memory.
+6.2	Head-Shaking Shroomsera: Ooh, I know it too! How does it go again? First you wobble your neck, then you wiggle your booty...
+6.3	Excited Shroomsera: Micoco is the Fearless Five's biggest fan, hands down. She's a walking billboard!
+
+=== STEP 7: Dialogue > Investigate "Micoco" in the bonfire area > Listen to what the Muttering Shroomsera is saying
+7.0	High-EQ Aspiring Shroomsera: When someone asks you a question, open with a compliment...
+7.1	Nikki: Excuse me, do you know Micoco?
+7.2	High-EQ Aspiring Shroomsera: Know who?
+7.3	Nikki: Micoco.
+7.4	High-EQ Aspiring Shroomsera: Mi-what-co?
+7.5	Nikki: ...Micoco.
+7.6	High-EQ Aspiring Shroomsera: What-coco?
+7.7	Momo: Micoco! The Shroomling from the Spin & Shroom Dance Club!
+7.8	High-EQ Aspiring Shroomsera: Oh! Micoco! Why didn't you say so? I know her!
+7.9	High-EQ Aspiring Shroomsera: Ahem, my cloaked friend, you have quite the voice! So strong, so commanding! Your lungs must rival those of a full-grown Behemoth.
+7.10	High-EQ Aspiring Shroomsera: And that face! So round, so plump, so distinguished! Clearly the face of a cat blessed with great fortune!
+7.11	Momo: Er... thanks for the compliments, I think... but let's get back on topic, shall we? Micoco?
+7.12	High-EQ Aspiring Shroomsera: Micoco? She's been kind of scary lately. She keeps muttering things like "this line is good" or "I can still make it in time."
+7.13	High-EQ Aspiring Shroomsera: I bet she's been secretly working on raising her EQ too. Can't let her get ahead of me... Okay, no more talking. I gotta get back to studying!
+
+=== STEP 8: Dialogue > Go to the camp entrance and wait until late night (22:00-03:59)
+8.0	(Approach the marked location)
+8.1	Momo: There! A Shroomling leaving camp at this hour? It has to be Micoco! But wait... why is she dressed up like a Shroomsera?
+8.2	Nikki: So... the mysterious white figure that's been frightening everyone was probably Micoco all along. Momo, let's follow her.
+
+=== STEP 9: Dialogue > Follow Micoco
+9.0	(After following Micoco)
+9.1	Jon-35: Nikki, Momo! I didn't expect you two to show up!
+9.2	Vigo-61: Don't tell me you're also fans of Migugu, Rabubu, Dardada, Olinini, and Buribaba?!
+9.3	Jon-08: This is so exciting! Nikki, I've got tons of fan fiction about the Fearless Five I've been dying to share!
+9.4	Nikki: 35, 61, 08! So this is where you've all been!
+9.5	[Choice] You bet! I am the Fearless Five's biggest fan!
+9.6	  Nikki: I'm a big Fearless Five fan, too! I definitely wouldn't want to miss an event like this.
+9.7	  Jon-08: You've come to the right place, Nikki. Everyone here loves the Fearless Five, so we'll have plenty to talk about!
+9.8	[Choice] Actually, I was just passing by
+9.9	  Nikki: Momo and I just happened to be passing by, but this meetup looks like a lot of fun.
+9.10	  Jon-08: No worries! Everyone here is a fan of the Fearless Five! If you give them a chance, you might just end up loving them too!
+9.11	Vigo-61: Everyone brought their own handmade merch. They might not be... perfect, but a lot of heart went into each one.
+9.12	Jon-35: You should see what Vigo-61 and I made! Oh, and Jon-08! She's written tons of fan fiction! You just have to read them.
+9.13	Momo: Yeah, for sure. We'll check them all out. Nikki, shall we take a lap?
+
+=== STEP 10: Dialogue > Look around the party > Listen to what Jon-08 is talking about
+10.0	(Talk to Jon-08)
+10.1	Jon-08: ...Right when the Dark Lord was about to flatten the castle! Rabubu whipped out his Microphone Sword and dropped an improvised incantation that shook everyone to their core!
+10.2	Captivated Shroomsera: What happened next? Did they rescue Migugu from the castle?
+10.3	Jon-08: Be patient... don't rush me. Ahem... The Dark Lord was lulled to sleep by the spell, his eyes slowly closing... Then brave Buribaba crept forward, and at that critical moment—
+10.4	Captivated Shroomsera: At that critical moment, what? What happened?!
+10.5	Jon-08: Hehe, I dunno. I'm still working on the next part. I'll try to have it ready by tomorrow!
+10.6	Captivated Shroomsera: What? Nooooo! Please, Jon-08, I beg you, just a little bit more! Please? I won't be able to sleep tonight!
+
+=== STEP 11: Dialogue > Look around the party > Listen to what the others are talking about
+11.0	Shroomling from Spira: Micoco put together a really great event. What an eye-opening experience! It was definitely worth the all-nighters I pulled to finish my work early.
+11.1	Purple Shroomling from Pottsville: Uh, um... that sounds really tough. I'm glad you could be here...
+11.2	Shroomling from Spira: Hmm, where are you from? Why are you so tiny? And why is your Shroomcap purple?
+11.3	Purple Shroomling from Pottsville: I walked all the way from Pottsville. I don't know how to ride snails... so it took forever and ever to get here.
+11.4	Shroomling from Spira: By the Mothershroom! That's so far! A little shroom like you, coming all that way alone? Weren't you scared?
+11.5	Purple Shroomling from Pottsville: I was... terrified, actually. I'd never even left my village before. So it took me a long time to work up the courage to come.
+11.6	Purple Shroomling from Pottsville: But now that I'm here, it all feels worth it.
+
+=== STEP 12: Dialogue > Look around the party > Check Jon-35 and Vigo-61's wooden board
+12.0	Intrigued Shroomsera: Such a cute design! But this sign is so heavy... you have to be a bodybuilder just to lift it.
+12.1	Vigo-61: We went out of our way to find wind-dried wood! It looks big, but trust me, it's super light!
+12.2	Jon-35: It should be easy enough to lift high up so the Fearless Five can see it!
+12.3	Vigo-61: If you like it, we also have these mini versions... Here, you can have this one.
+12.4	Intrigued Shroomsera: Really? Thanks.
+12.5	(Optional, investigate the wooden board)
+12.6	Fearless Five Fan Sign: Painted in bright, endearingly clumsy patterns, the fan sign was the work of Jon-35 and Vigo-61. Micoco now keeps it proudly displayed in the Spin & Shroom Dance Club for everyone to admire.
+
+=== STEP 13: Dialogue > Talk to Micoco
+13.0	Momo: Micoco is over there with Vigo-99. She's the one who organized this meetup. Nikki, let's go say hi.
+13.1	(Talk to Micoco and Vigo-99)
+13.2	Nikki: Hi, Vigo-99! And you... you must be the famous Micoco everyone's been talking about.
+13.3	Micoco: Your Excellency! Your Meowliness! Oh, where are my manners? I haven't introduced myself yet! I'm Micoco, president of the Fearless Five Fan Club!
+13.4	Momo: That's really impressive! Did you put this whole thing together yourself?
+13.5	Micoco: Heh... to be honest, it started with me just making fan merch by myself, cheering for Migugu and the others from the sidelines.
+13.6	Micoco: But little by little, I noticed there were so many others who loved the Fearless Five just like me. The only problem was... everyone was too shy to come out and say it.
+13.7	Micoco: So I thought, what if there was a space just for us? A space where nobody had to worry about what others thought, and we could all come together and celebrate something we loved... wouldn't that be amazing?
+13.8	Micoco: And that's how this whole thing came to be!
+13.9	Nikki: An event born from a shared love... what a wonderful idea. Micoco, you've created a warm little haven for everyone here.
+13.10	Vigo-99: It's true. When Micoco first invited me, I was actually too scared to come.
+13.11	Vigo-99: I can't write stories or draw... I figured if I showed up with nothing to offer, I'd just be dead weight.
+13.12	Momo: There's that sunny disposition of yours again!
+13.13	Micoco: Well, that's why I suggested that we all dress up as the Fearless Five and do a group cosplay!
+13.14	Micoco: And just like how the Fearless Five aren't complete without every member! Our group isn't complete without Vigo-99!
+13.15	Nikki: So that's what this is about! This wasn't just a fan meetup, it was also a surprise for Vigo-99!
+13.16	Micoco: Your Excellency, perfect timing! Would you mind taking a group photo for us as a keepsake?
+13.17	Nikki: Of course not! I'll do my best to capture all the love and joy from tonight!
+13.18	Micoco waved Jon-08, Vigo-61, and Jon-35 over, and everyone came together.
+
+=== STEP 14: Dialogue > Take a group photo of the Fearless Five
+14.0	(Optional, talk to Vigo-99)
+14.1	Vigo-99: Nikki, haven't you taken it yet? Is my face weird? Hold on, let me fix my expression!
+14.2	(Optional, talk to Micoco and the Shroomseras gathered for the photo)
+14.3	Jon-35: If it weren't for this meetup, I never would've known there were so many other fans of the Fearless Five out there!
+14.4	Jon-08: So many Shroomlings and Shroomseras alike read my fan fiction! I didn't expect everyone to be so eager for the next chapter though. Guess I'd better step it up!
+14.5	Vigo-61: Tell me about it! Our mini fan signs are almost all gone too. Looks like we'll need to stock up for next time.
+14.6	Vigo-99: Then next time... please let me help too! After dressing up as the Fearless Five with everyone, I feel so much better.
+14.7	Micoco: If we all pitch in, I just know these meetups are going to keep getting better and better!
+
+=== STEP 15: Dialogue > Give the group photo to Vigo-99
+15.0	Momo: Perfect! You guys look amazing together! Just like the real Fearless Five!
+15.1	(Talk to Vigo-99)
+15.2	Vigo-99: My heart's pounding for some reason. I can't wait to see how we all turned out!
+15.3	(Open submission screen)
+15.4	(If submitting the wrong photo)
+15.5	Vigo-99: That's weird... we don't seem to be in this one. Nikki, did you give me the wrong photo?
+15.6	(After submitting the Group Photo)
+15.7	Vigo-99: Everyone looks so happy in the photo... myself included! I'll cherish this one forever!
+15.8	Vigo-99: Even after I promised Micoco I'd come, my brain couldn't stop running through every possible thing that could go wrong.
+15.9	Vigo-99: ...Like me ruining the meetup, being rejected by everyone, or the meetup itself being essentially a joke.
+15.10	Vigo-61: Actually... Jon-35 and I were also worried we'd mess up making the fan signs.
+15.11	Jon-08: Same here. I came up with so many story ideas but wasn't happy with any of them. I almost gave up.
+15.12	Micoco: In the end, I'm glad none of us gave up.
+15.13	Vigo-99: Yeah. Standing here now... all those worries from before suddenly just... disappeared.
+15.14	Vigo-99: Even though we haven't met the real Fearless Five yet, just being part of all this has already filled me with so much joy.
+15.15	Nikki: I have a feeling that you guys aren't the only ones who would find happiness in what you're doing.
+15.16	Nikki: If somewhere out there were people I'd never met who felt happiness because of the things I did, who drew pictures, styled outfits, and wrote all kinds of fan fiction in honor of me..
+15.17	Nikki: Just the thought of them would make my heart sing, regardless of if we ever met or not.
+15.18	Nikki: So the Fearless Five must feel the same way about all of you! You're all making each other better in your own way.
+15.19	Vigo-61: Like Lumira said... the trees hold up the sky with their branches, the flowers paint the land with their colors. Together, they give the forest beauty and life.
+15.20	Jon-08: It's settled! My next fan fiction is going to be about the Fearless Five encountering five mysterious Shroomsera envoys just outside a summer camp...
+15.21	Courageous Crew: Team Captain: I went through all that trouble sneaking out of camp... and there's not a single ghost to be found.
+15.22	(Empty Dialogue Interval)
+15.23	Courageous Crew: Team Captain: Raltett, help!!! The Ghostly Party is real!!! AAAH!

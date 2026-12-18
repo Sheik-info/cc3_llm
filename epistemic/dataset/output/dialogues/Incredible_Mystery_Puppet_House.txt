@@ -1,0 +1,335 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) Rumors claim that at the heart of the Mothershroom Woods lives a puppet master capable of creating unique homes for souls by stitching them into puppets... Are these creations truly a warm place to belong, or are they an infinite prison?
+
+=== STEP 1: Dialogue > Talk with Sylvia
+1.0	(Idle dialogue)
+1.1	Sylvia: This time it's real...
+1.2	(Talk to Sylvia)
+1.3	Sylvia: This is bad... This time it's really happening...
+1.4	Nikki: Sylvia, you've experienced two "Incredible Mysteries." What could possibly scare you now?
+1.5	Sylvia: Nikki, this is different. This time it's real... a truly paranormal event!
+1.6	Sylvia: Do you remember the third tale in the Incredible Mysteries series?
+1.7	[Choice] Evil Puppet Master
+1.8	  Nikki: I remember! It's about an Evil Puppet Master who turns living beings into puppets and imprisons them!
+1.9	[Choice] Evil Chef
+1.10	  Nikki: I'm a bit hazy... Is that the one about the evil chef?
+1.11	  Nikki: The one that cooks awful food and forces Shroomlings to eat dishes filled with evil sorcery...?
+1.12	  Momo: No! It's the Evil Puppet Master who turns living creatures into puppets and locks them up!
+1.13	Sylvia: That's the one! According to my research, that terrifying creature who can turn living beings into puppets lives deep within these woods!
+1.14	Momo: No wonder we encountered you here.
+1.15	Sylvia: When I first arrived at this part of the woods, I saw three little Shroomlings with spears, noisily venturing inside...
+1.16	Sylvia: I wanted to warn them it was dangerous, so I followed inside...
+1.17	Sylvia: But as soon as I stepped in, I floated right off the ground like invisible strings were controlling me. I struggled, but it was useless. The mysterious force just tossed me out of the woods...
+1.18	Nikki: Sylvia, you must've encountered the unusual gravity of the Mothershroom Woods.
+1.19	Momo: That's right. If you want to move around within the Mothershroom Woods, you'll need Gravity Shroomdust... unless you're someone with exceptional skills, like Nikki and me.
+1.20	Sylvia: I see... Itzaland really is full of wonders!
+1.21	Nikki: But even if one does come prepared, the Mothershroom Woods can still be dangerous for little Shroomlings.
+1.22	Nikki: How long have they been in there?
+1.23	Sylvia: Quite a while.
+1.24	Nikki: I have a bad feeling about this... Sylvia, why don't you wait outside the Mothershroom Woods? I'll go in with Momo to check things out.
+1.25	Sylvia: Alright, but these woods are known for having incredible mysteries, so you must be extremely careful.
+
+=== STEP 2: Dialogue > Talk to the Shroomlings in the forest
+2.0	(Optional, talk to Sylvia)
+2.1	Sylvia: Nikki, you—
+2.2	Nikki: I know, I know! Momo and I will be careful!
+2.3	Sylvia: I was going to say: "Don't worry, you go on ahead, Nikki. I'll stay here and take care of myself!"
+2.4	(Talk to Pochipapa and Minopapa)
+2.5	Minopapa: What do we do?! Moripapa must've been captured by the Evil Puppet Master. Has Moripapa... already been turned... into a puppet?!
+2.6	Pochipapa: C-calm down. With the Eldershrooms away, only we can rescue Moripapa...
+2.7	Minopapa: Ah, Your Excellency—
+2.8	Pochipapa: I said calm down! Where on earth would we find Her Excellency out here...? Huh?! Your Excellency?
+2.9	Pochipapa: Minopapa... Why didn't you tell me Your Excellency was here...?
+2.10	Nikki: Don't worry. What happened?
+2.11	Minopapa: *Sob*... Moripapa... the Evil Puppet Master... we... *sob*...
+2.12	Pochipapa: Alright, let me explain. We're identical triplets. I'm Pochipapa, this is Minopapa, and the other is Moripapa.
+2.13	Pochipapa: And Moripapa... has gone missing!
+2.14	[Choice] Soothe Pochipapa
+2.15	  Nikki: Don't panic! Can you tell me exactly what happened?
+2.16	[Choice] Ask about the disappearance
+2.17	  Nikki: How... how could this happen? Weren't the three of you together?
+2.18	Pochipapa: We came to the Mothershroom Woods to play. Even though we had the Gravity Shroomdust, we still accidentally made one of our toy spears float...
+2.19	Pochipapa: So to retrieve it, Moripapa floated up after it... and ended up getting lost deep in the woods!
+2.20	Pochipapa: We've searched nearly all of the Mothershroom Woods... but we didn't dare approach the cabin deep within.
+2.21	Pochipapa: They say that the Evil Puppet Master lives there, turns Shroomlings into silent puppets, and makes them their "family" who can't escape!
+2.22	Momo: D-don't panic. Maybe this Evil Puppet Master is just one of those Incredible Mysteries!
+2.23	Minopapa: Incredible? A human was shouting in mid-air over the Mothershroom Woods earlier, yelling about something... "incredible."
+2.24	Momo: A human shouting... Sounds a lot like Sylvia.
+2.25	Minopapa: Even if we don't know what "incredible" was referring to, I really did see puppets in the woods!
+2.26	Minopapa: And those puppets moved... *Sob* They appeared to be crying...
+2.27	Nikki: I understand. You guys stay here and don't run around, okay?
+2.28	Nikki: As for your little friend...
+2.29	Nikki: Momo, let's head into the depths of the Mothershroom Woods to find that Evil Puppet Master. Turning others into puppets isn't a good habit.
+
+=== STEP 3: Dialogue > Go to the Evil Puppet Master's cabin
+3.0	(Optional, talk to Minopapa and Pochipapa)
+3.1	Pochipapa: The Evil Puppet Master lives deep in the woods. Your Excellency, once you see those eerie puppets, it means you're not far away.
+3.2	Pochipapa: Your Excellency, please be careful!
+3.3	Nikki: Don't worry, I will!
+3.4	(Walk down the pathway with the puppets)
+3.5	Momo: Nikki... S-so many eyes are watching us!
+3.6	Momo: Wait, these can't all be Shroomlings turned into puppets, can they? Nikki, we need to be careful!
+3.7	[Branch: Investigated area]
+
+=== STEP 4: Dialogue > Knock on the door and try to communicate with the Shroomling
+4.0	(Knock on the door)
+4.1	Momo: The door is tightly closed... Not sure if the "Evil Puppet Master" is even home.
+4.2	Nikki: Hello? Is anyone there?
+4.3	Nikki: No response... Maybe the owner isn't home?
+4.4	Momo: Wait... I can hear movement inside! They must be home!
+4.5	[Choice] Keep knocking!
+4.6	  Nikki: Hello? Please open the door...
+4.7	  Momo: Feels like the door won't open no matter how much we knock...
+4.8	  [Choice] Keep knocking, don't give up!
+4.9	    Nikki: Hello, hello! Anyone home?
+4.10	    Momo: Nikki, maybe we should give up...
+4.11	    [Choice] Knocking... I won't give up!
+4.12	      Nikki: ...
+4.13	      Momo: Are we just knocking without saying anything?
+4.14	      Nikki: I feel like giving up now would waste all this effort...
+4.15	      After persistent knocking, the door finally opened!
+4.16	Out came a Shroomling, clearly overwhelmed...
+4.17	      Momo: The door opened! How exciting...
+4.18	      "Puppet Master": You two are more stubborn than a Tailor Beetle...
+4.19	      "Puppet Master": Too bad I'm still preparing for my competition. I don't have time for your silly fantasies. Be gone, now!
+4.20	      Nikki: P-please don't close the door! We're looking for a missing Shroomling!
+4.21	    [Choice] Say your thoughts through the door.
+4.22	  [Choice] Say your thoughts through the door.
+4.23	[Choice] Say your thoughts through the door.
+4.24	  Nikki: Please don't misunderstand. We didn't come here chasing rumors.
+4.25	  Nikki: Making such lifelike puppets by hand must be exhausting. Sorry to disturb your rest...
+4.26	  Nikki: But we're looking for a missing Shroomling. If you've seen one, could you please help us?
+4.27	  As Nikki finishes speaking, a sigh comes from behind the door. Then it slowly opens...
+4.28	[Branch: Other]
+
+=== STEP 5: Dialogue > Knock on the door and confront the Evil Puppet Master
+5.0	Momo: The roof is so high... How are we going to get up there?
+5.1	Nikki: Maybe we can use these floating puppets as stepping stones to jump up!
+5.2	(Knock on the door)
+5.3	Momo: The front door is tightly shut... Not sure if the "Puppet Master" is home.
+5.4	[Choice] Knock seriously
+5.5	  That was a cold, firm knock... but there's no answer from behind the door.
+5.6	  Nikki: We're here to investigate a disappearance. Please open the door!
+5.7	  Momo: Classic Nikki. Even your serious knocking is polite!
+5.8	[Choice] Knock politely
+5.9	  That was a gentle knock... but still no response.
+5.10	  Nikki: Hello, I'm Nikki. I have some questions... Is anyone at home?
+5.11	Nikki: Feels like no one's home... Maybe the "Evil Puppet Master" is out?
+5.12	Momo: Wait... There's movement inside! Hmph, don't think you can escape my ears!
+5.13	Nikki: Is the "Evil Puppet Master" inside the house? This is tricky. If they don't want to open the door, then knocking won't help... Looks like we'll have to—
+5.14	[Choice] Break the door!
+5.15	  Nikki: Just break in... No, we haven't figured things out yet. We can't just barge into someone's house.
+5.16	  Nikki: I think we should wait until whoever's inside lets down their guard.
+5.17	[Choice] Stake out on the roof!
+5.18	Nikki: Let's hide first. Then, perhaps the person inside will lower their guard and show themselves.
+5.19	Nikki: Momo, let's do this first, then that...
+5.20	Nikki whispers to Momo, quietly pointing toward the roof of the cabin.
+5.21	Momo: Oh, that could work!
+5.22	Momo: Looks like no one's home. What should we do? Nikki, we still have other urgent things to take care of!
+5.23	Nikki: I guess we'll have to come back another day to see this mysterious Puppet Master then!
+5.24	Nikki: Momo, let's hide up on the roof!
+
+=== STEP 6: Dialogue > Go to the roof and wait for the Evil Puppet Master to appear
+6.0	(Hide on the roof)
+6.1	With a whoosh of air, two shadows, one big and one small, descended from above like vigilant protectors of justice, landing with heroic flair before the wide-eyed little cabin owner!
+6.2	"Puppet Master": Wahhh! What is that?!
+6.3	Momo: Since you asked, I suppose I'll reluctantly explain...
+6.4	Nikki: I'm Nikki, and this is my partner Momo!
+6.5	Momo: Nikki, if you want to look intimidating, stop reciting those fixed lines!
+6.6	"Puppet Master": Another one here chasing rumors... I need seclusion to prepare for my competition. No time for these boring fantasies. Be gone, now!
+6.7	Nikki: P-please don't shut the door! We're looking for a missing Shroomling!
+6.8	"Puppet Master": A Shroomling?
+6.9	Momo: You... you're not going to turn me and Nikki into puppets too, right? To make us forever silent?!
+6.10	"Puppet Master": If it were up to me, I'd make all Shroomlings like puppets—never speaking out of turn.
+6.11	"Puppet Master": Alright, don't worry. The Shroomling you're looking for was injured and fainted. They're resting now.
+6.12	Inside the cabin, Nikki sees Moripapa lying unconscious, wounds carefully bandaged.
+6.13	"Puppet Master": Better now? The little one needs to recover, so let's talk outside the cabin.
+6.14	Momo: So Moripapa was injured, and the "Puppet Master" actually saved them...
+6.15	"Puppet Master": "Puppet Master" sounds cool, but I'd rather be called a Toy Master.
+6.16	"Puppet Master": I don't know how exaggerated the rumors about me are...
+6.17	Diavava: But I'm Diavava, a toy designer.
+6.18	Momo: Toys?!
+6.19	Diavava: Yeah. Ever since I learned to walk, I've been thinking about how to make the world more fun. Spring-loaded Shroomling basins, tiny wooden spears for Shroomlings to practice with...
+6.20	Diavava: Even those popular box games in Itzaland... I had a hand in improving their designs.
+6.21	Diavava: But most of those toys were just copied from human ideas. They were too ordinary, and lacked soul.
+6.22	Diavava: So I swore to create perfect, flawless toys, uniquely for Shroomlings!
+6.23	Diavava: Coincidentally, Spira is about to host the "Ultimate Fun Contest." I want to make my creations shine in that competition, and share them with all of Spira!
+6.24	Diavava: So, to prepare for the upcoming contest, I secluded myself in these woods for a whole year!
+6.25	Diavava: Since I stepped away from those noisy Shroomling gatherings, inspiration has flowed as smoothly as a slippery slide on a rainy day...
+6.26	Diavava: Hah! I've scoured the entire woods, and nowhere else can you find a toy like my Wobbly Shroom swaying in the wind, yet refusing to topple over!
+6.27	Momo: So those puppets were your inventions? I honestly thought they were...
+6.28	Nikki: The floating puppets in the cabin, combined with Diavava's exquisite craftsmanship... That's how the rumor about Shroomlings turning into puppets started!
+6.29	Diavava: Exquisite craftsmanship... Well, you sure know how to compliment someone!
+6.30	Diavava: After nearly a year of seclusion, it's time to bring my Wobbly Shroom back to Spira and win that competition!
+6.31	Diavava: Last time I was careless and lost... This time, I'll reclaim everything that's mine!
+6.32	Nikki: Competition? I haven't heard of anything like that happening in Spira recently...
+6.33	Momo: Neither have I. Everyone's been too busy dealing with the Docilism stuff.
+6.34	Diavava: Docilism? What's that?
+6.35	Momo: Wait... Wasn't Docilism founded three years ago? Every Shroomling in Spira knows about that!
+6.36	Diavava: Impossible! I've only been away from Spira for a year...
+6.37	[Choice] Recall the founding date of Docilism
+6.38	  Nikki: If my memory is correct... Docilism was founded three years ago, before I arrived...
+6.39	  Nikki: Wait... Diavava, are you sure you only secluded yourself for a year?
+6.40	[Choice] Question Diavava's time spent in seclusion
+6.41	  Nikki: Diavava, you're certain it was just... a single year?
+6.42	Diavava: I moved very hastily, so I didn't bring a clock, but I clearly remember it was exactly one year ago...
+6.43	Diavava: A Brush Beaver near the woods visits every season to drag wood back to repair its nest. I've been following it for a whole year!
+6.44	Diavava: Time and time again... once... and again... and again...
+6.45	Diavava: Wait a second... Now that I count it up, it seems I've actually been following it for three years!
+6.46	Diavava: Three years... the Ultimate Fun Contest must've ended ages ago!
+6.47	Diavava: Even if I've invented the perfect toy, what good is it now?
+6.48	Diavava: Only by winning that contest will everyone in Spira see my toys... Only then can I bring joy to more Shroomlings!
+6.49	Diavava: *Sigh*... Humans might not understand... How many three-year spans does a single Shroomling even have?
+6.50	Diavava: Sorry... I need a moment to be alone with my thoughts...
+6.51	(If Nikki picked up Moripapa's toy spear)
+6.52	  Nikki: Alright... Here, take this...
+6.53	  Diavava: This toy spear...
+6.54	  Nikki: Huh? Is something wrong?
+6.55	  Diavava: It's nothing...
+6.56	  Nikki: This is the little Shroomling's toy spear. We found it, so we'll just leave it here for now.
+6.57	  Diavava: Agreed, the little one is still unconscious and can't cross the Mothershroom Woods... They should wake up in a while.
+6.58	  Nikki: Alright, we'll come back for them later.
+6.59	(If Nikki didn't pick up Moripapa's toy spear)
+6.60	  Diavava: Speaking of which, it seems the Shroomling dropped some things outside. I was too busy acting nurse to retrieve them.
+6.61	  Diavava: Honestly... I'm not in the mood to look for them now. If you have time, maybe you can try.
+6.62	  Nikki: Alright, leave it to Momo and me.
+
+=== STEP 7: Dialogue > Go to the roof and wait for the Evil Puppet Master to appear > (Optional) Investigate the area around the Evil Puppet Master's cabin
+7.0	(Collect the toy spear)
+7.1	Nikki: Is this... a spear?
+7.2	Momo: This must be Moripapa's toy spear!
+7.3	(Obtain Toy Spear)
+7.4	(Investigate the table)
+7.5	Nikki: This place really feels like a toy workshop.
+7.6	Momo: Could it be that the puppets we saw were carefully handcrafted toys... and not transformed Shroomlings like the rumors said?
+7.7	Nikki: Seems the truth might not be as terrifying as the rumors claimed...
+7.8	Nikki: Momo, we should have a proper talk with the owner of this cabin.
+
+=== STEP 8: Dialogue > Find Moripapa's lost item
+8.0	(Approach the toy spear)
+8.1	Momo: I found it! It's Moripapa's toy spear!
+8.2	Momo: Let's hand them to Diavava.
+8.3	(Collect the toy spear)
+8.4	Nikki: Is this... a spear?
+8.5	Momo: This must be Moripapa's toy spear!
+8.6	(Obtain Toy Spear)
+
+=== STEP 9: Dialogue > Give Diavava the toy spear
+9.0	(Talk to Diavava)
+9.1	Diavava: This toy spear...
+9.2	Nikki: Huh? Is something wrong?
+9.3	Diavava: It's nothing...
+9.4	Nikki: This is the little Shroomling's toy spear. We found it, so we'll just leave it here for now.
+9.5	Diavava: Agreed, the little one is still unconscious and can't cross the Mothershroom Woods... They should wake up in a while.
+9.6	Nikki: Alright, we'll come back for them later.
+
+=== STEP 10: Dialogue > Meet Diavava at the toy workshop during the day (07:00–20:00)
+10.0	(Optional, talk to Diavava when it's not daytime)
+10.1	Diavava: Sorry... I need a moment of solitude. You can come back later to pick him up.
+10.2	(If Nikki hasn't picked up the toy spear yet)
+10.3	  Diavava: I really don't have the energy right now. As for the things the little one dropped outside, please help me find them.
+10.4	(Approach the marked spot during the day)
+10.5	Moripapa: Pochipapa! Minopapa!
+10.6	Minopapa: Moripapa! *phew* You didn't get turned into a puppet! Thank goodness!
+10.7	Moripapa: All thanks to Diavava. She bandaged my wounds, made me some warm soup... and even fixed my broken toy spear!
+10.8	Moripapa: By the way, did you know? Our toy spears were actually designed by Diavava herself back in the day!
+10.9	Minopapa: Sinister Puppet— I mean, Diavava, did you really make all those puppets and toy spears?
+10.10	Pochipapa: They actually dance in the wind... incredible! Diavava, you're brilliant!
+10.11	Diavava: Ahem... it was nothing special, really.
+10.12	Moripapa: Diavava told me that those puppets are called... "Wobbly Shrooms!"
+10.13	Minopapa: Amazing! They won't topple over? Even if you push them really hard? Can I touch one?
+10.14	Diavava: Sure, go ahead.
+10.15	Momo: Diavava is the kind of Shroomling who's usually very blunt, and isn't very good with kids.
+10.16	Nikki: Maybe even a "grumpy Toy Master" secretly enjoys having little ones come over and play in her yard.
+10.17	Diavava: Hey!
+10.18	Nikki: Diavava, are you feeling better now?
+10.19	Diavava: Realizing I missed the competition definitely put me in a mood...
+10.20	Nikki: Diavava, look!
+10.21	Diavava: Hmm? Look at what... the Wobbly Shrooms?
+10.22	Momo: The toys you designed, and the little Shroomlings!
+10.23	Minopapa: They're so cute! They look just like real Shroomlings! Haha, this one looks like Moripapa!
+10.24	Moripapa: The three of us are identical triplets!
+10.25	Nikki: They're really enjoying themselves.
+10.26	Diavava: I guess I really have been spending too much time alone...
+10.27	Diavava: Maybe missing the competition wasn't such a bad thing after all, right?
+10.28	Diavava: Even though I didn't win the contest... the toys I create can still bring joy and laughter.
+10.29	Diavava: Wasn't that the whole point of making toys in the first place... to hear their laughter?
+10.30	Diavava: What do humans call this... sense of purpose?
+10.31	Nikki: One's true calling.
+10.32	Minopapa: This is so much fun... I love it! Wobbly Shrooms are going to be a hit in Spira!
+10.33	Diavava: Since you like them so much... I suppose I could make some for you... or even teach you how to make them.
+10.34	Diavava: Nikki, Momo... don't just stand there... come give me a hand.
+10.35	With Diavava's help, everyone worked together to make six Wobbly Shrooms.
+10.36	Minopapa: These two are Her Excellency and Momo, that one's Diavava... and these are the three of us, right?
+10.37	Moripapa: This is so much fun! Could we take a photo with the Wobbly Shrooms!
+10.38	Diavava: Whatever you like...
+10.39	Momo: With Momo, photographer extraordinaire, behind the camera, you're sure to get the perfect shot!
+
+=== STEP 11: Dialogue > Show the group photo to the Shroomlings
+11.0	(Talk to Minopapa)
+11.1	Minopapa: Did you take the photo? I can't wait to see it! I'm so excited!
+11.2	  (Open submission screen)
+11.3	(Exit out of the submission screen)
+11.4	Minopapa: I'll do my best to hold this pose until you take the photo...
+11.5	(Submit the wrong photo)
+11.6	Minopapa: Looks like you didn't quite get everyone in the photo...
+11.7	Nikki: No, not this photo!
+11.8	(Submit the photo of Nikki, Diavava, and the three of us!)
+11.9	Minopapa: The group photo! I'll treasure this one forever!
+11.10	Moripapa: Diavava, can we... come visit you again?
+11.11	Diavava: I'll be here, preparing for the next Pinnacle Contest... if there ever is another one.
+11.12	Diavava: As long as you don't get in the way of my work... and don't cause too much trouble, you're more than welcome to come and visit.
+11.13	Pochipapa: Yay! Diavava and Your Excellency are our coolest friends!
+11.14	Diavava: *sigh* I really need to find time to tidy up the yard. These pieces of wood are easy to trip over.
+11.15	Momo: Diavava is surprisingly popular among the little Shroomlings.
+11.16	Diavava: Yeah, that actually surprised me too!
+11.17	Diavava: When we first met, I thought you'd try to talk me into leaving the cabin and spending more time with everyone.
+11.18	Nikki: Why would you think that?
+11.19	Diavava: Well, doesn't everyone usually expect a Shroomling that makes toys to be cheerful and bright, somebody that everyone likes?
+11.20	Diavava: I have a bit of a temper, and I don't really know how to interact with the little ones...
+11.21	Nikki: But Diavava, it seems like you've already become their best friend.
+11.22	Nikki: Some mushrooms in the forest grow in clusters, while others thrive alone, braving the wind and rain... either way is perfectly fine.
+11.23	Nikki: Each one has the right to live the way it wants.
+11.24	Nikki: And without me even saying a word... you've already stepped out of that cabin on your own, haven't you?
+11.25	Diavava: Hmph... anyway, I'm just a grumpy Shroomling, I can't win an argument with a bright and cheerful human girl.
+11.26	Diavava: But... thank you.
+11.27	Diavava: I may have missed the contest, but... I'm thankful to have rediscovered the part of me that just wants to design toys.
+11.28	Diavava: You humans call it... "one's true calling," right?
+11.29	(If Nikki talked to Sylvia to start the quest)
+11.30	  Momo: Speaking of which, Sylvia still doesn't know we solved yet another Incredible Mystery, does she?
+11.31	  Momo: Let's go tell her the news!
+11.32	(If Nikki hadn't talked to Sylvia to start the quest)
+11.33	  Momo: Ha, Sylvia still doesn't know we solved another incredible mystery, does she?
+11.34	  Nikki: Speaking of which, didn't the little Shroomlings mention earlier that Sylvia is somewhere near the Mothershroom Woods?
+11.35	  Nikki: Anyway, let's go find Sylvia first.
+
+=== STEP 12: Dialogue > Return to Sylvia
+12.0	(Talk to Sylvia)
+12.1	(If Nikki had talked to Sylvia to start the quest)
+12.2	  Nikki: Sylvia, we're back!
+12.3	(If Nikki hadn't talked to Sylvia to start the quest)
+12.4	  Sylvia: Nikki, Momo! You arrived just in time! The third Incredible Mystery happened right here in these woods!
+12.5	  Sylvia: I even saw—
+12.6	  Momo: Three little Shroomlings with spears went into the woods, right?
+12.7	  Sylvia: Huh? How did you know...?
+12.8	  Nikki: Momo and I arrived even earlier than you!
+12.9	Nikki recounted the true story behind this "incredible mystery" to Sylvia...
+12.10	Sylvia: What?! That supposedly Evil Puppet Master who could turn living things into puppets... was actually a master toy designer?
+12.11	Sylvia: And because he immersed himself in his designs, he stayed in the woods for three years... missing the competition?
+12.12	Nikki: That Shroomling is really interesting! He may be a bit awkward, but he's kind and sincere.
+12.13	Sylvia: After all, what sort of toy master who loves creating toys wouldn't adore the laughter of children?
+12.14	Sylvia: I can relate to that. Like me... I absolutely love hearing my readers scream...
+12.15	Momo: Stop, stop, stop! Sylvia, isn't it time to update the Mystery Compendium?
+12.16	Sylvia: Yes!
+12.17	Sylvia: Now... the third tale in the Incredible Mysteries series, "Puppet House," has finally been solved!
+12.18	Nikki: That just leaves the final tale in the series, right?
+12.19	Nikki: I think it's set in Spira...
+12.20	Sylvia: Exactly. A mysterious Shroomling appears and disappears at will in Spira, blending in with the crowd, but its expressions and movements are... "strange."
+12.21	Sylvia: It's always smiling, yet its eyes are empty... hehe.
+12.22	Momo: Stop smiling while telling this kind of story!
+12.23	Sylvia: Anyway, next I'll have to go investigate in Spira. I wonder if there are bookstores and restaurants there... Oh, and dessert shops!
+12.24	Momo: Aren't you focusing on a lot of things at once?
+12.25	Sylvia: An investigation must cover all angles, including your taste buds!
+12.26	Sylvia: So then, my two reliable Incredible Mysteries partners, shall we meet again in Spira next time?
+12.27	(Obtain Mostly Lit Mystery Compendium)

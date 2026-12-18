@@ -1,0 +1,228 @@
+{
+ "quest": "Recitative of Eternal Echoes",
+ "propositions": [
+  {
+   "pid": "renita_is_vinos_sister",
+   "proposition": "The Renita who performs with the Evermelody Troupe is Vino's sister.",
+   "question": "Is the Renita who performs with the Evermelody Troupe Vino's sister?",
+   "negated_question": "Is it false that the Renita who performs with the Evermelody Troupe is Vino's sister?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 14,
+     "first_line": 1,
+     "last_line": 5,
+     "first_text": "Momo: So many old photos... Nikki, look at this one! It's a group photo of the three people who were singing before. They're with their companions."
+    },
+    {
+     "eid": "E2",
+     "step": 18,
+     "first_line": 10,
+     "last_line": 10,
+     "first_text": "A promotional photo of an actress from Lorelei Troupe, born from a beautiful mistake. A reporter had confused the Lorelei Troupe with another well-known troupe and accidentally sent out an interview invitation. When the actress realized the mix-up, she didn't turn it down. Instead, she saw it as a rare chance to introduce their small, overlooked troupe to a wider audience. She went to the interview and asked if the magazine could include a feature on the Lorelei Troupe. Though the published article was short, it sparked a surprisingly warm response. The troupe stepped into the spotlight and built a faithful fan base. Meanwhile, the actress's elegant image from that photo appeared on countless posters around the city, becoming a memorable part of the streetscape. Her name, Renita, soon became familiar to theater fans everywhere."
+    },
+    {
+     "eid": "E3",
+     "step": 18,
+     "first_line": 14,
+     "last_line": 23,
+     "first_text": "(Optional, read A Letter to My Sister Renita)"
+    },
+    {
+     "eid": "E4",
+     "step": 18,
+     "first_line": 28,
+     "last_line": 36,
+     "first_text": "(Optional, read An Unfinished Letter)"
+    },
+    {
+     "eid": "E5",
+     "step": 19,
+     "first_line": 12,
+     "last_line": 15,
+     "first_text": "Vino: I did ask him, but he wouldn't answer me... Do you remember the strange performer that day? The one who suddenly appeared here?"
+    },
+    {
+     "eid": "E6",
+     "step": 19,
+     "first_line": 25,
+     "last_line": 34,
+     "first_text": "Vino: Okay, I understand. I trust you, Nikki."
+    },
+    {
+     "eid": "E7",
+     "step": 19,
+     "first_line": 36,
+     "last_line": 40,
+     "first_text": "Vino: My sister's dream... had always been to become an opera singer. But our parents thought it was ridiculous. They refused to support her."
+    }
+   ],
+   "checkpoints": [
+    14,
+    18,
+    19
+   ]
+  },
+  {
+   "pid": "box_performers_are_puppets",
+   "proposition": "The performers inside the Box Theater are puppets.",
+   "question": "Are the performers inside the Box Theater puppets?",
+   "negated_question": "Is it false that the performers inside the Box Theater are puppets?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 9,
+     "first_line": 3,
+     "last_line": 5,
+     "first_text": "Nikki: So many delicate blades... But they're not kitchen knives, and it looks like... they're not weapons either."
+    },
+    {
+     "eid": "E2",
+     "step": 10,
+     "first_line": 13,
+     "last_line": 34,
+     "first_text": "(Talk to the dancing woman)"
+    },
+    {
+     "eid": "E3",
+     "step": 12,
+     "first_line": 1,
+     "last_line": 1,
+     "first_text": "A stack of ornate stage costumes lies folded together. The once-lustrous fabrics have faded over time, now carrying a subtle yellowed tint. Up close, worn stitching at the cuffs reveals careful repairs, likely from the troupe's struggling days, when these treasured costumes were repeatedly adjusted to fit the ever-changing figures of the performers. Yet somehow, the needlework ceased. The performers have kept wearing these costumes year after year, and somehow, they still fit perfectly."
+    },
+    {
+     "eid": "E4",
+     "step": 16,
+     "first_line": 13,
+     "last_line": 18,
+     "first_text": "Nikki: For some reason though, they keep repeating that same song over and over again. And they can't seem to communicate."
+    },
+    {
+     "eid": "E5",
+     "step": 16,
+     "first_line": 26,
+     "last_line": 31,
+     "first_text": "[Choice] Photo of the puppet-making tools"
+    },
+    {
+     "eid": "E6",
+     "step": 18,
+     "first_line": 4,
+     "last_line": 6,
+     "first_text": "(Approach the violinist puppet)"
+    },
+    {
+     "eid": "E7",
+     "step": 19,
+     "first_line": 41,
+     "last_line": 44,
+     "first_text": "Nikki: We found lots of The Lorelei Troupe's old belongings inside the Box Theater, plus some other strange things..."
+    }
+   ],
+   "checkpoints": [
+    10,
+    16,
+    18,
+    19
+   ]
+  },
+  {
+   "pid": "ennio_harmed_performers",
+   "proposition": "Ennio has done something bad to the Evermelody Troupe's performers.",
+   "question": "Has Ennio done something bad to the Evermelody Troupe's performers?",
+   "negated_question": "Is it false that Ennio has done something bad to the Evermelody Troupe's performers?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 6,
+     "first_line": 39,
+     "last_line": 44,
+     "first_text": "Nikki: If you want us to believe you, show us there's really something suspicious going on here. Prove it."
+    },
+    {
+     "eid": "E2",
+     "step": 7,
+     "first_line": 0,
+     "last_line": 1,
+     "first_text": "Fiona: The layout's not much different from the other rooms, but there are way more personal belongings here... This must be Mr. Ennio's room!"
+    },
+    {
+     "eid": "E3",
+     "step": 8,
+     "first_line": 8,
+     "last_line": 16,
+     "first_text": "I woke quickly. Even a dream that feels like hell won't grant me another second. The Dark in the blazing red cloak still lingers in my mind. Under the night sky, I remember that day again, unforgettable, and filled with regret. Every detail of that memory gawns at what little is left of my soul. Perhaps, just like them, I stayed behind on that day, and the person wandering here now is nothing more than a shadow called Ennio."
+    },
+    {
+     "eid": "E4",
+     "step": 16,
+     "first_line": 29,
+     "last_line": 31,
+     "first_text": "Nikki: But it feels like there's more beneath the surface... Vino said before that Mr. Ennio doesn't care about anything outside the musical arts."
+    },
+    {
+     "eid": "E5",
+     "step": 18,
+     "first_line": 40,
+     "last_line": 43,
+     "first_text": "Ennio: Not here either..."
+    },
+    {
+     "eid": "E6",
+     "step": 19,
+     "first_line": 56,
+     "last_line": 57,
+     "first_text": "Vino: Until my sister reappeared... I wanted to catch Mr. Ennio and ask him what was really going on, but he was so vague and evasive..."
+    }
+   ],
+   "checkpoints": [
+    6,
+    8,
+    16,
+    19
+   ]
+  },
+  {
+   "pid": "lorelei_became_evermelody",
+   "proposition": "The Evermelody Troupe is the former Lorelei Troupe under a new name.",
+   "question": "Is the Evermelody Troupe the former Lorelei Troupe under a new name?",
+   "negated_question": "Is it false that the Evermelody Troupe is the former Lorelei Troupe under a new name?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 15,
+     "first_line": 6,
+     "last_line": 9,
+     "first_text": "Momo: And it's all blackened, like... like BBQ that's been charred in a big fire!"
+    },
+    {
+     "eid": "E2",
+     "step": 16,
+     "first_line": 40,
+     "last_line": 47,
+     "first_text": "Nikki: Let's take another look at those burnt things..."
+    },
+    {
+     "eid": "E3",
+     "step": 18,
+     "first_line": 10,
+     "last_line": 10,
+     "first_text": "A promotional photo of an actress from Lorelei Troupe, born from a beautiful mistake. A reporter had confused the Lorelei Troupe with another well-known troupe and accidentally sent out an interview invitation. When the actress realized the mix-up, she didn't turn it down. Instead, she saw it as a rare chance to introduce their small, overlooked troupe to a wider audience. She went to the interview and asked if the magazine could include a feature on the Lorelei Troupe. Though the published article was short, it sparked a surprisingly warm response. The troupe stepped into the spotlight and built a faithful fan base. Meanwhile, the actress's elegant image from that photo appeared on countless posters around the city, becoming a memorable part of the streetscape. Her name, Renita, soon became familiar to theater fans everywhere."
+    },
+    {
+     "eid": "E4",
+     "step": 19,
+     "first_line": 39,
+     "last_line": 40,
+     "first_text": "Nikki: Was the troupe called \"The Lorelei Troupe\"?"
+    }
+   ],
+   "checkpoints": [
+    15,
+    16,
+    18,
+    19
+   ]
+  }
+ ]
+}

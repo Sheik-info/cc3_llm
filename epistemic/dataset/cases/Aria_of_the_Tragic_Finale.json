@@ -1,0 +1,214 @@
+{
+ "quest": "Aria of the Tragic Finale",
+ "propositions": [
+  {
+   "pid": "ennio_survived_fire",
+   "proposition": "Mr. Ennio survived the fire that struck the Lorelei Troupe.",
+   "question": "Did Mr. Ennio survive the fire that struck the Lorelei Troupe?",
+   "negated_question": "Is it false that Mr. Ennio survived the fire that struck the Lorelei Troupe?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 1,
+     "first_line": 29,
+     "last_line": 36,
+     "first_text": "Nikki: When we were inside the Box Theater, Momo and I found burnt posters, and the troupe's notes mentioned that they were using fireworks in their show."
+    },
+    {
+     "eid": "E2",
+     "step": 7,
+     "first_line": 15,
+     "last_line": 17,
+     "first_text": "Nikki: Is it possible? Was Mr. Ennio once part of The Lorelei Troupe? Wait a minute... is he the young man in that photo?"
+    },
+    {
+     "eid": "E3",
+     "step": 8,
+     "first_line": 7,
+     "last_line": 10,
+     "first_text": "(Interact with the first golden memory)"
+    },
+    {
+     "eid": "E4",
+     "step": 9,
+     "first_line": 21,
+     "last_line": 24,
+     "first_text": "  Ennio: But everything was destroyed, ruined by my fireworks show. As the troupe leader, I failed to properly check the fuel, and the low-quality fireworks exploded on the ground..."
+    }
+   ],
+   "checkpoints": [
+    1,
+    7,
+    9
+   ]
+  },
+  {
+   "pid": "fire_from_ennio_fireworks",
+   "proposition": "The fire that destroyed the Lorelei Troupe started from Mr. Ennio's fireworks show.",
+   "question": "Did the fire that destroyed the Lorelei Troupe start from Mr. Ennio's fireworks show?",
+   "negated_question": "Is it false that the fire that destroyed the Lorelei Troupe started from Mr. Ennio's fireworks show?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 1,
+     "first_line": 29,
+     "last_line": 32,
+     "first_text": "Nikki: When we were inside the Box Theater, Momo and I found burnt posters, and the troupe's notes mentioned that they were using fireworks in their show."
+    },
+    {
+     "eid": "E2",
+     "step": 7,
+     "first_line": 22,
+     "last_line": 26,
+     "first_text": "Fiona: So this is your \"masterpiece\"? Using a dangerous Whimancy to craft puppets that mimic the dead... and making them sing for you."
+    },
+    {
+     "eid": "E3",
+     "step": 9,
+     "first_line": 16,
+     "last_line": 22,
+     "first_text": "  Ennio: It was supposed to be a beautiful symphony... the joyful prelude had just begun, but then it suddenly stopped..."
+    }
+   ],
+   "checkpoints": [
+    1,
+    7,
+    9
+   ]
+  },
+  {
+   "pid": "performers_are_revived_members",
+   "proposition": "The Evermelody Troupe's performers are the real Lorelei Troupe members, alive again.",
+   "question": "Are the Evermelody Troupe's performers the real Lorelei Troupe members, alive again?",
+   "negated_question": "Is it false that the Evermelody Troupe's performers are the real Lorelei Troupe members, alive again?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 1,
+     "first_line": 44,
+     "last_line": 47,
+     "first_text": "Fiona: Renita, the principal performer of the Evermelody Troupe, is actually the sister Vino lost in the fire?"
+    },
+    {
+     "eid": "E2",
+     "step": 1,
+     "first_line": 49,
+     "last_line": 51,
+     "first_text": "Momo: It was really strange... The people inside acted like they couldn't hear me and Nikki talking. They just kept repeating the same things over and over."
+    },
+    {
+     "eid": "E3",
+     "step": 1,
+     "first_line": 60,
+     "last_line": 65,
+     "first_text": "Fiona: Our senior reporters worked hard and found that someone was using a dangerous forgotten Whimancy to stir up trouble!"
+    },
+    {
+     "eid": "E4",
+     "step": 7,
+     "first_line": 2,
+     "last_line": 3,
+     "first_text": "Fiona: They all look so strange... like puppets..."
+    },
+    {
+     "eid": "E5",
+     "step": 7,
+     "first_line": 7,
+     "last_line": 12,
+     "first_text": "Ennio: There's no scheme... All I want is to just carry on with the Troupe's performance."
+    },
+    {
+     "eid": "E6",
+     "step": 7,
+     "first_line": 17,
+     "last_line": 23,
+     "first_text": "Fiona: What are you talking about? All those performers on stage died in the fire twelve years ago!"
+    },
+    {
+     "eid": "E7",
+     "step": 10,
+     "first_line": 1,
+     "last_line": 3,
+     "first_text": "Vino: And your aged appearance is the price you paid to create these \"puppets\"?"
+    },
+    {
+     "eid": "E8",
+     "step": 20,
+     "first_line": 3,
+     "last_line": 7,
+     "first_text": "Vino: Nikki! Were my sister and the others really on stage singing with you just now? I'm not dreaming, right?"
+    },
+    {
+     "eid": "E9",
+     "step": 22,
+     "first_line": 11,
+     "last_line": 16,
+     "first_text": "Ennio: By the time you read this letter, the curtains of the Box Theater will already have fallen for the final time."
+    }
+   ],
+   "checkpoints": [
+    1,
+    7,
+    10,
+    20,
+    22
+   ]
+  },
+  {
+   "pid": "aging_price_of_puppets",
+   "proposition": "Mr. Ennio's aged appearance is the price he paid for creating the puppet performers.",
+   "question": "Is Mr. Ennio's aged appearance the price he paid for creating the puppet performers?",
+   "negated_question": "Is it false that Mr. Ennio's aged appearance is the price he paid for creating the puppet performers?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 1,
+     "first_line": 65,
+     "last_line": 66,
+     "first_text": "Fiona: Of course I do! I have a feeling Mr. Ennio must've used a power similar to that forgotten Whimancy. That's how the dead can appear again."
+    },
+    {
+     "eid": "E2",
+     "step": 7,
+     "first_line": 15,
+     "last_line": 15,
+     "first_text": "Nikki: Is it possible? Was Mr. Ennio once part of The Lorelei Troupe? Wait a minute... is he the young man in that photo?"
+    },
+    {
+     "eid": "E3",
+     "step": 8,
+     "first_line": 7,
+     "last_line": 10,
+     "first_text": "(Interact with the first golden memory)"
+    },
+    {
+     "eid": "E4",
+     "step": 9,
+     "first_line": 25,
+     "last_line": 30,
+     "first_text": "  Ennio: Until one day, I found a way to make things right again..."
+    },
+    {
+     "eid": "E5",
+     "step": 10,
+     "first_line": 1,
+     "last_line": 2,
+     "first_text": "Vino: And your aged appearance is the price you paid to create these \"puppets\"?"
+    },
+    {
+     "eid": "E6",
+     "step": 10,
+     "first_line": 16,
+     "last_line": 17,
+     "first_text": "Nikki: Mr. Ennio, you've even paid the price of aging just to keep performing with them. I can tell how deeply you cherish your troupe..."
+    }
+   ],
+   "checkpoints": [
+    1,
+    7,
+    9,
+    10
+   ]
+  }
+ ]
+}

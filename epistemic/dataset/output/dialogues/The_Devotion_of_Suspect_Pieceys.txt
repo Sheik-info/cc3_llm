@@ -1,0 +1,838 @@
+
+=== STEP 0: Dialogue
+0.0	(Quest description) What mysterious past does the patchy Piecey hold? How can the suspect be questioned to uncover the path to the truth?
+
+=== STEP 1: Dialogue > Go to Prosperville to check on Julie and the patchy Piecey
+1.0	(Approach Liora and the patchy Piecey)
+1.1	Liora: So that was you?!
+1.2	???: I just... *ahem*, told the guards what's happening. Threadstar's gaining momentum, but I was careless.
+1.3	Nikki: Liora, and... that patchy Piecey lady, what are you trying to say?
+1.4	???: Hello, Kingdom Guards... I'm Scarlet the Seeker, former Kingdom Guard, reporting in.
+1.5	Liora: Ms. Scarlet was a member of the Kingdom Guards. She's the one who uncovered Threadstar's plot, leading to Operation Starstrike!
+1.6	Liora: Also, she's Lia's mother...
+1.7	Nikki: What? What are you talking about?
+1.8	Scarlet the Seeker: *ahem*... let me explain. I discovered Threadstar's conspiracy, all because of Lia.
+1.9	Scarlet the Seeker: Lia, was my daughter, a lovely girl. Unfortunately... she was sick and left me too soon.
+1.10	Scarlet the Seeker: I always kept her little clothes by my bed, pretending she never left.
+1.11	Scarlet the Seeker: I missed her dearly...
+1.12	Scarlet the Seeker: Then one day, her clothes disappeared. A tiny Piecey appeared in their place. She turned to me, and called me "Mama."
+1.13	Scarlet the Seeker: I thought this Piecey was a blessing from the gods. So, I called her Lia.
+1.14	Scarlet the Seeker: I cared for her fabric, we played, and I sang Lia's favorite song—"Small flower, braids in rows... The dreaming child, with secrets glows..."
+1.15	Scarlet the Seeker: Ah...happy days. I always slept with a smile on my face.
+1.16	Scarlet the Seeker: ... until she vanished too.
+1.17	Scarlet the Seeker: Gone without a trace, like she never existed. I looked everywhere, but never found her.
+1.18	Scarlet the Seeker: So I started investigating all the cases of missing Pieceys, hoping to find a clue. That's when I noticed Threadstar.
+1.19	Scarlet the Seeker: The Kingdom Guards took it seriously, and Operation Starstrike succeeded. Threadstar was seemingly gone, but...
+1.20	Scarlet the Seeker: I still wasn't able to find my dear Lia. No matter where I looked, I never saw her again.
+1.21	Scarlet the Seeker: Later, I left the Guards and died alone, still searching for my baby girl. I was then reborn as a Piecey.
+1.22	Scarlet the Seeker: This broken pocket watch stopped exactly at the time Lia left. I wear it always.
+1.23	Scarlet the Seeker: I swore on it: whether whole or broken, whether it takes a day or a hundred years, I will find my Lia.
+1.24	Scarlet the Seeker: After a while, I began sewing pieces of the victim Pieceys onto myself, piecing together their memories to find the truth.
+1.25	Scarlet the Seeker: I've followed those memories ever since...
+1.26	Nikki: Threadstar kidnapped Lia and turned her into... That's why you were so emotional seeing Liora. You... you were sensing Lia!
+1.27	Scarlet the Seeker: Yes. Those memories confused my mind, but I will never forget Lia's presence.
+1.28	Scarlet the Seeker: Lia, my... little Lia...
+1.29	Scarlet the Seeker: I miss you so much.
+1.30	Liora: "Wind blows soft on the ridge... Sending our sorrows off the bridge..." Lia knows your voice.
+1.31	Scarlet the Seeker: I know...
+1.32	Scarlet the Seeker: I followed Benny here because I suspected that over the decades, he's been helping Threadstar pick kidnapping targets.
+1.33	Nikki: Wait, so you think Benny is a member of Threadstar, that's why you attacked him?
+1.34	Scarlet the Seeker: Attack? I did chase him, but I didn't succeed.
+1.35	Nikki: How come...
+1.36	Nikki briefly told Scarlet about the attack on Benny...
+1.37	Scarlet the Seeker: What a liar... Benny wasn't at the fermentation zone his first day at the Estate. I found him there, but that was early on the second morning.
+1.38	Nikki: Wait... that's the day after the first poisoning case! A whole entire day after Benny claimed he was attacked!
+1.39	Scarlet the Seeker: His first day hiding in the Estate, I couldn't follow him inside. The next day I followed him to the fermentation zone, trying to catch him.
+1.40	Scarlet the Seeker: I was distracted by a noise, probably one of his accomplices. He escaped, and I wasn't able to attack him.
+1.41	Nikki: The so-called attack was just a setup! I understand now... we need to catch Benny quickly!
+1.42	Liora: Don't worry, Gordon asked Jenny to keep him locked up. Both he and Coolyn have already been detained.
+1.43	Scarlet the Seeker: Unfortunately, the Piecey who attacked Julie used some forbidden power to strike from a distance. I didn't see them, so I can't be sure if it was Benny.
+1.44	Nikki: That's okay. You get some rest. I'll take it from here! I'm heading back to Ripple Estate to have a talk with them!
+1.45	(Obtain Scarlet's Testimony About Benny Being Attacked)
+
+=== STEP 2: Dialogue > Go to the temporary detention area of Ripple Estate, get ready to interrogate the two suspects
+2.0	(Talk to Scarlet, optional)
+2.1	Scarlet the Seeker: The Threadstar lot will surely try to wriggle out of this with their shameless tricks... But if you can find the fatal loose thread, their lies will instantly unravel.
+2.2	Liora: No need to worry! Nikki is the finest detective I've ever seen. She'll find their weakness.
+2.3	(Talk to Liora)
+2.4	Liora: Benny and Coolyn are held in two nearby Knock Knock Cells. It also looks like the others found these shredded fabrics on Coolyn, but she won't explain why she stole the suitcase.
+2.5	Liora: As for Benny... I have yet to see him. I heard he's insisting on his innocence and begging to leave the Abandoned District.
+2.6	Nikki: Suspecting an old friend must feel awful... Liora, if you ever need to talk, I'll be here for you!
+2.7	Liora: It's okay, Miss Nikki. After hearing about Ms. Scarlet's investigation, I had some doubts about Benny. After all, if it hadn't been for him, I wouldn't have started renting costumes from Threadstar.
+2.8	Momo: Huh? Didn't you start to suspect him when Threadstar got into trouble?
+2.9	Liora: Threadstar was popular then, and their custom stage costumes were in high demand. Benny was a perfectionist and wanted me to rent a magical costume to boost my influence, it wasn't that strange to me.
+2.10	Liora: So, just like I never told Juliette about these things, I never told Benny I was investigating Threadstar either.
+2.11	Liora: But I never expected to run into him here, right when we were tracking down Threadstar's remnants.
+2.12	Nikki: Returning to the Abandoned District after a long time, and running into so many accidents... it's hard not to be suspicious.
+2.13	Liora: Indeed. I've been afraid to face him because... I'm worried I might get a bad answer.
+2.14	Nikki: Liora... were you close to Benny in the past?
+2.15	Liora: Close? Yes... I suppose.
+2.16	Liora: As my agent, even though he was treated differently because of his facial scar, he always did his best to shield me from unwanted gatherings and fought for me to have more opportunities. I appreciated him.
+2.17	Nikki: Benny said the scar was an old injury. Did he get it back then?
+2.18	Liora: No, it was even earlier. He was born from a torn piece of clothing.
+2.19	Liora: The owner of the clothing was a struggling actor who had an accident. It happened during a very dangerous performance. Both he and the costume were left with a permanent scar, and his dreams shattered.
+2.20	Liora: When I met Benny, he never really spoke about it, but kept washing himself and tidying the house, as if trying to repair every broken piece of his life.
+2.21	Nikki: The pain from that accident, just like that scar, never faded from Benny's heart...
+2.22	Liora: Maybe because of this, he was a perfectionist and very strict with me, demanding I be a "perfect star" in everything I did.
+2.23	Liora: But he also cared for me a lot, like an older brother, ironing out every crease in my costume and making sure to tidy up my messy dressing table...
+2.24	Liora: At every performance, he stood backstage, applauded me, and gave me a bouquet of flowers... He wanted the spotlight on me even more than I did, as if the light could also heal his scars...
+2.25	Liora: Ah... sorry for rambling. The most important thing to do now is to figure out what they're hiding.
+2.26	Liora: I think we can start by questioning him. If what I know about him isn't entirely based on lies, then he's not someone who's good at keeping secrets.
+2.27	Nikki: Alright, leave it to me! Momo, let's go ask Benny some questions!
+2.28	(Obtain Scraps Carried by Coolyn)
+
+=== STEP 3: Dialogue > Interrogate Benny
+3.0	(Talk to Liora, optional)
+3.1	Liora: Nikki, Benny isn't good at hiding things. You might want to start by questioning him.
+3.2	(Talk to Benny)
+3.3	Scarface Benny: You again? Hmph, "detectives," is it my turn to be treated like a suspect now?
+3.4	[Choice] Start questioning
+3.5	  (Begin interrogation)
+3.6	[Choice] Wait a moment
+3.7	  Nikki: I need a minute to think...
+3.8	Nikki: This is just a routine inquiry in the investigation, Benny. If you are truly innocent, I recommend that you cooperate fully and answer my questions seriously.
+3.9	Nikki: Where were you when we were chasing Coolyn in the Ripple Wine Cellar? Were you her accomplice in stealing the suitcase? If you have nothing to hide, why were you in such a hurry to pack and escape?
+3.10	Scarface Benny: Heh, I had no idea you were chasing Coolyn. How would I even know where I was at the time?
+3.11	Scarface Benny: As for stealing the suitcase, wasn't that after I was knocked out? I was hit by that jittery patchy Piecey as soon as I arrived. How could I have had time to steal anything?
+3.12	Scarface Benny: If it weren't for Coolyn and Pomey finding me, I'd be dead. You wouldn't even have the chance to suspect me here. Don't waste time on me, go after that Patchy Piecey?!
+3.13	Scarface Benny: If she hadn't been chasing me around all day, I wouldn't have been in such a rush to leave! I'm sick of the endless threats, of a career that never goes smoothly. I want to go home! Is that a crime?!
+3.14	Momo: Urgh... This fluffbag's tougher than I thought. Nikki, let's hit him with the evidence! Tear those lies to shreds!
+3.15	(Discuss Benny's alibi with Momo)
+3.16	Momo: He's really cautious... We didn't tell anyone that we were tracking Coolyn, so it makes sense he wouldn't know.
+3.17	Momo: Still trying to throw dirt on Ms. Scarlet, you rotten bag!
+3.18	(Discuss any of Benny's other statements with Momo)
+3.19	Momo: Nikki, based on our earlier reasoning, Benny didn't have time to commit the crime. But now... maybe that's not true anymore.
+3.20	(Present incorrect evidence)
+3.21	Scarface Benny: Why are you showing me this? Sure, I'm not successful in my career, but I don't take on just anything that comes along. Let me out of here!
+3.22	(Present Scarlet's Testimony About Benny Being Attacked to Benny's alibi)
+3.23	Nikki: Benny, I'm afraid that what you don't know, is that we've already spoken with that "patchy Piecey" you mentioned.
+3.24	Scarface Benny: What? That's impossible! That thing can't even form a complete sentence, how could you possibly...
+3.25	Nikki: Ms. Scarlet has finally regained her senses! She's not some evil Piecey like you tried to frame her as. In fact, it's the opposite! You're the suspect and that's why she's been chasing you all along!
+3.26	Nikki: According to her testimony, your alibi doesn't hold up. In truth, all that evidence was a lie you and Coolyn came up with, wasn't it?
+3.27	(After completing the interrogation)
+3.28	Nikki: If I deduce correctly, your arrival time in the Abandoned District is accurate, Windy can confirm that much, so you couldn't have faked it.
+3.29	Nikki: But everything after that? Completely fabricated. The day you arrived, you went straight to the Ripple Estate to meet up with Coolyn and set your plan to steal the suitcase.
+3.30	Momo: Coolyn poisoned the detergent, and you stole the suitcase! She poisoned herself so she wouldn't be a suspect for the suitcase theft!
+3.31	Nikki: Exactly! After stealing it, you left the Estate and met with Coolyn in the fermentation zone, she always said she had a habit of doing her research at night.
+3.32	Nikki: But once you left the Estate grounds, Ms. Scarlet spotted you again. Thanks to Coolyn's help, you managed to escape.
+3.33	Nikki: After that, the two of you chose to stage a fake attack scene to frame Ms. Scarlet.
+3.34	Nikki: That way, everyone at the Estate would be on guard against her. She couldn't keep following you in the Estate, and you had your "unconscious all day" alibi.
+3.35	Momo: Now I get it! Even though Coolyn and Pomey found you together, the day before, the only one who claimed to have seen you unconscious there was Coolyn herself.
+3.36	Nikki: In reality, you never went to the fermentation zone that first day! Coolyn brought Pomey to "find" you on purpose, making her testimony seem credible.
+3.37	Scarface Benny: That's quite a clever conclusion. But sorry, I'm just a failed talent scout. I don't get all the twists of this case, and I'm not interested in your detective games.
+3.38	Scarface Benny: I have no idea why that lunatic Piecey suddenly started spouting all this. The only thing I know is that she kept chasing and attacking me, and caused me a lot of trouble.
+3.39	Scarface Benny: If you insist on believing that maniac and refuse to believe me, well then, I've got nothing more to say. Suit yourselves!
+3.40	Momo: What do we do, Nikki? He still won't confess... If he keeps insisting Ms. Scarlet is lying, we can't really prove otherwise.
+3.41	Nikki: I would rather believe Ms. Scarlet's testimony, but with both sides telling a different story, we can't use this as evidence to convince Benny...
+3.42	Nikki: Let's talk to Coolyn again! If we can prove she gave Benny false testimony, we can completely shatter their lies!
+
+=== STEP 4: Dialogue > Interrogate Coolyn
+4.0	(Talk to Benny, optional)
+4.1	Scarface Benny: Quit wasting your time! You'd better let me go right now. I have no interest in playing your little detective games any longer.
+4.2	(Talk to Coolyn)
+4.3	Nightshade Coolyn: So now you've sent a human and this little yellow furball? I'm not in the mood to talk.
+4.4	[Choice] Start questioning
+4.5	  (Begin interrogation)
+4.6	[Choice] Wait a moment
+4.7	  Nikki: I need a minute to think...
+4.8	Nikki: Coolyn, refusing to talk won't help. Since you had the guts to steal Madame Julie's suitcase, you should have been prepared for the truth to eventually reveal itself!
+4.9	Nikki: Since things have progressed this far, you might as well cooperate and tell us your reasoning for stealing the suitcase. You're so gentle with the birds, so why stay loyal to a cruel organization like Threadstar?
+4.10	Nightshade Coolyn: Steal a suitcase? Nonsense. You were chasing me so fiercely that I got scared and hid for my own safety, that's all. I didn't steal anything.
+4.11	Nightshade Coolyn: Little birds, Threadstar... I don't know a thing about them.
+4.12	Nightshade Coolyn: I've heard the name Julie though, some kind of Sovereign of Sexy? She delayed her trip. What does that have to do with me?
+4.13	Momo: Urgh... This fluffbag's tougher than I thought. Nikki, let's hit him with the evidence! Tear those lies to shreds!
+4.14	(Discuss Coolyn's denial with Momo)
+4.15	Momo: Caught red-handed, searched, and still spouting nonsense?
+4.16	(Discuss any other statement with Momo)
+4.17	Momo: She's so arrogant! My claws are itching!
+4.18	(Present incorrect evidence)
+4.19	Nightshade Coolyn: You just show me this random garbage and you expect me to talk? Ah! Ridiculous.
+4.20	(Present Scraps Carried by Coolyn to Coolyn's denial)
+4.21	Nikki: Those scraps were found in your possession. Still going to deny it?
+4.22	Nightshade Coolyn: Hmph, just some cloth scraps. I use them to test detergents. What, is there a rule against bringing your own scraps to Ripple Estate?
+4.23	Nikki: If they were really just scraps for testing detergent, why did you keep carrying them while running away? Even when you were cornered, you still wouldn't let them go.
+4.24	Nightshade Coolyn: I'm a professional detergent bar owner, I have my reasons.
+4.25	Nightshade Coolyn: Besides, you suddenly chased me, I didn't have time to think about what I was carrying.
+4.26	Nightshade Coolyn: If you can't prove where these scraps came from, stop wasting my time.
+4.27	Momo: Still won't come clean, huh? Nikki, we can't let him weasel his way out of this. There's gotta be a hole in his story!
+4.28	(Discuss Coolyn's detergent bar owner statement with Momo)
+4.29	Momo: Hmph! A professional detergent bar owner? More like a professional thief!
+4.30	Momo: She sure had enough time to feed the birds, though!
+4.31	(Discuss any other statement with Momo)
+4.32	Momo: Nikki, we have to prove the fabric on her matches the fabric in Madame Julie's suitcase. Is there any way we can compare the scraps?
+4.33	(Present incorrect evidence)
+4.34	Nightshade Coolyn: I hate repeating myself. Last time: prove where the scraps came from, or stop the nonsense.
+4.35	(Present Experimental Fabric Dropped Near the Suitcase to Coolyn's challenge of proof)
+4.36	Nikki: Coolyn, does this piece look familiar? We found it near Madame Julie's suitcase at Golden Fields, the one you didn't manage to take.
+4.37	Nikki: If we compare this piece with the scraps we found on you, it will prove they're the same fabric. Or do you need to see a lab report before you'll admit it?!
+4.38	Nightshade Coolyn: Tch... I actually left a piece behind.
+4.39	Nikki: Looks like you just admitted to being the suitcase thief. Now, one more question...
+4.40	Nikki: Benny was your accomplice, wasn't he? His so-called coma was just your cover. He was never attacked at all, was he?
+4.41	Nightshade Coolyn: And what does it matter if I am the suitcase thief? Give it up. I'll never tell you anything else.
+4.42	Nightshade Coolyn: As for Benny, I'd never seen him before I came here, and I'd never bother faking evidence for him.
+4.43	Nightshade Coolyn: That total neat freak? I can't even be bothered to talk to him, let alone go out of my way to help him.
+4.44	Momo: This is the first time we've faced such a stubborn one, Nikki. We have to hold our ground!
+4.45	(Discuss Coolyn's claim that she doesn't know Benny with Momo)
+4.46	Momo: She still claims she doesn't know who Benny is. Nikki, is there any way we can prove that the two of them have crossed paths before?
+4.47	(Discuss other statements with Momo)
+4.48	Momo: How can she be acting so calm? Who even is this Coolyn?
+4.49	(Present incorrect evidence)
+4.50	Nightshade Coolyn: Why bother asking? I already admitted I stole it. Just leave me alone!
+4.51	(Present Benny's Journal Page to Coolyn's claim that she doesn't know Benny)
+4.52	Nikki: Benny's notes say he often visits the Nightshade Lounge, the very one you own, Coolyn. He even pays monthly tabs.
+4.53	Nikki: A hands-on bar owner that goes as far as to personally test detergents and even carries around "test fabric scraps" just in case, and yet you claim to never have met someone who is obviously a regular customer of theirs? What a liar!
+4.54	Nightshade Coolyn: That fool... of all the things, how could he drop this page? Stupid, utterly stupid!
+4.55	(After successfully interrogating Coolyn)
+4.56	Nikki: It's over, Coolyn. No denying it now. You and Benny were a team, poisoning the Dawn's First Light detergent, just to steal that suitcase. Why?
+4.57	Nikki: What is this "Golden Vision"? Why kidnap so many Pieceys? Why target Madame Julie?
+4.58	Nikki: Don't you think enough Pieceys died already? Coolyn, it's not too late. Tell us the truth, and we can stop more Pieceys from being lost!
+4.59	Nightshade Coolyn: Fine, I do know Benny. But just like you said, it's nothing more than a bar owner and a regular.
+4.60	Nightshade Coolyn: I'd never risk faking evidence for a customer. And even if he came fairly often, I never liked that man, what a pretentious fool.
+4.61	Momo: What do we do, Nikki? This is the most stubborn Piecey I've ever seen. She's still not telling us anything!
+4.62	Nikki: If she refuses to talk, we have no way to keep investigating... Momo, we need to find a flaw in her collaboration with Benny.
+4.63	Nikki: Maybe... we can start from here...
+4.64	[Choice] Benny's journal page
+4.65	  Nikki: Could Benny's journal page reveal more clues? We need to prove that his connection with Coolyn goes beyond just a bar owner and a customer.
+4.66	  Momo: Hmm... But we only have this single page, and it's all about Benny's work. There's nothing that shows any link to Coolyn...
+4.67	  Nikki: Back then, we thought Benny's notes were on the potential talent he was scouting. Now it looks like the targets he researched were probably kidnapping victims... Come on, we can't let them get away!
+4.68	  Nikki: Think carefully! How are we going to prove that the story about being attacked and discovered was actually a planned false testimony?
+4.69	  [Choice] Benny's journal page
+4.70	  [Choice] The details from when Benny was found
+4.71	[Choice] The details from when Benny was found
+4.72	Nikki: I've got it! Coolyn, could you please describe the state you found Benny in for us? If you are both telling the truth about what happened, both of your stories should match perfectly, right?
+4.73	Nightshade Coolyn: Didn't I already explain when I brought that Piecey back? Ugh, you know I hate repeating myself.
+4.74	Nikki: I don't just want the broad story, I need the details. For example: What was the weather like that day? What scent of detergent did the fermentation zone smell like? And what condition was Benny in?
+4.75	Nikki: Come on, Coolyn. Answer these few questions, and I won't bother you anymore.
+4.76	Nightshade Coolyn: Ugh... Fine...
+4.77	Nightshade Coolyn: That early morning, actually, the very morning of the Dawn's First Light chaos, I went to check the fermentation zone and saw a button foot and a white glove coming from the Wooden Barrel House.
+4.78	Nightshade Coolyn: The weather was just normal. The air carried the scent of Aromalily, which gave me a headache. As for Benny, I thought he was just a worker resting, so I didn't pay much attention. I had no idea it was him.
+4.79	Nikki: Then the next day, you brought Pomey with you, and he was still there. Pomey checked, and that's when you realized it was Benny, knocked out from the attack?
+4.80	Nightshade Coolyn: Correct, but you already know that, don't you?
+4.81	Nightshade Coolyn: The morning after the poisoning incident, the weather was fine and the air smelled of Flight Fruit. He was lying in the exact same spot, still unconscious. Hah, just one blow to the back of the head, and he's out that long... how pathetic.
+4.82	Nightshade Coolyn: Now, is that enough? Don't bother me anymore!
+4.83	(Obtain Coolyn's Testimony About Finding Benny Unconscious)
+
+=== STEP 5: Dialogue > Interrogate Benny again
+5.0	(Talk to Coolyn, optional)
+5.1	Nightshade Coolyn: I told you... Leave me alone!
+5.2	(Talk to Benny)
+5.3	Scarface Benny: Come on! Is this ever going to end? I want to go home, you hear me? Home!
+5.4	[Choice] Start questioning
+5.5	  (Begin interrogation)
+5.6	[Choice] Wait a moment
+5.7	  Nikki: I need a minute to think...
+5.8	Nikki: Benny, we have one final question. If you can answer it honestly, then maybe you can go home sooner.
+5.9	Nikki: Please describe your experience of being attacked and knocked out, and when Coolyn and Pomey found you. What was the weather like that day? What scent of detergent did the fermentation zone smell like? What condition were you in?
+5.10	Scarface Benny: Questions, questions, why so many questions? I already told you, I arrived that very morning when the Dawn's First Light incident happened.
+5.11	Scarface Benny: It was still dark when I reached the Estate. I got lost for a while before I found the fermentation zone, and then ran into that sneaky Piecey.
+5.12	Scarface Benny: As for the weather, it was pitch dark, who knows what the weather was like! The scent? Probably something like Woolfruit. I was really tired at the time; I just wanted to ask for directions.
+5.13	Scarface Benny: Then suddenly, she attacked me and knocked me out! When I woke up, Pomey and the others had already taken me back to the Estate. That's all I know!
+5.14	Momo: Urgh... This fluffbag's tougher than I thought. Nikki, let's hit him with the evidence! Tear those lies to shreds!
+5.15	(Discuss the Woolfruit statement with Momo)
+5.16	Momo: Sounds guilty to me, Detective Nikki. What do you think?
+5.17	(Discuss other statements with Momo)
+5.18	Momo: So rude! Ugh! Calm down... I know I shouldn't go around hitting Pieceys! That would ruin our agency's reputation.
+5.19	Momo: Still badmouthing Ms. Scarlet... Ooh I just wanna scratch him!
+5.20	(Present incorrect evidence)
+5.21	Scarface Benny: Enough already! You trap me here, ask all these questions, show me all of this nonsense, what more do you want from me?!
+5.22	(Present Coolyn's Testimony About Finding Benny Unconscious to Benny's claim of Woolfruit scent)
+5.23	Nikki: Is that all true? Because that's not at all what Coolyn said! Take a closer look, her account of the first time she saw you doesn't match yours at all!
+5.24	Scarface Benny: W-What? It should match! I was just lying there unconscious and... ah!
+5.25	Nikki: You noticed too, right? She said the fermentation zone smelled of Aromalily, but you said Woolfruit. If I didn't know any better, I'd say one of you wasn't there!
+5.26	Scarface Benny: I... I just got it wrong! It was a mistake!
+5.27	Nikki: Benny, don't you think it's a bit too late, to change your story and say the scent was Aromalily. Aromalily's smell is so distinct. No one would believe your side of the story now!
+5.28	Nikki: The fermentation zone always starts releasing the scent of that day's ingredients after 3 a.m., but you and Coolyn described completely different smells. If you're not lying, then how do you explain that?
+5.29	Scarface Benny: No, I just made a mistake... I didn't, no, I never smelled anything. You pressured me into saying something, so I just blurted it out.
+5.30	Scarface Benny: Wait, I remember! I remember now! It wasn't past 3 a.m. when I arrived. I got to the Abandoned District by 2 a.m., so I wasn't lost that long.
+5.31	Scarface Benny: I wandered a bit after that of course, but not for long. Then I saw that crazy woman's pocket watch. It read... 2:30!
+5.32	Scarface Benny: Exactly. I just forgot before, but now I clearly remember. There was no scent being pumped out at that time. Don't try to trick me.
+5.33	Momo: Still won't come clean, huh? Nikki, we can't let him weasel his way out of this. There's gotta be a hole in his story!
+5.34	(Discuss the 2:30 statement with Momo)
+5.35	Momo: He's backtracking, we can't let him off the hook!
+5.36	(Discuss other statements with Momo)
+5.37	Momo: And he's still trying to frame Ms. Scarlet! Nikki, we need to figure something out! His story's gotta have holes.
+5.38	(Present incorrect evidence)
+5.39	Scarface Benny: Ha, there's no way I would be foolish enough to say what I smelled was actually Aromalily. I'm not lying, I just misremembered the facts! What you're showing me doesn't prove anything!
+5.40	(Present Quirky Gordon's Description of the Patchy Piecey to the 2:30 statement)
+5.41	Nikki: You made a huge mistake, Benny. You keep trying to frame Ms. Scarlet, but you don't know her story, or the spirit and the sheer willpower behind her pursuit.
+5.42	Nikki: That pocket watch was broken from the start. It's forever stuck at 11:18, the time Ms. Scarlet lost her daughter.
+5.43	Scarface Benny: Broken? Always broken? Lost her daughter... No, I don't understand.
+5.44	Nikki: Her daughter was murdered by Threadstar. You couldn't have seen 2:30 on that watch. So you're lying. Benny, I suggest you confess.
+5.45	(After successfully interrogating Benny)
+5.46	Nikki: It's over, Benny. Time to admit you lied.
+5.47	Momo: We already know your background. You're both Threadstar's villains, sent to the Abandoned District to carry out the Golden Vision, right?
+5.48	Nikki: This is your last chance to redeem yourself. Tell us why you stole the suitcase and why you tried to kill Madame Julie. And stop working for Threadstar!
+5.49	Momo: Come clean and we'll go easy on you! If you're honest, you'll get a lighter sentence!
+5.50	Scarface Benny: No, prison, hehehe, impossible! I have no idea what you're talking about!
+5.51	Scarface Benny: What Threadstar? What about... killing Julie? I don't know anything! As for the scent and the pocket watch, who knows? Maybe I just misread it.
+5.52	Nikki: You!
+5.53	Momo: You! You're just the type who won't cry until death's staring you right in the face!
+5.54	Scarface Benny: What evidence do you have that proves I work for Threadstar? Show me, how can you verify that I helped Coolyn steal the suitcase?
+5.55	Scarface Benny: You caught her, right? You should find the suitcase and the cloth on her! If so, then lock her up!
+5.56	Momo: You're ruthless! Your ally doesn't matter to you at all?
+5.57	Scarface Benny: Why should I care about what happens to her? I just wanna go home already. I don't wanna stay in this place for another moment!
+5.58	Scarface Benny: Go away, "detective." Without solid evidence, don't expect to hear another word from me!
+
+=== STEP 6: Dialogue > Discuss strategies with Momo
+6.0	(Talk to Coolyn, optional)
+6.1	Nikki: Coolyn, your testimony conflicts with Benny's. We've already caught both of you lying!
+6.2	Momo: Stop making excuses, tell us the truth!
+6.3	Nightshade Coolyn: Ha, such an unreliable Piecey... I told you, don't bother me.
+6.4	(Discuss with Momo)
+6.5	Momo: Nikki, looks like they're both refusing to cooperate. We should figure out our next move.
+6.6	Momo: Phew, these two are hard to deal with. They're starting to crack, but they still won't confess!
+6.7	Nikki: Don't lose hope, Momo. At least we know they're partners now! Benny's so-called attack probably aligns with my theory, it's just a story they made up.
+6.8	Nikki: Threadstar must have sent a few members to the Abandoned District to carry out the Golden Vision...
+6.9	Momo: But what exactly is the Golden Vision? And why would they want to hurt Madame Julie so badly? What should we do now, Detective Nikki? They're lips are totally zipped... not even a hint! How are we supposed to piece the story together when we have no clues at all?
+6.10	Nikki: Hold on. *ahem*, Like I've said before, no matter how perfect a crime seems, if you look closely enough, cracks will always show. Bad seeds only grow bad fruit!
+6.11	Nikki: I doubt that we are going to get any more information from Coolyn. She would rather confess to stealing the suitcase and accept being punished than tell us what really happened.
+6.12	Momo: Phew... Coolyn is a pretty tough cookie, you know that? I mean, even if I pulled out my razor-sharp claws, I don't think she would be fazed in the slightest! She's just that tough!
+6.13	Nikki: Hmm, but there might still be a chance with Benny!
+6.14	Nikki: He's desperately denying it and he insists there isn't any evidence. But if we find solid proof, we might crack him.
+6.15	Nikki: Unfortunately, the assassination attempt on Madame Julie has no witnesses and it's hard to find clues from the Esselings. That route probably won't work...
+6.16	Momo: Should we start with the missing suitcase case?
+6.17	Nikki: Yeah! If we can prove that Benny stole the suitcase during all of the detergent poisoning chaos, he won't be able to deny it.
+6.18	Nikki: And if we can prove Benny's a member of Threadstar, identifying his motive, he probably won't have much of an argument!
+6.19	Momo: Makes sense! Detective Nikki, where do you think would be the very best place to start looking for evidence? Your trusty assistant Momo is here and ready to go whenever you need me! Just point me in the right direction, and I'll get on it right away!
+6.20	Nikki: Hmm... Whether it's Threadstar or Benny, the Pieceys in the Abandoned District might not be familiar with them. We'll probably find clues asking guests from Cicia.
+6.21	Nikki: How about we start by talking to...
+6.22	[Choice] Liora!
+6.23	  Nikki: Liora! Since Benny was once Cersei's agent, she must know Benny's past better than nearly anyone else around.
+6.24	  Momo: Alright, let's get going! With Nikki on the case, we've got this!
+6.25	[Choice] Tommy!
+6.26	  Nikki: Tommy! There was a lot of evidence in his old newspapers. It's possible he knows even more about Benny's history!
+6.27	  Momo: Alright, let's get going! With Nikki on the case, we've got this!
+6.28	[Choice] Mr. Leon!
+6.29	  Nikki: Mr. Leon! He was right there when the suitcase was stolen. We only discovered Gordon's false testimony thanks to his statement. Maybe he can tell us more details about the theft.
+6.30	  Momo: Alright, let's get going! With Nikki on the case, we've got this!
+
+=== STEP 7: Dialogue > Ask Mr. Leon
+7.0	(Talk to Leon)
+7.1	Center Stage Leon: Ah, this world is even sadder than the drapes at the Backwater Theater! My passion has burned here for twenty years, yet it still can't light up your blinded eyes!
+7.2	Nikki: Are those lines from the performance you were rehearsing before?
+7.3	Center Stage Leon: Kindred spirit! Through your eyes... I finally see the reflection of true art!
+7.4	Center Stage Leon: Miss Nikki, Mr. Momo, you've finally come to enjoy this one-man show.
+7.5	Momo: We're not exactly free just this minute!
+7.6	Nikki: Mr. Leon, we have some other questions for you. Did you see Benny near the suitcase storage area before or after the poisoning that day?
+7.7	Center Stage Leon: Benny? No, I didn't see him. Why, do you think he was the one who stole the suitcase?
+7.8	Center Stage Leon: He doesn't honestly think that a few scraps of cloth will cover that broken face of his and hide his shameful past, does he?
+7.9	Nikki: You seem to know Benny's past well.
+7.10	Center Stage Leon: Why, certainly! This story begins with my glorious yet very lonesome past!
+7.11	Momo: No need to be too detailed...
+7.12	Center Stage Leon: Ah ha! How can this shabby set ever be worthy of a stage that tells the truth? Near Barrel Grove, I will perform for you a play about the "past."
+7.13	(If Nikki has talked to Liora and Tommy already)
+7.14	  Leon dashed off excitedly, ready to make his big show.
+7.15	(If Nikki hasn't talked to Liora or Tommy already)
+7.16	  Momo: Nikki... what do we do now? Should we ask the other Pieceys?
+7.17	  [Choice] Look for Miss Liora
+7.18	    Nikki: Let's ask Liora again! Benny used to be Cersei's agent, so she probably knows the most about his past.
+7.19	  [Choice] Look for Tommy
+7.20	    Nikki: Tommy has been digging into Madame Julie's past and knows a lot about that era. Maybe he knows more about Benny!
+7.21	    Momo: Great, then let's find Tommy first!
+7.22	  [Choice] Wait for Mr. Leon near Barrel Grove
+7.23	    Nikki: Since Mr. Leon invited us, he might have some important clues. Let's go wait for him near Barrel Grove.
+
+=== STEP 8: Dialogue > Ask Liora
+8.0	(Talk to Liora)
+8.1	Liora: "But I don't know which of the seeds will bloom. Who will be the sorceress to get through the storm? There's only one seed for a life..."
+8.2	Nikki: That's from As Rain Falls, As Flowers Bloom, right? It feels so different from what Madame Julie recited...
+8.3	Liora: That line only appeared in the premiere. I rewrote it later on. Benny really liked it.
+8.4	Liora: Back then, I always liked to oppose things he liked on purpose. After all, he could be pretty harsh.
+8.5	Liora: When I first arrived in Cicia, I felt like a bird finally flying far away... but Benny said little birds are light, sometimes it's not that they flew far, but that the wind blew them away.
+8.6	Momo: Wow, that was pretty mean!
+8.7	Liora: Haha, he's always been stubborn... How is the interrogation going?
+8.8	Nikki: We managed to expose Benny and Coolyn's lies and even pieced together how they teamed up! It's too bad, without concrete evidence, they just keep denying everything.
+8.9	Nikki: Liora... do you recall there being any connection between Benny and Threadstar?
+8.10	Liora: Back then, I was so focused on researching performance costumes that I distanced myself from almost everyone... After becoming a Piecey, I never saw him again.
+8.11	Liora: However, back when Mr. Leon was still human, he often rented costumes from him. I even saw the two of them discussing the details backstage before my last performance.
+8.12	Liora: And Mr. Leon has always lived in Cicia. As a victim, he must remember the news when Threadstar was taken down.
+8.13	Momo: Makes sense! Knowing him, he'd definitely jump at the chance to be interviewed and go on and on about how he was the victim!
+8.14	Nikki: Thank you, Liora... Sorry to trouble you with these questions.
+8.15	Liora: It's okay. I've asked myself over and over... If Benny is a criminal, I won't let him off. Otherwise, how could I face the strict lessons he taught me?
+8.16	Liora: When I was helping prepare for the Ripple Estate Soiree stage, I heard that Mr. Leon was planning to rehearse near Barrel Grove today. You might see him over there.
+8.17	Momo: Nikki, what should we do next?
+8.18	[Choice] Look for Tommy
+8.19	  Nikki: I wanna ask Tommy first. If it's about Threadstar, maybe he knows something.
+8.20	  Momo: Makes sense, let's go find Tommy first!
+8.21	[Choice] Look for Mr. Leon
+8.22	  Nikki: If that's the case, why don't we go directly to Mr. Leon? He was at the scene of the theft, and he might be able to remember some details that were overlooked.
+8.23	  Momo: Then let's wait for him near Barrel Grove!
+8.24	(Talk to Liora again, optional)
+8.25	Liora: Nikki, I heard Mr. Leon is planning to rehearse near the Barrel Grove today. You might find him there.
+
+=== STEP 9: Dialogue > Ask Tommy
+9.0	(Talk to Tommy)
+9.1	Snapshot Tommy: Write it all down, haha! Even if I don't make the headlines, at least give me a sidebar mention. Hey, why if it isn't Nikki herself!
+9.2	Snapshot Tommy: Oh! Thanks to you, I was able to dig up the tune that Cersei used to whistle! A melancholy girl gazing at the wheat fields, this means...
+9.3	Nikki: It means you are really talented to dig up such details! I wonder if you know Benny just as well.
+9.4	Momo: That guy only has Madame Julie and Cersei on his mind!
+9.5	Snapshot Tommy: Ha! Don't underestimate me! In just a few days, I was able to uncover nearly all the secrets held by those folks from Cicia!
+9.6	Snapshot Tommy: Everyone, except of course, for the mysterious Liora... but that's only a matter of time!
+9.7	Nikki: Please tell us!
+9.8	Snapshot Tommy: Benny? He was a great talent scout who made Cersei famous, back in the day!
+9.9	Snapshot Tommy: They were both incredibly close to each other. When Cersei won the "Golden Cicia" Best New Artist award, Benny cried so hard backstage he couldn't even keep his sunglasses on!
+9.10	Snapshot Tommy: Ever since Cersei unexpectedly died, his career dried up. Now, even the drink shop thinks he's bad luck and won't hire him!
+9.11	Momo: Yikes. That workplace environment is just brutal!
+9.12	Snapshot Tommy: After all, his temper and the scar on his face didn't win him any favors. Not to mention his time in prison...
+9.13	Nikki: Prison? What happened?
+9.14	Snapshot Tommy: I remember it had something to do with Threadstar... Let me check.
+9.15	Tommy searched for a bit, then gave Nikki an innocent look.
+9.16	Snapshot Tommy: Aha! That briefing was stolen by Mr. Leon!
+9.17	Snapshot Tommy: He shouted, "Oh! The ink upon every single one of the newspapers will forever be my stage. I can't wait to get to Barrel Grove and share my art again!" After declaring that, he left in quite a hurry.
+9.18	Snapshot Tommy: Ahhh... Who knew that even columnists have to watch out for robberies too? I'll be avoiding him from now on!
+9.19	Momo: Sounds like something Mr. Leon would do. I think we should avoid him too... Nikki, what do we do now?
+9.20	[Choice] Look for Miss Liora
+9.21	  Nikki: First, we should go find where Liora is... She's probably busy setting up Julie's Savoring Garden right now.
+9.22	  Snapshot Tommy: What? These two Pieceys have gossip I don't know about?
+9.23	  Momo: Knowing too much might just get your newspaper snatched! Nikki, we should go find Liora right away.
+9.24	[Choice] Look for Mr. Leon
+9.25	  Nikki: Mr. Leon was also at the scene when the suitcase was stolen. Although he was caught up in a hallucination at the time, maybe now he can remember the more overlooked details.
+9.26	  Momo: Ugh, if he's off performing some one man show again, then it looks like we'll be in for a real dramatic time... Ugh... Let's just go wait for him near the Barrel Grove!
+9.27	(Talk to Tommy again, optional)
+9.28	Snapshot Tommy: Leon should be near the Barrel Grove. If you want to find him, go yourselves. I don't ever want to see him again. What if he steals my newspapers again?!
+
+=== STEP 10: Dialogue > Wait near the Barrel Grove for Mr. Leon to watch his performance
+10.0	(Wait near the stage)
+10.1	(If Nikki talked to Leon)
+10.2	  Center Stage Leon: You're here. At last... eyes untainted by worldly concerns, witness, witness to this centuries-delayed crowning of art!
+10.3	(If Nikki hadn't talked to Leon)
+10.4	  Center Stage Leon: Ah, this world is even sadder than the drapes at the Backwater Theater...
+10.5	  Nikki: Mr. Leon, sorry to bother you! Did you see Benny before or after the poisoning that day?
+10.6	  Center Stage Leon: Benny? No, I didn't see him. Why, do you think he was the one who stole the suitcase?
+10.7	  Center Stage Leon: He doesn't honestly think that a few scraps of cloth will cover that broken face of his and hide his shameful past, does he?
+10.8	  Nikki: You seem to know Benny's past well.
+10.9	  Center Stage Leon: Of course! It all starts with my own glorious yet lonely past!
+10.10	Center Stage Leon: A boy more fragile than an unfinished script. When he arrived in Cicia, his dreams were even bigger than the city!
+10.11	Center Stage Leon: Even though he had already become a piece of living art, that era of foolishness trailed behind his shadow.
+10.12	Center Stage Leon: On snowy nights, his monologues put the basement's Hairband Slugs to sleep... the applause that should have followed, lost along their way!
+10.13	Center Stage Leon: Until one day, a kind gentleman gave him a gift powerful enough to shake the world, whispering, "Wear it, wear it..."
+10.14	Center Stage Leon: He knew everything has a price. Nightmares, pain... reminding him of their existence.
+10.15	Center Stage Leon: He went back to perform The Fool's Submission again and again, in hopes to awakening this ignorant era.
+10.16	Center Stage Leon: But he fell! Forever left upon the platform leading to his dreams.
+10.17	Momo: Could that man be from Threadstar? Ugh, so they used everyone's dreams and it cost your life... But, uh, what does this have to do with Benny?
+10.18	Center Stage Leon: Dear audience, don't be like those who know nothing of art, ready to tear away fate's every secret.
+10.19	Center Stage Leon: Intermission time! Shall we have a little preview of Act Two?
+10.20	Center Stage Leon: Look at you, such furious faces. Surely you've seen through the gods' twisted little trick! Such pitiful jealousy, too afraid to let the true starlight fall upon me!
+10.21	  (Read Good Night, Cicia)
+10.22	  (Many centuries-old newspaper, now inevitably yellowed and worn with age.)
+10.23	Today's Reckoning! The Crimes of Threadstar!
+10.24	...As the bells tolled, twenty-three years of Threadstar's crimes came to an end. The ringleaders... involved in trafficking and abduction... have been sentenced to death! Costume production... numerous minor accomplices involved in promotion-related offenses... sentenced to 100 years imprisonment with forced labor (see the "Filler Page" for a detailed list of accomplices).
+10.25	...Over a hundred imprisoned Pieceys were rescued from the last stronghold, some on the brink of death due to prolonged abuse... The Queen, enraged, called it the "Crime of the Century"...
+10.26	Night deepens. May the laments sewn into the performance costumes finally find peace tonight.
+10.27	Departure! Flying into the Night of Folly—
+10.28	Twenty-two years, four balloons, a solitary journey—Mr. Leon carries his "The Fool's Submission"...
+10.29	"This is not a performance, it is an awakening!" This one-man show, which he calls "Genius Martyrdom," tells a story... with pure authenticity, shaking the very earth.
+10.30	Tour begins next month. Goodnight, and may each of us find the courage to release our balloons.
+10.31	Filler Page
+10.32	(Dense list of Threadstar's implicated personnel, handwriting blurry and hard to fully read)
+10.33	Shockingly, many in the entertainment industry were also involved... including Cersei's Piecey agent... and others.
+10.34	Center Stage Leon: Sending that evil messenger, Benny, with fake generosity and kindness, politely selling costumes to me... all secretly marked with the price of downfall!
+10.35	Momo: I mean, Benny was Cersei's only agent! I never suspected that he could possibly be one of the culprits behind selling all those stage costumes. This is truly shocking… And now, it's clear... He really is connected to Threadstar!
+10.36	Nikki: Huh...This is exactly the evidence we're looking for.
+10.37	Nikki: Mr. Leon, thank you for your help... I never expected that you, too, were hurt by Threadstar, and never got to perform your solo show.
+10.38	Center Stage Leon: It's fine, it's fine. Every step on stage I make now is rehearsal... all in preparation for The Fool's Submission.
+10.39	Center Stage Leon: Just wait and see, the boy who fell on the platform will be back, carrying all the scripts rejected to expose this fake world!
+10.40	Momo: Nikki, can we finally take down Benny now? Let's expose Threadstar's whole scheme and reveal the truth behind everything they've been hiding!
+10.41	Nikki: This suggests a link between Benny and Threadstar, but we'll need solid proof that he's the one who stole the suitcase if we want to expose his secrets.
+10.42	Momo: But, no one suspected Benny when we investigated the suitcase theft case before. Where do you think we should start digging from here?
+10.43	Center Stage Leon: Ha, Miss Nikki, there were plenty of audience members obediently seated under the stage that day. Why not go ask them?
+10.44	Nikki: You mean... Oh, right! We questioned Squeaky and Belford, but we got caught up with running around. We haven't interviewed Liora yet.
+10.45	Nikki: Maybe she'll link Benny to stealing the suitcase!
+10.46	Momo: Then what are we waiting for? Come on, let's find Liora and ask her!
+10.47	(Obtain Newspaper About Benny and Mr. Leon's Past)
+
+=== STEP 11: Dialogue > Go near the scene of the missing suitcase case to look for Liora
+11.0	(Talk to Leon, optional)
+11.1	Center Stage Leon: If anyone truly understands what happened on stage, it's the audience who was immersed in the performance. Nikki, why not ask Liora? She watched the same show.
+11.2	(Approach Liora)
+11.3	Liora: I think I was here, and then...
+11.4	Nikki: Liora! Are you recalling what happened the day the suitcase was stolen?
+11.5	Liora: Ah, Miss Nikki. Yes. While you were all busy with the questioning, I just stood by, doing nothing. I felt so ashamed... I thought that if I could recall some overlooked details, maybe I could help!
+11.6	Nikki: That's fine! In fact, we were thinking the same thing. We came to hear more about that day in detail.
+11.7	Liora: Of course. As always, the first to receive the Dawn's First Light that morning were the on-duty staff, so they would be able to quickly return to their posts.
+11.8	Liora: After I applied it and was about to head back, I noticed some staff were already showing symptoms. I had a bad feeling, so I ran here, hoping to meet Gordon...
+11.9	Liora: When I arrived, I saw Squeaky pressing juice there. She's usually really energetic, but at that moment, she seemed unusually agitated.
+11.10	Momo: If you say so... It really sounds like she must have already been hallucinating back then! She was talking about flying fruits, runaway bags, and all sorts of impossible things…
+11.11	Liora: At the same time, I saw Belford approaching. He carried a bunch of detergents but was already unsteady.
+11.12	Nikki: It sounds like Belford was about to hallucinate, too...
+11.13	Liora: I wanted to help him but I quickly started to feel dizzy myself, stumbling and bumping into him.
+11.14	Liora: Lots of detergent spilled. The smell was strong.
+11.15	Nikki: Ah, this must be the fragrant fireworks Belford told us about! What then?
+11.16	Liora: Then I started hallucinating, too. I can only remember some fragments... a yellow Bullquet with two blue-purple horns, wearing a blue-purple jewel on his neck.
+11.17	Liora: Well... I thought the Bullquet might charge. While dodging it, I bumped into a sack and I think I may have cracked it...
+11.18	Momo: Do you think that Bullquet could be Belford? I remember his yellow hat having two blue-purple patterns. Hm... just a thought!
+11.19	Liora: That's a possibility... Then suddenly, I heard a loud shout ring out.
+11.20	Liora: "You'd rather have perfect wheat fields... than accept... the Beretsant I bring" ... Something like that.
+11.21	Momo: Hahaha, that has to be Mr. Leon! I think your version of this line is better than his original!
+11.22	Liora: Ah, that was him... I was startled then. I saw the Bullquet run away, felt danger was coming, and left quickly.
+11.23	Nikki: It looks to me like both you and Squeaky were scared off by Mr. Leon's shout.
+11.24	Liora: When I came to my senses, I was at a remote water spot, soaked through, and there was no one nearby.
+11.25	Nikki: So, that's what happened... We met the other witnesses Liora mentioned to us, but I can't shake the feeling that something is off...
+11.26	Nikki: There should have been one more Piecey there... the thief! They couldn't have disappeared without a trace!
+11.27	Nikki: But what exactly feels wrong?
+11.28	Liora: Don't rush things, Miss Nikki. Maybe we can simulate an interrogation. Treat me like a suspect, find any inconsistencies in my story. Maybe the truth is hiding in plain sight!
+11.29	Nikki: Great idea! We should get started!
+
+=== STEP 12: Dialogue > Conduct a mock interrogation with Liora
+12.0	(Talk to Liora)
+12.1	Liora: Ready, Miss Nikki? We'll start when you are!
+12.2	[Choice] Start questioning
+12.3	  (Begin interrogation)
+12.4	[Choice] Wait a moment
+12.5	  Nikki: I need a minute to think...
+12.6	Nikki: Liora, could you please describe again what happened nearby that day, especially the part where you saw Squeaky and Belford?
+12.7	Liora: Not a problem. When I arrived here, Squeaky seemed already caught up in hallucinations, pressing juice with wild agitation.
+12.8	Liora: Belford was on the other side, transporting detergent but already unstable. I tried to help, but felt dizzy and accidentally bumped into him, spilling the detergent.
+12.9	Liora: After that, I fully slipped into hallucinations and fought with an imaginary Banquet. Well... I think that was a mistaken vision of Belford.
+12.10	Liora: Later, I was startled by Mr. Leon's passionate performance, with Belford pacing around nervously, we both left the place.
+12.11	Momo: That "Totally Not Pomed" special blend must be really potent, the hallucinations everyone had were so different! Detective Nikki, do you see anything suspicious?
+12.12	(Discuss Liora's encounter with Belford with Momo)
+12.13	Momo: That's what Belford told us earlier... Is there anything that doesn't line up with the scene?
+12.14	(Discuss other statements with Momo)
+12.15	Momo: That info matches Squeaky's testimony... I don't see any issues.
+12.16	Momo: That seems to match Belford's testimony... I don't see any issues.
+12.17	Momo: That matches with Mr. Leon's testimony... I don't see any issues.
+12.18	(Present incorrect evidence)
+12.19	Liora: It seems consistent with my description... Miss Nikki, the real gap might lie somewhere else.
+12.20	(Present Neatly Arranged Detergents to Liora's encounter with Belford)
+12.21	Nikki: Got it! Liora testified that she bumped into Belford and accidentally spilled detergent all over the place. Since both of the hallucinating Pieceys left after that happened, there's no way they could have neatly arranged the detergents found in the corner.
+12.22	Nikki: But last time we investigated here, we saw lots of organized detergent bottles near where they bumped into each other...
+12.23	Liora: Someone stood the bottles back up, and that Piecey who did so, is very likely the culprit. Miss Nikki, please let me examine these bottles.
+12.24	Liora: This one's scent... it's Benny!
+12.25	(After successfully interrogating Liora)
+12.26	Nikki: Why do you think it's Benny?
+12.27	Liora: I'm not sure you remember, but I mentioned when Benny was my agent, he was incredibly attentive, helping me organize clothes, even tidy my dressing table...
+12.28	Liora: Scripts I carelessly left lying around would be stacked neatly, and any makeup I may have spilled on my desk would be arranged just like these detergent bottles.
+12.29	Liora: I should mention, this detergent scent is the one Benny usually uses.
+12.30	Nikki: We often see Benny washing his hands. It seems he always carries detergent with him.
+12.31	Liora: Yeah, although this fragrance he usually uses is quite common and very mild, when placed alongside these other nearly scentless detergent bottles here, you can still figure out the difference between them.
+12.32	Liora: Moreover, only this bottle has been slightly used, and the bottle's cap has an extra seal ring inside of it... that's Benny's signature.
+12.33	Liora: If Benny stole the suitcase, after doing the dirty work of lock-picking, he'd want detergent to clean his hands.
+12.34	Liora: I now suspect that the big sack I accidentally bumped into after being startled by Mr. Leon's performance while I was hallucinating was actually Benny.
+12.35	Nikki: Benny was washing his hands while he was also startled by Mr. Leon, bumped into you, and dropped this detergent?
+12.36	Liora: Exactly.
+12.37	Nikki: That's definitely possible... but so far, it's just speculation based on Benny's habits. It's hard to prove.
+12.38	Momo: Exactly. And since this detergent is so common, Benny could easily blame another Piecey for leaving it behind!
+12.39	Nikki: Hmm, I think we'll need to dig a little deeper. This interrogation simulation has been really helpful to us, Liora. If you can keep assisting us while we clear things up, we would really appreciate it.
+12.40	Liora: It would be my pleasure.
+
+=== STEP 13: Dialogue > Conduct a mock interrogation with Liora again
+13.0	(Talk to Liora)
+13.1	Liora: Ready, Miss Nikki? We'll start when you are!
+13.2	[Choice] Start questioning
+13.3	  (Begin interrogation)
+13.4	[Choice] Wait a moment
+13.5	  Nikki: I need a minute to think...
+13.6	Nikki: If this bottle of detergent with a different scent really was dropped by Benny... Oh, I see, in that case, there's still one suspicious detail.
+13.7	Nikki: When Benny was looking for the detergent that he had dropped, he tidied up the spilled bottles by force of habit. But if he had the time and energy to do that, how could he have not taken the detergent he actually dropped?
+13.8	Liora: Indeed, in his case, not having detergent is probably as bad as not wearing clothes.
+13.9	Liora: I think maybe he did take a bottle of detergent, just the wrong one. Miss Nikki, what do you think?
+13.10	Momo: Right, all these bottles look the same. Maybe he hurriedly took another bottle by mistake. Detective Nikki, what do you think he took?
+13.11	(Discuss any statement with Momo)
+13.12	Momo: It's pretty impressive to think that Benny has been using the exact same detergent for hundreds of years without ever thinking to change his habits.
+13.13	(Discuss Liora's last statement with Momo)
+13.14	Momo: Nikki, think quickly! All the spilled detergent here has to come from just one source!
+13.15	(Present incorrect evidence)
+13.16	Liora: This might not be related to what we're discussing now. What we need to figure out is what exactly Benny took.
+13.17	(Present Belford's Testimony About "Dawn's First Light" to Liora's last statement)
+13.18	Nikki: I remember Belford mentioned that the only detergent he's been transporting recently is the "Super Duper Pomed" detergent! It doesn't smell like anything and matches the characteristics of these detergents.
+13.19	Liora: I see, since the bottles all look alike and the scent difference is minimal, it doesn't surprise me that he grabbed the wrong detergent in a hurry.
+13.20	Nikki: Huh...even if Benny did grab the "Super Duper Pomed" detergent by mistake, he probably realized it a long time ago.
+13.21	Nikki: If he's already thrown away that bottle, we can't investigate further.
+13.22	Liora: Maybe we can find supporting evidence from other testimonies...
+13.23	Liora: Have other witnesses seen anyone with a distinctive appearance in their hallucinations? Like how I saw a sack with a big tear?
+13.24	Momo: Could it be that Benny appeared in everyone's hallucinations?
+13.25	(Discuss any statement with Momo)
+13.26	Momo: Let me think about it... I've been trying really hard!
+13.27	(Discuss Liora's last statement with Momo)
+13.28	Momo: Besides Liora, there's Belford, Squeaky, and Mr. Leon. Nikki, did any of them report seeing anything?
+13.29	(Present incorrect evidence)
+13.30	Liora: There doesn't seem to be any description related to Benny specifically... although, and I hate to say it, the scar on his face is a very distinct feature.
+13.31	(Present Squeaky's Testimony About "Dawn's First Light" to Liora's last statement)
+13.32	Nikki: Ah, Squeaky said she saw a big sack split open after being scared by another noisy sack! Maybe what she actually saw was Benny, who got a big shock from Mr. Leon.
+13.33	Liora: That's definitely possible. Looks like I'm not the only one who saw a hallucination resembling Benny.
+13.34	(After successfully interrogating Liora)
+13.35	Nikki: So the truth has been right in front of us all along, we just didn't see it!
+13.36	Momo: Great! Now we have both the detergent he dropped and the descriptions mentioned in everyone's testimony. Nikki, can we go interrogate Benny now?
+13.37	Nikki: Um... I'm still a bit worried... Will these ambiguous pieces of evidence really make him confess?
+13.38	Liora: I also feel something's missing. From what I understand of Benny, the more stressful the situation, the more eloquent he gets.
+13.39	Momo: We've seen that behavior before. Even with a mountain of evidence, he just keeps arguing! Oh hey, could this be a trait of a showbiz manager?
+13.40	Liora: Ha, you could say that. In the ruthless entertainment world, it was a skill he really took pride in.
+13.41	Liora: Given his personality, when faced with this evidence, he'll probably claim he was poisoned and ran to the scene but he'll firmly deny touching the suitcase.
+13.42	Nikki: Yeah, I can picture that.. Looks like we need solid proof to show he did actually come into contact with Madame Julie's suitcase.
+13.43	Nikki: Liora, please help me one more time. Just one last interrogation simulation!
+
+=== STEP 14: Dialogue > Conduct the final mock interrogation with Liora
+14.0	(Talk to Liora)
+14.1	Liora: Ready, Miss Nikki? We'll start when you are!
+14.2	[Choice] Start questioning
+14.3	  (Begin interrogation)
+14.4	[Choice] Wait a moment
+14.5	  Nikki: I need a minute to think...
+14.6	Nikki: I think the key is right here. How can we prove that Benny made contact with Madame Julie's suitcase?
+14.7	Liora: To prove that, we need to find marks on the suitcase that only he could have left...
+14.8	Liora: Dirt or wear and tear, these might be the crucial clues to cracking the case.
+14.9	Liora: Benny definitely washed his hands with the "Super Duper Pomed" detergent he grabbed by mistake, but this detergent doesn't have any distinctive scent...
+14.10	Liora: Besides the scent, what kind of flaw could "Super Duper Pomed" possibly cause?
+14.11	Liora: Turns out this detergent can create so many effects... maybe that's the key to spotting the flaw.
+14.12	Momo: Keep it up, Detective Nikki! We're just one step away from the truth, I can feel it!
+14.13	(Discuss any statement with Momo)
+14.14	Momo: Ugh, if he had used "Super Scented Pomed," we would've caught him just like Tommy!
+14.15	(Discuss Liora's suitcase marks statement with Momo)
+14.16	Momo: Right, Nikki, did you see anything that might be suspicious on the suitcase?
+14.17	(Discuss Liora's suitcase marks statement after evidence was presented to it with Momo)
+14.18	Momo: At first, we thought the thief was just being too rough!
+14.19	(Discuss the "Super Duper Pomed" flaw with Momo)
+14.20	Momo: I remember the effect of "Super Duper Pomed" is very special...
+14.21	Momo: It really is a magical detergent.
+14.22	(Present incorrect evidence)
+14.23	Liora: Unfortunately, this doesn't prove Benny touched Madame Julie's suitcase.
+14.24	(Present Opened Julie's Suitcase to Liora's suitcase marks statement)
+14.25	Nikki: Madame Julie's suitcase is covered in dirt and scuff marks!
+14.26	Liora: If Madame Julie saw it, she'd be upset for sure. But she carefully picked the fabric for this suitcase, it shouldn't be this fragile.
+14.27	(Present The "Super Duper Pomed" Formula to the "Super Duper Pomed" flaw statement)
+14.28	Nikki: Alan once told us that "Super Duper Pomed" can amplify the effects of other types of detergent, so powerful that the Estate won't even sell it to any outsiders.
+14.29	Liora: That's especially true when it is combined with "One Breath Bliss" and "One Wash Fresh" detergents...
+14.30	(After presenting both pieces of evidence)
+14.31	Nikki: So that's it! Madame Julie's suitcase has always been maintained with "One Wash Fresh," and that detergent has deeply soaked into the fabric.
+14.32	Liora: That's why Gordon could make a special tracking reagent to help us find the suitcase.
+14.33	Nikki: But when "One Wash Fresh" is mixed with "Super Duper Pomed," it becomes a detergent with cleaning power that's too strong! The marks on the suitcase aren't from wear, but damage caused by washing!
+14.34	Liora: Ah! During the theft, the suitcase was covered in dirt, and Benny washed it with the detergent he had on hand. But the two detergents combined, damaging the fabric!
+14.35	Nikki: Exactly! It's probably because he realized the fabric was getting damaged that Benny didn't dare keep cleaning. Otherwise, with his obsession for cleanliness, he wouldn't have tolerated so much dirt still on the suitcase.
+14.36	Nikki: Liora, could you help think this through? With this evidence, is there any way he could still deny it?
+14.37	Liora: Considering "Super Duper Pomed" is not officially sold outside the Estate, this evidence is quite conclusive.
+14.38	Liora: If he were desperate enough to fight back... maybe he would try to claim the marks were there before the theft?
+14.39	Liora: The suitcase did travel with Madame Julie to Cicia and was used in faking her death, so it's possible it was damaged earlier. Other than that, I can't think of any loopholes.
+14.40	Momo: This is the final showdown. Benny, confess now.
+14.41	(Discuss any statement with Momo)
+14.42	Momo: Heh, he's got nowhere left to run!
+14.43	(Discuss Benny's potential excuse with Momo)
+14.44	Momo: We can't let him get away with that excuse! Nikki, think fast! How can we prove the suitcase didn't have those marks before?
+14.45	(Present incorrect evidence)
+14.46	Liora: That might not be enough to refute his excuse. We need more decisive evidence.
+14.47	(Present A Photo of Julie's Suitcase to Benny's potential excuse)
+14.48	Nikki: This is it! This is the photo Pomey took when the Choo-Choo Train delivered Madame Julie's suitcase. Look, the suitcase looks perfect here!
+14.49	Liora: Those obvious wear marks must have appeared after this photo was taken. Miss Nikki, no, Detective Nikki, you did it.
+14.50	(After successfully interrogating Liora)
+14.51	Nikki: So, this is what really happened that day...
+14.52	Nikki: While everyone was hallucinating, Benny snuck onto the scene. No one knew that a new guest had arrived at that time... except for Coolyn.
+14.53	Nikki: After stealing the suitcase, Benny washed his hands out of habit, using the detergent he'd brought. Then, Mr. Leon shouted his lines, startling all the Pieceys.
+14.54	Nikki: Liora knocked over Benny's detergent bottle. When he went to pick it up, he couldn't help but organize the scattered bottles.
+14.55	Nikki: But he took the wrong detergent, the"Super Duper Pomed," the one that Belford was responsible for transporting.
+14.56	Nikki: Benny left with the wrong detergent and the suitcase. The Estate was chaotic during those few days, so no one saw the detergent bottles lined up in the corner.
+14.57	Nikki: Later, because the suitcase was so dirty, he tried cleaning it but didn't expect the reaction between "Super Duper Pomed" and "One Wash Fresh" already soaked into the fabric would wear the material down.
+14.58	Nikki: Bad seeds only grow bad fruit... eventually, he left behind a flaw.
+14.59	Liora: Why did he choose this path... He cares deeply about his wounds, yet he joined Threadstar, tearing apart his own kind.
+14.60	Nikki: Liora... we still don't know how deeply Benny's involved. Let's talk to him first before we make a call!
+14.61	Momo: Yeah, although he definitely helped steal the suitcase, we haven't found any another clear sign of wrongdoing.
+14.62	Momo: The ledger isn't his, and the Golden Vision notes aren't with him either. He already served a century in prison and got hit by his own accomplice... Before we jump to conclusions and decide whether he's truly a bad Piecey or not, we need to gather all the facts, piece everything together, and see the full story for ourselves!
+14.63	Liora: Prison? Well, I guess I didn't know everything about him...
+14.64	Momo: Uh, actually...
+14.65	Liora: It's fine, Mr. Momo. Thanks for helping uncover the truth. If Benny really is a key member of Threadstar and tried to harm Madame Julie, I'll personally bring him to justice.
+14.66	Liora: Even if he's got his reasons, or if he introduced Threadstar to me, even without meaning to, I want to hear it from him directly.
+14.67	Nikki: Right!
+14.68	Nikki: Before we find Benny... let's take this suitcase to Alan's for an inspection. With a professional detergent expert's report proving that two detergents made these marks, our interrogation will be stronger.
+14.69	Momo: Alright, let's go. *ahem* With Nikki and Momo on the case, and Liora helping out too, there's no way we can fail! We're definitely going to catch him!
+
+=== STEP 15: Dialogue > Confirm marks on the suitcase with Alan
+15.0	(Talk to Liora, optional)
+15.1	Liora: Don't worry about me, Nikki. Whatever the truth turns out to be... I want to hear it from Benny's own mouth.
+15.2	(Talk to Alan)
+15.3	Shower Cap Alan: Oh, by the Silvergale, isn't this Madame Julie's suitcase? You found it! But why is it so dirty? And damaged?!
+15.4	Shower Cap Alan: The Sovereign of Sexy should always be elegant, charming, and flawless from their head to their toes... Ah, I can't stand seeing this!
+15.5	Nikki: Actually, we wanted to ask you about the damage on the suitcase. We're wondering... could it have been caused by detergent?
+15.6	Shower Cap Alan: Well, you have certainly come to ask the right person. As a detergent tester myself, I am the most familiar with how to identify different types of detergents... and I am also someone who simply cannot handle when the beauty of this world falls victim to destruction!
+15.7	Alan took out some reagents and carefully tested the detergent residues on the suitcase...
+15.8	Nikki: So, Alan, can you tell what they are?
+15.9	Shower Cap Alan: Unbelievable... Which staff member was so careless to make such a basic mistake?
+15.10	Shower Cap Alan: Both detergents, "One Wash Fresh" and "Super Duper Pomed," were detected on the suitcase. Their combination created the special "Super Clean Pomed" formula, which is too strong and damaged the fabric!
+15.11	Nikki: Just like we guessed!
+15.12	Nikki: Do Pieceys that come in contact with the special "Super Clean Pomed" formula leave marks on their own fabric?
+15.13	Shower Cap Alan: Definitely! That is why this special formula was only sold internally. The Ripple Estate doesn't even keep a single bottle of it in stock...
+15.14	Shower Cap Alan: Who made this mistake? Ha! Bring them here, and I'll test them thoroughly. I'm sure I can detect the residue of the special formula.
+15.15	Nikki: That's great! Sorry, Alan, we're a bit pressed for time right now, but we'll fill you in on what happened later. With your help, we'll finally breathe easy!
+15.16	Nikki: Momo, let's find Benny. He can't deny anything this time!
+15.17	(Obtain Alan's Inspection Report on the Suitcase Damage)
+
+=== STEP 16: Dialogue > Interrogate Benny again
+16.0	(Talk to Alan, optional)
+16.1	Shower Cap Alan: I promise you, once a Piecey comes into contact with the ultra-powerful "Super Clean Pomed" special blend, it's bound to leave traces.
+16.2	Shower Cap Alan: If any Piecey refuses to admit it, just bring them to me. I'll detect the residue for sure!
+16.3	(Talk to Benny)
+16.4	Scarface Benny: Here we go again... When will this end?!
+16.5	[Choice] Start questioning
+16.6	  (Begin interrogation)
+16.7	[Choice] Wait a moment
+16.8	  Nikki: I need a minute to think...
+16.9	Nikki: Benny, we've brought solid evidence this time. There's nowhere left to run. Tell us everything about Threadstar's plot.
+16.10	Scarface Benny: No way, you're just trying to trick me. You really think I'd believe you?
+16.11	Scarface Benny: How many times do I have to repeat myself? I've got nothing to do with Threadstar!
+16.12	Momo: Urgh... This fluffbag's tougher than I thought. Nikki, let's hit him with the evidence! Tear those lies to shreds!
+16.13	(Discuss any statement with Momo)
+16.14	Momo: Heh, it's the end of the line, you little rag!
+16.15	(Discuss Benny's denial of being involved with Threadstar with Momo)
+16.16	Momo: Hahaha, we wouldn't bother coming back if we had no solid proof. Nikki, finish him off!
+16.17	(Present incorrect evidence)
+16.18	Scarface Benny: Hah... I thought you'd find something, but this? This should impress me?
+16.19	(Present Newspaper About Benny and Mr. Leon's Past to Benny's denial of being involved with Threadstar)
+16.20	Nikki: "A minor offender involved in coercive sales and forced rentals... sentenced to 100 years in prison with compulsory labor."
+16.21	Scarface Benny: How... how did you find this? Don't bring that up, no...
+16.22	Nikki: You served Threadstar centuries ago, and we should believe ... you're not involved with them now?
+16.23	Nikki: Benny, if you keep this up, you'll only end up back in prison, and for even longer next time! Why won't you confess?
+16.24	Scarface Benny: N-no... An old newspaper can't prove a thing! It happened so long ago, how is that evidence?
+16.25	Scarface Benny: I never stole the suitcase, or tried murdering Julie. Coolyn... she's the one who did it!
+16.26	Scarface Benny: Centuries ago, I had no idea that Threadstar's costumes were even made like that. I have nothing to do with them!
+16.27	Momo: Still won't come clean, huh? Nikki, we can't let him weasel his way out of this. There's gotta be a hole in his story!
+16.28	(Discuss any statement with Momo)
+16.29	Momo: Hahaha... He's about to crack. Come on!
+16.30	(Discuss Benny's denial with Momo)
+16.31	Momo: So desperate that you're spouting obvious lies? Detective Nikki, finish him off!
+16.32	(Present incorrect evidence)
+16.33	Scarface Benny: Hah! No proof? Then let me go! You sure you want to imprison me for a hundred years?
+16.34	(Present Alan's Inspection Report on the Suitcase Damage to Benny's denial)
+16.35	Nikki: Do you see it now, Benny? Madame Julie's suitcase has traces from the mixture of "Super Duper Pomed" and "One Wash Fresh," the latter being the detergent used to clean the suitcase regularly.
+16.36	Scarface Benny: Hah, So what?
+16.37	Nikki: Where did that "Super Duper Pomed" come from? The only explanation is if someone left their own detergent behind and took the transport shipment. And I think the culprit... is you!
+16.38	Scarface Benny: N-no!
+16.39	(After successfully interrogiating Benny)
+16.40	Nikki: Actually, we've got another crucial piece of evidence. If a professional investigator examines you, they'll tell whether you're truly as "clean" as you claim.
+16.41	Nikki: Maybe you ended up just as "over-clean" as the suitcase, after coming into contact with the same mix of "Super Duper Pomed" and "One Wash Fresh."
+16.42	Scarface Benny: Enough, enough! Stop talking about things I already know!
+16.43	Scarface Benny: I know I damaged the suitcase. I know I hurt the Pieceys. I know I'm an accomplice. But... I've already tried to break away, why can you just not let me go?!
+16.44	Liora: You've gone to prison for a century and still don't get it? A bad seed always bears bad fruit, some mistakes should never have been made.
+16.45	Scarface Benny: You don't know anything! What if that "bad seed" was just me being born?
+16.46	Scarface Benny: What if... his dream was to be a perfect star, but an accident ruined his face? What if I was born from the nightmare wrapped in that damaged costume from such a disaster?
+16.47	Liora: That seed wasn't bad!
+16.48	Liora: Even with that scar, you're still an excellent talent scout, helping a country girl step onto the stage... and your insistence on prop safety spared her from the same fate.
+16.49	Scarface Benny: How... how did you know...
+16.50	Scarface Benny: Cersei?
+16.51	Liora: Yes.
+16.52	Scarface Benny: I've always wanted to ask her something. If I had not insisted on the original schedule that day, would she never have fallen?
+16.53	Liora: She was doomed to die. She was investigating Threadstar's costumes and was targeted.
+16.54	Scarface Benny: How come...
+16.55	Scarface Benny: No, I should have known. I rented those costumes... I just didn't dare to think about it! I always...
+16.56	Scarface Benny: After I got out, I was a ragged scrap with a hundred-year sentence, shunned by everyone. Only Threadstar gave me a chance to keep creating perfect stars.
+16.57	Scarface Benny: So I told myself it was okay, that I was just a fringe Piecey on the sidelines.
+16.58	Scarface Benny: I... I stole the suitcase, but I didn't want to think about what was inside it. I kidnapped the Pieceys, but I didn't want to see what happened to them afterward.
+16.59	Nikki: A crime is still a crime! No matter how you tried to dodge it before, this time you still bared your claws at Madame Julie and tried to kill her!
+16.60	Scarface Benny: I didn't... I'm not qualified to do such an important mission! Coolyn assigned my tasks, she didn't even tell me Julie was still alive.
+16.61	Nikki: "Julie was still alive..." Liora, do you remember that when we were investigating in the Ripple Wine Cellar, Coolyn said that too!
+16.62	Liora: She did. She seemed unaware that Julie faked her death.
+16.63	Nikki: The attack on Madame Julie... could the real mastermind still be hiding in the Abandoned District? We need to ask Coolyn again!
+16.64	Scarface Benny: She won't cooperate.
+16.65	Scarface Benny: She joined Threadstar to find her missing twin brother. That's the only thing she truly cares about.
+16.66	Nikki: Missing... what else do you know about Coolyn?
+16.67	Scarface Benny: She'd rather talk to birds than to other Pieceys, maybe because she once had a Celebcrow named "Cici." She has always been closer to those birds than Pieceys.
+16.68	Nikki: Cici?! Could it be...
+16.69	Momo: This scarf! Tommy said Mr. Simon and his sister once raised a Celebcrow called Cici together!
+16.70	Liora: But Simon is already...
+16.71	Nikki: Liora, would you be able to visit Tommy and borrow Mr. Simon's relics? I think we have a lot to discuss with Coolyn now.
+16.72	Liora: Okay, I'll be right back.
+16.73	Scarface Benny: You'd better help her see things clearly... she doesn't need to live the way I did.
+16.74	Liora: There's just one more thing, Benny.
+16.75	Liora: The regret from back then shaped who I am today. A patched-up me, someone with courage and patience, no longer afraid to face the truth.
+16.76	Liora: All the wounds, regrets, mistakes... everything is fixable. I hope you can forgive your own scars.
+16.77	Scarface Benny: Ha...
+
+=== STEP 17: Dialogue > Finally, question Coolyn
+17.0	Momo: If only Liora had told Benny this sooner! Benny's done so many bad things, no one's going to forgive him!
+17.1	Nikki: Maybe what Liora meant was that having regrets and flaws doesn't mean that life has to end... It's never too late to start mending, you know?
+17.2	Nikki: Still, the worst of it is Threadstar! This time, we have to put an end to their crimes for good!
+17.3	(Talk to Benny, optional)
+17.4	Scarface Benny: Forgive me? Hah... Too late for that... Far too late...
+17.5	(Approach Coolyn)
+17.6	Nightshade Coolyn: This again... Ask away! You're wasting your time!
+17.7	Nikki: That's where you're wrong. We've discovered something we would like to show you.
+17.8	Nikki: Tommy informed us this scarf belonged to a late senior columnist...
+17.9	Nikki: He was on his way home, planning to give this scarf with its subtle bird embroidery to his sister, because...
+17.10	Nikki: They once raised a Celebcrow named Cici!
+17.11	Nightshade Coolyn: Where is he?! What do you mean by "late senior columnist?"
+17.12	Nikki: I'm sorry, Coolyn. What Tommy encountered was a Piecey that had been born from that person's clothing.
+17.13	Nikki: His name is... Simon. We were able to locate his whereabouts within your ledger.
+17.14	Nightshade Coolyn: I didn't mean to... I didn't know... I didn't know!
+17.15	Nikki: I think this letter was meant for you...
+17.16	  (Read Dear Sister,
+17.17	  I have finally returned to the Heartcraft Kingdom. Along the way, I've lost count of how many drafts I've written, imagining the joy, anxiety, and wistfulness of this moment... Yet, you see, now that I've truly arrived at a place where I could send a letter straight to your hands, I still have to write it all over again.
+17.18	I can no longer meet you as the person you know... After all, when a columnist chooses a tricky subject, danger will inevitably come chasing.
+17.19	Fortunately, I somehow became a Piecey, born from clothes. At that moment, I had to start believing the rumors of Prosperville, that Pieceys are born from wishes. If that is true, then the wish that brought me into being must have been the desire to ""return home."" Though it took me a long time to recover my memory and remember where my home truly is... in the end, I remembered that the day I left was the day before our birthday.
+17.20	How many birthdays have we missed? I don't know how to fully express my apology, but I hope that from now on, this long life of a Piecey can give you enough companionship and care.
+17.21	I am very afraid (some marks crossed out)
+17.22	Are you well? Are you still living there? Will you still wait for me, like a bird carrying stories from far away? I've picked out a belated birthday gift, but I wonder... would it still suit the current you?
+17.23	Nikki: It's possible... He may have taken on a new Piecey name to conceal his true identity, hoping to meet you again someday... But, I'm sure that hearing that new name, it must have felt very unfamiliar to you.
+17.24	Nightshade Coolyn: I've been waiting for him to come home... I took my medicine, I took good care of Cici... I promised... Even sick, I'd live longer than Cici... longer than him...
+17.25	Nightshade Coolyn: I wrote the newspaper letter to every address listed in our book. Later, I went knocking door to door... none of them knew. He'd gone too far away...
+17.26	Nightshade Coolyn: I then became a Piecey, and my brother? There must be another Piecey, born from his closet...
+17.27	Nightshade Coolyn: I waited and waited. For such a long time. I kept all of his clothes safe. But... why... Brother, why did you leave me all alone...
+17.28	Nikki: His strongest wish was to go home and see his sister. He only had the clothing he wore outside... The road home was too long.
+17.29	Nikki: Why did you think joining Threadstar would help you find your brother?
+17.30	Nightshade Coolyn: The Final Costume, the forbidden outfit, can capture every gaze and control every mind.
+17.31	Nightshade Coolyn: So many people walk the streets of Cicia and beyond, there are so many cities that are just like it. I won't be able to find my brother in all of that...
+17.32	Nightshade Coolyn: Unless the outfit's finished. Whoever wears it only needs to stand on the stage and ask one question for me, that's all.
+17.33	Nikki: The forbidden outfit... So that's Threadstar's ultimate goal? That's absolutely crazy!
+17.34	Nikki: You knew full well that it was an evil power... Beyond all that, you were fully aware that the Pieceys you ordered to be kidnapped had loved ones who would be devastated, their hearts broken because of your actions.
+17.35	Nikki: You know that pain better than anyone.
+17.36	Momo: To hurt others for your own desires... that's incredibly selfish!
+17.37	Nightshade Coolyn: Ah... ah!
+17.38	Nikki: Enough of this, Coolyn. Don't you ever commit these evil acts again.
+17.39	Nightshade Coolyn: I... I'm sorry...
+17.40	[Choice] Ask about Threadstar's plan
+17.41	  Nikki: I'm hoping you'll help us to expose Threadstar's plan.
+17.42	  Nightshade Coolyn: The forbidden outfit is almost complete. Julie is a natural star, and the Golden Vision is aimed at using her as the final material.
+17.43	  Nightshade Coolyn: But I don't know who attempted to assassinate her, whether she actually died, or what the fabric I took was about... All I know is, I was simply following orders to complete the mission.
+17.44	[Choice] Ask about her accomplices
+17.45	  Nikki: I want you to be honest and tell us who your accomplice is.
+17.46	  Nightshade Coolyn: If it's not Benny, then I'm really not sure... I can't seem to figure out if Julie is really dead, or what the fabric I took was even about.
+17.47	  Nightshade Coolyn: The orders have always come from someone behind the scenes, Threadstar's founder. The forbidden outfit is almost complete. Julie is a natural star, and the Golden Vision is aimed at using her as the final material.
+17.48	Nikki: So, you're telling us there's a hidden boss giving you orders?
+17.49	Nikki: We've been tracking the culprit all along, yet they somehow saw through Madame Julie's fake death and responded right away... They couldn't have reacted so fast without being at the scene!
+17.50	Nikki: This matches the plan between Madame Julie and Liora! Right here, in the Abandoned District, lies the true mastermind behind all of Theadstar's evil plans. The problem is, we still can't figure out who they are.
+17.51	Momo: No matter how many accomplices they have, we'll catch them all!
+17.52	Nikki: Right! Madame Julie got hurt, so she's probably still resting now. When it's daytime, we should talk to Madame Julie.
+
+=== STEP 18: Dialogue > During the day (04:00–22:00), discuss strategies with Julie and Liora
+18.0	(Talk to Coolyn, optional)
+18.1	Nightshade Coolyn: I've told you everything I know... Now, let me be alone for a while.
+18.2	(Approach Julie and Liora)
+18.3	Golden Tango Julie: Ooh! This is so exciting! What's next?
+18.4	Nikki: Madame Julie, Liora! What are you talking about?
+18.5	Golden Tango Julie: Just bragging about how smart and brave my little Nikki is, and how she took down Threadstar and smashed their schemes!
+18.6	Liora: Yeah, without Nikki's help, I don't think our risky plan would have ever worked.
+18.7	Nikki: I... I am just a first-time detective. I couldn't have come this far without everyone's help!
+18.8	Nikki: However, the matter isn't fully resolved yet... The mastermind behind all this isn't Benny, or Coolyn. It's someone hiding deep in the shadows...
+18.9	Nikki: Until we've caught them, Threadstar could still hurt Madame Julie or any one of us!
+18.10	Golden Tango Julie: Dear, you're as kind and just as little Cersei. I really like you!
+18.11	Golden Tango Julie: But it can't always be you running around for me. Now it's my turn to pitch in, haha!
+18.12	Liora: Do you have an idea, Julie?
+18.13	Golden Tango Julie: My little Cersei, do you remember our masterpiece "As Rain Falls, As Flowers Bloom"?
+18.14	Nikki: I've seen reports about it. It was a play starring Cersei and Juliette!
+18.15	Golden Tango Julie: That's right! Ahem... "Rain won't hold back my steps. Let the storm rage even harder! I'm setting out to find clear skies."
+18.16	Liora: That's what the elder sister said to her younger sister when she left Rain City behind.
+18.17	Golden Tango Julie: Yes, and then it goes...
+18.18	Liora: "But sister, they say beyond the city lies only deeper darkness. How will you pass through the clouds? How will you withstand the lightning?"
+18.19	Golden Tango Julie: "We are the sorceresses, and we ride our brooms. Look! The storm clouds lit by lightning, I'll pierce through them, pierce through the storm."
+18.20	Golden Tango Julie: "You long for clear skies, only proven with your eyes!"
+18.21	Nikki: Only...proven with your eyes!
+18.22	The next day, inside Ripple Estate.
+18.23	Golden Tango Julie: That's right! Julie won't go down easy!
+18.24	Sugar-Rag Pomey: *sob*... Madame Julie...
+18.25	Rippling Reverie Jenny: It's really great to have you back...
+18.26	Golden Tango Julie: Oh! that's all thanks to my little Nikki. If she hadn't caught the remaining Threadstar remnants, I wouldn't be standing here today.
+18.27	Nikki: Everyone can relax now! The last of Threadstar's remnants, Benny and Coolyn, have already been captured! Ripple Estate is safe once more!
+18.28	Clown Shoes Sheldon: How dare they try to take Julie down... I should have defeated her, just me!
+18.29	Shower Cap Alan: Ugh, the two of them have no shame!
+18.30	Golden Tango Julie: "The raindrops creating ripples are the rhythm of my dance. Only through celebration, may we drive the darkness away."
+18.31	Golden Tango Julie: Friends, let's celebrate together! The Ripple Estate Soiree is about to begin!
+18.32	Pieceys: Yay!
+18.33	Liora: When the mastermind thinks we've lowered our guard and tries to strike Julie again...
+18.34	Nikki: We'll get them right away and end this forever!
+18.35	(Talk to Julie, optional)
+18.36	Golden Tango Julie: My dear, are you ready for the Ripple Estate Soiree? Oh-ho-ho, I can't wait to see how that mysterious guest plans to dance with me!
+18.37	(Talk to Liora, optional)
+18.38	Liora: The stage is set, and every show must come to an end... This time, I won't let them escape again.
+18.39	(Talk to Pomey, Chali, and Jenny, optional)
+18.40	Sugar-Rag Pomey: *sob* Madame Julie's alright. Thank goodness! I-I... *sob*
+18.41	Shirtmmelier Chali: I can't believe Mr. Benny and Miss Coolyn were remnants of Threadstar... It's lucky you were here, Miss Nikki. Otherwise, who knows how long we'd have been blinded by their lies?
+18.42	Rippling Reverie Jenny: Either way, it's great that Madame Julie is back. Tomorrow night's Ripple Estate Soiree will be a celebration of her return!
+18.43	(Talk to Sheldon and Lil' Chaos), optional)
+18.44	Clown Shoes Sheldon: Hmph! Such overconfident fools, thinking they could defeat Julie... Not a chance!
+18.45	Colorblock Lil' Chaos: Sheldon, do we still need to queue up to challenge Madame Julie?

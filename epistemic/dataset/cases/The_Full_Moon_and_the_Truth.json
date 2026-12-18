@@ -1,0 +1,64 @@
+{
+ "quest": "The Full Moon and the Truth",
+ "propositions": [
+  {
+   "pid": "note_brought_by_ghost",
+   "proposition": "The note was brought to the Fearless Adventurers by a ghost.",
+   "question": "Was the note brought to the Fearless Adventurers by a ghost?",
+   "negated_question": "Is it false that the note was brought to the Fearless Adventurers by a ghost?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 0,
+     "first_line": 4,
+     "last_line": 6,
+     "first_text": "Korto: This note... It must have been a ghost! A ghost is using this note to lure us there."
+    }
+   ],
+   "checkpoints": [
+    0
+   ]
+  },
+  {
+   "pid": "full_moon_is_real",
+   "proposition": "The full moon currently visible in the sky is the real moon.",
+   "question": "Is the full moon currently visible in the sky the real moon?",
+   "negated_question": "Is it false that the full moon currently visible in the sky is the real moon?",
+   "evidence": [
+    {
+     "eid": "E1",
+     "step": 0,
+     "first_line": 0,
+     "last_line": 0,
+     "first_text": "(Quest description) The Fearless Adventurers preparing to explore Queen Philomia's Palace Ruins have found a strange note. The riddle on the note seems to point to a \"Full Moon\"..."
+    },
+    {
+     "eid": "E2",
+     "step": 1,
+     "first_line": 42,
+     "last_line": 48,
+     "first_text": "Korto: Ah, Miss Nikki is right. The information on the note only makes sense if Nia is the one telling the truth."
+    },
+    {
+     "eid": "E3",
+     "step": 1,
+     "first_line": 49,
+     "last_line": 51,
+     "first_text": "Ville: Hold on! Look, there's another faint line of text on the back of the note. We missed it earlier."
+    },
+    {
+     "eid": "E4",
+     "step": 2,
+     "first_line": 9,
+     "last_line": 16,
+     "first_text": "Korto: Purple flowers at this time of year? Wait, I think I've got it!"
+    }
+   ],
+   "checkpoints": [
+    0,
+    1,
+    2
+   ]
+  }
+ ]
+}
