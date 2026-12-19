@@ -6,3 +6,6 @@ __pycache__/
 
 # raw wiki dump, rebuilt with python -m nikki_kb.collect
 data/raw/
+
+# annotation pages hold wiki text, rebuilt with epistemic/annotation/build_page.py
+epistemic/dataset/output/annotation*.html

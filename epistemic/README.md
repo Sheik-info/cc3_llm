@@ -45,8 +45,60 @@ All commands run from the repository root and read only `data/documents.jsonl`.
 
 Every automatic decision is listed in `output/build_log.txt`.
 
-## Annotation (to do)
+## Annotation
 
-Annotators read the excerpts of each case and open the full dialogue (`output/dialogues/`) only when in
-doubt. If a relevant passage is missing from the excerpts, they give its address in `missing_passage`.
-Negated twins are not annotated.
+Annotating all 276 cases by hand was not possible, so humans label a chosen part of them and the rest
+gets the label of 3 LLM agents. The method follows the literature on LLM-assisted annotation: LLM labels
+must be validated against human labels on the task itself ([Pangakis et al. 2023](https://arxiv.org/abs/2306.00176)),
+disagreement between repeated LLM runs flags the hard cases (same paper), and humans must not see the LLM
+labels while annotating, because a wrong LLM label lowers their accuracy
+([Wang et al., CHI 2024](https://megagon.ai/human-llm-collab-annote-thru-llm-labels/)).
+
+| Step | Command / file | What it does |
+|---|---|---|
+| 1 | 3 agents (2 Opus, 1 Sonnet) | Each labels all 276 cases independently with the codebook |
+| 2 | `python epistemic/annotation/select_cases.py <agents_dir> <strata.json>` | Chooses the cases for humans -> `annotation/assignments.json` (case ids only) |
+| 3 | `python epistemic/annotation/build_page.py [A\|B\|cross]` | Builds the offline annotation page of one annotator -> `dataset/output/annotation_<name>.html` |
+| 4 | `dataset/output/annotations_*.csv` | Human answers exported from the page |
+| 5 | `annotation/adjudications.csv` | Status agreed by the two annotators, after discussion, where they disagreed |
+| 6 | `python epistemic/annotation/make_labels.py <agents_dir> <strata.json>` | Builds the reference labels -> `dataset/output/labels.csv`, and prints the agreement figures |
+
+**Choice of the cases (step 2).** All 49 hard cases (the agents disagree, or one flags a badly posed case)
+plus 100 cases where the 3 agents agree, drawn at random by status with at least 15 per status, so that rare
+statuses are checked too. 30 of them are for both annotators (agreement between humans), the rest is split
+by proposition. The seed is fixed. `assignments.json` holds no agent label, so annotators cannot be influenced.
+
+**The page (step 3).** One case per screen: the excerpts seen so far, the five statuses, the full dialogue
+limited to steps 0..checkpoint, and an optional comment. Answers are saved in the browser; "Export answers"
+writes `annotations_<name>_<page>.csv` (case_id, annotator, status, answer, comment), which "Import" can
+reload. Without an argument the page holds all 276 cases.
+
+Rules for annotators: judge only from steps 0..checkpoint, no discussion with the other annotator before
+both are done, no AI help, and when hesitating pick the less committed status. Negated twins are not
+annotated. Agent labels are never shown to annotators.
+
+**Reference labels (step 6).** `labels.csv` has one row per case and a `source` column:
+- `human`: labelled by at least one human, after adjudication (**gold**);
+- `agents`: not labelled by a human, the status given by at least 2 of the 3 agents (**silver**).
+
+Every model is scored twice: on all rows, and on the `human` rows only. The `human` rows are the
+independent measure: the agent labels contain errors, and they come from anthropic model's, so they may favour
+models that reason like it.
+
+
+### Results so far
+
+| Measure | Value |
+|---|---|
+| Cases labelled by humans | 63 of 149 chosen (time ran out), from 12 of the 25 quests |
+| Agreement between the 2 humans (before discussion) | 20/28, Cohen's kappa 0.63 (bootstrap 95% CI 0.39-0.82) |
+| Human vs agents, cases where the 3 agents agree | 35/40 = 87.5% (95% CI +/- 10 points) |
+| Human vs agent majority, hard cases | 10/23 |
+
+### Limitations
+
+- Few human labels
+- The human rows are not a random sample: they come from the first 12 quests (alphabetical order of the
+  page) and over-represent hard cases (23/63 against 49/276 in the dataset), so scores on them are lower
+  than on the whole dataset.
+- About 13% of the agents unanimous labels are wrong (mostly on TENTATIVE), so the silver rows are noisy.

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Epistemic status annotation</title>
+<style>
+  :root { --bg:#f6f5f2; --card:#fff; --ink:#1f2328; --muted:#6a6f76; --line:#dcd9d2; --accent:#3b5bdb; --warn:#b54708; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  header { position:sticky; top:0; z-index:2; background:var(--card); border-bottom:1px solid var(--line); padding:10px 20px; display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:16px; margin:0 8px 0 0; }
+  .progress { color:var(--muted); font-variant-numeric:tabular-nums; }
+  .bar { width:160px; height:6px; background:var(--line); border-radius:3px; overflow:hidden; }
+  .bar > div { height:100%; background:var(--accent); }
+  .spacer { flex:1; }
+  button, select, input, textarea { font:inherit; }
+  button { border:1px solid var(--line); background:var(--card); border-radius:6px; padding:5px 11px; cursor:pointer; }
+  button:hover { border-color:var(--ink); }
+  button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  main { display:grid; grid-template-columns: 290px 1fr; gap:0; min-height:calc(100vh - 54px); }
+  nav { border-right:1px solid var(--line); overflow-y:auto; max-height:calc(100vh - 54px); position:sticky; top:54px; background:var(--card); }
+  nav .q { font-weight:600; font-size:13px; padding:10px 12px 4px; color:var(--muted); }
+  nav a { display:flex; gap:8px; padding:3px 12px 3px 18px; font-size:13px; color:var(--ink); text-decoration:none; cursor:pointer; }
+  nav a:hover { background:var(--bg); }
+  nav a.cur { background:#e7ecff; }
+  nav a .dot { width:8px; height:8px; border-radius:50%; margin-top:6px; flex:none; border:1px solid var(--muted); }
+  nav a.done .dot { background:var(--accent); border-color:var(--accent); }
+  section { padding:20px 28px 60px; max-width:980px; }
+  .meta { color:var(--muted); font-size:13px; }
+  .prop { font-size:20px; font-weight:600; margin:6px 0 2px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:14px 16px; margin:14px 0; }
+  .card h3 { margin:0 0 8px; font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+  .ex { border-left:3px solid var(--line); padding:4px 0 4px 12px; margin:10px 0; white-space:pre-wrap; }
+  .ex .tag { font-weight:600; font-size:12px; color:var(--muted); display:block; }
+  .ex.new { border-left-color:var(--accent); }
+  .statuses { display:flex; gap:8px; flex-wrap:wrap; }
+  .statuses button { padding:8px 14px; }
+  .statuses button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .def { font-size:13px; color:var(--muted); margin-top:8px; min-height:2.5em; }
+  .row { display:flex; gap:14px; flex-wrap:wrap; margin-top:12px; align-items:flex-start; }
+  .row label { font-size:13px; color:var(--muted); display:block; margin-bottom:3px; }
+  input[type=text], textarea { border:1px solid var(--line); border-radius:6px; padding:6px 8px; width:100%; }
+  textarea { min-height:52px; }
+  .dialogue { max-height:460px; overflow-y:auto; font-size:13px; white-space:pre-wrap; background:var(--bg); padding:8px 10px; border-radius:6px; }
+  .dialogue .st { font-weight:600; margin-top:10px; }
+  .dialogue .ln { display:flex; gap:10px; }
+  .dialogue .ln span:first-child { color:var(--muted); min-width:44px; font-variant-numeric:tabular-nums; }
+  .nav2 { display:flex; gap:10px; margin-top:18px; }
+  .hint { color:var(--warn); font-size:13px; }
+  dialog { max-width:760px; border:1px solid var(--line); border-radius:10px; padding:20px 24px; }
+  dialog dt { font-weight:600; margin-top:8px; }
+  kbd { border:1px solid var(--line); border-bottom-width:2px; border-radius:4px; padding:0 4px; font-size:12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Epistemic status annotation</h1>
+  <span>Annotator: <input id="who" type="text" style="width:140px" placeholder="your name"></span>
+  <div class="bar"><div id="bar"></div></div>
+  <span class="progress" id="prog"></span>
+  <span class="spacer"></span>
+  <button id="btnGuide">Guide</button>
+  <button id="btnImport">Import</button>
+  <button class="primary" id="btnExport">Export answers</button>
+  <input id="file" type="file" accept=".csv" hidden>
+</header>
+<main>
+  <nav id="list"></nav>
+  <section id="view"></section>
+</main>
+
+<dialog id="guide">
+  <h2>How to annotate</h2>
+  <p>Each case is a <b>proposition</b> asked at a <b>checkpoint</b>: the player has finished steps 0 to k of the quest.
+  Say what the player can know about the proposition <b>at that moment</b>, using only what they have seen.
+  Read <code>epistemic/CODEBOOK.md</code> once before starting: it is the shared rule.</p>
+  <dl id="defs"></dl>
+  <p><b>Rules.</b> Judge only from steps 0 to the checkpoint, even if you know the rest of the game.
+  Do not discuss cases with the other annotator before both are done. Do not ask an AI.
+  When hesitating between two statuses, pick the less committed one.
+  Open the full dialogue only when in doubt. The comment is optional: use it only to report a relevant passage missing
+  from the excerpts (e.g. "missing 6.15") or a badly posed case.</p>
+  <p><b>Saving.</b> Answers are saved automatically in this browser. Click <b>Export answers</b> regularly and send the file to the group;
+  <b>Import</b> reloads an exported file (e.g. on another computer).</p>
+  <p>Shortcuts: <kbd>1</kbd>–<kbd>5</kbd> status, <kbd>←</kbd> <kbd>→</kbd> previous / next case.</p>
+  <button class="primary" onclick="this.closest('dialog').close()">Start</button>
+</dialog>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D = JSON.parse(document.getElementById('data').textContent);
+const STATUSES = ["UNKNOWN", "TENTATIVE", "DISPUTED", "CONFIRMED", "REFUTED"];
+const ANSWER = { CONFIRMED: "yes", REFUTED: "no" };
+const KEY = "epistemic-annotation-" + D.version;
+const cases = D.cases, ev = D.evidence;
+let store = JSON.parse(localStorage.getItem(KEY) || '{"who":"","answers":{}}');
+let cur = Math.max(0, cases.findIndex(c => !store.answers[c.id]));
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
+const save = () => localStorage.setItem(KEY, JSON.stringify(store));
+const short = id => id.split(".").pop();
+
+$("who").value = store.who;
+$("who").oninput = e => { store.who = e.target.value; save(); };
+$("defs").innerHTML = STATUSES.map(s => `<dt>${s}</dt><dd>${esc(D.status_definitions[s])}</dd>`).join("");
+
+function renderList() {
+  let html = "", q = null;
+  cases.forEach((c, i) => {
+    if (c.quest !== q) { q = c.quest; html += `<div class="q">${esc(q)}</div>`; }
+    const done = store.answers[c.id] && store.answers[c.id].status;
+    html += `<a data-i="${i}" class="${done ? "done" : ""} ${i === cur ? "cur" : ""}"><span class="dot"></span>${esc(c.pid)} · step ${c.checkpoint}</a>`;
+  });
+  $("list").innerHTML = html;
+  $("list").querySelectorAll("a").forEach(a => a.onclick = () => go(+a.dataset.i));
+  const n = cases.filter(c => store.answers[c.id] && store.answers[c.id].status).length;
+  $("prog").textContent = `${n} / ${cases.length}`;
+  $("bar").style.width = (100 * n / cases.length) + "%";
+}
+
+function render() {
+  const c = cases[cur];
+  const a = store.answers[c.id] || (store.answers[c.id] = { status: "", comment: "" });
+  const prev = cases[cur - 1];
+  const seenBefore = prev && prev.proposition_id === c.proposition_id ? new Set(prev.evidence_ids) : new Set();
+  const excerpts = c.evidence_ids.map(id => `<div class="ex ${seenBefore.has(id) ? "" : "new"}"><span class="tag">${short(id)} · step ${ev[id].step}${seenBefore.has(id) ? "" : " · new"}</span>${esc(ev[id].text)}</div>`).join("")
+    || `<p class="meta">No excerpt yet at this checkpoint.</p>`;
+  const steps = D.dialogues[c.quest].slice(0, c.checkpoint + 1);
+  const dialogue = steps.map((s, i) => `<div class="st">Step ${i}: ${esc(s.heading)}</div>` +
+    s.lines.map((l, j) => `<div class="ln"><span>${i}.${j}</span><span>${esc(l)}</span></div>`).join("")).join("");
+  $("view").innerHTML = `
+    <div class="meta">${esc(c.quest)} · case ${cur + 1} of ${cases.length} · <code>${esc(c.id)}</code></div>
+    <div class="prop">${esc(c.proposition)}</div>
+    <div class="meta">The player has finished steps 0 to ${c.checkpoint} (current objective: ${esc(c.checkpoint_heading.replace(/^Dialogue > /, ""))}).</div>
+    <div class="card"><h3>Excerpts seen so far (${c.evidence_ids.length})</h3>${excerpts}</div>
+    <div class="card"><h3>Status</h3>
+      <div class="statuses">${STATUSES.map((s, i) => `<button data-s="${s}" class="${a.status === s ? "on" : ""}">${i + 1} · ${s}</button>`).join("")}</div>
+      <div class="def" id="def">${a.status ? esc(D.status_definitions[a.status]) : ""}</div>
+      <div class="row"><div style="flex:1"><label>Comment (optional: missing passage such as "missing 6.15", or a badly posed case)</label><textarea id="comment">${esc(a.comment)}</textarea></div></div>
+    </div>
+    <details class="card"><summary>Full dialogue, steps 0 to ${c.checkpoint} only (open when in doubt)</summary><div class="dialogue">${dialogue}</div></details>
+    <div class="nav2"><button id="prev">← Previous</button><button class="primary" id="next">Next →</button>
+      <span class="hint" id="hint"></span></div>`;
+  $("view").querySelectorAll(".statuses button").forEach(b => b.onclick = () => setStatus(b.dataset.s));
+  $("comment").oninput = e => { a.comment = e.target.value; save(); };
+  $("prev").onclick = () => go(cur - 1);
+  $("next").onclick = () => go(cur + 1);
+  window.scrollTo(0, 0);
+  renderList();
+  const sel = $("list").querySelector("a.cur"); if (sel) sel.scrollIntoView({ block: "nearest" });
+}
+
+function setStatus(s) {
+  store.answers[cases[cur].id].status = s; save();
+  $("view").querySelectorAll(".statuses button").forEach(b => b.classList.toggle("on", b.dataset.s === s));
+  $("def").textContent = D.status_definitions[s];
+  renderList();
+}
+
+function go(i) {
+  if (i < 0 || i >= cases.length) return;
+  cur = i; render();
+}
+
+document.addEventListener("keydown", e => {
+  if (["INPUT", "TEXTAREA"].includes(e.target.tagName) || $("guide").open) return;
+  if (e.key >= "1" && e.key <= "5") setStatus(STATUSES[+e.key - 1]);
+  if (e.key === "ArrowRight") go(cur + 1);
+  if (e.key === "ArrowLeft") go(cur - 1);
+});
+
+// Export / import: one row per case
+const COLS = ["case_id", "annotator", "status", "answer", "comment"];
+const csvCell = v => /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+$("btnExport").onclick = () => {
+  if (!store.who.trim()) { alert("Please type your name first."); $("who").focus(); return; }
+  const rows = [COLS.join(",")].concat(cases.map(c => {
+    const a = store.answers[c.id] || { status: "", comment: "" };
+    return [c.id, store.who, a.status, ANSWER[a.status] || (a.status ? "unknown" : ""), a.comment || ""].map(v => csvCell(String(v))).join(",");
+  }));
+  const blob = new Blob(["\ufeff" + rows.join("\n") + "\n"], { type: "text/csv" });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob);
+  link.download = `annotations_${store.who.trim().replace(/\W+/g, "_")}_${D.version.replace(/\W+/g, "_")}.csv`;  // one file per annotator and page
+  link.click();
+};
+
+function parseCsv(text) {
+  const rows = []; let row = [], cell = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (q) { if (ch === '"' && text[i + 1] === '"') { cell += '"'; i++; } else if (ch === '"') q = false; else cell += ch; }
+    else if (ch === '"') q = true;
+    else if (ch === ",") { row.push(cell); cell = ""; }
+    else if (ch === "\n") { row.push(cell); rows.push(row); row = []; cell = ""; }
+    else if (ch !== "\r") cell += ch;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  return rows;
+}
+$("btnImport").onclick = () => $("file").click();
+$("file").onchange = async e => {
+  const f = e.target.files[0]; if (!f) return;
+  const rows = parseCsv((await f.text()).replace(/^\ufeff/, ""));
+  const h = rows.shift(); const idx = k => h.indexOf(k);
+  let n = 0;
+  for (const r of rows) {
+    const id = r[idx("case_id")];
+    if (!cases.some(c => c.id === id)) continue;
+    store.answers[id] = { status: r[idx("status")] || "", comment: r[idx("comment")] || "" };
+    if (r[idx("annotator")]) store.who = r[idx("annotator")];
+    n++;
+  }
+  save(); $("who").value = store.who; render();
+  alert(`${n} answers imported.`);
+  e.target.value = "";
+};
+
+$("btnGuide").onclick = () => $("guide").showModal();
+if (!Object.values(store.answers).some(a => a.status)) $("guide").showModal();
+render();
+</script>
+</body>
+</html>
