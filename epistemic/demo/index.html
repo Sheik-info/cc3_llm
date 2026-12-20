@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Spoiler-free Lore Assistant</title>
+<style>
+  :root { --bg:#f6f4fb; --card:#fff; --ink:#27233a; --muted:#6e6888; --accent:#8b5cf6; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.5 system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:24px 32px 8px; }
+  h1 { margin:0; font-size:26px; } header p { margin:4px 0 0; color:var(--muted); }
+  main { display:grid; grid-template-columns:360px 1fr; gap:24px; padding:16px 32px 32px; }
+  .card { background:var(--card); border-radius:14px; padding:20px; box-shadow:0 2px 10px #0000000d; }
+  label { display:block; font-weight:600; margin:14px 0 6px; } label:first-child { margin-top:0; }
+  select, textarea { width:100%; padding:10px; border:1px solid #ddd8ea; border-radius:8px; font:inherit; }
+  textarea { height:84px; resize:vertical; }
+  input[type=range] { width:100%; accent-color:var(--accent); }
+  .stepinfo { color:var(--muted); font-size:14px; }
+  button { margin-top:16px; width:100%; padding:12px; border:0; border-radius:8px; background:var(--accent);
+           color:#fff; font:600 16px system-ui; cursor:pointer; } button:disabled { opacity:.5; cursor:wait; }
+  .badge { display:inline-block; padding:8px 18px; border-radius:999px; color:#fff; font:700 20px system-ui;
+           letter-spacing:.04em; }
+  .UNKNOWN { background:#8a8799; } .TENTATIVE { background:#e59a1c; } .DISPUTED { background:#d0508a; }
+  .CONFIRMED { background:#2e9d5b; } .REFUTED { background:#c8382f; }
+  .meaning { color:var(--muted); margin:8px 0 0; } .sentence { font-size:18px; margin:16px 0; }
+  .votes { font-size:13px; color:var(--muted); }
+  .passage { border-left:4px solid #ddd8ea; padding:6px 12px; margin:10px 0; white-space:pre-wrap; font-size:14px; }
+  .passage b { color:var(--accent); }
+  .shield { font-size:13px; color:#2e9d5b; margin-top:8px; }
+  .empty { color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Spoiler-free Lore Assistant — Infinity Nikki</h1>
+  <p>Ask about the story. The answer only uses what you have already seen, and tells you how sure the story is.</p>
+</header>
+<main>
+  <section class="card">
+    <label for="quest">Quest</label>
+    <select id="quest"></select>
+    <label for="step">Step reached</label>
+    <input id="step" type="range" min="0" value="0">
+    <div class="stepinfo" id="stepinfo"></div>
+    <label for="question">Your question or claim</label>
+    <textarea id="question" placeholder="e.g. Is there a ghost in the forest near the camp?"></textarea>
+    <button id="ask">Ask</button>
+    <div class="shield">🔒 Passages after the step reached are never searched.</div>
+  </section>
+  <section class="card" id="result"><p class="empty">The answer will appear here.</p></section>
+</main>
+<script>
+const MEANING = {
+  UNKNOWN: "Nothing seen so far bears on this.",
+  TENTATIVE: "Hinted or suggested, but not established.",
+  DISPUTED: "Characters firmly disagree, and nothing settles it yet.",
+  CONFIRMED: "The story has established it.",
+  REFUTED: "The story has shown it is false."
+};
+let quests = [];
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+
+function showStep() {
+  const q = quests[$("quest").selectedIndex], s = q.steps[$("step").value];
+  $("stepinfo").textContent = `Step ${s.step} of ${q.steps.length - 1}: ${s.heading}`;
+}
+function pickQuest() {
+  const q = quests[$("quest").selectedIndex];
+  $("step").max = q.steps.length - 1; $("step").value = 0; showStep();
+}
+fetch("/api/quests").then(r => r.json()).then(qs => {
+  quests = qs;
+  $("quest").innerHTML = qs.map(q => `<option>${esc(q.name)}</option>`).join("");
+  pickQuest();
+});
+$("quest").onchange = pickQuest;
+$("step").oninput = showStep;
+$("ask").onclick = async () => {
+  const q = quests[$("quest").selectedIndex], question = $("question").value.trim();
+  if (!question) return;
+  $("ask").disabled = true; $("result").innerHTML = '<p class="empty">Searching the passages you have seen…</p>';
+  const r = await fetch("/api/ask", {method: "POST", body: JSON.stringify(
+    {quest: q.id, step: q.steps[$("step").value].step, question})}).then(r => r.json());
+  $("ask").disabled = false;
+  if (r.error) { $("result").innerHTML = `<p class="empty">Error: ${esc(r.error)}</p>`; return; }
+  $("result").innerHTML = `
+    <span class="badge ${r.status}">${r.status}</span>
+    <p class="meaning">${MEANING[r.status]}</p>
+    <p class="sentence">“${esc(r.answer)}”</p>
+    <p class="votes">Direct reading: ${r.direct} · Statement analysis: ${r.decompose} · Kept: the less committed</p>
+    <h3>Passages used (all before your step)</h3>
+    ${r.passages.map(p => `<div class="passage"><b>[${p.n}] step ${p.step}</b>\n${esc(p.text)}</div>`).join("")
+      || '<p class="empty">No passage found.</p>'}`;
+};
+</script>
+</body>
+</html>

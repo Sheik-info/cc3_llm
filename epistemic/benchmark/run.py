@@ -25,6 +25,7 @@ DATASET = ROOT / "epistemic" / "dataset" / "output" / "dataset.json"
 RUNS = ROOT / "epistemic" / "benchmark" / "runs"
 STATUSES = ["UNKNOWN", "TENTATIVE", "DISPUTED", "CONFIRMED", "REFUTED"]
 PROMPT_VERSION = "1"
+RAG_N = 6   # chunks given to the model, fixed before measuring retrieval
 
 
 def excerpts_text(case, evidence):
@@ -97,6 +98,9 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--model", required=True)
     p.add_argument("--method", choices=["direct", "reordered", "paraphrase", "decompose"], required=True)
+    p.add_argument("--context", choices=["oracle", "rag"], default="oracle")
+    p.add_argument("--quests", choices=["all", "dev", "test"], default="all", help="only the dev or test quests (split.json)")
+    p.add_argument("--rag-n", type=int, default=RAG_N, help="chunks given to the model with --context rag")
     p.add_argument("--base-url", default="http://127.0.0.1:1234/v1")
     p.add_argument("--limit", type=int, default=0, help="only the first N cases (for a quick test)")
     p.add_argument("--timeout", type=int, default=300)
@@ -104,9 +108,18 @@ def main():
 
     d = json.loads(DATASET.read_text(encoding="utf-8"))
     evidence = {e["id"]: e for e in d["evidence"]}
-    cases = d["cases"][:a.limit] if a.limit else d["cases"]
+    cases = d["cases"]
+    if a.quests != "all":
+        keep = set(json.loads((Path(__file__).parent / "split.json").read_text(encoding="utf-8"))[a.quests])
+        cases = [c for c in cases if c["quest"] in keep]
+    cases = cases[:a.limit] if a.limit else cases
+    if a.context == "rag":
+        sys.path.insert(0, str(ROOT / "epistemic" / "rag"))
+        from retrieval import Retriever
+        retriever = Retriever()
     RUNS.mkdir(parents=True, exist_ok=True)
-    out = RUNS / f"{a.model.replace('/', '_')}__{a.method}.jsonl"
+    suffix = "" if a.context == "oracle" else "_rag" if a.rag_n == RAG_N else f"_rag{a.rag_n}"
+    out = RUNS / f"{a.model.replace('/', '_')}__{a.method}{suffix}.jsonl"
     done = {json.loads(l)["case_id"] for l in out.read_text(encoding="utf-8").splitlines()} if out.exists() else set()
     build = {"direct": direct_messages, "paraphrase": paraphrase_messages,
              "reordered": reordered_messages, "decompose": decompose_messages}[a.method]
@@ -115,10 +128,17 @@ def main():
         for n, case in enumerate(cases, 1):
             if case["id"] in done:
                 continue
-            rec = {"case_id": case["id"], "model": a.model, "method": a.method, "prompt_version": PROMPT_VERSION}
+            rec = {"case_id": case["id"], "model": a.model, "method": a.method, "prompt_version": PROMPT_VERSION, "context": a.context}
             start = time.time()
             try:
-                result = chat(a.base_url, a.model, *build(case, evidence, d), a.timeout)
+                if a.context == "rag":   # the retrieved chunks take the place of the hand-picked evidence
+                    chunks = retriever.search(case["proposition"], case["proposition_id"].split(".")[0], case["checkpoint"], a.rag_n)
+                    rec["retrieved"] = [ch["id"] for ch in chunks]
+                    case = {**case, "accessible_evidence_ids": rec["retrieved"]}
+                    passages = {ch["id"]: ch for ch in chunks}
+                else:
+                    passages = evidence
+                result = chat(a.base_url, a.model, *build(case, passages, d), a.timeout)
                 rec["output"] = result
                 if a.method != "decompose":
                     rec["status"] = result["status"] if result.get("status") in STATUSES else None

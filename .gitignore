@@ -9,3 +9,7 @@ data/raw/
 
 # annotation pages hold wiki text, rebuilt with epistemic/annotation/build_page.py
 epistemic/dataset/output/annotation*.html
+
+# RAG index holds wiki text, rebuilt with python epistemic/rag/retrieval.py
+epistemic/rag/index/
+

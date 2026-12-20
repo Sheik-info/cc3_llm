@@ -1,10 +1,17 @@
 """Score every run of epistemic/benchmark/runs/ against epistemic/dataset/output/labels.csv.
 
-Confidence intervals: bootstrap over propositions
-
+About 57% of the labels are TENTATIVE, so accuracy rewards caution (always answering TENTATIVE scores 0.57).
+Metrics, in order of importance:
+1. macro-F1 (main metric): the mean of the F1 of each status, so every status counts the same.
+2. Serious errors, the ones that mislead a player:
+   - pol (wrong polarity): CONFIRMED for REFUTED or the reverse, among cases whose label is settled;
+   - prem (premature commitment): CONFIRMED or REFUTED among cases whose label is still uncertain.
+3. Diagnostics: recall of each status, upd (accuracy on checkpoints where the label changes), neg (negation
+   consistency: the negated twin gets the opposite status, H4), accuracy (only to compare with the baseline).
 """
 import argparse
 import csv
+import glob
 import json
 import random
 from collections import defaultdict
@@ -42,6 +49,8 @@ def metrics(ids, pred, gold, neg_pred, update_ids):
     return {
         "n": n,
         "accuracy": sum(p == g for p, g in pairs) / n,
+        "recall": {s: (sum(p == s for p, g in pairs if g == s) / sum(g == s for _, g in pairs)) if any(g == s for _, g in pairs) else None
+                   for s in STATUSES},
         "macro_f1": macro_f1(pairs),
         "premature": sum(p in SETTLED for p, _ in uncertain) / max(1, len(uncertain)),
         "over_cautious": sum(p is not None and p not in SETTLED for p, _ in settled) / max(1, len(settled)),
@@ -90,8 +99,25 @@ def main():
         quest_of = {c["id"]: c["quest"] for c in cases}
         for part in ("dev", "test"):
             sets[part] = sorted(i for i in gold if quest_of[i] in split[part])
-    rng = random.Random(0)
+
+    # Practical ceiling: the two human annotators on the cases they both labelled
+    ann = defaultdict(dict)
+    for f in glob.glob(str(LABELS.parent / "annotations_*.csv")):
+        for r in csv.DictReader(open(f, encoding="utf-8-sig")):
+            if r.get("status"):
+                ann[r["annotator"]][r["case_id"]] = r["status"]
     results = {}
+    if len(ann) == 2:
+        first, second = sorted(ann)
+        both = [i for i in ann[first] if i in ann[second]]
+        pairs = [(ann[second][i], ann[first][i]) for i in both]
+        results["human_agreement"] = {"n": len(both), "accuracy": sum(p == g for p, g in pairs) / len(pairs),
+                                      "macro_f1": macro_f1(pairs)}
+        print(f"human agreement ({len(both)} common cases): macro-F1 {macro_f1(pairs):.2f}, "
+              f"accuracy {results['human_agreement']['accuracy']:.2f}")
+
+    rng = random.Random(0)
+    fmt = lambda v: "  -  " if v is None else f"{v:5.2f}"
     for set_name, ids in sets.items():
         by_prop = defaultdict(list)
         for i in ids:
@@ -99,29 +125,37 @@ def main():
         props = sorted(by_prop)
         samples = [[i for p in (rng.choice(props) for _ in props) for i in by_prop[p]] for _ in range(BOOT)]
         covering = {name: r for name, r in runs.items() if all(i in r[0] for i in ids)}   # runs made on the whole set
-        acc = {name: [sum(pred.get(i) == gold[i] for i in s) / len(s) for s in samples] for name, (pred, _) in covering.items()}
+        boot = {name: {"macro_f1": [macro_f1([(pred.get(i), gold[i]) for i in s]) for s in samples],
+                       "accuracy": [sum(pred.get(i) == gold[i] for i in s) / len(s) for s in samples]}
+                for name, (pred, _) in covering.items()}
+        ci = lambda v: (sorted(v)[int(0.025 * BOOT)], sorted(v)[int(0.975 * BOOT)])
         print(f"\n=== {set_name} ({len(ids)} core cases, {len(props)} propositions)")
-        print(f"{'run':45} {'acc':>5} {'95% CI':>13} {'F1':>5} {'prem':>5} {'caut':>5} {'pol':>5} {'D/T':>5} {'upd':>5} {'neg':>5} {'inv':>5}")
+        print(f"{'run':38} {'macro-F1':>8} {'95% CI':>13} | {'pol':>5} {'prem':>5} | "
+              + " ".join(f"{s[:3]:>5}" for s in STATUSES) + f" {'upd':>5} {'neg':>5} {'acc':>5} {'inv':>5}")
         for name, (pred, neg) in covering.items():
             m = metrics(ids, pred, gold, neg, update_ids)
-            lo, hi = sorted(acc[name])[int(0.025 * BOOT)], sorted(acc[name])[int(0.975 * BOOT)]
-            m["accuracy_ci95"] = [lo, hi]
+            m["macro_f1_ci95"], m["accuracy_ci95"] = ci(boot[name]["macro_f1"]), ci(boot[name]["accuracy"])
             results.setdefault(set_name, {})[name] = m
-            fmt = lambda v: "  -  " if v is None else f"{v:5.2f}"
-            print(f"{name:45} {m['accuracy']:5.2f} [{lo:4.2f}, {hi:4.2f}] {m['macro_f1']:5.2f} {fmt(m['premature'])} "
-                  f"{fmt(m['over_cautious'])} {fmt(m['wrong_polarity'])} {fmt(m['disputed_tentative'])} "
-                  f"{fmt(m['update_accuracy'])} {fmt(m['negation_consistency'])} {fmt(m['invalid'])}")
+            lo, hi = m["macro_f1_ci95"]
+            print(f"{name:38} {m['macro_f1']:8.2f} [{lo:4.2f}, {hi:4.2f}] | {fmt(m['wrong_polarity'])} {fmt(m['premature'])} | "
+                  + " ".join(fmt(m["recall"][s]) for s in STATUSES)
+                  + f" {fmt(m['update_accuracy'])} {fmt(m['negation_consistency'])} {m['accuracy']:5.2f} {m['invalid']:5.2f}")
         for x, y in zip(a.compare[::2], a.compare[1::2]):
-            if x not in acc or y not in acc:
+            if x not in boot or y not in boot:
                 continue
-            d = sorted(u - v for u, v in zip(acc[x], acc[y]))
-            diff = results[set_name][x]["accuracy"] - results[set_name][y]["accuracy"]
-            print(f"  {x} - {y}: {diff:+.2f} [{d[int(0.025 * BOOT)]:+.2f}, {d[int(0.975 * BOOT)]:+.2f}]")
-            results[set_name].setdefault("_differences", {})[f"{x} - {y}"] = [diff, d[int(0.025 * BOOT)], d[int(0.975 * BOOT)]]
+            line = []
+            for metric in ("macro_f1", "accuracy"):
+                d = sorted(u - v for u, v in zip(boot[x][metric], boot[y][metric]))
+                diff = results[set_name][x][metric] - results[set_name][y][metric]
+                results[set_name].setdefault("_differences", {}).setdefault(f"{x} - {y}", {})[metric] = \
+                    [diff, d[int(0.025 * BOOT)], d[int(0.975 * BOOT)]]
+                line.append(f"{metric} {diff:+.2f} [{d[int(0.025 * BOOT)]:+.2f}, {d[int(0.975 * BOOT)]:+.2f}]")
+            print(f"  {x} - {y}: " + ", ".join(line))
     OUT.write_text(json.dumps(results, indent=1), encoding="utf-8")
     print(f"\nwritten to {OUT.relative_to(ROOT)}")
-    print("prem = premature (on uncertain labels), caut = over-cautious and pol = wrong polarity (on settled labels), "
-          "D/T = DISPUTED/TENTATIVE confusion, upd = accuracy where the label changes, neg = negation consistency, inv = invalid")
+    print("pol = wrong polarity (settled labels), prem = premature commitment (uncertain labels), "
+          "UNK..REF = recall of each status, upd = accuracy where the label changes, neg = negation consistency, "
+          "acc = accuracy, inv = invalid answers")
 
 
 if __name__ == "__main__":

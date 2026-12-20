@@ -25,14 +25,16 @@ def least_committed(votes):
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--model", required=True)
+    p.add_argument("--suffix", default="", help="run name suffix of both inputs, e.g. _rag")
     a = p.parse_args()
     name = a.model.replace("/", "_")
-    direct, decompose = ({r["case_id"]: r["status"] for r in map(json.loads, (RUNS / f"{name}__{m}.jsonl").open(encoding="utf-8"))}
+    sfx = a.suffix
+    direct, decompose = ({r["case_id"]: r["status"] for r in map(json.loads, (RUNS / f"{name}__{m}{sfx}.jsonl").open(encoding="utf-8"))}
                          for m in ("direct", "decompose"))
-    with (RUNS / f"{name}__combined.jsonl").open("w", encoding="utf-8") as f:
+    with (RUNS / f"{name}__combined{sfx}.jsonl").open("w", encoding="utf-8") as f:
         for cid in direct:
             votes = [direct[cid], decompose.get(cid)]
-            f.write(json.dumps({"case_id": cid, "model": a.model, "method": "combined",
+            f.write(json.dumps({"case_id": cid, "model": a.model, "method": "combined" + sfx,
                                 "votes": votes, "status": least_committed(votes)}) + "\n")
 
 
