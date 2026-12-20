@@ -1,14 +1,10 @@
 """Spoiler-free hybrid retrieval over the quest dialogues.
 
-Chunks: windows of WINDOW consecutive dialogue lines inside one step (stride STRIDE), so a chunk never spans two
-steps. Spoiler filter: for a player at step k of a quest, only chunks of that quest with step <= k are candidates;
+Chunks: windows of WINDOW consecutive dialogue lines inside one step so a chunk never spans two
+steps. Spoiler filter: for a player at step k of a quest, only chunks of that quest with step <= k are candidates,
 the filter is applied before ranking, so a later passage can never be retrieved. Ranking: BM25 and nomic
 embeddings (cosine), fused by reciprocal rank fusion. The index is small (a few thousand chunks): it is kept in
 memory as a numpy array, no vector database is needed.
-
-Build the index once, with the embedding model available in LM Studio:
-    python epistemic/rag/retrieval.py
-It writes epistemic/rag/index/ (chunks.json, embeddings.npy; not committed, rebuilt from the dialogues).
 """
 import collections
 import json

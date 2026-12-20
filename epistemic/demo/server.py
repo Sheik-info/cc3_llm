@@ -1,12 +1,5 @@
 """Demo of the spoiler-free lore assistant: a local page where the player picks a quest, the step reached and asks
-a yes/no question; the answer is an epistemic status, one sentence, and the passages it is based on.
-
-Pipeline: spoiler-free retrieval (epistemic/rag/retrieval.py, quest steps <= the step reached) -> the direct and
-decompose judgements of the model -> combined status (epistemic/benchmark/combine.py).
-
-Usage, with the model and the embedding model loaded in LM Studio and the RAG index built:
-    python epistemic/demo/server.py [--model qwen/qwen3-8b] [--port 8000]
-then open http://127.0.0.1:8000
+a yes/no question, the answer is an epistemic status, one sentence, and the passages it is based on.
 """
 import argparse
 import json
