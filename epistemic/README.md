@@ -91,9 +91,9 @@ models that reason like it.
 | Measure | Value |
 |---|---|
 | Cases labelled by humans | 63 of 149 chosen (time ran out), from 12 of the 25 quests |
-| Agreement between the 2 humans (before discussion) | 20/28, Cohen's kappa 0.63 (bootstrap 95% CI 0.39-0.82) |
+| Agreement between the 2 humans (before discussion) | 27/39, Cohen's kappa 0.61 (bootstrap 95% CI 0.42-0.78), macro-F1 0.68 |
 | Human vs agents, cases where the 3 agents agree | 35/40 = 87.5% (95% CI +/- 10 points) |
-| Human vs agent majority, hard cases | 10/23 |
+| Human vs agent majority, hard cases | 9/23 |
 
 ### Limitations
 
@@ -102,3 +102,41 @@ models that reason like it.
   page) and over-represent hard cases (23/63 against 49/276 in the dataset), so scores on them are lower
   than on the whole dataset.
 - About 13% of the agents unanimous labels are wrong (mostly on TENTATIVE), so the silver rows are noisy.
+
+## Benchmark
+
+| Step | Command / file | What it does |
+|---|---|---|
+| 1 | `benchmark/split.py` -> `split.json` | Splits the quests: 6 dev quests (53 cases, used to design methods), 19 test quests (223 cases, all human labels), seed 0 |
+| 2 | `python epistemic/benchmark/run.py --model <id> --method <m> [--context oracle\|rag] [--quests dev\|test]` | Asks a model served by LM Studio the status of every case -> `benchmark/runs/<model>__<method>[_rag].jsonl` |
+| 3 | `python epistemic/benchmark/combine.py --model <id> [--suffix _rag]` | Combined rule from the direct and decompose runs, no model call |
+| 4 | `python epistemic/benchmark/score.py [--compare A B ...]` | Scores every run on the all / human / dev / test sets -> `benchmark/scores.json` |
+
+**Methods.** `direct`: the model reads the passages and the five definitions and picks a status
+(`reordered` and `paraphrase` change only the prompt). `decompose`: the model lists the statements bearing on
+the proposition, with their stance and kind; `rules.py` computes the status. `combined`: if direct and
+decompose agree the status is kept, otherwise the less committed one (CONFIRMED against REFUTED gives TENTATIVE).
+
+**Metrics.** Main metric: macro-F1 over the five statuses (always TENTATIVE already reaches 0.56 accuracy).
+Serious errors: wrong polarity (CONFIRMED for REFUTED or the reverse, on settled cases) and premature
+commitment (CONFIRMED/REFUTED on uncertain cases). Diagnostics: recall per status, accuracy where the label
+changes, negation consistency, accuracy. 95% confidence intervals: bootstrap over propositions (2000
+resamples); a difference is kept only if its interval excludes 0.
+
+## Retrieval (RAG)
+
+`python epistemic/rag/retrieval.py` cuts every quest into chunks of 5 dialogue lines (stride 3) that never
+cross a step, and embeds them with nomic-embed (3,732 chunks, stored as a numpy array in `rag/index/`, not
+committed). For a player at step k, only chunks of the same quest with step <= k are candidates: the filter
+is applied before ranking. Candidates are ranked by BM25 and embedding cosine, fused with reciprocal rank
+fusion; the top 6 are given to the model in story order.
+
+`python epistemic/rag/eval_retrieval.py --n 6 --quests test` measures how many annotated evidence
+passages are retrieved (52%, 61% of the latest one) and checks for leaks (0).
+
+## Demo
+
+`python epistemic/demo/server.py` (needs qwen3-8b and nomic-embed loaded in LM Studio, and the index built)
+serves `demo/index.html` on http://127.0.0.1:8000: pick a quest and a step, ask a claim, get the status,
+one sentence, the two readings and the passages with their step.
+
