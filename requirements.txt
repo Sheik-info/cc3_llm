@@ -1,3 +1,4 @@
 requests>=2.31
 mwparserfromhell>=0.6
 pytest>=8
+numpy>=1.24
